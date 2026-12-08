@@ -5,10 +5,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué son las medidas prejudiciales?",
     "opciones": [
-      "Actos procesales anteriores al juicio que preparan la entrada a él, aseguran prueba o aseguran el resultado de la pretensión futura.",
-      "Recursos que se interponen contra la sentencia definitiva de primera instancia.",
-      "Actuaciones que solo se piden después de ejecutoriada la sentencia para obtener su cumplimiento.",
-      "Medios de prueba que únicamente pueden rendirse dentro del término probatorio."
+      "Actos anteriores al juicio que lo preparan, aseguran prueba o resguardan el resultado de la pretensión futura.",
+      "Recursos que se interponen ante el tribunal superior contra la sentencia definitiva de primera instancia.",
+      "Actuaciones posteriores a la sentencia ejecutoriada, destinadas a obtener su cumplimiento forzado.",
+      "Medios de prueba que únicamente pueden rendirse una vez abierto el término probatorio del juicio."
     ],
     "correcta": 0,
     "explicacion": "Son actuaciones previas al juicio: preparan la entrada (preparatorias), aseguran prueba que puede desaparecer (probatorias) o resguardan el resultado de la pretensión (precautorias)."
@@ -63,7 +63,7 @@
     "opciones": [
       "La acción que se propone deducir y, someramente, sus fundamentos.",
       "El texto completo de la demanda que presentará después.",
-      "El nombre de todos los testigos que declararán en el juicio.",
+      "Los nombres de los testigos que declararán en el juicio.",
       "La caución con que garantizará el resultado de la medida."
     ],
     "correcta": 0,
@@ -76,9 +76,9 @@
     "enunciado": "¿Cuál es la regla de tramitación de las medidas prejudiciales que fija el art. 289 CPC?",
     "opciones": [
       "Se decretan sin audiencia de la persona contra quien se piden, salvo texto expreso que la exija.",
-      "Siempre se tramitan con traslado de 8 días a la contraparte.",
-      "Siempre exigen audiencia previa y término de prueba.",
-      "Solo pueden decretarse por la Corte de Apelaciones."
+      "Siempre se tramitan con traslado de 8 días a la persona contra quien se piden, antes de resolver.",
+      "Siempre exigen audiencia previa de la contraparte y un término especial de prueba para resolver.",
+      "Solo pueden ser decretadas por la Corte de Apelaciones respectiva, previa vista de la causa."
     ],
     "correcta": 0,
     "explicacion": "La regla del art. 289 es decretar sin audiencia, salvo que la ley exija intervención de la persona contra quien se pide."
@@ -117,10 +117,10 @@
     "dificultad": "facil",
     "enunciado": "¿Para qué sirve la declaración jurada sobre los hechos del art. 273 N.º 1 CPC?",
     "opciones": [
-      "Para indagar la capacidad para parecer en juicio, la personería del representante y el nombre y domicilio de los representantes.",
-      "Para constatar el estado de una cosa mueble que está en poder del futuro demandado.",
-      "Para reconocer la firma estampada en un instrumento privado.",
-      "Para designar un secuestre que guarde la cosa disputada."
+      "Indagar capacidad para parecer en juicio, personería del representante y nombre y domicilio de los representantes.",
+      "Constatar el estado de una cosa mueble que se encuentra en poder del futuro demandado antes del juicio.",
+      "Obtener el reconocimiento bajo juramento de la firma estampada en un instrumento privado determinado.",
+      "Designar un secuestre que guarde la cosa disputada mientras dure el juicio que se va a iniciar."
     ],
     "correcta": 0,
     "explicacion": "El N.º 1 permite, bajo juramento, individualizar al futuro demandado y a sus representantes."
@@ -131,10 +131,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué se busca con la exhibición de la cosa del art. 273 N.º 2 CPC?",
     "opciones": [
-      "Constatar que la cosa objeto de la acción futura está en poder del futuro demandado y en qué estado.",
-      "Obligar al futuro demandado a pagar la deuda de inmediato.",
-      "Prohibir que el futuro demandado enajene bienes inmuebles.",
-      "Examinar a los testigos de la contraparte."
+      "Constatar que la cosa de la acción futura está en poder del futuro demandado y en qué estado.",
+      "Obligar al futuro demandado a pagar de inmediato la deuda que se le pretende cobrar en el juicio.",
+      "Prohibir al futuro demandado que enajene los bienes inmuebles que posea mientras se prepara la demanda.",
+      "Examinar a los testigos que la contraparte pretende presentar en el juicio posterior a la medida."
     ],
     "correcta": 0,
     "explicacion": "La medida permite verificar que la cosa está en poder del futuro demandado y su estado; es siempre cosa mueble."
@@ -159,10 +159,10 @@
     "dificultad": "facil",
     "enunciado": "¿Cuáles son las cuatro medidas precautorias nominadas del art. 290 CPC?",
     "opciones": [
-      "Secuestro, nombramiento de interventor, retención y prohibición de celebrar actos y contratos.",
-      "Embargo, tasación, remate y adjudicación.",
-      "Secuestro, embargo, hipoteca y prenda.",
-      "Arraigo, retención, remate y nombramiento de depositario."
+      "Secuestro, interventor, retención y prohibición de celebrar actos y contratos.",
+      "Embargo, tasación, remate y adjudicación de los bienes del demandado en juicio.",
+      "Secuestro, embargo, hipoteca y prenda sobre los bienes objeto de la demanda.",
+      "Arraigo, retención, remate y nombramiento de depositario de los bienes del deudor."
     ],
     "correcta": 0,
     "explicacion": "El art. 290 enumera secuestro, interventor, retención de bienes determinados y prohibición de celebrar actos y contratos sobre bienes determinados."
@@ -173,10 +173,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué función cumple el interventor como medida precautoria?",
     "opciones": [
-      "Es un veedor que examina libros y papeles y denuncia malversación o abuso, sin afectar la disponibilidad jurídica.",
-      "Tiene la tenencia exclusiva del bien y lo guarda en su poder como depositario.",
-      "Reemplaza al demandado en la administración con plenas facultades de dueño.",
-      "Prohíbe al demandado todo acto sobre sus bienes inmuebles."
+      "Un veedor que examina libros y papeles y denuncia malversación o abuso, sin afectar la disponibilidad jurídica.",
+      "Un depositario que tiene la tenencia exclusiva del bien y lo guarda en su propio poder hasta el fallo.",
+      "Un administrador que reemplaza al demandado en la gestión de sus bienes con plenas facultades de dueño.",
+      "Un tercero que inscribe una prohibición sobre los bienes inmuebles del demandado en el Conservador."
     ],
     "correcta": 0,
     "explicacion": "El interventor vigila, no administra: examina libros y papeles y denuncia abusos."
@@ -272,9 +272,9 @@
     "enunciado": "¿Cuál de estas menciones debe contener la demanda según el art. 254 CPC?",
     "opciones": [
       "La enunciación precisa y clara, en la conclusión, de las peticiones que se someten al tribunal.",
-      "La lista de testigos con su nombre y domicilio.",
-      "La caución que garantiza la demanda.",
-      "El pliego de posiciones para el demandado."
+      "La lista de testigos con su nombre, profesión u oficio y domicilio, para rendir prueba testimonial.",
+      "La caución con que el demandante garantiza los perjuicios que pudiera causar con su demanda.",
+      "El pliego de posiciones cerrado que se entrega al secretario para citar al demandado a confesar."
     ],
     "correcta": 0,
     "explicacion": "El art. 254 exige, entre otras, la enunciación precisa y clara de las peticiones en la conclusión."
@@ -411,10 +411,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué es la reconvención?",
     "opciones": [
-      "Una demanda del demandado contra el demandante, deducida en el mismo procedimiento.",
-      "Un recurso contra la resolución que recibe la causa a prueba.",
-      "La contestación que solo niega los hechos de la demanda.",
-      "La demanda que presenta un tercero ajeno al juicio."
+      "Una demanda del demandado contra el demandante, deducida dentro del mismo procedimiento.",
+      "Un recurso contra la resolución que recibe la causa a prueba y fija los puntos probatorios.",
+      "Una contestación en la que el demandado se limita a negar los hechos expuestos en la demanda.",
+      "Una demanda deducida por un tercero ajeno al juicio contra el demandante y el demandado."
     ],
     "correcta": 0,
     "explicacion": "El demandado pasa a ser activo de otra acción dirigida solo contra el demandante, por economía procesal."
@@ -425,10 +425,10 @@
     "dificultad": "facil",
     "enunciado": "Si el demandado no contesta dentro del plazo, ¿qué ocurre con ese plazo?",
     "opciones": [
-      "Se extingue por el ministerio de la ley y el tribunal da traslado para replicar sin certificado previo.",
-      "Se prorroga por 18 días más automáticamente.",
-      "El tribunal debe dictar sentencia de inmediato.",
-      "El juicio termina por abandono."
+      "El plazo se extingue por el ministerio de la ley y se da traslado para replicar sin certificado previo.",
+      "El plazo se prorroga automáticamente por otros 18 días a favor del demandado rebelde.",
+      "El tribunal debe dictar sentencia de inmediato, sin más trámites, en favor del demandante.",
+      "El juicio termina de pleno derecho por abandono del procedimiento por inactividad del demandado."
     ],
     "correcta": 0,
     "explicacion": "El art. 64 hace precluir el plazo y el tribunal continúa con la parte diligente."
@@ -453,10 +453,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué es un incidente según el art. 82 CPC?",
     "opciones": [
-      "Toda cuestión accesoria del juicio que requiera pronunciamiento especial del tribunal.",
-      "Una demanda distinta que inicia un nuevo juicio.",
-      "Un recurso que se interpone ante el tribunal superior.",
-      "La sentencia que pone fin a la instancia."
+      "Toda cuestión accesoria del juicio que requiere pronunciamiento especial del tribunal.",
+      "Una demanda distinta de la principal que inicia un juicio nuevo e independiente ante otro tribunal.",
+      "Un recurso que se interpone ante el tribunal superior para impugnar una resolución del inferior.",
+      "La sentencia que pone fin a la instancia resolviendo el asunto controvertido en lo principal."
     ],
     "correcta": 0,
     "explicacion": "El incidente es una cuestión accesoria que exige pronunciamiento especial, dentro de un juicio ya iniciado o inminente."
@@ -524,9 +524,9 @@
     "enunciado": "¿Qué efecto tiene un incidente de previo y especial pronunciamiento?",
     "opciones": [
       "Se tramita en la misma pieza y la causa principal no sigue hasta que se resuelve.",
-      "Se tramita en pieza separada y no detiene la causa principal.",
-      "Se resuelve siempre de plano sin traslado.",
-      "Solo puede promoverse en segunda instancia."
+      "Se tramita en pieza separada y no detiene en absoluto el curso de la causa principal.",
+      "Se resuelve siempre de plano, sin traslado a la contraparte ni prueba alguna.",
+      "Solo puede promoverse en segunda instancia, antes de la vista de la causa."
     ],
     "correcta": 0,
     "explicacion": "Según el art. 87 inc. 1.º, estos incidentes se tramitan en la pieza principal y paralizan el curso de la causa."
@@ -537,10 +537,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué sanciona el art. 88 CPC?",
     "opciones": [
-      "Los incidentes promovidos de mala fe solo para retardar el juicio.",
-      "La falta de contestación de la demanda.",
-      "El abandono del procedimiento.",
-      "La interposición de recursos de apelación."
+      "Los incidentes promovidos de mala fe, solo para retardar el curso del juicio.",
+      "La falta de contestación de la demanda dentro del plazo de emplazamiento que fija la ley.",
+      "El abandono del procedimiento por la inactividad de las partes durante seis meses.",
+      "La interposición de recursos de apelación contra sentencias interlocutorias en el juicio."
     ],
     "correcta": 0,
     "explicacion": "El art. 88 busca frenar los incidentes dilatorios de mala fe, exigiendo un depósito tras perder dos o más."
@@ -593,10 +593,10 @@
     "dificultad": "facil",
     "enunciado": "¿En qué consiste la acumulación de autos?",
     "opciones": [
-      "En reunir dos o más procesos que se tramitan separadamente para que sean un solo juicio y terminen por una sola sentencia.",
-      "En unir dos demandas en un solo escrito.",
-      "En trasladar un proceso de un tribunal a otro por incompetencia.",
-      "En suspender un juicio mientras se resuelve otro."
+      "Reunir procesos separados para que sean un solo juicio y terminen por una sola sentencia.",
+      "Unir dos o más demandas distintas en un solo escrito presentado al comenzar el juicio.",
+      "Trasladar un proceso a otro tribunal porque el que conoce de él resulta incompetente.",
+      "Suspender un juicio en curso mientras se resuelve otro proceso que lo condiciona."
     ],
     "correcta": 0,
     "explicacion": "La acumulación mantiene la continencia de la causa y evita fallos contradictorios (art. 92)."
@@ -635,10 +635,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué es el desistimiento de la demanda?",
     "opciones": [
-      "El acto por el cual el demandante manifiesta, después de notificada la demanda, que no seguirá ejercitando la acción.",
-      "La renuncia del demandado a contestar la demanda.",
-      "El retiro de la demanda antes de notificarla.",
-      "La suspensión del procedimiento por acuerdo de las partes."
+      "El acto por el cual el demandante, ya notificada la demanda, declara que no seguirá ejercitando la acción.",
+      "La renuncia del demandado a contestar la demanda dentro del plazo de emplazamiento que se le dio.",
+      "El retiro de la demanda por el actor antes de que haya sido notificada al demandado.",
+      "La suspensión del procedimiento por acuerdo de las partes, mientras negocian un arreglo."
     ],
     "correcta": 0,
     "explicacion": "Antes de notificada cabe el retiro; después, el desistimiento, que produce cosa juzgada."
@@ -663,10 +663,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué diferencia general hay entre implicancias y recusaciones de los jueces?",
     "opciones": [
-      "Las implicancias son prohibiciones irrenunciables y las recusaciones se establecen a favor de una parte.",
-      "Las implicancias solo las alega el demandado y las recusaciones solo el demandante.",
-      "Las implicancias se renuncian por no reclamarlas y las recusaciones no.",
-      "Ambas solo pueden declararse de oficio."
+      "Las implicancias son prohibiciones irrenunciables; las recusaciones se establecen a favor de una parte.",
+      "Las implicancias solo las puede alegar el demandado y las recusaciones solo el demandante.",
+      "Las implicancias se renuncian por no reclamarlas a tiempo; las recusaciones nunca se renuncian.",
+      "Ambas solo pueden ser declaradas de oficio por el propio juez, sin petición alguna de parte."
     ],
     "correcta": 0,
     "explicacion": "Las implicancias (art. 195 COT) son irrenunciables; las recusaciones (art. 196 COT) favorecen a una parte y pueden renunciarse."
@@ -691,10 +691,10 @@
     "dificultad": "facil",
     "enunciado": "Según el inciso primero del art. 680, ¿cuándo procede el juicio sumario aun sin norma que lo ordene?",
     "opciones": [
-      "Cuando la acción, por su naturaleza, requiera una tramitación rápida para ser eficaz.",
-      "Siempre que la cuantía sea inferior a 500 UTM.",
-      "Siempre que las partes lo pidan de común acuerdo.",
-      "Solo cuando el demandado es rebelde."
+      "Cuando la acción, por su naturaleza, requiere tramitación rápida para ser eficaz.",
+      "Siempre que la cuantía del asunto sea inferior a 500 UTM y no haya otro procedimiento.",
+      "Siempre que ambas partes lo soliciten de común acuerdo ante el tribunal competente.",
+      "Solo cuando el demandado ha sido declarado rebelde en el procedimiento ordinario."
     ],
     "correcta": 0,
     "explicacion": "Esa es la puerta general, y el tribunal decide con soberanía si aplica el sumario."
@@ -705,10 +705,10 @@
     "dificultad": "facil",
     "enunciado": "¿Cuál es una característica del juicio sumario?",
     "opciones": [
-      "Es verbal y concentrado en el comparendo, sin perjuicio de minutas escritas.",
-      "Es íntegramente escrito, con réplica y dúplica.",
-      "No tiene audiencia alguna.",
-      "Solo admite prueba documental."
+      "Es verbal y concentrado en el comparendo, sin perjuicio de que se presenten minutas escritas.",
+      "Es íntegramente escrito, con traslados de réplica y dúplica y un largo término de prueba.",
+      "No contempla audiencia alguna, y la sentencia se dicta sobre los escritos de las partes.",
+      "Solo admite prueba documental, sin testigos, peritos ni otros medios probatorios."
     ],
     "correcta": 0,
     "explicacion": "La demanda puede ser verbal y la contestación se hace en el comparendo."
@@ -719,10 +719,10 @@
     "dificultad": "facil",
     "enunciado": "¿Cómo puede presentarse la demanda en el juicio sumario?",
     "opciones": [
-      "En forma verbal, aunque conviene presentarla como minuta escrita.",
-      "Solo por escritura pública.",
-      "Solo con patrocinio de dos abogados.",
-      "Solo después de una medida prejudicial."
+      "Verbalmente, aunque conviene presentarla como minuta escrita.",
+      "Solo por escritura pública otorgada ante notario y agregada al expediente.",
+      "Solo con patrocinio conjunto de dos abogados habilitados para ejercer la profesión.",
+      "Solo después de haber obtenido una medida prejudicial preparatoria del tribunal."
     ],
     "correcta": 0,
     "explicacion": "El art. 682 permite la demanda verbal y autoriza presentar minuta escrita."
@@ -845,10 +845,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué se solicita en el sumario del art. 680 N.º 8 sobre cuentas?",
     "opciones": [
-      "Que se declare la obligación de rendir cuenta impuesta por ley o contrato.",
-      "Que se apruebe la cuenta ya presentada.",
-      "Que se liquide una sociedad.",
-      "Que se ejecute la sentencia de cuentas."
+      "Que se declare la obligación de rendir cuenta impuesta por la ley o por un contrato.",
+      "Que se apruebe judicialmente una cuenta que el obligado ya presentó ante el tribunal.",
+      "Que se liquide una sociedad cuyos socios mantienen diferencias sobre el balance.",
+      "Que se ejecute forzadamente la sentencia que ya declaró la obligación de rendir cuenta."
     ],
     "correcta": 0,
     "explicacion": "El sumario del N.º 8 se limita a declarar la obligación de rendir cuenta."
@@ -859,10 +859,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué permite el art. 681 CPC?",
     "opciones": [
-      "Cambiar el procedimiento: de sumario a ordinario con motivos fundados, o de ordinario a sumario cuando la acción necesite rapidez.",
-      "Cambiar de tribunal una vez contestada la demanda.",
-      "Sustituir al demandante por un tercero.",
-      "Convertir el juicio sumario en ejecutivo."
+      "Cambiar de procedimiento: de sumario a ordinario con motivos fundados, o de ordinario a sumario por necesidad de rapidez.",
+      "Cambiar el asunto de tribunal, una vez contestada la demanda, para que lo conozca un juez distinto.",
+      "Sustituir al demandante original por un tercero que adquirió el derecho disputado en el juicio.",
+      "Convertir el juicio sumario en un juicio ejecutivo cuando el demandado reconoce la deuda."
     ],
     "correcta": 0,
     "explicacion": "La substitución del art. 681 es la regla de cambio de procedimiento en los casos que la norma señala."
@@ -876,7 +876,7 @@
       "Solo en el efecto devolutivo.",
       "En ambos efectos.",
       "Solo en el efecto suspensivo.",
-      "Ninguna resolución es apelable."
+      "Las resoluciones del sumario son inapelables."
     ],
     "correcta": 0,
     "explicacion": "La regla del art. 691 inc. 2.º es el efecto devolutivo; la sentencia definitiva es excepción."
@@ -902,9 +902,9 @@
     "enunciado": "¿Quiénes son jueces árbitros según el art. 222 COT?",
     "opciones": [
       "Los nombrados por las partes, o por la autoridad judicial en subsidio, para resolver un asunto litigioso.",
-      "Los jueces de letras designados por la Corte Suprema.",
-      "Los funcionarios que integran los tribunales permanentes del Estado.",
-      "Los abogados que patrocinan a las partes."
+      "Los jueces de letras designados por la Corte Suprema para integrar los tribunales permanentes.",
+      "Los funcionarios judiciales que integran de manera permanente los tribunales ordinarios del Estado.",
+      "Los abogados que patrocinan a las partes y que proponen soluciones al tribunal del asunto."
     ],
     "correcta": 0,
     "explicacion": "El árbitro es juez designado para un asunto concreto, por las partes o subsidiariamente por el juez."
@@ -930,9 +930,9 @@
     "enunciado": "¿Cómo procede y falla el árbitro de derecho?",
     "opciones": [
       "Con el procedimiento de los jueces ordinarios y con arreglo a la ley.",
-      "Con el procedimiento que quiera y según su equidad.",
-      "Con procedimiento libre y fallo según la ley.",
-      "Con el procedimiento pactado y fallo según equidad."
+      "Con el procedimiento que él estime conveniente y con arreglo a su prudencia y equidad.",
+      "Con un procedimiento libre y con un fallo que se ajusta estrictamente a la ley.",
+      "Con el procedimiento pactado por las partes y con un fallo que se dicta en equidad."
     ],
     "correcta": 0,
     "explicacion": "El de derecho sigue el procedimiento ordinario según la acción y falla conforme a la ley."
@@ -1013,10 +1013,10 @@
     "dificultad": "facil",
     "enunciado": "¿Cuál es la regla general del art. 228 COT?",
     "opciones": [
-      "Fuera de los casos de arbitraje forzoso, nadie puede ser obligado a someter un asunto a arbitraje.",
-      "Todo asunto civil debe someterse a árbitros.",
-      "Los asuntos mercantiles deben ir siempre a árbitro.",
-      "Los árbitros solo pueden ser nombrados por el juez."
+      "Fuera de los casos de arbitraje forzoso, nadie puede ser obligado a someter un asunto a árbitros.",
+      "Todo asunto civil debe someterse a árbitros antes de poder acudir a la justicia ordinaria.",
+      "Los asuntos mercantiles deben ir siempre a un árbitro designado por el tribunal de turno.",
+      "Los árbitros solo pueden ser nombrados por el juez, nunca por voluntad de las partes."
     ],
     "correcta": 0,
     "explicacion": "El arbitraje es voluntario por regla general; solo es forzoso en los casos que la ley indica."
@@ -1027,10 +1027,10 @@
     "dificultad": "facil",
     "enunciado": "¿Qué es el compromiso?",
     "opciones": [
-      "Una convención solemne por la cual las partes sustraen asuntos litigiosos de los tribunales ordinarios y los someten a árbitros que designan.",
-      "La aceptación del cargo por el árbitro.",
-      "La resolución judicial que nombra al árbitro.",
-      "La sentencia dictada por el árbitro."
+      "Convención solemne por la cual las partes sustraen asuntos litigiosos de los tribunales ordinarios y los someten a árbitros.",
+      "La aceptación expresa del cargo que hace el árbitro designado, acompañada de su juramento.",
+      "La resolución judicial que nombra al árbitro cuando las partes no logran ponerse de acuerdo.",
+      "La sentencia que dicta el árbitro para resolver el asunto litigioso que se le encomendó."
     ],
     "correcta": 0,
     "explicacion": "El compromiso extingue el derecho de acudir a la justicia ordinaria respecto del asunto sometido."
@@ -1041,10 +1041,10 @@
     "dificultad": "facil",
     "enunciado": "¿Cuáles son las menciones esenciales del nombramiento del árbitro según el art. 234 COT?",
     "opciones": [
-      "Nombre y apellido de las partes, nombre y apellido del árbitro y asunto sometido.",
-      "Plazo, lugar y facultades del árbitro.",
-      "Calidad de arbitrador y reserva de apelación.",
-      "Cláusula penal y forma de notificación."
+      "Nombre y apellido de las partes, nombre y apellido del árbitro, y el asunto sometido.",
+      "El plazo, el lugar y las facultades del árbitro, que deben constar siempre por escrito.",
+      "La calidad de arbitrador y la reserva de apelación ante amigables componedores.",
+      "La cláusula penal, la forma de notificación y la renuncia de recursos de las partes."
     ],
     "correcta": 0,
     "explicacion": "Esas tres menciones son de la esencia: su omisión quita todo valor al nombramiento."
@@ -1111,10 +1111,10 @@
     "dificultad": "facil",
     "enunciado": "Contra la sentencia de un árbitro de derecho, ¿qué regla rige respecto de la apelación?",
     "opciones": [
-      "Procede siempre ante la Corte de Apelaciones, salvo renuncia de quienes tengan la libre administración de sus bienes o entrega a un tribunal arbitral de segunda instancia.",
-      "Nunca procede, porque el árbitro falla en única instancia.",
-      "Procede solo si el compromiso la reservó expresamente.",
-      "Procede únicamente ante la Corte Suprema."
+      "Siempre procede ante la Corte de Apelaciones, salvo renuncia de partes capaces o entrega a un tribunal arbitral de segunda instancia.",
+      "Nunca procede, porque el árbitro de derecho siempre falla en única instancia.",
+      "Procede solo si el compromiso la reservó expresamente y creó un tribunal arbitral de segunda instancia.",
+      "Procede únicamente ante la Corte Suprema, que conoce en única instancia de estos recursos."
     ],
     "correcta": 0,
     "explicacion": "A diferencia del arbitrador, el árbitro de derecho siempre admite apelación, salvo renuncia o pacto de tribunal arbitral de segunda instancia."
@@ -1139,10 +1139,10 @@
     "dificultad": "medio",
     "enunciado": "Ana teme demandar a un vendedor, pero su único testigo padece una enfermedad grave e incurable y podría no poder declarar a tiempo. ¿Qué medida prejudicial probatoria puede pedir?",
     "opciones": [
-      "El examen de testigos del art. 286 CPC, presentando lista de testigos y puntos para que el tribunal califique.",
-      "La absolución de posiciones del art. 284 CPC.",
-      "El nombramiento de interventor del art. 290 N.º 2 CPC.",
-      "La declaración jurada sobre capacidad del art. 273 N.º 1 CPC."
+      "El examen de testigos del art. 286 CPC, con lista de testigos y puntos para que el tribunal califique.",
+      "La absolución de posiciones del art. 284 CPC, para que la contraparte declare bajo juramento.",
+      "El nombramiento de un interventor del art. 290 N.º 2 CPC sobre los bienes del vendedor.",
+      "La declaración jurada sobre capacidad y personería del art. 273 N.º 1 CPC."
     ],
     "correcta": 0,
     "explicacion": "El art. 286 permite examinar al testigo que por impedimento grave, como enfermedad grave e incurable o ausencia prolongada, podría no declarar a tiempo."
@@ -1154,9 +1154,9 @@
     "enunciado": "Luis va a demandar a un deudor que tiene fundado temor de ausentarse pronto del país y quiere que absuelva posiciones antes del juicio. ¿Cuál es el apercibimiento si no absuelve y sale del país dentro de los 30 días siguientes a la notificación, sin mandatario bastante?",
     "opciones": [
       "Se le tiene por confeso en el juicio de las preguntas asertivas, salvo ausencia justificada.",
-      "Se le nombra un curador de bienes sin más trámite.",
-      "Se le impone prohibición de celebrar actos y contratos.",
-      "Se le arresta hasta por dos meses y se le multa."
+      "Se le nombra un curador de bienes de inmediato, sin acreditar circunstancia alguna adicional.",
+      "Se le impone una prohibición de celebrar actos y contratos sobre sus bienes.",
+      "Se le arresta hasta por dos meses y se le aplica una multa de dos sueldos vitales."
     ],
     "correcta": 0,
     "explicacion": "Con el art. 284, la confesión ficta rige durante el juicio y el rebelde puede oponerse si justifica la ausencia."
@@ -1168,9 +1168,9 @@
     "enunciado": "Marta teme que Hernán la demande y quiere que reconozca bajo juramento la firma de un documento privado, para preparar su defensa. ¿Puede pedir esa medida?",
     "opciones": [
       "Sí, porque el art. 288 abre a quien teme ser demandado el reconocimiento de firma del art. 273 N.º 5.",
-      "No, porque solo el futuro demandante puede pedir medidas prejudiciales.",
-      "No, porque el reconocimiento de firma solo procede con la demanda ya notificada.",
-      "Sí, pero solo si rinde caución por las multas."
+      "No, porque las medidas prejudiciales solo pueden ser pedidas por el futuro demandante.",
+      "No, porque el reconocimiento de firma solo procede una vez notificada la demanda al otro.",
+      "Sí, pero únicamente si previamente rinde caución por las multas que pudiera causar."
     ],
     "correcta": 0,
     "explicacion": "El art. 288 extiende a toda persona que tema ser demandada las probatorias y el reconocimiento de firma del art. 273 N.º 5."
@@ -1209,10 +1209,10 @@
     "dificultad": "medio",
     "enunciado": "Carlos pide una precautoria prejudicial, pero no cuenta aún con comprobantes que constituyan presunción grave del derecho que invoca. El caso es grave y urgente. ¿Qué puede hacer el tribunal según el art. 299?",
     "opciones": [
-      "Concederla con caución, exigiendo acompañar los antecedentes dentro de 10 días, so pena de la responsabilidad del art. 280.",
-      "Rechazarla siempre de plano.",
-      "Concederla sin caución alguna y sin plazo para los antecedentes.",
-      "Concederla pero solo por 5 días."
+      "Concederla con caución, exigiendo acompañar antecedentes dentro de 10 días bajo la responsabilidad del art. 280.",
+      "Rechazarla de plano en todo caso, por no existir presunción grave del derecho invocado.",
+      "Concederla sin caución alguna y sin fijar plazo para acompañar los antecedentes.",
+      "Concederla pero solo por 5 días, vencidos los cuales caduca de pleno derecho."
     ],
     "correcta": 0,
     "explicacion": "El art. 299 permite diferir la demostración en casos graves y urgentes, con caución y antecedentes en 10 días."
@@ -1223,10 +1223,10 @@
     "dificultad": "medio",
     "enunciado": "Rosa demandará la nulidad de la compraventa de un inmueble y quiere impedir que el demandado lo enajene a terceros. ¿Qué medida del art. 290 elige y qué requisito adicional necesita para afectar a terceros?",
     "opciones": [
-      "La prohibición de celebrar actos y contratos, con inscripción en el Registro de Interdicciones y Prohibiciones de Enajenar.",
-      "El secuestro, con depósito en el Conservador.",
-      "La retención, con inscripción en el Registro de Propiedad.",
-      "El interventor, con aviso por avisos en el Diario Oficial."
+      "La prohibición de celebrar actos y contratos, inscrita en el Registro de Interdicciones y Prohibiciones de Enajenar.",
+      "El secuestro, con depósito de la cosa en el Conservador de Bienes Raíces respectivo.",
+      "La retención, con inscripción en el Registro de Propiedad del inmueble disputado.",
+      "El interventor, con aviso publicado en el Diario Oficial para conocimiento de terceros."
     ],
     "correcta": 0,
     "explicacion": "Frente a terceros, la prohibición sobre inmuebles exige inscripción en el Registro de Interdicciones y Prohibiciones de Enajenar (art. 297)."
@@ -1237,10 +1237,10 @@
     "dificultad": "medio",
     "enunciado": "Tomás demandará a un empresario y quiere inmovilizar los fondos de su cuenta corriente, que no son el objeto del juicio. ¿Qué medida precautoria del art. 290 corresponde?",
     "opciones": [
-      "La retención, que puede recaer sobre cualquier bien corporal mueble del demandado, acreditando los requisitos del art. 295.",
-      "El secuestro, que solo recae sobre el objeto del juicio.",
-      "El nombramiento de interventor.",
-      "La prohibición de celebrar actos sobre inmuebles."
+      "La retención, sobre un bien corporal mueble del demandado, acreditando los requisitos del art. 295.",
+      "El secuestro, que recae solo sobre la cosa disputada y se entrega a un tercero depositario.",
+      "El nombramiento de un interventor, que vigila la administración de los bienes del deudor.",
+      "La prohibición de celebrar actos y contratos, que opera solo respecto de bienes inmuebles."
     ],
     "correcta": 0,
     "explicacion": "La retención puede recaer sobre otros bienes muebles, como la cuenta corriente, si se acredita que las facultades económicas no garantizan el resultado o hay motivo para creer que ocultará bienes."
@@ -1252,9 +1252,9 @@
     "enunciado": "Elena disputa la propiedad de una colección de cuadros que tiene su vecino y teme que los deteriore. Quiere que se depositen en manos de un tercero mientras dura el juicio. ¿Qué medida corresponde?",
     "opciones": [
       "El secuestro de la cosa disputada, que recae solo en bienes corporales muebles.",
-      "La retención en poder del demandado.",
-      "El nombramiento de interventor.",
-      "La prohibición de celebrar actos y contratos."
+      "La retención de la colección en poder del propio demandado, sin entregarla a otra persona.",
+      "El nombramiento de un interventor que examine los libros y papeles del vecino.",
+      "La prohibición de celebrar actos y contratos sobre las pinturas, inscrita en el Conservador."
     ],
     "correcta": 0,
     "explicacion": "El secuestro es el depósito de la cosa disputada en un tercero mientras dura el juicio."
@@ -1280,9 +1280,9 @@
     "enunciado": "El tribunal decide tramitar una preparatoria como incidente, conforme al art. 289. ¿Qué plazos rigen?",
     "opciones": [
       "Traslado de 3 días y, si se recibe a prueba, término ordinario de 8 días.",
-      "Traslado de 6 días y prueba de 20 días.",
-      "Traslado de 18 días y prueba de 10 días.",
-      "Traslado de 5 días y prueba de 3 días."
+      "Traslado de 6 días y término de prueba de 20 días, como en el juicio ordinario.",
+      "Traslado de 18 días y término de prueba de 10 días, como el emplazamiento.",
+      "Traslado de 5 días y término de prueba de 3 días, con vista de la causa."
     ],
     "correcta": 0,
     "explicacion": "Se aplican las reglas incidentales (art. 89 y siguientes): 3 días de traslado y 8 de prueba."
@@ -1294,9 +1294,9 @@
     "enunciado": "Citado a declarar bajo juramento sobre su personería (art. 273 N.º 1), el futuro demandado no comparece. ¿Qué puede disponer el tribunal según el art. 274?",
     "opciones": [
       "Multa que no exceda de dos sueldos vitales y arresto hasta por dos meses, reiterando el apercibimiento.",
-      "Tener por reconocida la demanda en todas sus partes.",
-      "Declararlo rebelde y dictar sentencia.",
-      "Nombrarle un curador de bienes."
+      "Se le tiene por reconocida la demanda en todo cuanto pueda perjudicarle en el juicio posterior.",
+      "Se le declara rebelde y el tribunal dicta sentencia definitiva sin más trámite.",
+      "Se le nombra un curador de bienes que administre su patrimonio mientras no comparezca."
     ],
     "correcta": 0,
     "explicacion": "Las sanciones del art. 274 son multa hasta dos sueldos vitales y arresto hasta dos meses, con reiteración."
@@ -1307,10 +1307,10 @@
     "dificultad": "medio",
     "enunciado": "Citado a exhibir documentos conforme al art. 273 N.º 3, el futuro demandado se niega sin justificación. ¿Qué sanción aplica el art. 277?",
     "opciones": [
-      "Pierde el derecho de hacer valer esos documentos en su defensa, salvo excepciones, además de multa y arresto.",
-      "Se le tiene por confeso de toda la demanda.",
-      "Pierde el derecho a contestar la demanda.",
-      "Se le prohíbe celebrar actos y contratos."
+      "Pierde el derecho de hacer valer esos documentos en su defensa, salvo excepciones, y se le puede multar y arrestar.",
+      "Se le tiene por confeso de la demanda íntegra, sin necesidad de otra prueba.",
+      "Pierde el derecho a contestar la demanda cuando se le notifique, quedando en rebeldía.",
+      "Se le prohíbe celebrar actos y contratos sobre sus bienes hasta que exhiba los documentos."
     ],
     "correcta": 0,
     "explicacion": "Quien incumple pierde el derecho a hacer valer esos documentos en su defensa, salvo que la otra parte los invoque, justifique no haber podido exhibirlos o se refieran a hechos distintos."
@@ -1321,10 +1321,10 @@
     "dificultad": "medio",
     "enunciado": "Un futuro demandante teme que el futuro demandado se ausente pronto del país y quiere exigirle que absuelva posiciones y responda de costas y multas. ¿Qué medida puede pedir y con qué apercibimiento?",
     "opciones": [
-      "Que se le ordene constituir apoderado en el lugar del juicio, bajo apercibimiento de nombrarle curador de bienes (art. 285).",
-      "Que se le imponga arresto de inmediato.",
-      "Que se le declare confeso sin citarlo.",
-      "Que se le prohíba salir del país con retención de pasaporte."
+      "Que se le ordene constituir apoderado en el lugar del juicio, bajo apercibimiento de nombrarle curador de bienes.",
+      "Que se le imponga arresto de inmediato hasta que otorgue garantía por las costas del juicio.",
+      "Que se le declare confeso sin necesidad de citarlo a absolver posiciones ante el tribunal.",
+      "Que se le prohíba salir del país y se retenga su pasaporte hasta que concluya el juicio."
     ],
     "correcta": 0,
     "explicacion": "La constitución de apoderado del art. 285 favorece solo al futuro demandante y su sanción es el curador de bienes."
@@ -1336,9 +1336,9 @@
     "enunciado": "Se concedió una precautoria prejudicial. El actor presentó la demanda dentro de plazo, pero olvidó pedir que se mantuvieran las medidas. ¿Qué ocurre?",
     "opciones": [
       "El juicio sigue, se presume dolo respecto de los perjuicios y las medidas se alzan por el ministerio de la ley.",
-      "Las medidas se mantienen igualmente hasta la sentencia.",
-      "El juicio termina y la demanda se tiene por no presentada.",
-      "El tribunal debe pedir de oficio que se mantengan."
+      "Las medidas se mantienen igualmente hasta la sentencia, porque bastó con presentar la demanda a tiempo.",
+      "El juicio termina y la demanda se tiene por no presentada, quedando las medidas sin efecto.",
+      "El tribunal debe pedir de oficio que se mantengan las medidas antes de resolver la causa."
     ],
     "correcta": 0,
     "explicacion": "El art. 280 exige pedir expresamente el mantenimiento al demandar; si no, las medidas se alzan y se presume dolo."
@@ -1349,10 +1349,10 @@
     "dificultad": "medio",
     "enunciado": "El demandado pide alzar una precautoria porque ya no subsisten las circunstancias que la justificaban. ¿Cómo se tramita y puede apelarse lo que se resuelva?",
     "opciones": [
-      "Como incidente, y la sentencia del incidente es interlocutoria y apelable (art. 191 N.º 4).",
-      "De plano, sin traslado, y es inapelable.",
-      "Como juicio sumario independiente.",
-      "Solo ante la Corte Suprema por recurso de queja."
+      "Como incidente, y la sentencia del incidente es interlocutoria y apelable.",
+      "De plano, sin dar traslado a la contraparte, y la resolución que se dicte es inapelable.",
+      "Como un juicio sumario independiente, que se tramita en pieza separada ante otro tribunal.",
+      "Solo ante la Corte Suprema, por la vía del recurso de queja y sin trámite incidental."
     ],
     "correcta": 0,
     "explicacion": "El alzamiento se pide por incidente (art. 301) y su sentencia es apelable según el art. 191 N.º 4."
@@ -1405,10 +1405,10 @@
     "dificultad": "medio",
     "enunciado": "El demandado opuso excepciones dilatorias y el tribunal las rechazó. ¿Cuánto tiempo tiene para contestar y desde cuándo?",
     "opciones": [
-      "10 días desde la notificación del rechazo, cualquiera sea el lugar de la notificación.",
-      "18 días desde la notificación de la demanda.",
-      "6 días desde que quede ejecutoriada la resolución.",
-      "3 días desde que el juez lo pida."
+      "10 días desde la notificación del rechazo, sin importar el lugar donde se notificó.",
+      "18 días desde la notificación de la demanda, con el aumento de la tabla de emplazamiento.",
+      "6 días desde que quede ejecutoriada la resolución que rechazó las dilatorias opuestas.",
+      "3 días desde que el juez lo requiera expresamente, bajo apercibimiento de rebeldía."
     ],
     "correcta": 0,
     "explicacion": "El art. 308 da 10 días fatales para contestar, contados desde la notificación de la resolución que desecha las dilatorias."
@@ -1419,10 +1419,10 @@
     "dificultad": "medio",
     "enunciado": "Un demandado quiere oponer varias dilatorias del art. 303. ¿Cómo y cuándo debe hacerlo?",
     "opciones": [
-      "Todas en un mismo escrito, dentro del emplazamiento y antes de contestar.",
-      "Cada una en un escrito distinto, durante la prueba.",
-      "Solo después de la contestación.",
-      "Solo en segunda instancia."
+      "Juntas en un mismo escrito, dentro del emplazamiento y antes de contestar.",
+      "Una por una, en escritos distintos, presentados durante el término de prueba.",
+      "Solo después de contestada la demanda, junto con la réplica del actor.",
+      "Solo en segunda instancia, mediante un incidente promovido ante la Corte de Apelaciones."
     ],
     "correcta": 0,
     "explicacion": "El art. 305 exige oponerlas todas juntas, dentro del emplazamiento y antes de contestar."
@@ -1433,10 +1433,10 @@
     "dificultad": "medio",
     "enunciado": "El demandado opuso las dilatorias de incompetencia y de ineptitud del libelo. El tribunal acoge la incompetencia. ¿Qué hace con las demás?",
     "opciones": [
-      "No se pronuncia sobre ellas, conforme al art. 306.",
-      "Las falla igualmente todas a la vez.",
-      "Las reserva para la sentencia definitiva.",
-      "Las rechaza de plano por extemporáneas."
+      "No se pronuncia sobre las demás, conforme al art. 306.",
+      "Falla igualmente las demás dilatorias en la misma resolución, aunque acoja la incompetencia.",
+      "Reserva las demás dilatorias para resolverlas en la sentencia definitiva del juicio.",
+      "Rechaza de plano las demás dilatorias por haber sido opuestas de manera extemporánea."
     ],
     "correcta": 0,
     "explicacion": "Si se acoge la incompetencia, el tribunal no se pronuncia sobre las demás dilatorias."
@@ -1448,9 +1448,9 @@
     "enunciado": "Un demandado quiere alegar la prescripción cuando el juicio ya está avanzado, antes de que se cite a oír sentencia en primera instancia. ¿Puede?",
     "opciones": [
       "Sí, como excepción anómala del art. 310, en cualquier estado antes de la citación a oír sentencia.",
-      "No, porque debía alegarla solo en la contestación.",
-      "Sí, pero solo en la segunda instancia.",
-      "No, porque la prescripción es dilatoria."
+      "No, porque la prescripción debía alegarse únicamente en el escrito de contestación.",
+      "Sí, pero solo en la segunda instancia, antes de que comience la vista de la causa.",
+      "No, porque la prescripción es una excepción dilatoria que precluye con la contestación."
     ],
     "correcta": 0,
     "explicacion": "El art. 310 admite cosa juzgada, prescripción, transacción y pago por escrito en cualquier estado, antes de la citación a oír sentencia."
@@ -1475,10 +1475,10 @@
     "dificultad": "medio",
     "enunciado": "Notificada la demanda, pero antes de la contestación, el actor presenta un escrito que amplía su demanda. ¿Qué efecto tiene en el plazo para contestar?",
     "opciones": [
-      "La ampliación se tiene por demanda nueva y el plazo para contestar corre desde su notificación.",
-      "El plazo para contestar sigue corriendo sin cambios.",
-      "El plazo se reduce a 6 días.",
-      "La ampliación se tiene por no presentada."
+      "La ampliación se tiene por demanda nueva y el plazo para contestar corre desde que se notifique.",
+      "El plazo para contestar la demanda primitiva sigue corriendo sin modificación alguna.",
+      "El plazo para contestar se reduce a 6 días, contados desde el escrito de ampliación.",
+      "La ampliación se tiene por no presentada, por haberse notificado ya la primera demanda."
     ],
     "correcta": 0,
     "explicacion": "Según el art. 261, las ampliaciones se notifican como demanda nueva y el plazo corre desde esa notificación."
@@ -1490,9 +1490,9 @@
     "enunciado": "Contestada la demanda, el actor quiere modificar la demanda. ¿Qué puede hacer?",
     "opciones": [
       "No puede modificarla; solo cabe desistirse, sin perjuicio del límite del art. 312 en la réplica.",
-      "Modificarla libremente en cualquier momento.",
-      "Retirarla sin trámite, teniéndola por no presentada.",
-      "Presentar una segunda demanda en el mismo escrito de réplica."
+      "Puede modificarla libremente, mientras no se haya citado a las partes a oír sentencia.",
+      "Puede retirarla sin trámite, y entonces la demanda se tiene por no presentada.",
+      "Puede presentar una segunda demanda sobre lo mismo en el escrito de réplica."
     ],
     "correcta": 0,
     "explicacion": "Después de contestada no puede modificarse; el retiro sin trámite solo es posible antes de notificar."
@@ -1503,10 +1503,10 @@
     "dificultad": "medio",
     "enunciado": "El actor reconvenido quiere oponer dilatorias contra la reconvención. ¿En qué plazo debe hacerlo y qué pasa si se acoge una?",
     "opciones": [
-      "En 6 días, todas en un escrito; el demandante reconvencional tiene 10 días para subsanar o la reconvención se tiene por no presentada.",
-      "En 18 días; el reconviniente tiene 3 días para subsanar.",
-      "En 10 días; el juicio termina.",
-      "En 3 días; se acumula a la demanda principal."
+      "En 6 días, en un solo escrito; el reconviniente tiene 10 días para subsanar, o la reconvención se tiene por no presentada.",
+      "En 18 días, en escritos separados; el reconviniente tiene 3 días para subsanar el defecto.",
+      "En 10 días, en un solo escrito; si se acoge una, el juicio principal termina de inmediato.",
+      "En 3 días, en escritos separados; si se acoge una, se acumula la reconvención a la demanda."
     ],
     "correcta": 0,
     "explicacion": "Los arts. 316 y 317 fijan 6 días para las dilatorias contra la reconvención y 10 días para subsanar."
@@ -1518,9 +1518,9 @@
     "enunciado": "Se recibe la causa a prueba y una parte quiere modificar los hechos fijados. ¿Qué recurso y plazo tiene?",
     "opciones": [
       "Reposición con apelación subsidiaria, dentro de tercero día desde la notificación por cédula.",
-      "Apelación directa dentro de 10 días.",
-      "Casación en la forma dentro de 15 días.",
-      "Solo puede pedir aclaración en la audiencia de prueba."
+      "Apelación directa y principal, que debe interponerse dentro de 10 días desde la resolución.",
+      "Casación en la forma, que debe interponerse dentro de 15 días desde la notificación.",
+      "Una solicitud de aclaración, que solo puede formularse oralmente en la audiencia de prueba."
     ],
     "correcta": 0,
     "explicacion": "La resolución que recibe la causa a prueba se notifica por cédula y puede reponerse con apelación subsidiaria en 3 días."
@@ -1531,10 +1531,10 @@
     "dificultad": "medio",
     "enunciado": "Una parte no presentó la lista de testigos dentro de los 5 días siguientes a la notificación de la recepción a prueba. ¿Qué consecuencia tiene para la prueba testimonial?",
     "opciones": [
-      "El plazo es fatal para la lista y, sin ella, pierde la testimonial (art. 372 inc. 2.º).",
-      "Puede presentarla durante todo el término probatorio sin consecuencias.",
-      "Puede pedir que el juez cite a los testigos de oficio.",
-      "Se le multa, pero conserva la testimonial."
+      "El plazo es fatal para la lista y, sin ella, pierde la testimonial.",
+      "Puede presentarla en cualquier momento del término probatorio sin consecuencia alguna.",
+      "Puede pedir que el juez cite de oficio a los testigos que quiera hacer declarar.",
+      "Se le aplica una multa, pero conserva íntegro su derecho a rendir prueba testimonial."
     ],
     "correcta": 0,
     "explicacion": "Sin lista oportuna se pierde la testimonial, conforme al art. 372 inc. 2.º."
@@ -1545,10 +1545,10 @@
     "dificultad": "medio",
     "enunciado": "Una parte pide término extraordinario de prueba para rendir testimonial en el extranjero. ¿Cómo se concede y qué debe rendir?",
     "opciones": [
-      "Con audiencia, como incidente, y debe rendir caución de medio sueldo vital a dos sueldos vitales (art. 338).",
-      "Por el solo hecho de pedirlo, sin caución.",
-      "De plano, con una caución de 10 UTM.",
-      "Solo si la contraparte lo pide de común acuerdo."
+      "Con audiencia, como incidente, y debe rendir caución de medio sueldo vital a dos sueldos vitales.",
+      "Por el solo hecho de pedirlo, sin necesidad de acreditar nada ni rendir caución alguna.",
+      "De plano, mediante resolución sin audiencia, con una caución fija de 10 UTM.",
+      "Solo si la contraparte lo pide de común acuerdo con la parte que lo solicita."
     ],
     "correcta": 0,
     "explicacion": "El extraordinario en el extranjero no basta pedirlo: exige antecedentes, se concede con audiencia y requiere caución."
@@ -1616,9 +1616,9 @@
     "enunciado": "Un rebelde nunca fue notificado personalmente y las copias de los arts. 40 y 44 no le llegaron por un hecho que no le es imputable. Ya hay sentencia firme. ¿Puede pedir la nulidad?",
     "opciones": [
       "Sí, por el incidente del art. 80, en 5 días desde que aparezca o se acredite que conoció el juicio.",
-      "No, porque la sentencia firme impide cualquier nulidad.",
-      "Sí, pero solo con apelación en 3 días.",
-      "No, porque solo procede el incidente antes de la contestación."
+      "No, porque la sentencia firme impide cualquier discusión posterior sobre la nulidad.",
+      "Sí, pero solo mediante apelación interpuesta en el plazo de 3 días desde la sentencia.",
+      "No, porque la nulidad solo procede antes de que el demandado conteste la demanda."
     ],
     "correcta": 0,
     "explicacion": "El art. 80 sobrevive a la sentencia firme: su ejecutoriedad es solo aparente."
@@ -1629,10 +1629,10 @@
     "dificultad": "medio",
     "enunciado": "Un demandado fue notificado ilegalmente, pero contestó la demanda sin reclamar la notificación. Luego pide la nulidad. ¿Qué ocurre?",
     "opciones": [
-      "Se entiende convalidado tácitamente el vicio y no puede pedir la nulidad (art. 83).",
-      "Puede pedir la nulidad libremente en cualquier momento.",
-      "Solo puede pedirla en segunda instancia.",
-      "El juez debe anular de oficio la contestación."
+      "Se entiende convalidado tácitamente el vicio y no puede pedir la nulidad.",
+      "Puede pedir la nulidad libremente en cualquier momento posterior del juicio.",
+      "Solo puede pedirla en segunda instancia, por medio de un recurso de casación.",
+      "El juez debe anular de oficio la contestación y ordenar notificar de nuevo."
     ],
     "correcta": 0,
     "explicacion": "Quien originó el vicio o lo convalidó, expresa o tácitamente, no puede pedir la nulidad; contestar sin reclamar es convalidación tácita."
@@ -1644,9 +1644,9 @@
     "enunciado": "Una parte promueve un incidente que no guarda ninguna relación con el asunto principal. ¿Cómo lo trata el tribunal?",
     "opciones": [
       "Lo rechaza de plano, conforme al art. 84 inc. 1.º.",
-      "Da traslado de 3 días y recibe a prueba.",
-      "Lo acumula con el principal.",
-      "Lo resuelve en la sentencia definitiva."
+      "Da traslado de 3 días y lo recibe a prueba por un término de 8 días.",
+      "Lo acumula con el asunto principal para fallarlos conjuntamente en la sentencia.",
+      "Lo resuelve en la sentencia definitiva, sin darle tramitación especial alguna."
     ],
     "correcta": 0,
     "explicacion": "Los incidentes inconexos se rechazan de plano."
@@ -1685,10 +1685,10 @@
     "dificultad": "medio",
     "enunciado": "Una parte ha perdido dos incidentes en el mismo juicio y quiere promover un tercero. ¿Qué exige el art. 88?",
     "opciones": [
-      "Depositar la cantidad que el tribunal fije en la resolución que desecha el segundo, de 1 a 10 UTM.",
-      "Que el incidente sea de previo y especial pronunciamiento.",
-      "Que pague una multa de 30 días de prisión.",
-      "Que lo promueva su abogado personalmente."
+      "Depositar la cantidad que fije el tribunal al desechar el segundo, entre 1 y 10 UTM.",
+      "Que el nuevo incidente sea de previo y especial pronunciamiento y se tramite en la pieza principal.",
+      "Que pague una multa y cumpla arresto, impuestos directamente por el tribunal superior.",
+      "Que el nuevo incidente sea promovido personalmente por el abogado y no por la parte."
     ],
     "correcta": 0,
     "explicacion": "Sin el depósito, el incidente se tiene por no interpuesto."
@@ -1741,10 +1741,10 @@
     "dificultad": "medio",
     "enunciado": "El tribunal acoge la declinatoria. ¿En qué efecto es apelable, y cómo es la apelación si la rechaza?",
     "opciones": [
-      "Acogida: ambos efectos (art. 194 N.º 2); rechazada: solo en lo devolutivo (art. 112).",
-      "Acogida: solo devolutivo; rechazada: ambos efectos.",
-      "Ambas: solo en el efecto suspensivo.",
-      "Ambas son inapelables."
+      "Acogida: ambos efectos; rechazada: solo devolutivo.",
+      "Acogida: solo en el efecto devolutivo; rechazada: en ambos efectos.",
+      "Acogida o rechazada: solo en el efecto suspensivo, sin excepción alguna.",
+      "Acogida o rechazada: inapelable, por tratarse de una resolución de mero trámite."
     ],
     "correcta": 0,
     "explicacion": "La que acoge la declinatoria es apelable en ambos efectos; la que la rechaza, solo en lo devolutivo."
@@ -1756,9 +1756,9 @@
     "enunciado": "Una parte quiere recusar a un juez de letras. ¿Quién conoce de la recusación y de la implicancia?",
     "opciones": [
       "De la recusación, la Corte de Apelaciones; de la implicancia, el propio juez ante quien se alega.",
-      "De ambas, la Corte Suprema.",
+      "De ambas, la Corte Suprema, que conoce en única instancia de las inhabilidades.",
       "De la recusación, el mismo juez; de la implicancia, la Corte de Apelaciones.",
-      "De ambas, el juez subrogante."
+      "De ambas, el juez subrogante, que debe resolver tras oír al juez afectado."
     ],
     "correcta": 0,
     "explicacion": "Según los arts. 115 y 116 CPC y 202 a 204 COT, la implicancia de un juez unipersonal se conoce ante él mismo y la recusación ante la Corte de Apelaciones."
@@ -1798,9 +1798,9 @@
     "enunciado": "El demandante reconvencional propone desistirse de la reconvención. ¿Cuándo se entiende aceptado?",
     "opciones": [
       "Por el solo hecho de proponerse, salvo oposición dentro de tercero día.",
-      "Solo si el demandado lo acepta por escrito.",
-      "Solo con resolución del tribunal superior.",
-      "Nunca se entiende aceptado."
+      "Solo si el demandado lo acepta expresamente y por escrito, dentro del plazo de 3 días.",
+      "Solo mediante resolución del tribunal superior, que debe dictarse en cuenta.",
+      "Nunca se entiende aceptado: siempre exige una sentencia que lo declare."
     ],
     "correcta": 0,
     "explicacion": "El desistimiento de la reconvención se entiende aceptado por el solo hecho de proponerse, salvo oposición en tercero día."
@@ -1839,10 +1839,10 @@
     "dificultad": "medio",
     "enunciado": "Al comparendo del sumario solo concurre el demandante. ¿Qué puede hacer el tribunal?",
     "opciones": [
-      "Declarar la rebeldía del demandado, llamar a conciliación y recibir a prueba o, con fundamento plausible, acceder provisionalmente a la demanda.",
-      "Suspender el juicio hasta nuevo aviso.",
-      "Archivar la causa por abandono.",
-      "Dictar sentencia de inmediato sin conciliación ni prueba."
+      "Declarar la rebeldía del demandado, llamar a conciliación y recibir a prueba o acoger provisionalmente la demanda.",
+      "Suspender el juicio hasta nuevo aviso y fijar otro día para el comparendo del sumario.",
+      "Declarar el abandono del procedimiento y archivar la causa por falta de ambas partes.",
+      "Dictar sentencia de inmediato, sin llamar a conciliación ni recibir la causa a prueba."
     ],
     "correcta": 0,
     "explicacion": "El actor puede pedir acogimiento provisional con fundamento plausible (art. 684)."
@@ -1853,10 +1853,10 @@
     "dificultad": "medio",
     "enunciado": "En un sumario en que corresponde oír al defensor público, este no comparece al comparendo. ¿Se suspende la audiencia?",
     "opciones": [
-      "No se suspende; los autos pasan en vista para que informe por escrito.",
-      "Sí, se suspende por 10 días.",
-      "Sí, y se anula el juicio.",
-      "No, y se prescinde de su informe."
+      "No se suspende; los autos pasan en vista para que el defensor informe por escrito.",
+      "Sí, se suspende la audiencia por 10 días para que el defensor pueda comparecer.",
+      "Sí, y se anula todo lo obrado hasta ese momento por falta de un trámite esencial.",
+      "No, y se prescinde por completo de su informe en la tramitación de la causa."
     ],
     "correcta": 0,
     "explicacion": "La inasistencia del defensor no suspende el comparendo."
@@ -1867,10 +1867,10 @@
     "dificultad": "medio",
     "enunciado": "En una remoción de guardador faltan parientes de influencia que residen en el lugar. ¿Qué puede hacer el tribunal?",
     "opciones": [
-      "Suspender el comparendo y citarlos de modo determinado (art. 689 inc. final).",
-      "Continuar sin ellos y dictar sentencia de inmediato.",
-      "Declarar la rebeldía de los parientes.",
-      "Anular la demanda."
+      "Suspender el comparendo y citarlos de modo determinado.",
+      "Continuar sin ellos y dictar sentencia de inmediato, por no ser trámite esencial.",
+      "Declarar la rebeldía de los parientes y tener por aceptados los hechos de la demanda.",
+      "Anular la demanda, por no haberse citado a los parientes del pupilo."
     ],
     "correcta": 0,
     "explicacion": "El tribunal puede suspender y citar de modo determinado a los parientes que echa de menos."
@@ -1909,10 +1909,10 @@
     "dificultad": "medio",
     "enunciado": "En el comparendo del sumario, el demandado alega incompetencia del tribunal. ¿Cómo se trata ese incidente?",
     "opciones": [
-      "Se promueve en la audiencia, no paraliza lo principal y la sentencia puede pronunciarse solo sobre él por ser incompatible con la acción.",
-      "Paraliza la causa hasta que se resuelva.",
-      "Se tramita en un juicio ordinario aparte.",
-      "Solo puede alegarse antes de la audiencia."
+      "Se promueve en la audiencia sin paralizar lo principal y la sentencia puede resolverlo solo, por ser incompatible con la acción.",
+      "Paraliza la causa principal hasta que se resuelva, en una pieza separada ante el tribunal.",
+      "Se tramita en un juicio ordinario aparte, con su propio emplazamiento y prueba.",
+      "Solo puede alegarse antes de la audiencia, mediante un escrito presentado al tribunal."
     ],
     "correcta": 0,
     "explicacion": "Según el art. 690, la sentencia resuelve la acción y los incidentes, o solo estos si son previos o incompatibles, como la incompetencia."
@@ -1923,10 +1923,10 @@
     "dificultad": "medio",
     "enunciado": "El tribunal omite celebrar el comparendo del sumario y dicta sentencia. ¿Qué vicio hay?",
     "opciones": [
-      "Falta de emplazamiento: es trámite esencial y la sentencia puede anularse por casación en la forma.",
-      "Ningún vicio, porque el comparendo es facultativo.",
-      "Mera irregularidad sin consecuencias.",
-      "Solo una infracción disciplinaria."
+      "Falta de emplazamiento: trámite esencial, y la sentencia puede anularse por casación en la forma.",
+      "Ningún vicio, porque el comparendo es un trámite facultativo que el juez puede omitir.",
+      "Una simple irregularidad sin consecuencias, que las partes pueden subsanar en la apelación.",
+      "Solo una infracción disciplinaria del juez, sin efectos sobre la validez de la sentencia."
     ],
     "correcta": 0,
     "explicacion": "No celebrar el comparendo equivale a falta de emplazamiento."
@@ -1937,10 +1937,10 @@
     "dificultad": "medio",
     "enunciado": "Un juicio sumario se inició por la puerta general del inciso 1.º del art. 680. Hay motivos fundados para tramitarlo como ordinario. ¿Procede la substitución?",
     "opciones": [
-      "Sí, conforme al art. 681, porque no se trata de un sumario ordenado expresamente por la ley.",
-      "No, porque el sumario nunca puede cambiarse.",
-      "Sí, pero solo en segunda instancia.",
-      "No, porque solo procede de ordinario a sumario."
+      "Sí, porque no se trata de un sumario ordenado expresamente por la ley.",
+      "No, porque el procedimiento sumario nunca puede cambiarse una vez iniciado.",
+      "Sí, pero únicamente en segunda instancia, por resolución de la Corte de Apelaciones.",
+      "No, porque la substitución solo opera para pasar de ordinario a sumario."
     ],
     "correcta": 0,
     "explicacion": "El paso de sumario a ordinario no alcanza a los sumarios que la ley ordena de modo expreso."
@@ -1951,10 +1951,10 @@
     "dificultad": "medio",
     "enunciado": "En un juicio ordinario aparece que la acción necesita tramitación rápida. ¿Puede cambiarse a sumario?",
     "opciones": [
-      "Sí, por el art. 681, cuando aparece la necesidad de seguir como sumario.",
-      "No, porque el ordinario es inmutable.",
-      "Sí, pero solo con acuerdo de las partes.",
-      "No, salvo que haya sentencia."
+      "Sí, cuando aparece la necesidad de seguir como sumario.",
+      "No, porque el procedimiento ordinario no puede cambiarse una vez iniciado el juicio.",
+      "Sí, pero solo con el acuerdo expreso de ambas partes y autorización del tribunal.",
+      "No, salvo que ya se haya dictado sentencia definitiva en la primera instancia."
     ],
     "correcta": 0,
     "explicacion": "El segundo caso del art. 681 no tiene el límite del primero."
@@ -1966,9 +1966,9 @@
     "enunciado": "Se dicta sentencia definitiva en un juicio sumario. ¿En qué efectos se concede la apelación?",
     "opciones": [
       "En ambos efectos, aunque vuelve al devolutivo si concedida libremente se eludirían sus resultados.",
-      "Solo en el efecto devolutivo, sin excepción.",
-      "Solo en el efecto suspensivo.",
-      "No es apelable."
+      "Solo en el efecto devolutivo, sin excepción alguna respecto de la sentencia definitiva.",
+      "Solo en el efecto suspensivo, mientras la Corte de Apelaciones no resuelva el recurso.",
+      "No es apelable, porque en el sumario la sentencia definitiva se dicta en única instancia."
     ],
     "correcta": 0,
     "explicacion": "La definitiva es excepción a la regla general del solo efecto devolutivo (art. 691 inc. 1.º)."
@@ -1979,10 +1979,10 @@
     "dificultad": "medio",
     "enunciado": "El tribunal de primera instancia reservó una cuestión para la definitiva y luego no la resolvió, y esa sentencia fue apelada. ¿Qué puede hacer la Corte, a petición de parte?",
     "opciones": [
-      "Pronunciarse por vía de apelación sobre esa cuestión debatida en primera instancia (art. 692).",
-      "Anular de oficio todo el juicio.",
-      "Devolver el expediente sin resolver.",
-      "Rechazar la apelación por incompleta."
+      "Pronunciarse sobre la cuestión debatida en primera instancia y reservada para la definitiva.",
+      "Anular de oficio todo el juicio, por falta de decisión en el fallo apelado.",
+      "Devolver el expediente al juez para que dicte nueva sentencia que resuelva todo.",
+      "Rechazar la apelación por haberse interpuesto contra una sentencia incompleta."
     ],
     "correcta": 0,
     "explicacion": "El art. 692 requiere cuestión debatida y reservada, fallo que no la resuelve y petición expresa."
@@ -1993,10 +1993,10 @@
     "dificultad": "medio",
     "enunciado": "¿Cómo se tramita la apelación en el juicio sumario?",
     "opciones": [
-      "Por las reglas de los incidentes (art. 691 inc. 3.º), con «autos en relación» como primera resolución.",
-      "Por las reglas del procedimiento ordinario completo.",
-      "Verbalmente ante el juez de primera instancia.",
-      "Por escrito, con réplica y dúplica."
+      "Por las reglas de los incidentes, con «autos en relación» como primera resolución.",
+      "Por las reglas completas del procedimiento ordinario, con réplica y término de prueba.",
+      "Verbalmente ante el juez de primera instancia, que luego remite lo obrado a la Corte.",
+      "Por escrito, con réplica y dúplica ante la Corte y vista en audiencia pública."
     ],
     "correcta": 0,
     "explicacion": "Siempre se tramita por las reglas de los incidentes, sin importar la naturaleza de la resolución."
@@ -2007,10 +2007,10 @@
     "dificultad": "medio",
     "enunciado": "Un abogado quiere cobrar honorarios por servicios prestados en un juicio. ¿Qué vías tiene?",
     "opciones": [
-      "Juicio sumario o incidente ante el tribunal de primera instancia (art. 697).",
-      "Solo el juicio ordinario de mayor cuantía.",
-      "Solo el procedimiento arbitral.",
-      "Solo una medida prejudicial."
+      "Juicio sumario o incidente ante el tribunal de primera instancia.",
+      "Solo el juicio ordinario de mayor cuantía, ante el tribunal que conoció el juicio.",
+      "Solo un procedimiento arbitral, nombrando un árbitro de derecho para el cobro.",
+      "Solo una medida prejudicial preparatoria que fije el monto de los honorarios."
     ],
     "correcta": 0,
     "explicacion": "El cobro de honorarios por servicios en juicio puede hacerse en sumario o por incidente."
@@ -2022,9 +2022,9 @@
     "enunciado": "Las partes quieren nombrar árbitro de derecho a un ingeniero que sabe leer y escribir y es mayor de edad. ¿Es válido?",
     "opciones": [
       "No, porque el árbitro de derecho solo puede ser abogado.",
-      "Sí, porque basta ser mayor de edad.",
-      "Sí, si las partes lo aceptan.",
-      "Sí, si el tribunal de letras lo autoriza."
+      "Sí, porque basta ser mayor de edad y saber leer y escribir para ser árbitro.",
+      "Sí, si ambas partes lo aceptan expresamente por escrito en el compromiso.",
+      "Sí, si el juez de letras del domicilio lo autoriza mediante resolución previa."
     ],
     "correcta": 0,
     "explicacion": "El nombramiento del árbitro de derecho solo puede recaer en abogado (art. 225 inc. 2.º)."
@@ -2077,10 +2077,10 @@
     "dificultad": "medio",
     "enunciado": "En un compromiso las partes designan árbitro a «el presidente de tal asociación», sin nombre y apellido. ¿Qué efecto tiene?",
     "opciones": [
-      "El nombramiento carece de valor, porque el nombre y apellido del árbitro es mención esencial del art. 234.",
-      "Vale y se subentiende el nombre.",
-      "Vale, pero con plazo de seis meses.",
-      "Vale solo para asuntos voluntarios."
+      "El nombramiento carece de valor, pues el nombre y apellido del árbitro es mención esencial.",
+      "El nombramiento vale y el cargo permite subentender el nombre y apellido de quien lo ejerza.",
+      "El nombramiento vale, pero el árbitro tendrá solo un plazo de seis meses para fallar.",
+      "El nombramiento vale únicamente para asuntos voluntarios, no para los de arbitraje forzoso."
     ],
     "correcta": 0,
     "explicacion": "El art. 234 exige nombre y apellido del árbitro, no el cargo."
@@ -2119,10 +2119,10 @@
     "dificultad": "medio",
     "enunciado": "Muere una de las partes durante el arbitraje. ¿Qué hace el árbitro?",
     "opciones": [
-      "Continúa el procedimiento con los herederos, citándolos (art. 242 COT).",
-      "Declara terminado el compromiso.",
-      "Remite los autos al juez ordinario.",
-      "Suspende el juicio por seis meses."
+      "Continúa el procedimiento con los herederos, citándolos al juicio.",
+      "Declara terminado el compromiso y archiva el expediente arbitral.",
+      "Remite los autos al juez ordinario del lugar, para que siga conociendo.",
+      "Suspende el juicio por seis meses mientras se tramita la posesión efectiva."
     ],
     "correcta": 0,
     "explicacion": "El compromiso no cesa por muerte de una parte."
@@ -2133,10 +2133,10 @@
     "dificultad": "medio",
     "enunciado": "Durante un arbitraje, un testigo se niega a declarar. ¿Puede el árbitro compelerlo con la fuerza pública?",
     "opciones": [
-      "No, porque carece de imperio y solo declara quien se presta voluntariamente (art. 633).",
-      "Sí, mediante arresto ordenado por el propio árbitro.",
-      "Sí, con auxilio directo de Carabineros.",
-      "Sí, imponiéndole multa que ejecuta el árbitro."
+      "No, porque carece de imperio y solo declara quien se presta voluntariamente.",
+      "Sí, mediante un arresto que ordena el propio árbitro hasta que declare el testigo.",
+      "Sí, con el auxilio directo de la fuerza pública, requerido por el árbitro.",
+      "Sí, imponiéndole una multa que el propio árbitro hace efectiva sobre sus bienes."
     ],
     "correcta": 0,
     "explicacion": "El árbitro no tiene imperio y no puede compeler a un testigo."
@@ -2148,9 +2148,9 @@
     "enunciado": "Dictada la sentencia definitiva del árbitro, ¿ante quién puede pedirse su ejecución según el art. 635 CPC?",
     "opciones": [
       "Ante el árbitro, si no venció su plazo, o ante el tribunal ordinario, a elección de quien la pide.",
-      "Solo ante el tribunal ordinario.",
-      "Solo ante el árbitro, siempre.",
-      "Solo ante la Corte de Apelaciones."
+      "Solo ante el tribunal ordinario, porque el árbitro no puede ejecutar sus propias sentencias.",
+      "Solo ante el árbitro, aunque su plazo haya vencido, por ser el juez de la causa.",
+      "Solo ante la Corte de Apelaciones, que designa un ministro para ejecutar el laudo."
     ],
     "correcta": 0,
     "explicacion": "El art. 635 da esa opción, pero el apremio y los actos de imperio exigen al ordinario."
@@ -2189,10 +2189,10 @@
     "dificultad": "medio",
     "enunciado": "Las partes nombraron al árbitro y ahora quieren inhabilitarlo por una causal que ya conocían al pactar. ¿Pueden?",
     "opciones": [
-      "No, porque los nombrados por las partes solo se inhabilitan por causales sobrevinientes o ignoradas al pactar (art. 243 COT).",
-      "Sí, por cualquier causal.",
-      "Sí, dentro de 5 días.",
-      "No, nunca se puede inhabilitar a un árbitro."
+      "No, porque los nombrados por las partes solo se inhabilitan por causales sobrevinientes o ignoradas al pactar.",
+      "Sí, por cualquier causal de implicancia o recusación, aunque la hayan conocido al pactar.",
+      "Sí, dentro de 5 días desde que se nombró, cualquiera sea la causal que se invoque.",
+      "No, porque a los árbitros nombrados por las partes nunca se los puede inhabilitar."
     ],
     "correcta": 0,
     "explicacion": "El art. 243 limita las causales respecto de árbitros nombrados por las partes."
@@ -2203,10 +2203,10 @@
     "dificultad": "medio",
     "enunciado": "Un marido y su cónyuge pactan que la fijación de alimentos la resolverá un árbitro. ¿Qué efecto tiene?",
     "opciones": [
-      "El árbitro carece de jurisdicción y el pacto tiene objeto ilícito (art. 1462 CC), porque los alimentos son materia prohibida.",
-      "Es válido, porque el arbitraje es voluntario.",
-      "Es válido si el árbitro es abogado.",
-      "Es válido si las partes renuncian a recursos."
+      "El árbitro carece de jurisdicción y el pacto tiene objeto ilícito, porque los alimentos son materia prohibida.",
+      "El pacto es válido, porque el arbitraje es voluntario y las partes pueden comprometer cualquier asunto.",
+      "El pacto es válido si el árbitro designado es abogado y acepta el cargo por escrito.",
+      "El pacto es válido si las partes renuncian de antemano a los recursos contra el laudo."
     ],
     "correcta": 0,
     "explicacion": "Los alimentos son de arbitraje prohibido (arts. 229 y 230 COT)."
@@ -2217,10 +2217,10 @@
     "dificultad": "medio",
     "enunciado": "Los herederos, todos con libre disposición de sus bienes, quieren partir la herencia entre ellos sin árbitro. ¿Pueden?",
     "opciones": [
-      "Sí, si todos tienen la libre disposición y concurren al acto (inciso final del art. 227 COT).",
-      "No, la partición siempre exige árbitro.",
-      "Sí, pero solo con autorización de la Corte Suprema.",
-      "No, salvo que el testador lo haya prohibido."
+      "Sí, si los herederos tienen la libre disposición de sus bienes y concurren al acto.",
+      "No, porque la partición de una herencia siempre exige la intervención de un árbitro.",
+      "Sí, pero únicamente con la autorización previa de la Corte Suprema del país.",
+      "No, salvo que el testador lo haya prohibido expresamente en su testamento."
     ],
     "correcta": 0,
     "explicacion": "El arbitraje forzoso admite que los interesados resuelvan por sí si todos tienen libre disposición y concurren."
@@ -2231,10 +2231,10 @@
     "dificultad": "medio",
     "enunciado": "Las partes no se ponen de acuerdo en el árbitro y el tribunal lo nombra en un comparendo. ¿Qué regla del perito se aplica?",
     "opciones": [
-      "El nombramiento no puede recaer en ninguna de las dos primeras personas propuestas por cada parte (art. 414 CPC).",
-      "Debe recaer en la primera persona propuesta por el demandante.",
-      "El juez nombra libremente a cualquiera.",
-      "Se sortea entre los abogados de la comuna."
+      "No puede recaer en las dos primeras personas propuestas por cada parte.",
+      "Debe recaer en la primera persona propuesta por la parte que pidió el comparendo.",
+      "El juez nombra libremente a cualquier abogado, sin atender a las propuestas.",
+      "Se sortea entre los abogados de la comuna, en presencia del secretario del tribunal."
     ],
     "correcta": 0,
     "explicacion": "Se aplica el art. 414 CPC: a falta de acuerdo nombra el tribunal, excluyendo a las dos primeras propuestas de cada parte."
@@ -2245,10 +2245,10 @@
     "dificultad": "dificil",
     "enunciado": "Se concede una precautoria prejudicial y el juez ordena cumplirla antes de notificar, por razones graves. El solicitante notifica al demandado al cuarto día, pero presenta la demanda recién al día 12 desde la concesión, sin haber pedido antes ampliación del plazo. ¿Qué ocurre con las medidas?",
     "opciones": [
-      "La notificación fue oportuna, pero al no demandar dentro de 10 días ni haber pedido ampliación, las medidas se alzan y termina el procedimiento.",
-      "Caducan de pleno derecho, porque la notificación debió hacerse dentro de 3 días.",
-      "Se mantienen, porque bastaba demandar dentro de los 30 días de la ampliación máxima.",
-      "Se mantienen, y solo se presume dolo respecto de los perjuicios."
+      "La notificación fue oportuna, pero al no demandar en 10 días ni pedir ampliación, las medidas se alzan y termina el procedimiento.",
+      "Las medidas caducan de pleno derecho, porque la notificación debió practicarse dentro de los 3 días siguientes a la concesión.",
+      "Las medidas se mantienen, porque bastaba demandar dentro de los 30 días que fija la ampliación máxima del plazo.",
+      "Las medidas se mantienen, y solo se presume dolo respecto de los perjuicios que ellas hayan podido causar."
     ],
     "correcta": 0,
     "explicacion": "El art. 302 exige notificar dentro de 5 días (aquí se cumplió), pero el art. 280 obliga a demandar en 10 días, ampliables solo si se pide antes de vencer ese plazo."
@@ -2259,10 +2259,10 @@
     "dificultad": "dificil",
     "enunciado": "Una precautoria prejudicial se concede el día 1. El solicitante pide el día 8 ampliar el plazo para demandar y se le concede hasta 30 días. Presenta la demanda el día 25 contado desde el decreto original, y en ella pide expresamente mantener las medidas. ¿Cuál es la situación?",
     "opciones": [
-      "La demanda es oportuna, porque el aumento se cuenta desde el decreto original y se pidió antes de vencer los 10 días; las medidas se mantienen.",
-      "La demanda es extemporánea, porque el plazo de 30 días se cuenta desde la fecha de la prórroga.",
-      "La demanda es oportuna, pero las medidas se alzan por falta de caución.",
-      "La demanda es extemporánea, porque la prórroga máxima es de 18 días."
+      "La demanda es oportuna, pues la ampliación se pidió antes de vencer los 10 días y el aumento se cuenta desde el decreto original.",
+      "La demanda es extemporánea, porque el plazo de 30 días debe contarse desde la fecha en que se concedió la prórroga.",
+      "La demanda es oportuna, pero las medidas se alzan de pleno derecho por haberse concedido la ampliación sin caución.",
+      "La demanda es extemporánea, porque la prórroga máxima que admite el art. 280 es de solo 18 días corridos."
     ],
     "correcta": 0,
     "explicacion": "Según el art. 280, la ampliación hasta 30 días debe pedirse antes de que venzan los 10 y se cuenta desde el decreto original."
@@ -2273,10 +2273,10 @@
     "dificultad": "dificil",
     "enunciado": "El actor presentó la demanda dentro de plazo pero no pidió mantener las medidas precautorias, por lo que se alzaron. El demandado sufrió perjuicios y quiere cobrarlos. ¿Qué vía corresponde?",
     "opciones": [
-      "Una acción de resarcimiento, que puede deducirse por reconvención o en juicio ordinario o sumario, apoyada en la presunción de dolo del art. 280.",
-      "Un incidente dentro del mismo juicio, sin necesidad de demanda.",
-      "Una medida prejudicial preparatoria del art. 273.",
-      "Ninguna, porque el alzamiento por ministerio de la ley extingue toda responsabilidad."
+      "Una acción de resarcimiento, que puede deducirse por reconvención o en juicio ordinario o sumario, apoyada en la presunción de dolo.",
+      "Un incidente promovido dentro del mismo juicio principal, sin necesidad de deducir demanda alguna por separado.",
+      "Una medida prejudicial preparatoria, solicitada ante el mismo tribunal antes de que se dicte la sentencia.",
+      "No hay vía posible, porque el alzamiento de las medidas por el ministerio de la ley extingue la responsabilidad."
     ],
     "correcta": 0,
     "explicacion": "El art. 280 presume dolo y el resarcimiento se pide por acción, no por incidente en el mismo juicio."
@@ -2287,10 +2287,10 @@
     "dificultad": "dificil",
     "enunciado": "Una empresa teme ser demandada y uno de sus testigos se ausentará del país por largo tiempo. ¿Puede pedir antes del juicio el examen de ese testigo y con qué requisitos?",
     "opciones": [
-      "Sí, porque el art. 288 abre las probatorias a quien teme ser demandado; debe presentar lista de testigos y puntos y la medida se conoce por la contraparte o el defensor de ausentes (art. 286).",
-      "No, porque las probatorias solo las puede pedir el futuro demandante.",
-      "Sí, pero sin conocimiento de la contraparte, para evitar la desaparición de la prueba.",
-      "Sí, pero solo si rinde caución de dos sueldos vitales depositada en arcas fiscales."
+      "Sí: el art. 288 abre las probatorias a quien teme ser demandado, con lista de testigos y puntos y conocimiento de la contraparte o defensor de ausentes.",
+      "No: las medidas probatorias solo pueden ser pedidas por quien tenga la calidad de futuro demandante del juicio.",
+      "Sí, pero la medida debe decretarse sin conocimiento de la contraparte, para evitar que la prueba desaparezca.",
+      "Sí, pero solo si previamente rinde una caución de dos sueldos vitales depositada en arcas fiscales."
     ],
     "correcta": 0,
     "explicacion": "El art. 288 incluye los arts. 281, 284 y 286 entre las medidas que pide quien teme ser demandado; la probatoria exige conocimiento previo de la contraparte o defensor de ausentes."
@@ -2301,10 +2301,10 @@
     "dificultad": "dificil",
     "enunciado": "Dos personas temen ausentarse pronto del país: una será futuro demandante y la otra futuro demandado. ¿Cuál de las dos medidas, absolución de posiciones (art. 284) o constitución de apoderado (art. 285), pueden pedir ambas partes futuras?",
     "opciones": [
-      "La absolución de posiciones del art. 284, pues la constitución de apoderado del art. 285 solo favorece al futuro demandante.",
-      "La constitución de apoderado del art. 285, pues la absolución de posiciones solo favorece al demandante.",
-      "Ambas medidas, sin distinción de partes.",
-      "Ninguna, porque ambas se piden solo después de contestada la demanda."
+      "La absolución de posiciones del art. 284, pues el apoderado del art. 285 es una carga solo a favor del futuro demandante.",
+      "La constitución de apoderado del art. 285, pues la absolución de posiciones del art. 284 solo favorece al demandante.",
+      "Ambas medidas pueden pedirlas indistintamente las dos partes futuras, con el mismo apercibimiento en cada caso.",
+      "Ni una ni otra, pues ambas solo se conceden una vez contestada la demanda en el juicio posterior."
     ],
     "correcta": 0,
     "explicacion": "La absolución de posiciones la pueden pedir ambas futuras partes; el art. 285 es carga solo a favor del futuro demandante, y su sanción es el curador de bienes."
@@ -2315,10 +2315,10 @@
     "dificultad": "dificil",
     "enunciado": "El tribunal concede una precautoria prejudicial sin presunción grave del derecho, por ser un caso grave y urgente, con caución (art. 299). ¿Qué plazo y consecuencia rigen respecto de los antecedentes?",
     "opciones": [
-      "Debe acompañar los antecedentes dentro de 10 días, so pena de la responsabilidad del art. 280.",
-      "Debe acompañarlos dentro de 5 días, so pena de caducidad de la medida sin responsabilidad.",
-      "Debe acompañarlos dentro de 30 días, sin sanción alguna.",
-      "No necesita acompañarlos, pues la caución sustituye la presunción grave."
+      "Acompañar los antecedentes dentro de 10 días, so pena de la responsabilidad del art. 280.",
+      "Acompañar los antecedentes dentro de 5 días, so pena de caducidad de la medida y sin responsabilidad alguna.",
+      "Acompañar los antecedentes dentro de 30 días, sin que la ley prevea sanción alguna por no hacerlo.",
+      "No es necesario acompañar antecedentes, pues la caución rendida reemplaza a la presunción grave."
     ],
     "correcta": 0,
     "explicacion": "El art. 299 permite diferir la demostración, pero exige acompañar los antecedentes en 10 días bajo responsabilidad."
@@ -2329,10 +2329,10 @@
     "dificultad": "dificil",
     "enunciado": "Se alzó una prohibición de celebrar actos y contratos que se había inscrito sobre un inmueble, pero nadie inscribió la resolución liberatoria en el Conservador. El demandado vende el inmueble. ¿Qué ocurre frente al tercero comprador?",
     "opciones": [
-      "La prohibición sigue siendo oponible a terceros mientras no se inscriba la resolución liberatoria.",
-      "La prohibición dejó de ser oponible desde que se dictó el alzamiento.",
-      "El comprador adquiere libre de gravamen por el solo hecho del alzamiento.",
-      "La venta es inexistente por falta de caución."
+      "La prohibición sigue siendo oponible al tercero mientras no se inscriba en el Conservador la resolución liberatoria.",
+      "La prohibición dejó de ser oponible al tercero desde el mismo día en que se dictó la resolución de alzamiento.",
+      "El comprador adquiere libre de todo gravamen por el solo hecho de haberse alzado la medida precautoria.",
+      "La venta es inexistente por haberse realizado sin que el vendedor rindiera caución previa al tribunal."
     ],
     "correcta": 0,
     "explicacion": "El alzamiento no impide pedirlas de nuevo; en inmuebles la prohibición sigue oponible mientras no se inscriba la resolución liberatoria."
@@ -2344,9 +2344,9 @@
     "enunciado": "Se notificó una prohibición de celebrar actos y contratos sobre un camión del demandado, que no es el objeto del juicio. El demandado lo vende después de notificado. ¿Qué número del art. 1464 CC corresponde invocar para calificar el acto?",
     "opciones": [
       "El N.º 3, por asimilarse el bien a una cosa embargada, una vez notificada la prohibición.",
-      "El N.º 4, que aplica solo a las especies cuya propiedad se litiga.",
-      "El N.º 1, que se refiere a las cosas incomerciables.",
-      "Ninguno, porque la prohibición solo limita la disponibilidad física."
+      "El N.º 4, que se aplica solamente a las especies cuya propiedad es materia del litigio.",
+      "El N.º 1, que se refiere a las cosas que no están en el comercio humano.",
+      "Ni el N.º 3 ni el N.º 4, porque la prohibición solo limita la disponibilidad física del bien."
     ],
     "correcta": 0,
     "explicacion": "Sobre otros bienes opera el objeto ilícito del N.º 3 una vez notificada; sobre el objeto del juicio, el N.º 4 (art. 296 inc. final)."
@@ -2357,10 +2357,10 @@
     "dificultad": "dificil",
     "enunciado": "Para asegurar una demanda de dinero, el actor pide retener la cuenta corriente del demandado, que no es el objeto del juicio. ¿Qué debe acreditar además de los requisitos generales?",
     "opciones": [
-      "Que las facultades económicas del demandado no garantizan el resultado, o que hay motivo para creer que ocultará bienes (art. 295).",
-      "Que el demandado es deudor de un título ejecutivo vencido.",
-      "Que la cuenta pertenece a un tercero que consiente la retención.",
-      "Nada más, pues la retención siempre procede sobre cualquier bien."
+      "Que las facultades económicas del demandado no garantizan el resultado, o que hay motivo para creer que ocultará bienes.",
+      "Que el demandado es deudor de un título ejecutivo vencido y exigible a favor del solicitante.",
+      "Que la cuenta corriente pertenece a un tercero que consiente expresamente en que se la retenga.",
+      "Nada adicional, porque la retención procede siempre sobre cualquier bien con solo pedirla."
     ],
     "correcta": 0,
     "explicacion": "Cuando la retención recae en bienes que no son el objeto del juicio, el art. 295 exige esa acreditación adicional."
@@ -2371,10 +2371,10 @@
     "dificultad": "dificil",
     "enunciado": "Ana pide como preparatoria la exhibición de documentos (art. 273 N.º 3) y Beto pide el reconocimiento jurado de firma (N.º 5). Ninguno explica por qué la medida es necesaria para entrar en el juicio. ¿Cómo se resuelven?",
     "opciones": [
-      "La de Ana debe justificar la necesidad (inciso final del art. 273); la de Beto se decreta en todo caso, sin esa justificación.",
-      "Ambas deben justificar la necesidad y ambas se rechazan.",
-      "La de Beto debe justificarse y la de Ana se decreta en todo caso.",
-      "Ninguna necesita justificación porque basta el art. 287."
+      "La de Ana debe justificar su necesidad (inciso final del art. 273); la de Beto se decreta en todo caso, sin esa justificación.",
+      "Las dos deben justificar su necesidad para entrar al juicio, y ambas se rechazan por no haberlo hecho.",
+      "La de Beto debe justificar su necesidad y, en cambio, la de Ana se decreta en todo caso.",
+      "Ni una ni otra exige justificación, porque basta con cumplir el requisito común del art. 287."
     ],
     "correcta": 0,
     "explicacion": "Los números 1 a 4 exigen explicar su necesidad; el N.º 5 se decreta en todo caso."
@@ -2385,10 +2385,10 @@
     "dificultad": "dificil",
     "enunciado": "Citado a reconocer bajo juramento su firma en un documento privado, el futuro demandado comparece pero da respuestas evasivas. ¿Qué efecto tiene?",
     "opciones": [
-      "Se aplican las reglas del juicio ejecutivo: las respuestas evasivas equivalen a tener la firma por reconocida o la deuda por confesada (art. 435).",
-      "Se le nombra curador de bienes de inmediato.",
-      "Se le impone prohibición de celebrar actos y contratos sobre sus bienes.",
-      "El tribunal rechaza la medida y archiva el expediente."
+      "Se aplican las reglas del ejecutivo: las respuestas evasivas equivalen a tener por reconocida la firma o por confesada la deuda.",
+      "Se le nombra de inmediato un curador de bienes que administre su patrimonio hasta que comparezca.",
+      "Se le impone una prohibición de celebrar actos y contratos sobre sus bienes hasta que responda.",
+      "El tribunal rechaza la medida y archiva el expediente, por falta de cooperación del solicitante."
     ],
     "correcta": 0,
     "explicacion": "El art. 273 N.º 5 remite al reconocimiento en el ejecutivo: no comparecer o responder evasivamente tiene por reconocida la firma."
@@ -2399,10 +2399,10 @@
     "dificultad": "dificil",
     "enunciado": "Un futuro demandante pide exhibir los libros de contabilidad de una empresa (art. 273 N.º 4). ¿Cómo debe practicarse la exhibición?",
     "opciones": [
-      "Donde se llevan los libros, a presencia del dueño o su comisionado, limitada a los asientos relacionados con la cuestión, y solo contra el futuro demandado.",
-      "En el tribunal, con entrega de todos los libros por tiempo indefinido.",
-      "En la oficina del futuro demandante, sin presencia del dueño.",
-      "Sin límite, incluyendo la contabilidad completa de la empresa y de terceros."
+      "Donde se llevan los libros, a presencia del dueño, solo en los asientos relacionados con la cuestión y contra el futuro demandado.",
+      "En el tribunal, con entrega material de los libros por el tiempo que el solicitante estime necesario.",
+      "En la oficina del futuro demandante, sin presencia del dueño, para examinar la contabilidad completa.",
+      "Sin límite alguno, abarcando la contabilidad entera de la empresa y la de sus clientes y proveedores."
     ],
     "correcta": 0,
     "explicacion": "La medida deroga el secreto solo en lo pedido y con los arts. 42 y 43 del Código de Comercio; la contabilidad como cuerpo sigue reservada."
@@ -2414,9 +2414,9 @@
     "enunciado": "Se pide la exhibición de una cosa mueble y el citado declara ser simple tenedor, pues otra persona se la confió. ¿Qué debe hacer según el art. 282?",
     "opciones": [
       "Declarar bajo juramento el nombre y la residencia de quien se la confió y exhibir el título; si no la tiene, jurar que carece de ella.",
-      "Entregar la cosa al solicitante de inmediato.",
-      "Constituir apoderado en el lugar del juicio.",
-      "Consignar caución equivalente al valor de la cosa."
+      "Entregar de inmediato la cosa al solicitante, para que la conserve mientras se tramita el juicio posterior.",
+      "Constituir un apoderado en el lugar del juicio que responda de las costas y de las multas que se impongan.",
+      "Consignar una caución equivalente al valor de la cosa, depositada en la cuenta corriente del tribunal."
     ],
     "correcta": 0,
     "explicacion": "El simple tenedor debe identificar a quien le confió la cosa y exhibir el título, o jurar que no la tiene."
@@ -2427,10 +2427,10 @@
     "dificultad": "dificil",
     "enunciado": "El tribunal concede una precautoria prejudicial. ¿Cuál es la naturaleza de esa resolución y cómo se notifica en regla general?",
     "opciones": [
-      "Es un auto (art. 158), notificado por el estado diario, aunque la petición se tramita como incidente.",
-      "Es sentencia definitiva y se notifica por cédula.",
-      "Es decreto y se notifica personalmente.",
-      "Es sentencia interlocutoria de primer grado y se notifica por avisos."
+      "Un auto (art. 158), que se notifica por el estado diario, aunque la petición se tramite como incidente.",
+      "Una sentencia definitiva, que se notifica por cédula, por poner término a la instancia.",
+      "Un decreto, que se notifica personalmente, por dar curso progresivo al juicio.",
+      "Una sentencia interlocutoria de primer grado, que se notifica por avisos, por establecer derechos permanentes."
     ],
     "correcta": 0,
     "explicacion": "La resolución que concede una cautelar no es sentencia ni decreto: es de ordinario un auto, notificado por el estado diario."
@@ -2442,9 +2442,9 @@
     "enunciado": "Un titular de marca pide, antes de demandar, que se prohíba a una empresa usar un signo parecido mientras no se resuelva el juicio. No es ninguna de las cuatro medidas del art. 290. ¿Procede?",
     "opciones": [
       "Sí, como medida innominada de los arts. 298 y 300, con caución suficiente por los perjuicios.",
-      "No, porque las precautorias son taxativas.",
-      "Sí, pero sin caución, porque se funda en propiedad intelectual.",
-      "No, porque solo caben preparatorias para ese fin."
+      "No, porque las medidas precautorias son taxativas y solo caben las cuatro que enumera el art. 290.",
+      "Sí, pero sin necesidad de caución, porque la pretensión se funda en el derecho de propiedad industrial.",
+      "No, porque solo podrían pedirse medidas preparatorias para impedir el uso del signo."
     ],
     "correcta": 0,
     "explicacion": "A diferencia de las preparatorias y probatorias, las cautelares admiten innominadas, que el tribunal impone exigiendo caución suficiente."
@@ -2455,10 +2455,10 @@
     "dificultad": "dificil",
     "enunciado": "El tribunal se declara incompetente en el juicio principal, estando vigente una precautoria concedida antes. ¿Qué ocurre con la medida?",
     "opciones": [
-      "Cae, porque las cautelares viven del juicio principal y son provisorias (art. 301).",
-      "Se mantiene por 10 días y luego caduca.",
-      "Se mantiene hasta que el tribunal competente la ratifique.",
-      "Se convierte en medida preparatoria."
+      "Cae, porque las cautelares son provisorias y viven del juicio principal.",
+      "Se mantiene por 10 días más y luego caduca si no se interpone el recurso correspondiente.",
+      "Se mantiene vigente hasta que el tribunal competente la ratifique expresamente en su primera resolución.",
+      "Se convierte en una medida preparatoria que subsiste hasta que se presente la demanda."
     ],
     "correcta": 0,
     "explicacion": "Las cautelares duran hasta la sentencia ejecutoriada o hasta que cambien las circunstancias, y caen si el tribunal se declara incompetente."
@@ -2469,10 +2469,10 @@
     "dificultad": "dificil",
     "enunciado": "Julio demanda a César y Andrés. Andrés es notificado en Castro y César en Coronel, en fechas distintas. ¿Qué dispone el art. 260 sobre el término para contestar?",
     "opciones": [
-      "Corre para todos a la vez y llega hasta que expire el último término parcial.",
-      "Cada demandado tiene un plazo independiente que vence en su propia fecha.",
-      "Vence cuando expira el término del demandado notificado primero.",
-      "Se suspende hasta que el tribunal fije una fecha común."
+      "El término es común y vence al expirar el último término parcial.",
+      "Cada demandado tiene un plazo independiente que vence en su propia fecha de notificación.",
+      "El plazo vence cuando expira el término del demandado que fue notificado primero.",
+      "El plazo se suspende hasta que el tribunal fije una fecha común para los demandados."
     ],
     "correcta": 0,
     "explicacion": "El art. 260 hace que el término sea común y termine con el último término parcial."
@@ -2483,10 +2483,10 @@
     "dificultad": "dificil",
     "enunciado": "Un demandado notificado en otro territorio opone dentro del emplazamiento las dilatorias de litispendencia y de ineptitud del libelo. Ambas se rechazan. ¿En cuánto tiempo debe contestar y desde cuándo?",
     "opciones": [
-      "En 10 días, desde la notificación del rechazo, cualquiera sea el lugar de la notificación.",
-      "En 18 días más la tabla, desde la notificación de la demanda.",
-      "En 6 días, desde que quede firme la sentencia definitiva.",
-      "En 3 días, desde que se rechaza la última dilatoria."
+      "10 días desde la notificación del rechazo, sin importar el lugar donde se notificó.",
+      "18 días más la tabla de emplazamiento, contados desde la notificación de la demanda.",
+      "6 días contados desde que quede firme la resolución que desechó las dilatorias opuestas.",
+      "3 días contados desde que se rechaza la última dilatoria, bajo apercibimiento de rebeldía."
     ],
     "correcta": 0,
     "explicacion": "El art. 308 fija 10 días fatales para contestar tras desechadas las dilatorias; si se apeló, la apelación va en lo devolutivo."
@@ -2497,10 +2497,10 @@
     "dificultad": "dificil",
     "enunciado": "Se acoge la dilatoria de ineptitud del libelo, defecto subsanable. El actor no corrige la demanda. ¿Qué ocurre?",
     "opciones": [
-      "El juicio se paraliza hasta que corrija, pues la ley no fija plazo, y la inactividad se sanciona con el abandono del procedimiento.",
-      "La demanda se tiene por no presentada de pleno derecho a los 10 días.",
-      "El tribunal dicta sentencia en rebeldía contra el actor.",
-      "El demandado queda eximido de contestar en cualquier caso."
+      "El juicio se paraliza hasta que corrija, pues no hay plazo legal, y la inactividad se sanciona con el abandono.",
+      "La demanda se tiene por no presentada por el ministerio de la ley a los 10 días de acogida la excepción.",
+      "El tribunal dicta sentencia en rebeldía contra el actor, declarando que no hay acción deducida.",
+      "El demandado queda eximido de contestar, aunque el defecto sea luego subsanado por el actor."
     ],
     "correcta": 0,
     "explicacion": "La ley no fija plazo para subsanar; la sanción de inactividad es el abandono."
@@ -2511,10 +2511,10 @@
     "dificultad": "dificil",
     "enunciado": "Se acoge la excepción dilatoria de litispendencia y el nuevo juicio queda paralizado. Luego el primer juicio termina por abandono del procedimiento. ¿Qué ocurre con el juicio paralizado?",
     "opciones": [
-      "Continúa.",
-      "Termina también, por efecto de la litispendencia.",
-      "Se opone cosa juzgada y se rechaza la demanda.",
-      "Debe iniciarse nuevamente con una nueva demanda."
+      "El juicio paralizado continúa, porque el abandono del primero no produce cosa juzgada.",
+      "El juicio paralizado termina también, por efecto de la litispendencia que lo afectó.",
+      "Se opone cosa juzgada y la demanda del segundo juicio debe ser rechazada.",
+      "El actor debe iniciar un juicio nuevo mediante una demanda distinta de la paralizada."
     ],
     "correcta": 0,
     "explicacion": "La litispendencia paraliza hasta la sentencia ejecutoriada del primero; si ese termina por abandono, el paralizado continúa."
@@ -2525,10 +2525,10 @@
     "dificultad": "dificil",
     "enunciado": "En la réplica, un actor sube el monto de la suma demandada. En otro juicio, un actor transforma una donación entre vivos en un acto por causa de muerte. ¿Qué dice el art. 312 de ambas conductas?",
     "opciones": [
-      "El aumento del monto es ampliación lícita; transformar la donación altera el objeto principal del pleito y está vedado.",
-      "Ambas conductas son lícitas.",
-      "Ambas conductas están vedadas.",
-      "El aumento de monto está vedado y el cambio de la donación es lícito."
+      "Subir el monto es ampliación lícita; transformar la donación altera el objeto principal del pleito y está vedado.",
+      "Ambas conductas son ampliaciones lícitas, porque la réplica permite modificar las acciones libremente.",
+      "Ambas conductas están vedadas, porque la réplica no permite introducir modificación alguna a la demanda.",
+      "Subir el monto está vedado, y transformar la donación en acto por causa de muerte es lícito."
     ],
     "correcta": 0,
     "explicacion": "El art. 312 permite ampliar, adicionar o modificar sin alterar las acciones que son objeto principal del pleito."
@@ -2539,10 +2539,10 @@
     "dificultad": "dificil",
     "enunciado": "El demandado reconviene al actor por un monto que, por cuantía, correspondería a un juez inferior. ¿Procede?",
     "opciones": [
-      "Sí, siempre que el tribunal sea competente o la prórroga sea admisible (art. 315), y cabe aunque por su cuantía correspondiera a un juez inferior.",
-      "No, porque la reconvención solo procede contra el actor por cuantías idénticas.",
-      "Sí, pero solo en escrito separado después de la dúplica.",
-      "No, porque la reconvención no puede discutirse en el mismo procedimiento."
+      "Sí, si el tribunal es competente o la prórroga es admisible, aunque por su cuantía correspondiera a un juez inferior.",
+      "No, porque solo procede cuando la cuantía de la reconvención es idéntica a la de la demanda.",
+      "Sí, pero únicamente en un escrito separado presentado después de evacuada la dúplica.",
+      "No, porque la reconvención nunca puede discutirse dentro del mismo procedimiento de la demanda."
     ],
     "correcta": 0,
     "explicacion": "El monto de la reconvención se estima aparte del de la demanda; se opone en el mismo escrito de contestación."
@@ -2553,10 +2553,10 @@
     "dificultad": "dificil",
     "enunciado": "Cumplido el trámite de discusión, el tribunal cita a conciliación notificando la resolución por el estado diario y fija la audiencia para el día 20 desde esa notificación. ¿Qué observación corresponde?",
     "opciones": [
-      "Ambas cosas son irregulares: debe notificarse por cédula (art. 48) y la audiencia debe fijarse entre el quinto y el decimoquinto día.",
-      "Solo la fecha es irregular, pues la notificación por el estado diario es correcta.",
-      "Solo la notificación es irregular, pues el día 20 es válido.",
-      "Ambas cosas son regulares, porque el juez fija libremente día y notificación."
+      "Ambas son irregulares: la resolución se notifica por cédula y la audiencia se fija entre el quinto y el decimoquinto día.",
+      "Solo la fecha es irregular, pues la notificación por el estado diario es la forma correcta.",
+      "Solo la notificación es irregular, pues fijar la audiencia para el día 20 es perfectamente válido.",
+      "Ambas son regulares, porque el juez fija libremente el día de la audiencia y la forma de notificar."
     ],
     "correcta": 0,
     "explicacion": "La audiencia se fija para un día no anterior al quinto ni posterior al decimoquinto, y la resolución se notifica por cédula."
@@ -2567,10 +2567,10 @@
     "dificultad": "dificil",
     "enunciado": "Recibida la causa a prueba, una parte repone con apelación subsidiaria y el tribunal acoge la reposición, modificando los puntos de prueba. ¿Qué ocurre con la apelación subsidiaria y desde cuándo corre la lista de testigos?",
     "opciones": [
-      "No se ve la subsidiaria, pero la otra parte puede apelar lo que modificó, en lo devolutivo; los 5 días de la lista corren desde la notificación por el estado de la resolución del último recurso.",
-      "La subsidiaria se concede igual en ambos efectos; la lista corre desde la notificación original.",
-      "La otra parte no puede apelar; la lista corre desde el vencimiento del probatorio.",
-      "Se suspende todo el juicio hasta que la Corte resuelva; no hay lista."
+      "No se ve la apelación subsidiaria, pero la otra parte puede apelar lo modificado en lo devolutivo; la lista corre desde la notificación por el estado de la resolución del último recurso.",
+      "La subsidiaria se concede igualmente en ambos efectos; la lista de testigos corre desde la primera notificación por cédula de la recepción a prueba, sin esperar recurso alguno.",
+      "La otra parte no puede apelar lo modificado por la reposición; la lista de testigos corre recién desde el vencimiento del término probatorio ordinario.",
+      "Se suspende todo el juicio hasta que la Corte resuelva la apelación subsidiaria, y recién entonces se presenta la lista de testigos."
     ],
     "correcta": 0,
     "explicacion": "Si se acoge la reposición, la otra parte puede apelar la resolución que modificó (art. 326) y la lista corre desde la notificación de la resolución del último recurso."
@@ -2581,10 +2581,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte obtuvo término extraordinario en el extranjero, consignó la caución y no hizo diligencia alguna. ¿Qué consecuencia tiene?",
     "opciones": [
-      "Pierde la consignación, que se aplica al Fisco, y además paga los gastos de la otra parte para presenciar las diligencias.",
-      "Recupera la consignación íntegra por no haber causado perjuicio.",
-      "Solo se le impone una multa de un sueldo vital, sin pérdida de la consignación.",
-      "Se le tiene por confeso de los hechos de la contraparte."
+      "Pierde la consignación, que se aplica al Fisco, y paga los gastos de la otra parte para presenciar las diligencias.",
+      "Recupera la consignación íntegra, por no haber causado perjuicio alguno a la contraparte.",
+      "Se le impone una multa de un sueldo vital, sin pérdida de la caución que había consignado.",
+      "Se le tiene por confeso de los hechos que alegue la contraparte en el juicio."
     ],
     "correcta": 0,
     "explicacion": "Los arts. 337 y 338 inc. 2.º sancionan a quien no hace diligencia alguna: pérdida de la consignación y pago de gastos."
@@ -2595,10 +2595,10 @@
     "dificultad": "dificil",
     "enunciado": "Durante un término extraordinario aparece un obstáculo que impide la prueba en un lugar determinado. ¿Cómo y dentro de qué plazo debe reclamarse y qué se obtiene?",
     "opciones": [
-      "Se reclama al presentarse el obstáculo o dentro de los 3 días siguientes y se obtiene un nuevo término por los días que duró, solo para ese lugar.",
-      "Se reclama dentro de 10 días y se obtiene un término de 8 días para todo el juicio.",
-      "Se reclama antes del vencimiento del ordinario y se obtiene término de 20 días nuevos.",
-      "No procede reclamar, porque el entorpecimiento no da derecho a nuevo término."
+      "Se reclama al presentarse el obstáculo o en los 3 días siguientes, y se obtiene nuevo término por los días que duró, solo para ese lugar.",
+      "Se reclama dentro de 10 días y se obtiene un término de 8 días que rige para todo el juicio.",
+      "Se reclama antes de vencer el término ordinario y se obtienen 20 días nuevos para ese lugar.",
+      "No procede reclamar, porque un entorpecimiento no da derecho a nuevo término probatorio."
     ],
     "correcta": 0,
     "explicacion": "El art. 339 permite término especial por los días que duró el entorpecimiento y solo para ese lugar."
@@ -2609,10 +2609,10 @@
     "dificultad": "dificil",
     "enunciado": "Un testigo declara sin figurar en la nómina, porque la parte juró que no lo conocía al formar la lista (art. 372 inc. final). ¿Cuándo puede oponerse la tacha?",
     "opciones": [
-      "Dentro de los 3 días siguientes al examen.",
-      "Antes de que el testigo declare, como en la regla general.",
-      "Dentro de los 5 días siguientes a la notificación de la sentencia.",
-      "No puede tacharse a un testigo que entra por esa vía."
+      "Dentro de los 3 días siguientes al examen, y no antes de la declaración.",
+      "Antes de que el testigo declare, como lo exige la regla general sin excepción alguna.",
+      "Dentro de los 5 días siguientes a la notificación de la sentencia definitiva de primera instancia.",
+      "No puede tacharse al testigo que ingresa por esa vía, por haber jurado la parte que lo desconocía."
     ],
     "correcta": 0,
     "explicacion": "La regla general es oponer tachas antes de que el testigo declare; en este caso especial, dentro de 3 días desde el examen."
@@ -2623,10 +2623,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte acompaña un documento público otorgado en el extranjero, con apostilla, redactado en inglés y con traducción. ¿Qué corresponde?",
     "opciones": [
-      "No necesita legalización por la apostilla (art. 345 bis) y la contraparte tiene 6 días para objetar la traducción (art. 347).",
-      "Necesita cadena de legalización consular y 3 días para objetar la traducción.",
-      "Es nulo por estar en lengua extranjera.",
-      "Vale como instrumento privado y exige reconocimiento tácito."
+      "La apostilla excusa la legalización (art. 345 bis) y la contraparte dispone de 6 días para objetar la traducción.",
+      "Requiere cadena de legalización consular y la contraparte dispone de 3 días para objetar la traducción.",
+      "Es nulo por estar redactado en lengua extranjera, y debe rechazarse de plano su agregación.",
+      "Vale únicamente como instrumento privado, y exige reconocimiento tácito para tener valor probatorio."
     ],
     "correcta": 0,
     "explicacion": "La apostilla reemplaza la legalización, y la objeción de la traducción tiene plazo de 6 días."
@@ -2637,10 +2637,10 @@
     "dificultad": "dificil",
     "enunciado": "Vence el término probatorio con una diligencia pendiente. Transcurren los 10 días de observaciones. ¿Qué hace el tribunal y desde cuándo corre el plazo para fallar?",
     "opciones": [
-      "Cita a oír sentencia aunque haya diligencias pendientes, se notifica por el estado y desde ahí corren 60 días para fallar.",
-      "Espera que se cumpla la diligencia antes de citar, sin límite de tiempo.",
-      "Cita a oír sentencia con notificación por cédula y plazo de 10 días para fallar.",
-      "Abre un nuevo término probatorio de 20 días."
+      "Cita a oír sentencia aunque haya diligencias pendientes, notifica por el estado y desde ahí corren 60 días para fallar.",
+      "Espera a que se cumpla la diligencia pendiente antes de citar, sin plazo alguno para hacerlo.",
+      "Cita a oír sentencia notificando por cédula, y dispone de 10 días para dictar el fallo.",
+      "Abre un nuevo término probatorio de 20 días para que se rinda la diligencia que quedó pendiente."
     ],
     "correcta": 0,
     "explicacion": "Vencido el plazo del art. 430, el tribunal cita a oír sentencia (art. 432) y el art. 162 da 60 días para la definitiva."
@@ -2651,10 +2651,10 @@
     "dificultad": "dificil",
     "enunciado": "El tribunal decreta una medida para mejor resolver que implica una diligencia y, al cumplirla, aparece la necesidad de probar hechos nuevos. ¿Qué reglas aplican a plazos?",
     "opciones": [
-      "Las medidas deben cumplirse en 20 días desde la notificación por el estado, y para los hechos nuevos cabe un término especial no superior a 8 días.",
-      "Deben cumplirse en 3 días y no admiten término especial.",
-      "Deben cumplirse en 60 días y el término especial es de 20 días.",
-      "Deben cumplirse en 8 días y los hechos nuevos nunca pueden probarse."
+      "Deben cumplirse en 20 días desde la notificación por el estado, y para los hechos nuevos cabe un término especial no superior a 8 días.",
+      "Deben cumplirse en 3 días desde la notificación, y no admiten término especial para hechos nuevos.",
+      "Deben cumplirse en 60 días desde la citación a oír sentencia, y el término especial es de 20 días.",
+      "Deben cumplirse en 8 días desde la notificación por cédula, y los hechos nuevos nunca pueden probarse."
     ],
     "correcta": 0,
     "explicacion": "Art. 159: 20 días para cumplirlas, y término especial de hasta 8 días si aparece necesidad de hechos nuevos."
@@ -2665,10 +2665,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte es citada por segunda vez a absolver posiciones con el apercibimiento pedido y no comparece. El pliego contiene preguntas asertivas. ¿Qué efecto tiene?",
     "opciones": [
-      "Se le tiene por confeso de las preguntas asertivas, con los mismos efectos que la confesión provocada (arts. 394 y 400).",
-      "Se le multa y se le arresta, pero no se le tiene por confeso.",
-      "Se tiene por no presentado el pliego.",
-      "El tribunal debe citarla por tercera vez antes de cualquier efecto."
+      "Se le tiene por confeso de las preguntas asertivas, con los mismos efectos que la confesión provocada.",
+      "Se le impone multa y arresto, pero no se le tiene por confeso de las preguntas formuladas.",
+      "Se tiene por no presentado el pliego de posiciones y se pierde el derecho de pedir la confesión.",
+      "El tribunal debe citarla por una tercera vez antes de que se produzca efecto alguno."
     ],
     "correcta": 0,
     "explicacion": "A la segunda citación, si se pidió, se le tiene por confeso de las preguntas asertivas."
@@ -2679,10 +2679,10 @@
     "dificultad": "dificil",
     "enunciado": "El tribunal decreta un peritaje pedido por una parte y ordena consignar los gastos. La parte no consigna en 10 días desde la notificación por cédula. ¿Qué ocurre?",
     "opciones": [
-      "Se tiene por desistida de la diligencia (art. 411).",
-      "El perito igualmente evacúa su informe y cobra después.",
-      "El tribunal debe consignar de oficio los gastos.",
-      "Se tiene por confesos los hechos de la contraparte."
+      "Se tiene por desistida de la diligencia pedida.",
+      "El perito igualmente evacúa su informe y cobra sus honorarios con posterioridad al fallo.",
+      "El tribunal debe consignar de oficio los gastos y continuar con el peritaje decretado.",
+      "Se tienen por confesos los hechos que la contraparte quería acreditar con el peritaje."
     ],
     "correcta": 0,
     "explicacion": "El art. 411 inc. 3.º tiene por desistida a la parte que no consigna en 10 días."
@@ -2694,9 +2694,9 @@
     "enunciado": "Un demandado contesta la demanda y después promueve un incidente fundado en un defecto del modo de proponer la demanda. ¿Qué hace el tribunal?",
     "opciones": [
       "Lo rechaza de oficio por extemporáneo, salvo que el vicio anule el proceso o sea esencial para la ritualidad.",
-      "Lo acoge, porque los incidentes pueden promoverse en cualquier tiempo.",
-      "Da traslado de 3 días y lo recibe a prueba.",
-      "Lo reserva para la sentencia definitiva sin pronunciamiento."
+      "Lo acoge, porque los incidentes pueden promoverse en cualquier momento del procedimiento.",
+      "Da traslado por 3 días a la contraparte y lo recibe a prueba por un término de 8 días.",
+      "Lo reserva para la sentencia definitiva, sin pronunciarse sobre él durante la tramitación."
     ],
     "correcta": 0,
     "explicacion": "Los incidentes sobre hechos anteriores o coexistentes con el principio del juicio deben promoverse antes de cualquier gestión principal (art. 84)."
@@ -2707,10 +2707,10 @@
     "dificultad": "dificil",
     "enunciado": "Un demandado rebelde, nunca notificado en persona, pide la nulidad aunque ya hay sentencia firme, alegando que no recibió las copias de los arts. 40 y 44. ¿Por qué puede hacerlo el mismo tribunal pese a que ya dictó la sentencia?",
     "opciones": [
-      "Porque el art. 182 inc. 2.º exceptúa este caso de la regla de que el tribunal no modifica su sentencia, y la ejecutoriedad es solo aparente.",
-      "Porque la sentencia firme nunca produce efectos respecto de rebeldes.",
-      "Porque el incidente de nulidad del art. 83 no tiene plazo.",
-      "Porque la rebeldía se purga con la notificación del cúmplase."
+      "Porque el art. 182 inc. 2.º exceptúa este caso de la regla de inmodificabilidad, y la ejecutoriedad es solo aparente.",
+      "Porque la sentencia firme nunca produce efectos respecto de los demandados que fueron declarados rebeldes.",
+      "Porque el incidente de nulidad del art. 83 no está sujeto a plazo y puede promoverse en cualquier tiempo.",
+      "Porque la rebeldía se purga de pleno derecho con la notificación del cúmplase de la sentencia."
     ],
     "correcta": 0,
     "explicacion": "El art. 80 puede intentarse aun con sentencia firme y el art. 182 inc. 2.º lo exceptúa de la inmodificabilidad."
@@ -2722,9 +2722,9 @@
     "enunciado": "En un juicio ordinario el demandado opone una excepción dilatoria y, además, el actor se opone a una precautoria concedida. ¿Cómo se tramitan ambos incidentes respecto de la causa principal?",
     "opciones": [
       "La dilatoria es de previo y especial pronunciamiento, va en la pieza principal y paraliza la causa; la oposición a la precautoria va en pieza separada.",
-      "Ambos paralizan la causa principal.",
-      "Ambos van en pieza separada y no paralizan nada.",
-      "La oposición a la precautoria paraliza y la dilatoria no."
+      "Ambos incidentes se tramitan en la pieza principal y paralizan por igual el curso de la causa hasta su resolución definitiva.",
+      "Ambos incidentes se tramitan en pieza separada y ni uno ni otro paraliza el curso de la causa principal.",
+      "La oposición a la precautoria paraliza la causa principal, y la dilatoria se tramita en pieza separada sin detenerla."
     ],
     "correcta": 0,
     "explicacion": "El art. 87 distingue los incidentes de previo y especial pronunciamiento, que paralizan, de los que van en pieza separada."
@@ -2735,10 +2735,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte con privilegio de pobreza pierde dos incidentes de mala fe y promueve otro. ¿Qué dispone el art. 88?",
     "opciones": [
-      "No deposita, pero si el nuevo incidente se rechaza y hubo mala fe o propósito de dilatar, el juez puede multar personalmente al abogado o mandatario de 1 a 10 UTM.",
-      "Debe depositar el doble del monto máximo.",
-      "Queda impedida de promover incidentes en todo el juicio.",
-      "Debe depositar una caución ante la Corte Suprema."
+      "No deposita, pero si el incidente se rechaza y hubo mala fe, el juez puede multar personalmente al abogado o mandatario de 1 a 10 UTM.",
+      "Debe depositar el doble del monto máximo que fije el tribunal, aunque tenga privilegio de pobreza.",
+      "Queda impedida de promover incidentes durante todo el resto del juicio, mientras dure el privilegio.",
+      "Debe rendir una caución ante la Corte Suprema, que la fija atendida la fortuna del litigante."
     ],
     "correcta": 0,
     "explicacion": "Quien tiene privilegio de pobreza no deposita, y la multa recae en el abogado o mandatario; las resoluciones sobre monto y multas son inapelables."
@@ -2750,9 +2750,9 @@
     "enunciado": "Una parte que ha perdido dos incidentes en el mismo juicio promueve un tercero sin hacer el depósito que fijó el tribunal. ¿Qué efecto tiene?",
     "opciones": [
       "El incidente se tiene por no interpuesto y se extingue el derecho de promoverlo de nuevo.",
-      "Se tramita igualmente y el depósito se cobra al final.",
-      "Se rechaza, pero puede reiterarse con el depósito en cualquier momento.",
-      "El juez lo resuelve de plano y condena en costas."
+      "El incidente se tramita igualmente y el depósito se cobra al final, junto con las costas del juicio.",
+      "El incidente se rechaza, pero puede reiterarse con el depósito en cualquier momento posterior.",
+      "El juez lo resuelve de plano y condena en costas a la parte, sin exigir el depósito omitido."
     ],
     "correcta": 0,
     "explicacion": "El art. 88 sanciona la omisión del depósito con la no interposición del incidente y la extinción del derecho."
@@ -2763,10 +2763,10 @@
     "dificultad": "dificil",
     "enunciado": "Se recibe un incidente a prueba por 8 días y hay diligencias que deben practicarse fuera del lugar del juicio. ¿Qué ampliación cabe y cuál es el tope?",
     "opciones": [
-      "Ampliación facultativa, por una sola vez, sin exceder de 30 días contados desde que se recibió el incidente a prueba.",
-      "Ampliación obligatoria de 20 días adicionales a los 8.",
-      "Ampliación hasta 60 días, contados desde la sentencia.",
-      "No cabe ampliación alguna."
+      "Ampliación facultativa, por una sola vez, sin exceder de 30 días contados desde que se recibió a prueba.",
+      "Ampliación obligatoria de 20 días adicionales a los 8, concedida de oficio por el tribunal.",
+      "Ampliación hasta 60 días, contados desde la fecha en que se dicte la sentencia definitiva.",
+      "No cabe ampliación alguna, porque el término de 8 días es improrrogable en todo caso."
     ],
     "correcta": 0,
     "explicacion": "El art. 90 permite la ampliación por una sola vez, hasta un total de 30 días desde que se recibió a prueba."
@@ -2777,10 +2777,10 @@
     "dificultad": "dificil",
     "enunciado": "Se pide acumular un juicio ordinario con un juicio sumario que se tramitan ante el mismo tribunal. ¿Procede?",
     "opciones": [
-      "No, porque la acumulación exige que los juicios sean de la misma clase de procedimiento (art. 95) y de la misma instancia.",
-      "Sí, porque basta que haya identidad de personas.",
-      "Sí, de oficio, siempre que estén en el mismo tribunal.",
-      "No, porque el sumario no admite incidentes."
+      "No procede: la acumulación exige que los juicios sean de la misma clase de procedimiento y de la misma instancia.",
+      "Procede, porque basta que exista identidad de personas entre ambos juicios para acumularlos.",
+      "Procede de oficio, siempre que ambos juicios se encuentren radicados ante el mismo tribunal.",
+      "No procede, porque el juicio sumario no admite incidentes en su tramitación."
     ],
     "correcta": 0,
     "explicacion": "Además de la causa legal, los arts. 92 y 95 exigen igual procedimiento e igual instancia."
@@ -2791,10 +2791,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte promovió inhibitoria y el tribunal requerido la denegó. Ahora quiere promover declinatoria ante el tribunal que conoce. ¿Puede?",
     "opciones": [
-      "No, porque son vías incompatibles y, elegida una, no se abandona ni se usan a la vez ni en sucesión (art. 101 inc. 2.º).",
-      "Sí, porque puede usarlas en sucesión.",
-      "Sí, pero solo con autorización de la Corte Suprema.",
-      "No, porque la declinatoria solo la puede pedir el demandante."
+      "No: son vías incompatibles y, elegida una, no se abandona ni se usan a la vez ni en sucesión.",
+      "Sí, porque la ley permite usar ambas vías una tras otra, mientras no haya sentencia.",
+      "Sí, pero solo con autorización previa de la Corte Suprema, que debe oír a las partes.",
+      "No, porque la declinatoria solo puede ser promovida por la parte que tiene la calidad de demandante."
     ],
     "correcta": 0,
     "explicacion": "El art. 101 consagra la preclusión entre ambas vías."
@@ -2805,10 +2805,10 @@
     "dificultad": "dificil",
     "enunciado": "Un tribunal requerido se niega a inhibirse y lo comunica al requirente. ¿Cómo sigue la contienda y qué ocurre mientras se resuelve?",
     "opciones": [
-      "Ambos, con citación, remiten los autos a quien deba resolver la contienda, que decide en única instancia; la causa se suspende, sin perjuicio de providencias urgentes.",
-      "El requirente archiva la causa.",
-      "La causa sigue normalmente y la contienda se resuelve después.",
-      "Las partes deben iniciar un nuevo juicio ordinario."
+      "Ambos remiten los autos, con citación, a quien deba resolver la contienda; este decide en única instancia y la causa se suspende, salvo providencias urgentes.",
+      "El requirente archiva la causa y las partes deben acudir ante el tribunal que se negó a inhibirse, el cual continúa conociendo sin más trámite ni recurso.",
+      "La causa sigue su curso normal, y la contienda de competencia se resuelve una vez dictada la sentencia, sin que se suspenda actuación alguna del juicio principal.",
+      "Las partes deben iniciar un nuevo juicio ordinario ante el tribunal que se creyó competente, que resuelve en primera instancia y con posibilidad de apelación."
     ],
     "correcta": 0,
     "explicacion": "Arts. 106, 112 CPC y 192 COT."
@@ -2819,10 +2819,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte conoce desde hace tiempo una causal de implicancia del juez y ya realizó gestiones en el juicio. ¿Puede alegarla?",
     "opciones": [
-      "Sí, porque la implicancia puede alegarse en cualquier estado, aunque el tribunal puede multar el retardo malicioso hasta en un sueldo vital (art. 114).",
-      "No, porque quedó renunciada por las gestiones.",
-      "Sí, pero solo dentro de 5 días desde que la conoció.",
-      "No, porque solo la recusación puede alegarse tardíamente."
+      "Sí: la implicancia puede alegarse en cualquier estado, aunque el tribunal puede multar el retardo malicioso hasta en un sueldo vital.",
+      "No: la implicancia quedó renunciada por las gestiones que la parte realizó ante el mismo juez.",
+      "Sí, pero solo dentro de 5 días desde que la parte tuvo noticia de la causal de implicancia.",
+      "No: solo la recusación puede alegarse tardíamente, nunca la implicancia que ya era conocida."
     ],
     "correcta": 0,
     "explicacion": "La implicancia, por su gravedad, puede alegarse en cualquier estado aunque ya se conociera."
@@ -2834,9 +2834,9 @@
     "enunciado": "Una parte, que no es pobre, ya había pedido la inhabilidad de un juez letrado. Presenta una segunda solicitud contra el mismo funcionario. ¿Qué consignación corresponde?",
     "opciones": [
       "0,5 UTM, porque la segunda solicitud de la misma parte duplica la consignación de 0,25 UTM.",
-      "0,25 UTM, igual que la primera.",
-      "1 UTM, por ser la segunda vez.",
-      "No necesita consignar, por haber consignado antes."
+      "0,25 UTM, igual que la primera, porque la consignación depende solo de la categoría del funcionario.",
+      "1 UTM, porque la segunda solicitud siempre exige consignar el monto de un ministro de Corte.",
+      "Nada, porque habiendo consignado antes queda exenta de hacerlo en solicitudes posteriores."
     ],
     "correcta": 0,
     "explicacion": "El art. 118 duplica la consignación en la segunda solicitud de la misma parte, la triplica en la tercera, y así."
@@ -2847,10 +2847,10 @@
     "dificultad": "dificil",
     "enunciado": "Un juez manifiesta de oficio una causal de recusación y la parte afectada guarda silencio durante 6 días. ¿Qué ocurre y quién actúa durante ese lapso?",
     "opciones": [
-      "La recusación se entiende renunciada, pues el plazo es de 5 días; durante esos 5 días el juez está inhabilitado y lo subroga quien corresponda.",
-      "Se entiende aceptada y el juez queda definitivamente inhabilitado.",
-      "Sigue conociendo el mismo juez sin inhabilidad alguna.",
-      "La parte puede reclamar en cualquier momento posterior."
+      "La recusación se entiende renunciada, pues el plazo es de 5 días; mientras tanto el juez está inhabilitado y lo subroga quien corresponda.",
+      "La recusación se entiende aceptada y el juez queda definitivamente inhabilitado para seguir conociendo.",
+      "El mismo juez sigue conociendo del juicio sin inhabilidad alguna durante todo ese plazo.",
+      "La parte puede reclamar la recusación en cualquier momento posterior, sin plazo alguno."
     ],
     "correcta": 0,
     "explicacion": "Según los arts. 199 COT y 125 CPC, la parte tiene 5 días para alegarla; si no, se renuncia."
@@ -2861,10 +2861,10 @@
     "dificultad": "dificil",
     "enunciado": "Una parte promovió un incidente de implicancia y lo paralizó más de 10 días sin gestión conducente. ¿Qué puede hacer el tribunal?",
     "opciones": [
-      "Declararlo abandonado de oficio, con citación (art. 123).",
-      "Resolverlo de plano a favor del solicitante.",
-      "Esperar seis meses para declarar el abandono.",
-      "Remitirlo a la Corte Suprema."
+      "Declararlo abandonado de oficio, con citación, conforme al art. 123.",
+      "Resolverlo de plano a favor de la parte que lo promovió, por la inactividad del juez.",
+      "Esperar seis meses desde la última gestión para declarar el abandono del incidente.",
+      "Remitirlo a la Corte Suprema para que ella decida si procede el abandono."
     ],
     "correcta": 0,
     "explicacion": "El abandono del incidente de inhabilidad opera tras más de 10 días de paralización, distinto del abandono del procedimiento."
@@ -2875,10 +2875,10 @@
     "dificultad": "dificil",
     "enunciado": "El demandante se desiste de la demanda, el demandado acepta y el tribunal lo acoge. Luego el demandante quiere volver a demandar lo mismo. ¿Puede?",
     "opciones": [
-      "No, porque el desistimiento aceptado extingue las acciones y produce cosa juzgada, a diferencia del abandono, que no las extingue.",
-      "Sí, porque el desistimiento no impide nueva demanda.",
-      "Sí, si espera 6 meses.",
-      "No, pero solo porque falta sentencia definitiva."
+      "No: el desistimiento aceptado extingue las acciones y produce cosa juzgada, a diferencia del abandono, que no las extingue.",
+      "Sí, porque el desistimiento de la demanda nunca impide volver a demandar lo mismo en otro juicio.",
+      "Sí, siempre que espere seis meses desde la resolución que acogió el desistimiento.",
+      "No, pero solo porque no existe todavía una sentencia definitiva que resuelva el fondo del asunto."
     ],
     "correcta": 0,
     "explicacion": "El desistimiento es sustituto jurisdiccional; produce efectos como si la demanda hubiera sido rechazada (art. 150)."
@@ -2890,9 +2890,9 @@
     "enunciado": "En un juicio de partición de herencia el procedimiento está paralizado hace ocho meses sin gestión útil. El demandado alega abandono. ¿Qué resuelve el tribunal?",
     "opciones": [
       "No cabe, porque el art. 157 excluye los juicios de división o liquidación de herencias, quiebra, sociedades y comunidades.",
-      "Lo declara de inmediato, por haber pasado seis meses.",
-      "Lo declara, pero sin costas.",
-      "Lo declara solo si el demandante lo pide."
+      "Lo declara de inmediato, por haber transcurrido ya más de seis meses desde la última gestión útil.",
+      "Lo declara, pero sin condenar en costas al demandante por haber sido solicitado por el demandado.",
+      "Lo declara únicamente si el demandante manifiesta su conformidad con la solicitud del demandado."
     ],
     "correcta": 0,
     "explicacion": "El abandono no cabe en los juicios del art. 157."
@@ -2903,10 +2903,10 @@
     "dificultad": "dificil",
     "enunciado": "Un procedimiento lleva siete meses paralizado. El demandante pide una gestión y el demandado, notificado, solicita tener por acompañado un documento. Después alega el abandono. ¿Qué ocurre?",
     "opciones": [
-      "Perdió el derecho, pues renovado el procedimiento, cualquier gestión del demandado distinta de alegar el abandono lo renuncia tácitamente, sin necesidad de que sea útil.",
-      "Puede alegarlo igualmente, porque la gestión no fue útil.",
-      "Puede alegarlo, pero solo por excepción.",
-      "Solo pierde el derecho si el tribunal lo advierte de oficio."
+      "Perdió el derecho: cualquier gestión del demandado distinta de alegar el abandono lo renuncia tácitamente, aunque no sea útil.",
+      "Puede alegarlo igualmente, porque la gestión que realizó no fue útil para dar curso al procedimiento.",
+      "Puede alegarlo, pero solo como excepción y no como acción, en la contestación de la demanda.",
+      "Solo pierde el derecho si el tribunal advierte de oficio la renuncia y lo declara así."
     ],
     "correcta": 0,
     "explicacion": "El art. 155 contempla la renuncia tácita por cualquier gestión posterior, útil o no."
@@ -2917,10 +2917,10 @@
     "dificultad": "dificil",
     "enunciado": "En el comparendo del sumario el demandado alega la nulidad de la notificación de la demanda y la incompetencia del tribunal. ¿Cómo se tramitan y qué puede resolver la sentencia?",
     "opciones": [
-      "Se promueven en la audiencia sin paralizar lo principal, y la sentencia puede pronunciarse solo sobre ellos: la nulidad de la notificación es incidente previo y la incompetencia es incompatible con la acción.",
-      "Paralizan la causa y se resuelven antes del comparendo en juicio ordinario aparte.",
-      "Se rechazan de plano por extemporáneos.",
-      "Se resuelven solo en segunda instancia."
+      "Se promueven en la audiencia sin paralizar lo principal; la sentencia puede resolver solo ellos, por ser uno previo y el otro incompatible.",
+      "Paralizan la causa y deben resolverse antes del comparendo, en un juicio ordinario que se tramita aparte.",
+      "Se rechazan de plano por extemporáneos, pues debieron promoverse antes de notificada la demanda.",
+      "Se resuelven únicamente en segunda instancia, a través de un incidente ante la Corte de Apelaciones."
     ],
     "correcta": 0,
     "explicacion": "El art. 690 permite que la sentencia se pronuncie solo sobre incidentes previos o incompatibles."
@@ -2931,10 +2931,10 @@
     "dificultad": "dificil",
     "enunciado": "Después de celebrada la audiencia del sumario, ocurre un hecho que da lugar a un incidente. ¿Cuándo debe promoverse y cómo puede resolverse?",
     "opciones": [
-      "Tan pronto como se conozca (art. 85) y la resolución puede dejarse para la definitiva (art. 690).",
-      "Solo en la audiencia de contestación, aunque ya esté cerrada.",
-      "En el término probatorio de 8 días, sin excepciones.",
-      "Nunca, porque preclusionó."
+      "Tan pronto como se conozca (art. 85), y la resolución puede dejarse para la sentencia definitiva.",
+      "Solo en la audiencia de contestación, aun cuando esta ya haya terminado y se haya cerrado el acta.",
+      "Durante el término probatorio de 8 días, sin que se admita excepción alguna a esa oportunidad.",
+      "Nunca, porque el derecho a promoverlo precluyó con la celebración del comparendo."
     ],
     "correcta": 0,
     "explicacion": "Al incidente basado en un hecho posterior a la audiencia se aplica el art. 85: se promueve tan pronto se conozca."
@@ -2945,10 +2945,10 @@
     "dificultad": "dificil",
     "enunciado": "Un abogado cobra honorarios en un juicio que, por mandato del inciso segundo del art. 680, va por sumario. El demandado pide pasarlo a ordinario por motivos fundados. ¿Procede?",
     "opciones": [
-      "No, porque el primer caso del art. 681 no alcanza a los sumarios que la ley ordena de modo expreso.",
-      "Sí, porque el art. 681 siempre permite pasar a ordinario.",
-      "Sí, pero solo en segunda instancia.",
-      "No, porque el sumario nunca puede cambiarse."
+      "No procede: el primer caso del art. 681 no alcanza a los sumarios que la ley ordena de modo expreso.",
+      "Procede, porque el art. 681 permite en todo caso pasar el sumario a ordinario por motivos fundados.",
+      "Procede, pero solo en segunda instancia, por resolución de la Corte de Apelaciones respectiva.",
+      "No procede, porque el procedimiento sumario nunca puede ser cambiado una vez iniciado el juicio."
     ],
     "correcta": 0,
     "explicacion": "El paso de sumario a ordinario solo opera en los sumarios iniciados por el inciso 1.º del art. 680."
@@ -2959,10 +2959,10 @@
     "dificultad": "dificil",
     "enunciado": "En un juicio ordinario se pide cambiarlo a sumario por necesitar rapidez la acción. ¿Cómo se tramita la solicitud?",
     "opciones": [
-      "Como incidente general del Título IX del Libro I, con traslado de 3 días, de previo y especial pronunciamiento que suspende el curso.",
-      "Como incidente del art. 690 en la audiencia, sin paralizar.",
-      "De plano, sin traslado.",
-      "Como medida prejudicial."
+      "Como incidente general del Título IX del Libro I: traslado de 3 días y previo y especial pronunciamiento que suspende el curso.",
+      "Como incidente del art. 690, en la audiencia del comparendo, junto con lo principal y sin paralizarlo.",
+      "De plano, sin traslado alguno a la contraparte, y por una resolución que no admite recursos.",
+      "Como una medida prejudicial preparatoria que debe resolverse antes de contestar la demanda."
     ],
     "correcta": 0,
     "explicacion": "La substitución se sujeta a las reglas generales de los incidentes del Título IX del Libro I, no al art. 690."
@@ -2973,10 +2973,10 @@
     "dificultad": "dificil",
     "enunciado": "Una acción que la ley sometió a un procedimiento especial se tramitó por error como ordinario. ¿Qué efecto tiene?",
     "opciones": [
-      "Es nulidad procesal que afecta el pasado: cae lo obrado y el proceso vuelve al inicio, a diferencia de la substitución del art. 681, que opera para el futuro.",
-      "Se valida lo obrado y solo cambia hacia el futuro.",
-      "Se rige por el art. 681 sin consecuencia alguna.",
-      "Pasa automáticamente a ser juicio sumario."
+      "Es nulidad procesal que afecta el pasado: cae lo obrado y vuelve al inicio, a diferencia de la substitución, que opera hacia el futuro.",
+      "Se valida todo lo obrado y el procedimiento solo cambia hacia el futuro, como en la substitución del art. 681.",
+      "Se rige por el art. 681 y no tiene consecuencia alguna sobre las actuaciones ya realizadas.",
+      "Pasa automáticamente a ser un juicio sumario, conservándose íntegramente lo ya actuado."
     ],
     "correcta": 0,
     "explicacion": "El «cambio» de un procedimiento especial legalmente debido es nulidad; la substitución no afecta lo actuado."
@@ -2987,10 +2987,10 @@
     "dificultad": "dificil",
     "enunciado": "Se dicta sentencia definitiva contra el demandado en un juicio sumario. El apelante invoca el art. 194 N.º 1, que concede en lo devolutivo las apelaciones de resoluciones contra el demandado en sumarios. ¿Qué prevalece?",
     "opciones": [
-      "El art. 691 inc. 1.º, que concede en ambos efectos la definitiva, porque el art. 194 N.º 1 es norma general y cede.",
-      "El art. 194 N.º 1, por ser norma posterior.",
-      "Ninguna, y la sentencia es inapelable.",
-      "Se concede solo en el efecto suspensivo."
+      "Prevalece el art. 691 inc. 1.º, que concede la definitiva en ambos efectos, porque el art. 194 N.º 1 es norma general y cede.",
+      "Prevalece el art. 194 N.º 1, por ser una norma especial dictada con posterioridad al art. 691.",
+      "La sentencia es inapelable, porque en el sumario las resoluciones contra el demandado no admiten recursos.",
+      "Se concede únicamente en el efecto suspensivo, mientras el tribunal superior no revise la sentencia."
     ],
     "correcta": 0,
     "explicacion": "El art. 691 prevalece sobre la regla general del 194 N.º 1, con la salvedad de volver al devolutivo si se eludirían sus resultados."
@@ -3001,10 +3001,10 @@
     "dificultad": "dificil",
     "enunciado": "En un sumario el tribunal de primera instancia acoge la prescripción y omite pronunciarse sobre la excepción de pago, que era incompatible con lo resuelto. Se apela. ¿Qué ocurre?",
     "opciones": [
-      "El de primera instancia pudo omitirla por incompatibilidad y, si la Corte revoca, la resuelve sin nuevo pronunciamiento inferior (arts. 170 N.º 6 y 208).",
-      "Debe anularse de oficio toda la sentencia.",
-      "La Corte debe devolver el expediente para que el juez la resuelva.",
-      "La apelación se rechaza por incompleta."
+      "El de primera pudo omitirla por ser incompatible y, si la Corte revoca, la resuelve sin nuevo pronunciamiento del inferior.",
+      "Debe anularse de oficio toda la sentencia, por haberse omitido un pronunciamiento obligatorio.",
+      "La Corte debe devolver el expediente al juez para que resuelva la excepción de pago omitida.",
+      "La apelación debe rechazarse por haberse interpuesto contra una sentencia que está incompleta."
     ],
     "correcta": 0,
     "explicacion": "Si la cuestión omitida es incompatible con lo resuelto, no hay vicio de omisión y la alzada puede resolverla."
@@ -3015,10 +3015,10 @@
     "dificultad": "dificil",
     "enunciado": "Se declaró que un mandatario debe rendir cuenta. Luego se quiere hacerle cumplir esa obligación y, más tarde, discutir cuestiones de la cuenta presentada de un gerente de sociedad comercial. ¿En qué sede va cada cosa?",
     "opciones": [
-      "Declarar la obligación va por sumario (art. 680 N.º 8); hacer cumplir la cuenta declarada va por los arts. 693 a 696 en justicia ordinaria; las cuestiones de la cuenta del gerente son de arbitraje forzoso (art. 227 COT).",
-      "Todas van a arbitraje forzoso.",
-      "Todo va por juicio ordinario de mayor cuantía.",
-      "Declarar va a arbitraje, cumplir va por sumario y las cuestiones por ordinario."
+      "Declarar la obligación va por sumario (art. 680 N.º 8); hacer cumplir va por los arts. 693 a 696; las cuestiones de la cuenta del gerente son de arbitraje forzoso.",
+      "Los tres momentos van a arbitraje forzoso, por tratarse siempre de cuentas de una sociedad comercial y de las diferencias entre sus socios.",
+      "Los tres momentos van por el juicio ordinario de mayor cuantía, como procedimiento común y supletorio, por no existir en esos casos un procedimiento especial.",
+      "Declarar la obligación va a arbitraje, hacer cumplir la cuenta va por juicio sumario y las cuestiones de la cuenta van por juicio ordinario."
     ],
     "correcta": 0,
     "explicacion": "Son tres sedes distintas para tres momentos distintos."
@@ -3029,10 +3029,10 @@
     "dificultad": "dificil",
     "enunciado": "Un acreedor tiene un mutuo por escritura pública exigible hace cuatro años. La acción ejecutiva prescribe en tres y la ordinaria en cinco. ¿Cómo puede demandar?",
     "opciones": [
-      "Mediante juicio sumario, como acción ordinaria en que se convirtió la ejecutiva (art. 2515 CC), que dura otros dos años.",
-      "Mediante juicio ejecutivo, que sigue vigente.",
-      "Ya no puede demandar por haber prescrito.",
-      "Solo mediante juicio arbitral."
+      "Por juicio sumario, como acción ordinaria en que se convirtió la ejecutiva, que dura otros dos años.",
+      "Por juicio ejecutivo, porque la acción ejecutiva sigue vigente mientras no se oponga la excepción.",
+      "Ya no puede demandar, porque la acción prescribió una vez transcurridos los tres años de la ejecutiva.",
+      "Solo mediante un juicio arbitral, porque se trata de una obligación contractual constada en escritura."
     ],
     "correcta": 0,
     "explicacion": "La acción ejecutiva convertida en ordinaria es uno de los casos que el art. 680 manda tramitar por sumario."
@@ -3043,10 +3043,10 @@
     "dificultad": "dificil",
     "enunciado": "Al comparendo del sumario concurre solo el demandado y contesta. El Código no regula expresamente ese caso. ¿Qué hace el tribunal?",
     "opciones": [
-      "Aplica reglas generales: rebeldía del demandante, llamado a conciliación y luego prueba o citación a oír sentencia.",
-      "Acoge de inmediato las excepciones sin conciliación.",
-      "Declara abandonado el procedimiento.",
-      "Suspende el juicio por 10 días."
+      "Aplica las reglas generales: rebeldía del demandante, llamado a conciliación y luego prueba o citación a oír sentencia.",
+      "Acoge de inmediato las excepciones opuestas, sin llamar a conciliación ni recibir la causa a prueba.",
+      "Declara abandonado el procedimiento, por no haber comparecido el demandante a la audiencia fijada.",
+      "Suspende el juicio por 10 días, para que el demandante comparezca y pueda replicar la contestación."
     ],
     "correcta": 0,
     "explicacion": "Por las reglas generales corresponde rebeldía del demandante, conciliación (art. 262) y prueba o sentencia."
@@ -3057,10 +3057,10 @@
     "dificultad": "dificil",
     "enunciado": "El tribunal recibe un sumario a prueba y notifica la resolución por cédula. Una parte presenta su lista de testigos al tercer día contado desde la última notificación. ¿Qué observación corresponde?",
     "opciones": [
-      "Es extemporánea, pues por las reglas de los incidentes debía presentarse dentro de segundo día.",
-      "Es oportuna, porque rige el plazo de 5 días del ordinario.",
-      "Es oportuna, porque rige el plazo de 3 días.",
-      "Es válida solo si el juez la admite de oficio."
+      "Es extemporánea, pues por las reglas de los incidentes debió presentarse dentro de segundo día.",
+      "Es oportuna, porque rige el plazo de 5 días que contempla el procedimiento ordinario.",
+      "Es oportuna, porque la lista puede presentarse dentro de los 3 días siguientes a la última notificación.",
+      "Es válida solo si el juez la admite de oficio, por tratarse de un procedimiento concentrado."
     ],
     "correcta": 0,
     "explicacion": "La prueba del sumario sigue las reglas de los incidentes: lista dentro de segundo día."
@@ -3071,10 +3071,10 @@
     "dificultad": "dificil",
     "enunciado": "Vence el término de prueba del sumario sin escritos pendientes. ¿Qué debe hacer el tribunal y en cuánto tiempo falla?",
     "opciones": [
-      "Citar de inmediato a oír sentencia y dictarla en 10 días, plazo del tribunal que no es fatal.",
-      "Abrir un término de 20 días de observaciones.",
-      "Citar a oír sentencia y fallar en 60 días.",
-      "Esperar petición de parte para citar."
+      "Cita de inmediato a oír sentencia y la dicta en 10 días, plazo del tribunal que no es fatal.",
+      "Abre un término de 20 días para observaciones a la prueba, antes de citar a oír sentencia.",
+      "Cita a oír sentencia, pero dispone de 60 días para dictar el fallo, como en el juicio ordinario.",
+      "Espera la petición de alguna de las partes para citar a oír sentencia en el procedimiento sumario."
     ],
     "correcta": 0,
     "explicacion": "Vencido el probatorio, cita de inmediato (art. 687); la sentencia se dicta en 10 días."
@@ -3085,10 +3085,10 @@
     "dificultad": "dificil",
     "enunciado": "En un juicio de remoción de guardador, el defensor público no comparece al comparendo y faltan parientes del pupilo con influencia que residen en el lugar. ¿Qué corresponde?",
     "opciones": [
-      "La falta del defensor no suspende la audiencia (los autos pasan en vista para que informe por escrito); respecto de los parientes, el tribunal puede suspender y citarlos de modo determinado.",
-      "Se suspende la audiencia por la falta del defensor y se prescinde de los parientes.",
-      "Se anula el comparendo y se repite en 5 días.",
-      "Se dicta sentencia sin oír a ninguno de ellos."
+      "La falta del defensor no suspende la audiencia (informa por escrito en vista); a los parientes que faltan puede citarlos suspendiendo.",
+      "Se suspende la audiencia por la falta del defensor y se prescinde por completo de los parientes del pupilo.",
+      "Se anula el comparendo y se repite en el plazo de 5 días, con nueva notificación a los interesados.",
+      "Se dicta sentencia sin oír al defensor ni a los parientes, por tratarse de un procedimiento concentrado."
     ],
     "correcta": 0,
     "explicacion": "El art. 689 permite suspender para citar a parientes de influencia; el defensor puede informar por escrito."
@@ -3099,10 +3099,10 @@
     "dificultad": "dificil",
     "enunciado": "Se pide la constitución de una servidumbre voluntaria cuya acción, por su naturaleza, requiere tramitación rápida. ¿Puede ir por sumario?",
     "opciones": [
-      "Sí, no por el inciso segundo del art. 680 (que cubre servidumbres naturales o legales), sino por la puerta general del inciso primero.",
-      "No, porque las servidumbres voluntarias nunca pueden ir por sumario.",
-      "Sí, por el inciso segundo, que cubre toda servidumbre.",
-      "No, porque el sumario solo cubre cuentas."
+      "Sí: no por el inciso segundo del art. 680, que cubre servidumbres naturales o legales, sino por la puerta general del inciso primero.",
+      "No, porque las servidumbres voluntarias nunca pueden tramitarse por juicio sumario en ningún caso.",
+      "Sí, por el inciso segundo del art. 680, que cubre toda clase de servidumbres, sean legales o voluntarias.",
+      "No, porque el sumario del art. 680 se limita a las cuestiones sobre rendición de cuentas."
     ],
     "correcta": 0,
     "explicacion": "Las voluntarias quedan fuera del inciso segundo, salvo que su naturaleza exija rapidez, y entonces vuelve el inciso primero."
@@ -3113,10 +3113,10 @@
     "dificultad": "dificil",
     "enunciado": "Una persona ocupa un inmueble ajeno sin contrato alguno, por mera tolerancia del dueño, y este quiere recuperarlo. ¿Qué procedimiento corresponde?",
     "opciones": [
-      "Juicio sumario por precario, caso del art. 680 que la práctica extiende a quien tiene la cosa ajena sin contrato por ignorancia o tolerancia del dueño.",
-      "Juicio ejecutivo de obligación de dar.",
-      "Arbitraje forzoso por tratarse de una comunidad.",
-      "Medida prejudicial de exhibición de la cosa, como único procedimiento."
+      "Juicio sumario por precario, que la práctica extiende a quien tiene la cosa ajena sin contrato, por ignorancia o tolerancia del dueño.",
+      "Juicio ejecutivo de obligación de dar, porque el ocupante está obligado a restituir el inmueble.",
+      "Arbitraje forzoso, por tratarse de una comunidad entre el dueño y quien ocupa el inmueble.",
+      "Medida prejudicial de exhibición de la cosa, como único procedimiento para recuperar el inmueble."
     ],
     "correcta": 0,
     "explicacion": "El precario figura entre los casos que la ley manda tramitar por sumario."
@@ -3127,10 +3127,10 @@
     "dificultad": "dificil",
     "enunciado": "Una víctima quiere demandar por sumario la acción civil derivada de un delito. ¿Cuándo procede, según el art. 680?",
     "opciones": [
-      "Solo si hay sentencia penal condenatoria ejecutoriada, conforme al art. 59 del Código Procesal Penal.",
-      "En cualquier momento, desde la formalización.",
-      "Solo si el imputado fue absuelto.",
-      "Solo si hay querella criminal pendiente."
+      "Solo si existe sentencia penal condenatoria ejecutoriada, conforme al art. 59 del Código Procesal Penal.",
+      "En cualquier momento, desde que el fiscal formaliza la investigación contra el imputado.",
+      "Solo si el imputado fue absuelto, para discutir la responsabilidad civil que subsista.",
+      "Solo si hay una querella criminal pendiente ante el juzgado de garantía respectivo."
     ],
     "correcta": 0,
     "explicacion": "El sumario para la acción civil del delito exige sentencia penal condenatoria ejecutoriada."
@@ -3142,9 +3142,9 @@
     "enunciado": "Un tutor quiere pactar, a nombre de su pupilo, que el árbitro de derecho tenga facultades de arbitrador en el procedimiento. ¿Qué requiere?",
     "opciones": [
       "Autorización judicial por motivos de manifiesta conveniencia; sin ella, el nombramiento es nulo.",
-      "Nada, porque el tutor representa libremente al pupilo.",
-      "Solo la autorización del pupilo.",
-      "Que el árbitro sea notario."
+      "Nada especial, porque el tutor representa libremente al pupilo en los actos del compromiso.",
+      "Solo la autorización del propio pupilo, aunque sea incapaz relativo, dada ante el árbitro.",
+      "Que el árbitro sea notario público, para que otorgue fe de las facultades que se le entregan."
     ],
     "correcta": 0,
     "explicacion": "Los incapaces relativos nunca nombran arbitradores, y solo con autorización judicial dan facultades de arbitrador en el procedimiento (art. 224 inc. 2.º)."
@@ -3155,10 +3155,10 @@
     "dificultad": "dificil",
     "enunciado": "Las partes nombran árbitro al juez que actualmente conoce del asunto, sin parentesco con ellas. ¿Qué efecto tiene?",
     "opciones": [
-      "Es nulidad absoluta por objeto ilícito (arts. 10, 1466 y 1682 CC) y arrastra la ineficacia del proceso.",
-      "Es válido porque las partes lo consintieron.",
-      "Es válido, pero solo para asuntos voluntarios.",
-      "Solo hay una irregularidad disciplinaria."
+      "Es nulidad absoluta por objeto ilícito y arrastra la ineficacia del proceso arbitral.",
+      "Es válido, porque las partes lo consintieron expresamente en el compromiso.",
+      "Es válido, pero solo respecto de los asuntos de arbitraje voluntario que se sometan.",
+      "Solo hay una irregularidad disciplinaria, sin efecto alguno sobre la validez del laudo."
     ],
     "correcta": 0,
     "explicacion": "Nombrar a un inhábil es nulidad absoluta por objeto ilícito; se impugna por acción de nulidad."
@@ -3169,10 +3169,10 @@
     "dificultad": "dificil",
     "enunciado": "Un asunto es a la vez de arbitraje forzoso y de arbitraje prohibido. ¿Qué prevalece, según el art. 230 inc. final?",
     "opciones": [
-      "Prima el carácter obligatorio y el tribunal arbitral se constituye.",
-      "Prima la prohibición y el asunto va a la justicia ordinaria.",
-      "Las partes eligen libremente.",
-      "Se resuelve por sorteo."
+      "Prima su carácter obligatorio y el tribunal arbitral se constituye.",
+      "Prima la prohibición y el asunto debe ir a la justicia ordinaria.",
+      "Las partes eligen libremente entre arbitraje y justicia ordinaria.",
+      "Se resuelve por sorteo entre el juez de letras y el árbitro."
     ],
     "correcta": 0,
     "explicacion": "Si un asunto es a la vez forzoso y prohibido, prima su carácter obligatorio (art. 230 inc. final)."
@@ -3183,10 +3183,10 @@
     "dificultad": "dificil",
     "enunciado": "Un tutor y su pupilo pactan que una controversia entre ellos se resuelva ante árbitro. ¿Qué consecuencia tiene?",
     "opciones": [
-      "El árbitro queda sin jurisdicción ni competencia y el pacto tiene objeto ilícito (art. 1462 CC), por ser materia de arbitraje prohibido.",
-      "El pacto es válido si el árbitro es abogado.",
-      "El pacto es válido si lo autoriza el fiscal.",
-      "El árbitro es competente solo para asuntos económicos."
+      "El árbitro queda sin jurisdicción ni competencia y el pacto tiene objeto ilícito, por ser materia de arbitraje prohibido.",
+      "El pacto es válido si el árbitro designado es abogado y acepta el cargo por escrito.",
+      "El pacto es válido si lo autoriza el fiscal judicial, que debe oírse en estas causas.",
+      "El árbitro es competente solo para los asuntos económicos que surjan entre ambos."
     ],
     "correcta": 0,
     "explicacion": "Las causas entre representante legal y representado están prohibidas a árbitros (arts. 229 y 230 COT)."
@@ -3198,9 +3198,9 @@
     "enunciado": "Un tribunal arbitral ya está instalado y aún no hay demanda. Una parte necesita una medida precautoria. ¿A quién la pide?",
     "opciones": [
       "Al árbitro, si el tribunal ya está instalado; si no lo estuviera, a la justicia ordinaria.",
-      "Siempre al tribunal ordinario.",
-      "Siempre a la Corte Suprema.",
-      "A ningún tribunal, porque no hay demanda."
+      "Siempre al tribunal ordinario, porque el árbitro carece de imperio para decretar medidas.",
+      "Siempre a la Corte Suprema, que designa a un ministro para decretar la medida.",
+      "A nadie, porque mientras no haya demanda no puede decretarse medida precautoria alguna."
     ],
     "correcta": 0,
     "explicacion": "La falta de imperio no impide que el árbitro decrete precautorias, por ser juez; el art. 635 lo ampara."
@@ -3211,10 +3211,10 @@
     "dificultad": "dificil",
     "enunciado": "Un árbitro dicta sentencia que ordena un lanzamiento. Necesita fuerza pública para cumplirlo. ¿Cómo procede?",
     "opciones": [
-      "Debe pedirse al tribunal ordinario, que ejecuta el acto de imperio sin calificar fundamento, oportunidad, justicia ni legalidad.",
-      "El árbitro ordena directamente a Carabineros.",
-      "El árbitro nombra un interventor.",
-      "El lanzamiento no puede ejecutarse."
+      "Debe pedirse al tribunal ordinario, que ejecuta el acto de imperio sin calificar su fundamento ni su justicia.",
+      "El árbitro ordena directamente la fuerza pública a Carabineros, por ser juez de la causa.",
+      "El árbitro nombra un interventor que haga efectivo el lanzamiento sobre el inmueble.",
+      "El lanzamiento no puede ejecutarse, porque los laudos arbitrales no tienen mérito ejecutivo."
     ],
     "correcta": 0,
     "explicacion": "Los actos que requieren fuerza pública, como lanzamientos o allanamientos, exigen al tribunal ordinario."
@@ -3226,9 +3226,9 @@
     "enunciado": "Las partes renunciaron a todo recurso contra el laudo de un árbitro de derecho. El laudo incurre en incompetencia y ultra petita. ¿Qué ocurre con la renuncia?",
     "opciones": [
       "No cubre la casación en la forma por incompetencia o ultra petita, ni alcanza a la queja.",
-      "Cubre todos los recursos sin excepción.",
-      "Cubre la queja pero no la casación.",
-      "Es nula en su totalidad."
+      "Cubre cualquier recurso, sin excepción alguna, incluida la queja y la casación en la forma.",
+      "Cubre la queja, pero no la casación en la forma por incompetencia o ultra petita.",
+      "Es nula en su integridad, porque las partes no pueden renunciar a los recursos en el compromiso."
     ],
     "correcta": 0,
     "explicacion": "Esa renuncia no abarca la casación en la forma por incompetencia o ultra petita ni la queja."
@@ -3240,9 +3240,9 @@
     "enunciado": "Un árbitro acepta el cargo por escrito pero no presta juramento y dicta un laudo. ¿Qué vicio hay?",
     "opciones": [
       "Sin juramento no está instalado: hay incompetencia y nulidad de lo obrado.",
-      "Ninguno, porque el juramento es meramente ritual.",
-      "Solo una infracción disciplinaria.",
-      "El laudo vale pero no es ejecutable."
+      "No hay vicio alguno, porque el juramento es un mero trámite ritual que puede omitirse.",
+      "Solo hay una infracción disciplinaria, que no afecta la validez del laudo dictado.",
+      "El laudo es válido, pero carece de fuerza ejecutiva ante los tribunales ordinarios."
     ],
     "correcta": 0,
     "explicacion": "La instalación exige juramento de fidelidad (art. 236 COT)."
@@ -3254,9 +3254,9 @@
     "enunciado": "Un árbitro mixto dicta un laudo con un vicio de procedimiento y un error en la decisión de fondo. ¿Qué reglas de recursos se aplican?",
     "opciones": [
       "El vicio de procedimiento sigue las reglas del arbitrador y la decisión de fondo, las del árbitro de derecho.",
-      "Ambos siguen las reglas del arbitrador.",
-      "Ambos siguen las reglas del árbitro de derecho.",
-      "No procede recurso alguno."
+      "Ambos defectos siguen las reglas del arbitrador, por ser este el régimen más amplio de recursos.",
+      "Ambos defectos siguen las reglas del árbitro de derecho, por ser el régimen de recursos general.",
+      "No procede recurso alguno, porque el laudo del árbitro mixto es inimpugnable."
     ],
     "correcta": 0,
     "explicacion": "El mixto aplica un criterio dual: procedimiento como arbitrador, decisión como árbitro de derecho."
@@ -3268,9 +3268,9 @@
     "enunciado": "En un contrato hay una cláusula compromisoria y en otro un compromiso, ambos sobre asuntos voluntarios. En ambos el árbitro designado muere antes de fallar. ¿Qué ocurre?",
     "opciones": [
       "En el compromiso caduca el arbitraje y vuelve la justicia ordinaria; en la cláusula hay que designar otro árbitro.",
-      "En ambos caduca el arbitraje.",
-      "En ambos se designa otro árbitro.",
-      "En el compromiso se designa otro y en la cláusula caduca."
+      "En ambos casos caduca el arbitraje y los asuntos vuelven a la justicia ordinaria.",
+      "En ambos casos las partes deben designar otro árbitro para continuar el arbitraje.",
+      "En el compromiso se designa otro árbitro, y en la cláusula caduca el arbitraje."
     ],
     "correcta": 0,
     "explicacion": "El compromiso caduca si el designado muere; la cláusula no es intuito personae."
@@ -3282,9 +3282,9 @@
     "enunciado": "Una parte alega ante el árbitro la nulidad de la cláusula compromisoria de la que nace su jurisdicción. ¿Puede el árbitro conocer de ello?",
     "opciones": [
       "No, salvo que las partes se lo permitan, aunque sí conoce de su propia competencia.",
-      "Sí, siempre, por el principio de separabilidad.",
-      "Sí, pero solo si es árbitro de derecho.",
-      "No, y tampoco puede conocer de su propia competencia."
+      "Sí, siempre, por aplicación del principio de separabilidad de la cláusula arbitral.",
+      "Sí, pero solo si se trata de un árbitro de derecho que sea abogado.",
+      "No, y tampoco puede conocer de su propia competencia, que decide siempre el juez ordinario."
     ],
     "correcta": 0,
     "explicacion": "El árbitro conoce de su competencia (Kompetenz-Kompetenz), pero no de la nulidad del pacto del que nace su jurisdicción, salvo permiso."
@@ -3295,10 +3295,10 @@
     "dificultad": "dificil",
     "enunciado": "El expediente de un arbitraje estuvo cinco meses ante un tribunal superior por un recurso. Las partes quieren prorrogar el plazo del árbitro. ¿Qué reglas aplican?",
     "opciones": [
-      "El plazo se suspende mientras el expediente está ante un tribunal superior, y la prórroga debe acordarse por escrito antes de que expire.",
-      "El plazo sigue corriendo y la prórroga puede acordarse verbalmente después.",
-      "El plazo se interrumpe y comienza de nuevo sin límite.",
-      "La prórroga solo puede decretarla el juez."
+      "El plazo se suspende mientras el expediente está ante el tribunal superior, y la prórroga se acuerda por escrito antes de que expire.",
+      "El plazo sigue corriendo durante el recurso, y la prórroga puede acordarse verbalmente después de vencido.",
+      "El plazo se interrumpe y comienza de nuevo sin límite, y la prórroga se acuerda en cualquier tiempo.",
+      "La prórroga solo puede decretarla el juez ordinario, previa petición fundada de las partes."
     ],
     "correcta": 0,
     "explicacion": "Art. 235 COT, inciso final, y la regla de la prórroga escrita antes de expirar."
@@ -3309,10 +3309,10 @@
     "dificultad": "dificil",
     "enunciado": "Las partes piden un comparendo judicial para designar árbitro. Una no concurrió a pedirlo y es incapaz. ¿Cómo debe citársela y cómo se nombra si no hay acuerdo?",
     "opciones": [
-      "Se notifica personalmente a su representante (art. 40), y a falta de acuerdo nombra el tribunal, sin recaer en ninguna de las dos primeras personas propuestas por cada parte.",
-      "Se notifica por avisos a la parte y el tribunal nombra a la primera persona propuesta por el demandante.",
-      "No requiere notificación y nombra el tribunal libremente.",
-      "Se nombra por sorteo entre los abogados del tribunal."
+      "Se notifica personalmente al representante del incapaz, y a falta de acuerdo nombra el tribunal, sin recaer en las dos primeras personas propuestas por cada parte.",
+      "Se notifica solo por avisos a la parte que no concurrió, y el tribunal nombra a la primera persona propuesta por el demandante.",
+      "No requiere notificación a quien no concurrió a pedirlo, y el tribunal nombra libremente a cualquier abogado de su elección.",
+      "Se nombra por sorteo entre los abogados de la nómina del tribunal, previa notificación por el estado diario."
     ],
     "correcta": 0,
     "explicacion": "La falta de citación legal hace inoponible el nombramiento; se aplica el art. 414 CPC."
@@ -3324,9 +3324,9 @@
     "enunciado": "Dos árbitros no logran acuerdo y no hay tercero. En un arbitraje voluntario sin apelación y en otro forzoso sin apelación, ¿qué dispone el art. 238?",
     "opciones": [
       "En el voluntario sin apelación se deja sin efecto el compromiso; en el forzoso sin apelación se nombran nuevos árbitros.",
-      "En ambos se deja sin efecto el compromiso.",
-      "En ambos se nombran nuevos árbitros.",
-      "En el voluntario se nombran nuevos y en el forzoso se deja sin efecto."
+      "En ambos arbitrajes se deja sin efecto el compromiso, volviendo el asunto a la justicia ordinaria.",
+      "En ambos arbitrajes se nombran nuevos árbitros, para que resuelvan el asunto desde el comienzo.",
+      "En el voluntario se nombran nuevos árbitros y en el forzoso se deja sin efecto el compromiso."
     ],
     "correcta": 0,
     "explicacion": "Art. 238 COT: la solución depende de si el arbitraje es voluntario o forzoso y de si hay apelación."
@@ -3338,9 +3338,9 @@
     "enunciado": "Surge una causal de implicancia sobreviniente respecto de un árbitro único nombrado por las partes y, además, una causal de recusación. ¿Quién conoce de cada una?",
     "opciones": [
       "De la implicancia conoce el propio árbitro único; de la recusación, el juez ordinario del lugar del juicio.",
-      "De ambas conoce el juez ordinario.",
-      "De ambas conoce el propio árbitro.",
-      "De la implicancia conoce el juez ordinario y de la recusación el árbitro."
+      "De ambas conoce el juez ordinario del lugar del juicio, que resuelve en única instancia.",
+      "De ambas conoce el propio árbitro único, que debe declararlas de oficio o a petición de parte.",
+      "De la implicancia conoce el juez ordinario y de la recusación el propio árbitro único."
     ],
     "correcta": 0,
     "explicacion": "Arts. 203 y 204 COT: implicancia ante el propio árbitro único; recusación ante el juez ordinario del lugar."
@@ -3351,10 +3351,10 @@
     "dificultad": "dificil",
     "enunciado": "Las partes creen forzoso un asunto que en realidad no lo es y lo comprometen entre ellas sin acudir a juez. ¿Qué efecto tiene?",
     "opciones": [
-      "El arbitraje es válido, pues el error de derecho no vicia el consentimiento.",
-      "Es nulo por falta de causa.",
-      "Es nulo porque solo el juez puede constituir el tribunal.",
-      "Es válido solo si lo ratifica la Corte."
+      "El arbitraje es válido, pues ese error de derecho no vicia el consentimiento.",
+      "El arbitraje es nulo por falta de causa, ya que el asunto no era de arbitraje forzoso.",
+      "El arbitraje es nulo, porque solo el juez puede constituir el tribunal en los asuntos forzosos.",
+      "El arbitraje es válido solo si la Corte de Apelaciones lo ratifica expresamente."
     ],
     "correcta": 0,
     "explicacion": "Ese error de derecho no vicia el consentimiento, de modo que el arbitraje vale."
