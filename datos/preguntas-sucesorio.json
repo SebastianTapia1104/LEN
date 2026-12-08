@@ -10,7 +10,8 @@
       "Partir por el albacea."
     ],
     "correcta": 0,
-    "explicacion": "La guía pide no empezar por las legítimas si todavía no está clara la diferencia entre heredero y legatario."
+    "explicacion": "La guía pide no empezar por las legítimas si todavía no está clara la diferencia entre heredero y legatario.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-002",
@@ -23,7 +24,8 @@
       "El Código define la muerte biológica en un artículo."
     ],
     "correcta": 0,
-    "explicacion": "El acreedor cobra a la sucesión. El Código no define la muerte; el apunte la entiende como el fin de la personalidad, natural o declarada."
+    "explicacion": "El acreedor cobra a la sucesión. El Código no define la muerte; el apunte la entiende como el fin de la personalidad, natural o declarada.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-003",
@@ -36,7 +38,8 @@
       "Transfiere cada inmueble por el solo consentimiento."
     ],
     "correcta": 0,
-    "explicacion": "El derecho real de herencia recae sobre la universalidad o la cuota, distinto del dominio de cada cosa."
+    "explicacion": "El derecho real de herencia recae sobre la universalidad o la cuota, distinto del dominio de cada cosa.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-004",
@@ -49,7 +52,8 @@
       "Solo si es legatario."
     ],
     "correcta": 0,
-    "explicacion": "La inscripción y la posesión efectiva sirven frente a terceros. No crean la delación."
+    "explicacion": "La inscripción y la posesión efectiva sirven frente a terceros. No crean la delación.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-005",
@@ -62,7 +66,8 @@
       "Solo existe para las sucesiones abiertas en el extranjero."
     ],
     "correcta": 0,
-    "explicacion": "Hay un camino administrativo para las intestadas abiertas en Chile y otro judicial para las testadas y las abiertas en el extranjero."
+    "explicacion": "Hay un camino administrativo para las intestadas abiertas en Chile y otro judicial para las testadas y las abiertas en el extranjero.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-006",
@@ -75,7 +80,8 @@
       "Prescribe a los 40 días."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo separa del certificado: uno no basta si el impuesto traba la inscripción."
+    "explicacion": "La guía lo separa del certificado: uno no basta si el impuesto traba la inscripción.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-007",
@@ -88,7 +94,8 @@
       "Como legatario de cantidad."
     ],
     "correcta": 0,
-    "explicacion": "«Dejo la mitad de mis bienes a mi hija» huele a heredera. «Dejo este cuadro» huele a legado."
+    "explicacion": "«Dejo la mitad de mis bienes a mi hija» huele a heredera. «Dejo este cuadro» huele a legado.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-008",
@@ -101,7 +108,8 @@
       "Recibe la cuota de libre disposición por el solo hecho de ser pariente."
     ],
     "correcta": 0,
-    "explicacion": "Las consecuencias de deudas y de posesión no son las mismas que las del heredero."
+    "explicacion": "Las consecuencias de deudas y de posesión no son las mismas que las del heredero.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-009",
@@ -114,7 +122,8 @@
       "Como legatarios."
     ],
     "correcta": 0,
-    "explicacion": "El seguro de desgravamen es la otra bajada: la deuda queda pagada y los herederos reciben activos."
+    "explicacion": "El seguro de desgravamen es la otra bajada: la deuda queda pagada y los herederos reciben activos.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-010",
@@ -127,7 +136,8 @@
       "En la mayoría de edad del causante."
     ],
     "correcta": 0,
-    "explicacion": "Las incapacidades relativas impiden suceder a alguien determinado, no a todo el mundo."
+    "explicacion": "Las incapacidades relativas impiden suceder a alguien determinado, no a todo el mundo.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-011",
@@ -140,7 +150,8 @@
       "Solo priva de la cuarta de mejoras."
     ],
     "correcta": 0,
-    "explicacion": "El desheredamiento lo impone el testador y solo por las causales de su título."
+    "explicacion": "El desheredamiento lo impone el testador y solo por las causales de su título.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-012",
@@ -153,7 +164,8 @@
       "Desaparecieron con la Ley 19.585."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice de forma expresa."
+    "explicacion": "La guía lo dice de forma expresa.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-013",
@@ -166,7 +178,8 @@
       "Reemplazan la legítima."
     ],
     "correcta": 0,
-    "explicacion": "El apunte no llama colación a esa operación. Los arts. 1185 y 1186 acumulan donaciones hechas en razón de legítimas o mejoras."
+    "explicacion": "El apunte no llama colación a esa operación. Los arts. 1185 y 1186 acumulan donaciones hechas en razón de legítimas o mejoras.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-014",
@@ -179,7 +192,8 @@
       "5 días para testar."
     ],
     "correcta": 0,
-    "explicacion": "No hay que confundir ese plazo con el de la posesión efectiva. El cuadro añade un máximo de un año."
+    "explicacion": "No hay que confundir ese plazo con el de la posesión efectiva. El cuadro añade un máximo de un año.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-015",
@@ -192,7 +206,8 @@
       "El silencio es aceptación."
     ],
     "correcta": 0,
-    "explicacion": "El silencio del art. 1232 se tiene por repudio."
+    "explicacion": "El silencio del art. 1232 se tiene por repudio.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-016",
@@ -205,7 +220,8 @@
       "La partición."
     ],
     "correcta": 0,
-    "explicacion": "Abrir la sucesión es el efecto de la muerte. Aceptar y repudiar vienen después."
+    "explicacion": "Abrir la sucesión es el efecto de la muerte. Aceptar y repudiar vienen después.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-017",
@@ -218,7 +234,8 @@
       "Falta el testamento."
     ],
     "correcta": 0,
-    "explicacion": "La transmisión mira una delación ya abierta."
+    "explicacion": "La transmisión mira una delación ya abierta.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-018",
@@ -231,7 +248,8 @@
       "Opera siempre que falte un heredero, aunque la ley no la dé."
     ],
     "correcta": 0,
-    "explicacion": "La guía las separa: la representación mira el parentesco en el orden legal."
+    "explicacion": "La guía las separa: la representación mira el parentesco en el orden legal.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-019",
@@ -244,7 +262,8 @@
       "Quién es albacea."
     ],
     "correcta": 0,
-    "explicacion": "No son la transmisión ni la representación."
+    "explicacion": "No son la transmisión ni la representación.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-020",
@@ -257,7 +276,8 @@
       "Son el testamento privilegiado."
     ],
     "correcta": 0,
-    "explicacion": "La partición viene después, cuando ya hay comunidad."
+    "explicacion": "La partición viene después, cuando ya hay comunidad.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-021",
@@ -270,7 +290,8 @@
       "Evitar la posesión efectiva."
     ],
     "correcta": 0,
-    "explicacion": "El que acepta puro y simple queda expuesto de otro modo. El ejemplo de la guía es responder hasta donde alcance la herencia."
+    "explicacion": "El que acepta puro y simple queda expuesto de otro modo. El ejemplo de la guía es responder hasta donde alcance la herencia.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-022",
@@ -283,7 +304,8 @@
       "Nombrar albacea."
     ],
     "correcta": 0,
-    "explicacion": "Son medidas de seguridad, no el título sucesorio."
+    "explicacion": "Son medidas de seguridad, no el título sucesorio.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-023",
@@ -296,7 +318,8 @@
       "Sucede a título singular."
     ],
     "correcta": 0,
-    "explicacion": "La remoción por dolo, en el artículo que cita el apunte, trae indignidad. La culpa grave no trae esa misma consecuencia."
+    "explicacion": "La remoción por dolo, en el artículo que cita el apunte, trae indignidad. La culpa grave no trae esa misma consecuencia.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-024",
@@ -309,7 +332,8 @@
       "Es un testamento."
     ],
     "correcta": 0,
-    "explicacion": "Por eso el apunte rechaza resolverla como si fuera el art. 1489."
+    "explicacion": "Por eso el apunte rechaza resolverla como si fuera el art. 1489.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-025",
@@ -322,7 +346,8 @@
       "Reemplaza el beneficio de inventario."
     ],
     "correcta": 0,
-    "explicacion": "Las deudas se pagan antes de repartir como si todo fuera ganancia. El pacto interno no ata al banco."
+    "explicacion": "Las deudas se pagan antes de repartir como si todo fuera ganancia. El pacto interno no ata al banco.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-026",
@@ -335,7 +360,8 @@
       "Es un contrato."
     ],
     "correcta": 0,
-    "explicacion": "La capacidad se mide al otorgarlo. Un testamento nulo por incapacidad no sana porque después el testador mejore."
+    "explicacion": "La capacidad se mide al otorgarlo. Un testamento nulo por incapacidad no sana porque después el testador mejore.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-027",
@@ -348,7 +374,8 @@
       "No necesita la situación de urgencia que la ley describe."
     ],
     "correcta": 0,
-    "explicacion": "Cada clase tiene testigos, ministro de fe y plazos distintos. Hay que revisar el plazo en el apunte."
+    "explicacion": "Cada clase tiene testigos, ministro de fe y plazos distintos. Hay que revisar el plazo en el apunte.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-028",
@@ -361,7 +388,8 @@
       "El precio de los bienes."
     ],
     "correcta": 0,
-    "explicacion": "Si el texto reparte de dos maneras, no se elige la lectura más favorable sin las reglas del apunte."
+    "explicacion": "Si el texto reparte de dos maneras, no se elige la lectura más favorable sin las reglas del apunte.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-029",
@@ -374,7 +402,8 @@
       "Solo sustitución."
     ],
     "correcta": 0,
-    "explicacion": "No se aplican todos a la vez."
+    "explicacion": "No se aplican todos a la vez.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-030",
@@ -387,7 +416,8 @@
       "Es la partición."
     ],
     "correcta": 0,
-    "explicacion": "La sustitución designa un reemplazante. El acrecimiento hace crecer la cuota de quien sí recibe, si la ley o el testador lo permiten."
+    "explicacion": "La sustitución designa un reemplazante. El acrecimiento hace crecer la cuota de quien sí recibe, si la ley o el testador lo permiten.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-031",
@@ -400,7 +430,8 @@
       "La porción conyugal sigue como figura aparte."
     ],
     "correcta": 0,
-    "explicacion": "Para este cuaderno la porción conyugal ya no existe: el cónyuge es legitimario."
+    "explicacion": "Para este cuaderno la porción conyugal ya no existe: el cónyuge es legitimario.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-032",
@@ -413,7 +444,8 @@
       "Cambió el art. 1232 a 10 días."
     ],
     "correcta": 0,
-    "explicacion": "La cita de Boetsch queda como lectura. El apunte no desarrolla esa tesis."
+    "explicacion": "La cita de Boetsch queda como lectura. El apunte no desarrolla esa tesis.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-033",
@@ -426,7 +458,8 @@
       "1 año."
     ],
     "correcta": 0,
-    "explicacion": "Con posesión efectiva ante el Registro Civil son 5 años, si hay buena fe. Si se prueba la mala fe, quedan los 10."
+    "explicacion": "Con posesión efectiva ante el Registro Civil son 5 años, si hay buena fe. Si se prueba la mala fe, quedan los 10.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-034",
@@ -439,7 +472,8 @@
       "Se inscribió el inmueble."
     ],
     "correcta": 0,
-    "explicacion": "La resolución que concede la posesión efectiva es el justo título de la prescripción ordinaria."
+    "explicacion": "La resolución que concede la posesión efectiva es el justo título de la prescripción ordinaria.",
+    "dificultad": "facil"
   },
   {
     "id": "sucesorio-035",
@@ -452,7 +486,8 @@
       "Son los tres órdenes."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al abrir inscripciones."
+    "explicacion": "La guía lo dice al abrir inscripciones.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-036",
@@ -465,7 +500,8 @@
       "La forma del testamento cerrado."
     ],
     "correcta": 0,
-    "explicacion": "El art. 956 trata las muertes simultáneas, salvo condición."
+    "explicacion": "El art. 956 trata las muertes simultáneas, salvo condición.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-037",
@@ -478,7 +514,8 @@
       "Hay siempre representación."
     ],
     "correcta": 0,
-    "explicacion": "La salvedad es la condición. Sin ella, no hay sucesión entre ellas."
+    "explicacion": "La salvedad es la condición. Sin ella, no hay sucesión entre ellas.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-038",
@@ -491,7 +528,8 @@
       "A la porción conyugal."
     ],
     "correcta": 0,
-    "explicacion": "La guía anota la discrepancia 36/365 para revisarla. No inventes el artículo. El caso que el apunte mantiene es el incesto, y hace falta condena antes de la delación."
+    "explicacion": "La guía anota la discrepancia 36/365 para revisarla. No inventes el artículo. El caso que el apunte mantiene es el incesto, y hace falta condena antes de la delación.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-039",
@@ -504,7 +542,8 @@
       "Prescriben a los 40 días."
     ],
     "correcta": 0,
-    "explicacion": "Si el cura era hijo del causante, no pierde lo que la ley le da. El incesto, si sigue siendo el caso, sí abarca herencia y legado."
+    "explicacion": "Si el cura era hijo del causante, no pierde lo que la ley le da. El incesto, si sigue siendo el caso, sí abarca herencia y legado.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-040",
@@ -517,7 +556,8 @@
       "El notario que autoriza la posesión efectiva."
     ],
     "correcta": 0,
-    "explicacion": "No alcanza a los asignatarios forzosos en la cuantía en que lo son."
+    "explicacion": "No alcanza a los asignatarios forzosos en la cuantía en que lo son.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-041",
@@ -530,7 +570,8 @@
       "El legatario continúa la persona."
     ],
     "correcta": 0,
-    "explicacion": "Por eso se puede rechazar, aceptar con beneficio de inventario o contar con seguro de desgravamen."
+    "explicacion": "Por eso se puede rechazar, aceptar con beneficio de inventario o contar con seguro de desgravamen.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-042",
@@ -543,7 +584,8 @@
       "Es albacea."
     ],
     "correcta": 0,
-    "explicacion": "Puede salir favorecido, por ejemplo con la cuarta de mejoras, y no por eso deja de ser universal."
+    "explicacion": "Puede salir favorecido, por ejemplo con la cuarta de mejoras, y no por eso deja de ser universal.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-043",
@@ -556,7 +598,8 @@
       "Que sea cónyuge."
     ],
     "correcta": 0,
-    "explicacion": "Así lo resume el cuadro de la guía. El beneficio de inventario del heredero no convierte al legatario en responsable principal."
+    "explicacion": "Así lo resume el cuadro de la guía. El beneficio de inventario del heredero no convierte al legatario en responsable principal.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-044",
@@ -569,7 +612,8 @@
       "La aprobación del albacea en todo caso."
     ],
     "correcta": 0,
-    "explicacion": "La posesión efectiva y las inscripciones no reemplazan la delación, pero sin ellas no se dispone frente a terceros."
+    "explicacion": "La posesión efectiva y las inscripciones no reemplazan la delación, pero sin ellas no se dispone frente a terceros.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-045",
@@ -582,7 +626,8 @@
       "No existen si hay cónyuge."
     ],
     "correcta": 0,
-    "explicacion": "La abierta en el extranjero también va por el camino judicial, según la guía."
+    "explicacion": "La abierta en el extranjero también va por el camino judicial, según la guía.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-046",
@@ -595,7 +640,8 @@
       "Es el art. 1232."
     ],
     "correcta": 0,
-    "explicacion": "La operación del cuaderno es el acervo imaginario."
+    "explicacion": "La operación del cuaderno es el acervo imaginario.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-047",
@@ -608,7 +654,8 @@
       "El albacea renuncia."
     ],
     "correcta": 0,
-    "explicacion": "La interpretación no autoriza a reescribirlo."
+    "explicacion": "La interpretación no autoriza a reescribirlo.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-048",
@@ -621,7 +668,8 @@
       "La posesión efectiva."
     ],
     "correcta": 0,
-    "explicacion": "Va después de la transmisión y antes del acrecimiento, art. 1163."
+    "explicacion": "Va después de la transmisión y antes del acrecimiento, art. 1163.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-049",
@@ -634,7 +682,8 @@
       "Extingue la legítima."
     ],
     "correcta": 0,
-    "explicacion": "No se aplica junto con la transmisión y la sustitución como si fueran simultáneos."
+    "explicacion": "No se aplica junto con la transmisión y la sustitución como si fueran simultáneos.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-050",
@@ -647,7 +696,8 @@
       "El beneficio de inventario."
     ],
     "correcta": 0,
-    "explicacion": "El resto se organiza en legítimas y mejoras."
+    "explicacion": "El resto se organiza en legítimas y mejoras.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-051",
@@ -660,7 +710,8 @@
       "No sucede abintestato."
     ],
     "correcta": 0,
-    "explicacion": "No hay que reconstruir el régimen anterior salvo que la pregunta sea histórica."
+    "explicacion": "No hay que reconstruir el régimen anterior salvo que la pregunta sea histórica.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-052",
@@ -673,7 +724,8 @@
       "Con el testamento privilegiado."
     ],
     "correcta": 0,
-    "explicacion": "Ahí se concreta qué bien o qué valor queda para cada uno."
+    "explicacion": "Ahí se concreta qué bien o qué valor queda para cada uno.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-053",
@@ -686,7 +738,8 @@
       "Se inscribe la posesión efectiva en el extranjero."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de los tres hermanos y el banco muestra que el pacto interno no ata al acreedor."
+    "explicacion": "El ejemplo de los tres hermanos y el banco muestra que el pacto interno no ata al acreedor.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-054",
@@ -699,7 +752,8 @@
       "Se convierte en privilegiado."
     ],
     "correcta": 0,
-    "explicacion": "La capacidad se mide al otorgarlo."
+    "explicacion": "La capacidad se mide al otorgarlo.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-055",
@@ -712,7 +766,8 @@
       "Que la posesión efectiva sea administrativa."
     ],
     "correcta": 0,
-    "explicacion": "Sin condición, las muertes simultáneas no generan sucesión entre esas personas."
+    "explicacion": "Sin condición, las muertes simultáneas no generan sucesión entre esas personas.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-056",
@@ -725,7 +780,8 @@
       "Albacea."
     ],
     "correcta": 0,
-    "explicacion": "Si se prueba la mala fe, queda la extraordinaria de 10."
+    "explicacion": "Si se prueba la mala fe, queda la extraordinaria de 10.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-057",
@@ -738,7 +794,8 @@
       "Sustitución."
     ],
     "correcta": 0,
-    "explicacion": "La mitad de los bienes huele a heredero. El cuadro determinado huele a legado."
+    "explicacion": "La mitad de los bienes huele a heredero. El cuadro determinado huele a legado.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-058",
@@ -751,7 +808,8 @@
       "Debe pedir posesión efectiva en 40 días."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo excluye en esa cuantía, y también a quien, desechada la excusa, entra a servir el cargo."
+    "explicacion": "La guía lo excluye en esa cuantía, y también a quien, desechada la excusa, entra a servir el cargo.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-059",
@@ -764,7 +822,8 @@
       "Solo responde el legatario."
     ],
     "correcta": 0,
-    "explicacion": "Esa es la diferencia con la aceptación pura y simple."
+    "explicacion": "Esa es la diferencia con la aceptación pura y simple.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-060",
@@ -777,7 +836,8 @@
       "Aplicar la porción conyugal vigente."
     ],
     "correcta": 0,
-    "explicacion": "La casilla no sustituye el artículo que el apunte no transcribió."
+    "explicacion": "La casilla no sustituye el artículo que el apunte no transcribió.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e01",
@@ -790,7 +850,8 @@
       "Al sobrino como heredero, porque el cuadro es valioso."
     ],
     "correcta": 0,
-    "explicacion": "No se empieza por las legítimas si esa diferencia no está clara. Las deudas y la posesión no se les aplican igual."
+    "explicacion": "No se empieza por las legítimas si esa diferencia no está clara. Las deudas y la posesión no se les aplican igual.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e02",
@@ -803,7 +864,8 @@
       "Responde como legatario."
     ],
     "correcta": 0,
-    "explicacion": "El seguro de desgravamen es la otra salida del apunte: la deuda queda pagada y los herederos reciben activos."
+    "explicacion": "El seguro de desgravamen es la otra salida del apunte: la deuda queda pagada y los herederos reciben activos.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e03",
@@ -816,7 +878,8 @@
       "El dominio, que se adquiere por el testamento sin inscripción."
     ],
     "correcta": 0,
-    "explicacion": "La intestada abierta en Chile sigue el camino administrativo. La testada y la abierta en el extranjero, el judicial."
+    "explicacion": "La intestada abierta en Chile sigue el camino administrativo. La testada y la abierta en el extranjero, el judicial.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e04",
@@ -829,7 +892,8 @@
       "Fija 10 años."
     ],
     "correcta": 0,
-    "explicacion": "Se acepta desde la delación. Se puede repudiar desde la muerte. El cuadro añade un máximo de un año."
+    "explicacion": "Se acepta desde la delación. Se puede repudiar desde la muerte. El cuadro añade un máximo de un año.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e05",
@@ -842,7 +906,8 @@
       "Ninguno de los dos existe en el apunte."
     ],
     "correcta": 0,
-    "explicacion": "Los órdenes dicen quién es llamado primero. Tampoco son lo mismo."
+    "explicacion": "Los órdenes dicen quién es llamado primero. Tampoco son lo mismo.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e06",
@@ -855,7 +920,8 @@
       "Dice que las causales están en el art. 1232."
     ],
     "correcta": 0,
-    "explicacion": "El desheredamiento solo priva en la medida del título. No se cierra con una frase que el cuaderno no tiene."
+    "explicacion": "El desheredamiento solo priva en la medida del título. No se cierra con una frase que el cuaderno no tiene.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e07",
@@ -868,7 +934,8 @@
       "La identifica con el art. 1232."
     ],
     "correcta": 0,
-    "explicacion": "Si el examen dice colación, se ubica la institución en el Código y no se fuerza el nombre del cuaderno."
+    "explicacion": "Si el examen dice colación, se ubica la institución en el Código y no se fuerza el nombre del cuaderno.",
+    "dificultad": "medio"
   },
   {
     "id": "sucesorio-e08",
@@ -881,7 +948,8 @@
       "Pasa la deuda al legatario de un cuadro."
     ],
     "correcta": 0,
-    "explicacion": "Los sellos, el inventario y la guarda sirven mientras tanto para que los bienes no desaparezcan. No son el título."
+    "explicacion": "Los sellos, el inventario y la guarda sirven mientras tanto para que los bienes no desaparezcan. No son el título.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e09",
@@ -894,7 +962,8 @@
       "La trata como tradición entre extraños."
     ],
     "correcta": 0,
-    "explicacion": "La comunidad termina, en principio, con la partición. Antes están las acciones para que reconozcan la calidad de heredero y para recuperar bienes. Esas no son la partición."
+    "explicacion": "La comunidad termina, en principio, con la partición. Antes están las acciones para que reconozcan la calidad de heredero y para recuperar bienes. Esas no son la partición.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e10",
@@ -907,7 +976,8 @@
       "Reemplaza el beneficio de inventario."
     ],
     "correcta": 0,
-    "explicacion": "Por eso no se reparte como si todo fuera ganancia antes de mirar las deudas."
+    "explicacion": "Por eso no se reparte como si todo fuera ganancia antes de mirar las deudas.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e11",
@@ -920,7 +990,8 @@
       "Lo confirma por el silencio de los herederos."
     ],
     "correcta": 0,
-    "explicacion": "La forma tampoco es un detalle. El testamento es solemne."
+    "explicacion": "La forma tampoco es un detalle. El testamento es solemne.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e12",
@@ -933,7 +1004,8 @@
       "Lo convierte en el único testamento posible."
     ],
     "correcta": 0,
-    "explicacion": "Antes de decir que «vale igual», se revisa el plazo en el apunte."
+    "explicacion": "Antes de decir que «vale igual», se revisa el plazo en el apunte.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e13",
@@ -946,7 +1018,8 @@
       "El orden inverso, y todas juntas."
     ],
     "correcta": 0,
-    "explicacion": "La transmisión supone una delación ya abierta que el llamado no ejerció. Aquí, si murió antes, ni siquiera llegó a ser llamado en vida del testador: hay que no saltarse ese dato antes de hablar de transmisión."
+    "explicacion": "La transmisión supone una delación ya abierta que el llamado no ejerció. Aquí, si murió antes, ni siquiera llegó a ser llamado en vida del testador: hay que no saltarse ese dato antes de hablar de transmisión.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e14",
@@ -959,7 +1032,8 @@
       "Suprime la libre disposición."
     ],
     "correcta": 0,
-    "explicacion": "La Ley 19.585 es la que el apunte usa para ese cambio. Boetsch queda como lectura, no como régimen actual."
+    "explicacion": "La Ley 19.585 es la que el apunte usa para ese cambio. Boetsch queda como lectura, no como régimen actual.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e15",
@@ -972,7 +1046,8 @@
       "Les pone 10 aunque haya posesión efectiva y buena fe."
     ],
     "correcta": 0,
-    "explicacion": "Si al segundo se le prueba la mala fe, vuelven los 10. La posesión efectiva no asegura sola el plazo corto."
+    "explicacion": "Si al segundo se le prueba la mala fe, vuelven los 10. La posesión efectiva no asegura sola el plazo corto.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e16",
@@ -985,7 +1060,8 @@
       "Las identifica con los tres órdenes."
     ],
     "correcta": 0,
-    "explicacion": "La efectiva no reemplaza la delación. Permite actuar frente a terceros."
+    "explicacion": "La efectiva no reemplaza la delación. Permite actuar frente a terceros.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e17",
@@ -998,7 +1074,8 @@
       "Aplica la representación de oficio."
     ],
     "correcta": 0,
-    "explicacion": "La salvedad es la condición. Sin ella, no hay sucesión de uno a otro."
+    "explicacion": "La salvedad es la condición. Sin ella, no hay sucesión de uno a otro.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e18",
@@ -1011,7 +1088,8 @@
       "La forma del testamento cerrado."
     ],
     "correcta": 0,
-    "explicacion": "Abrir es el efecto de la muerte. La delación es el ofrecimiento de la asignación a quien puede aceptarla."
+    "explicacion": "Abrir es el efecto de la muerte. La delación es el ofrecimiento de la asignación a quien puede aceptarla.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e19",
@@ -1024,7 +1102,8 @@
       "Lo identifica con la porción conyugal."
     ],
     "correcta": 0,
-    "explicacion": "Hace falta condena antes de la delación. Si solo había acusación y la condena llega después, el apunte también extiende la incapacidad."
+    "explicacion": "Hace falta condena antes de la delación. Si solo había acusación y la condena llega después, el apunte también extiende la incapacidad.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e20",
@@ -1037,7 +1116,8 @@
       "Prescribe a los 40 días."
     ],
     "correcta": 0,
-    "explicacion": "La del art. 1061 tampoco toca la intestada. El incesto, si es el caso que sigue, sí abarca herencia y legado."
+    "explicacion": "La del art. 1061 tampoco toca la intestada. El incesto, si es el caso que sigue, sí abarca herencia y legado.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e21",
@@ -1050,7 +1130,8 @@
       "Les da 40 días para pedir posesión efectiva."
     ],
     "correcta": 0,
-    "explicacion": "Tampoco alcanza a quien, desechada la excusa, entra a servir el cargo. El tutor o curador nombrado en el testamento que se excusa sin causa sí está en el artículo."
+    "explicacion": "Tampoco alcanza a quien, desechada la excusa, entra a servir el cargo. El tutor o curador nombrado en el testamento que se excusa sin causa sí está en el artículo.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e22",
@@ -1063,7 +1144,8 @@
       "Lo convierte en heredero."
     ],
     "correcta": 0,
-    "explicacion": "El albacea no es el heredero ni el partidor. Ejecuta encargos."
+    "explicacion": "El albacea no es el heredero ni el partidor. Ejecuta encargos.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e23",
@@ -1076,7 +1158,8 @@
       "Le aplica el beneficio de inventario del heredero como si fuera suyo."
     ],
     "correcta": 0,
-    "explicacion": "El heredero de cuota sigue siendo universal aunque reciba, por ejemplo, la cuarta de mejoras."
+    "explicacion": "El heredero de cuota sigue siendo universal aunque reciba, por ejemplo, la cuarta de mejoras.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e24",
@@ -1089,7 +1172,8 @@
       "Revoca el testamento por esa sola contradicción, siempre."
     ],
     "correcta": 0,
-    "explicacion": "La revocación es otra cosa: otro testamento o los modos que la ley admite."
+    "explicacion": "La revocación es otra cosa: otro testamento o los modos que la ley admite.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e25",
@@ -1102,7 +1186,8 @@
       "Extingue la legítima."
     ],
     "correcta": 0,
-    "explicacion": "El acrecimiento exige que la ley o el testador lo permitan. No es un premio automático."
+    "explicacion": "El acrecimiento exige que la ley o el testador lo permitan. No es un premio automático.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e26",
@@ -1115,7 +1200,8 @@
       "La identifica con la porción conyugal."
     ],
     "correcta": 0,
-    "explicacion": "El testamento no deroga esas asignaciones."
+    "explicacion": "El testamento no deroga esas asignaciones.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e27",
@@ -1128,7 +1214,8 @@
       "La identifica con la menor edad del causante."
     ],
     "correcta": 0,
-    "explicacion": "Hay que mirar la fecha que la ley usa: apertura, delación y otorgamiento no siempre coinciden."
+    "explicacion": "Hay que mirar la fecha que la ley usa: apertura, delación y otorgamiento no siempre coinciden.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e28",
@@ -1141,7 +1228,8 @@
       "Le niega toda prescripción."
     ],
     "correcta": 0,
-    "explicacion": "La resolución es justo título solo para quien está en la situación de poseedor regular, con la buena fe que el apunte presume y que aquí se destruyó."
+    "explicacion": "La resolución es justo título solo para quien está en la situación de poseedor regular, con la buena fe que el apunte presume y que aquí se destruyó.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e29",
@@ -1154,7 +1242,8 @@
       "Niega la posesión efectiva si hay cónyuge."
     ],
     "correcta": 0,
-    "explicacion": "La abierta en el extranjero también va por el judicial."
+    "explicacion": "La abierta en el extranjero también va por el judicial.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e30",
@@ -1167,7 +1256,8 @@
       "Prescribe a los 40 días."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo separa del certificado a propósito."
+    "explicacion": "La guía lo separa del certificado a propósito.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e31",
@@ -1180,7 +1270,8 @@
       "Lo nombra albacea por esa sola frase."
     ],
     "correcta": 0,
-    "explicacion": "Puede salir favorecido con la cuarta de mejoras y seguir siendo heredero."
+    "explicacion": "Puede salir favorecido con la cuarta de mejoras y seguir siendo heredero.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e32",
@@ -1193,7 +1284,8 @@
       "Las identifica con el testamento privilegiado."
     ],
     "correcta": 0,
-    "explicacion": "Sin esos bienes no hay qué adjudicar."
+    "explicacion": "Sin esos bienes no hay qué adjudicar.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e33",
@@ -1206,7 +1298,8 @@
       "Nombra albacea por el solo sello."
     ],
     "correcta": 0,
-    "explicacion": "El artículo civil de los sellos no está transcrito en el apunte. La sanción penal sí, en los arts. 270 y 271. El precepto civil se lee en el Código."
+    "explicacion": "El artículo civil de los sellos no está transcrito en el apunte. La sanción penal sí, en los arts. 270 y 271. El precepto civil se lee en el Código.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e34",
@@ -1219,7 +1312,8 @@
       "Lo identifica con el art. 74 del Código Tributario."
     ],
     "correcta": 0,
-    "explicacion": "La solemnidad y la regla de fondo están en el Código, no en una paráfrasis."
+    "explicacion": "La solemnidad y la regla de fondo están en el Código, no en una paráfrasis.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e35",
@@ -1232,7 +1326,8 @@
       "Lo sujeta al art. 1489."
     ],
     "correcta": 0,
-    "explicacion": "Es un punto del punteo, no una laguna para llenar de memoria."
+    "explicacion": "Es un punto del punteo, no una laguna para llenar de memoria.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e36",
@@ -1245,7 +1340,8 @@
       "Son el plazo de 40 días."
     ],
     "correcta": 0,
-    "explicacion": "El exceso se retira del cálculo. Es la misma operación del primer y del segundo acervo imaginario."
+    "explicacion": "El exceso se retira del cálculo. Es la misma operación del primer y del segundo acervo imaginario.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e37",
@@ -1258,7 +1354,8 @@
       "La identifica con la cuarta de mejoras."
     ],
     "correcta": 0,
-    "explicacion": "Boetsch queda como referencia de lectura. El apunte no desarrolla esa tesis como derecho actual."
+    "explicacion": "Boetsch queda como referencia de lectura. El apunte no desarrolla esa tesis como derecho actual.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e38",
@@ -1271,7 +1368,8 @@
       "Aplica la transmisión aunque el primero esté vivo y haya repudiado."
     ],
     "correcta": 0,
-    "explicacion": "La transmisión mira al que murió sin aceptar ni repudiar, no al que repudió."
+    "explicacion": "La transmisión mira al que murió sin aceptar ni repudiar, no al que repudió.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e39",
@@ -1284,7 +1382,8 @@
       "A cargo solo del legatario."
     ],
     "correcta": 0,
-    "explicacion": "El pacto entre hermanos no le importa al acreedor."
+    "explicacion": "El pacto entre hermanos no le importa al acreedor.",
+    "dificultad": "dificil"
   },
   {
     "id": "sucesorio-e40",
@@ -1297,6 +1396,7 @@
       "Ninguna de las dos está en el apunte."
     ],
     "correcta": 0,
-    "explicacion": "Si el punto está en el punteo, se abre el Código antes de darlo por sabido."
+    "explicacion": "Si el punto está en el punteo, se abre el Código antes de darlo por sabido.",
+    "dificultad": "dificil"
   }
 ]

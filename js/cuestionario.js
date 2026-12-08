@@ -39,6 +39,7 @@
     return {
       id: item.id,
       tema: item.tema,
+      dificultad: item.dificultad,
       enunciado: item.enunciado,
       explicacion: item.explicacion,
       opciones: orden,
@@ -56,7 +57,8 @@
   function mostrarPregunta() {
     var actual = sesion.preguntas[sesion.indice];
     document.getElementById("progreso").textContent = "Pregunta " + (sesion.indice + 1) + " de " + sesion.preguntas.length;
-    document.getElementById("tema").textContent = actual.tema;
+    var nombres = { facil: "Fácil", medio: "Medio", dificil: "Difícil" };
+    document.getElementById("tema").textContent = actual.tema + (nombres[actual.dificultad] ? " · " + nombres[actual.dificultad] : "");
     document.getElementById("enunciado").textContent = actual.enunciado;
     var caja = document.getElementById("opciones");
     caja.innerHTML = "";
@@ -150,11 +152,28 @@
     document.getElementById("revision").textContent = "";
   }
 
+  function leerCupos() {
+    var cupos = {};
+    var ids = ["facil", "medio", "dificil"];
+    for (var i = 0; i < ids.length; i++) {
+      var campo = document.getElementById(ids[i]);
+      if (campo.value.trim() === "") return null;
+      var numero = Math.floor(Number(campo.value));
+      if (!isFinite(numero) || numero < 0 || numero > 80 || String(numero) !== String(Math.floor(Number(campo.value)))) return null;
+      cupos[ids[i]] = numero;
+    }
+    return cupos;
+  }
+
   formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
-    var pedidas = Math.floor(Number(document.getElementById("cantidad").value));
-    if (!pedidas || pedidas < 1 || pedidas > 100) {
-      aviso.textContent = "Escribe entre 1 y 100 preguntas.";
+    var cupos = leerCupos();
+    if (!cupos) {
+      aviso.textContent = "Escribe cuántas fáciles, medias y difíciles quieres, entre 0 y 80.";
+      return;
+    }
+    if (cupos.facil + cupos.medio + cupos.dificil < 1) {
+      aviso.textContent = "Pide al menos una pregunta.";
       return;
     }
     var minutos = 0;
@@ -176,11 +195,26 @@
         return respuesta.json();
       })
       .then(function (banco) {
-        var cantidad = Math.min(pedidas, banco.length);
-        aviso.textContent = cantidad < pedidas ? "El banco tiene " + banco.length + " preguntas; se usan todas." : "";
+        var elegidas = [];
+        var faltas = [];
+        [
+          ["facil", "fáciles", cupos.facil],
+          ["medio", "medias", cupos.medio],
+          ["dificil", "difíciles", cupos.dificil]
+        ].forEach(function (pedido) {
+          var grupo = banco.filter(function (item) { return item.dificultad === pedido[0]; });
+          var tomadas = mezclar(grupo).slice(0, pedido[2]);
+          if (tomadas.length < pedido[2]) faltas.push(tomadas.length + " " + pedido[1]);
+          elegidas = elegidas.concat(tomadas);
+        });
+        if (!elegidas.length) {
+          aviso.textContent = "Ese banco no tiene preguntas de la dificultad pedida.";
+          return;
+        }
+        aviso.textContent = faltas.length ? "No alcanzaron todas: se usan " + faltas.join(", ") + "." : "";
         if (reloj) clearInterval(reloj);
         sesion = {
-          preguntas: mezclar(banco).slice(0, cantidad).map(prepararPregunta),
+          preguntas: mezclar(elegidas).map(prepararPregunta),
           indice: 0,
           limite: !sinTiempo.checked && minutos > 0,
           restante: minutos * 60,

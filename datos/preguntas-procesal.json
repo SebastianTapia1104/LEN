@@ -10,7 +10,8 @@
       "La sucesión por causa de muerte."
     ],
     "correcta": 0,
-    "explicacion": "El párrafo de comprensión lo dice: no es un solo juicio."
+    "explicacion": "El párrafo de comprensión lo dice: no es un solo juicio.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-002",
@@ -23,7 +24,8 @@
       "Se decretan después de la sentencia."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía: exhibir un documento es preparatorio; pedir que no se venda el bien es precautorio."
+    "explicacion": "El ejemplo de la guía: exhibir un documento es preparatorio; pedir que no se venda el bien es precautorio.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-003",
@@ -36,7 +38,8 @@
       "Queda como embargo permanente."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra el párrafo de comprensión de las prejudiciales."
+    "explicacion": "Así cierra el párrafo de comprensión de las prejudiciales.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-004",
@@ -49,7 +52,8 @@
       "El árbitro ya nombrado."
     ],
     "correcta": 0,
-    "explicacion": "La excepción que marca el apunte es el reconocimiento de firma, que el art. 288 abre a quien teme ser demandado."
+    "explicacion": "La excepción que marca el apunte es el reconocimiento de firma, que el art. 288 abre a quien teme ser demandado.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-005",
@@ -62,7 +66,8 @@
       "Un compromiso arbitral."
     ],
     "correcta": 0,
-    "explicacion": "El número 5 se decreta en todo caso y no exige esa justificación."
+    "explicacion": "El número 5 se decreta en todo caso y no exige esa justificación.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-006",
@@ -75,7 +80,8 @@
       "Nombrar árbitro."
     ],
     "correcta": 0,
-    "explicacion": "Si falta la individualización, caben dilatorias del art. 303."
+    "explicacion": "Si falta la individualización, caben dilatorias del art. 303.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-007",
@@ -88,7 +94,8 @@
       "Reemplaza la prueba testimonial del juicio."
     ],
     "correcta": 0,
-    "explicacion": "Los públicos se exhiben de forma irrestricta. Los privados pueden limitarse. No caben secretos ni correspondencia de terceros sin autorización."
+    "explicacion": "Los públicos se exhiben de forma irrestricta. Los privados pueden limitarse. No caben secretos ni correspondencia de terceros sin autorización.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-008",
@@ -101,7 +108,8 @@
       "Es un acto del juicio ordinario ya iniciado."
     ],
     "correcta": 0,
-    "explicacion": "El art. 43 del Código de Comercio reserva el reconocimiento a los jueces de comercio."
+    "explicacion": "El art. 43 del Código de Comercio reserva el reconocimiento a los jueces de comercio.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-009",
@@ -114,7 +122,8 @@
       "Solo lo pide el futuro demandante."
     ],
     "correcta": 0,
-    "explicacion": "El público ya hace plena prueba. También lo pide quien teme ser demandado, art. 288."
+    "explicacion": "El público ya hace plena prueba. También lo pide quien teme ser demandado, art. 288.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-010",
@@ -127,7 +136,8 @@
       "El inventario solemne."
     ],
     "correcta": 0,
-    "explicacion": "Acompañar documentos es facultativo, art. 255. Antes era carga."
+    "explicacion": "Acompañar documentos es facultativo, art. 255. Antes era carga.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-011",
@@ -140,7 +150,8 @@
       "Nombra un árbitro."
     ],
     "correcta": 0,
-    "explicacion": "Si igual le dio curso, cabe la excepción dilatoria correspondiente."
+    "explicacion": "Si igual le dio curso, cabe la excepción dilatoria correspondiente.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-012",
@@ -153,7 +164,8 @@
       "40 días."
     ],
     "correcta": 0,
-    "explicacion": "La guía pide no acortar ese plazo a los 6 de la réplica."
+    "explicacion": "La guía pide no acortar ese plazo a los 6 de la réplica.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-013",
@@ -166,7 +178,8 @@
       "El compromiso."
     ],
     "correcta": 0,
-    "explicacion": "Son plazos distintos del mismo procedimiento. Confundirlos cambia el emplazamiento."
+    "explicacion": "Son plazos distintos del mismo procedimiento. Confundirlos cambia el emplazamiento.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-014",
@@ -179,7 +192,8 @@
       "Extingue las medidas precautorias."
     ],
     "correcta": 0,
-    "explicacion": "También puede producir efectos de fondo, como los alimentos desde la presentación."
+    "explicacion": "También puede producir efectos de fondo, como los alimentos desde la presentación.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-015",
@@ -192,7 +206,8 @@
       "Nunca."
     ],
     "correcta": 0,
-    "explicacion": "Queda fijada respecto del actor, art. 187 n.° 1 del COT."
+    "explicacion": "Queda fijada respecto del actor, art. 187 n.° 1 del COT.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-016",
@@ -205,7 +220,8 @@
       "Solo procede en el sumario."
     ],
     "correcta": 0,
-    "explicacion": "Antes era carga. El apunte marca el cambio."
+    "explicacion": "Antes era carga. El apunte marca el cambio.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-017",
@@ -218,7 +234,8 @@
       "Se pasa a arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "El juez ya pudo rechazar de oficio las dos primeras menciones. Si no lo hizo, la excepción sigue abierta."
+    "explicacion": "El juez ya pudo rechazar de oficio las dos primeras menciones. Si no lo hizo, la excepción sigue abierta.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-018",
@@ -231,7 +248,8 @@
       "En la dúplica, sin requisitos."
     ],
     "correcta": 0,
-    "explicacion": "Puede ampliarse o rectificarse como el art. 261, según el art. 314."
+    "explicacion": "Puede ampliarse o rectificarse como el art. 261, según el art. 314.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-019",
@@ -244,7 +262,8 @@
       "Solo en las prejudiciales."
     ],
     "correcta": 0,
-    "explicacion": "El orden es demanda, emplazamiento, contestación, réplica, dúplica, conciliación, prueba y sentencia."
+    "explicacion": "El orden es demanda, emplazamiento, contestación, réplica, dúplica, conciliación, prueba y sentencia.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-020",
@@ -257,7 +276,8 @@
       "Un incidente."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo llama largo y supletorio."
+    "explicacion": "La guía lo llama largo y supletorio.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-021",
@@ -270,7 +290,8 @@
       "Una medida prejudicial previa."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía es discutir una notificación mientras corre el juicio principal."
+    "explicacion": "El ejemplo de la guía es discutir una notificación mientras corre el juicio principal.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-022",
@@ -283,7 +304,8 @@
       "Pidió una medida prejudicial."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo usa para separar el incidente de un recurso indiscriminado."
+    "explicacion": "La guía lo usa para separar el incidente de un recurso indiscriminado.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-023",
@@ -296,7 +318,8 @@
       "Algo que puede discutir una notificación."
     ],
     "correcta": 0,
-    "explicacion": "Sigue siendo incidental. El art. 83 pone el límite de quien causó o consintió el vicio."
+    "explicacion": "Sigue siendo incidental. El art. 83 pone el límite de quien causó o consintió el vicio.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-024",
@@ -309,7 +332,8 @@
       "Es el arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "No todo juicio breve es sumario: tiene que entrar por el art. 680."
+    "explicacion": "No todo juicio breve es sumario: tiene que entrar por el art. 680.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-025",
@@ -322,7 +346,8 @@
       "Deroga el art. 680."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice en el párrafo de comprensión del sumario."
+    "explicacion": "La guía lo dice en el párrafo de comprensión del sumario.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-026",
@@ -335,7 +360,8 @@
       "Es un incidente de nulidad."
     ],
     "correcta": 0,
-    "explicacion": "Es el ejemplo de la guía para el art. 680."
+    "explicacion": "Es el ejemplo de la guía para el art. 680.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-027",
@@ -348,7 +374,8 @@
       "Competencia para dictar la posesión efectiva."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo es el árbitro de derecho pactado por dos socios."
+    "explicacion": "El ejemplo es el árbitro de derecho pactado por dos socios.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-028",
@@ -361,7 +388,8 @@
       "Se convierte en cláusula compromisoria nueva."
     ],
     "correcta": 0,
-    "explicacion": "Así lo dice el párrafo de comprensión de los tribunales arbitrales."
+    "explicacion": "Así lo dice el párrafo de comprensión de los tribunales arbitrales.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-029",
@@ -374,7 +402,8 @@
       "Sin aceptar el cargo."
     ],
     "correcta": 0,
-    "explicacion": "El arbitrador falla en conciencia. El mixto combina los dos regímenes según lo pactado. La guía separa las clases."
+    "explicacion": "El arbitrador falla en conciencia. El mixto combina los dos regímenes según lo pactado. La guía separa las clases.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-030",
@@ -387,7 +416,8 @@
       "Ninguno cita a los herederos."
     ],
     "correcta": 0,
-    "explicacion": "La guía tiene secciones distintas para cada uno."
+    "explicacion": "La guía tiene secciones distintas para cada uno.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-031",
@@ -400,7 +430,8 @@
       "Prohíbe todo arbitraje de contrato."
     ],
     "correcta": 0,
-    "explicacion": "La sección de materias existe precisamente para ese corte."
+    "explicacion": "La sección de materias existe precisamente para ese corte.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-032",
@@ -413,7 +444,8 @@
       "Extingue la cláusula."
     ],
     "correcta": 0,
-    "explicacion": "Hay una sección propia de nombramiento y aceptación."
+    "explicacion": "Hay una sección propia de nombramiento y aceptación.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-033",
@@ -426,7 +458,8 @@
       "El compromiso es nulo."
     ],
     "correcta": 0,
-    "explicacion": "Jurisdicción e imperio no se confunden. La guía lo dice en el ejemplo de los socios."
+    "explicacion": "Jurisdicción e imperio no se confunden. La guía lo dice en el ejemplo de los socios.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-034",
@@ -439,7 +472,8 @@
       "Solo procede la queja."
     ],
     "correcta": 0,
-    "explicacion": "La guía tiene una sección de discusiones y recursos. No se inventa un régimen único."
+    "explicacion": "La guía tiene una sección de discusiones y recursos. No se inventa un régimen único.",
+    "dificultad": "facil"
   },
   {
     "id": "procesal-035",
@@ -452,7 +486,8 @@
       "Se hereda."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa capacidad y prohibiciones del nombramiento."
+    "explicacion": "La guía separa capacidad y prohibiciones del nombramiento.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-036",
@@ -465,7 +500,8 @@
       "Un incidente del art. 83."
     ],
     "correcta": 0,
-    "explicacion": "La guía contrapone exhibir un documento, que es preparatorio, con retener el bien, que es precautorio."
+    "explicacion": "La guía contrapone exhibir un documento, que es preparatorio, con retener el bien, que es precautorio.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-037",
@@ -478,7 +514,8 @@
       "Son el compromiso."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que hay preparatorias, precautorias y probatorias, cada una con sus artículos."
+    "explicacion": "La guía dice que hay preparatorias, precautorias y probatorias, cada una con sus artículos.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-038",
@@ -491,7 +528,8 @@
       "Cualquier heredero."
     ],
     "correcta": 0,
-    "explicacion": "Es la excepción al titular «el que pretende demandar»."
+    "explicacion": "Es la excepción al titular «el que pretende demandar».",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-039",
@@ -504,7 +542,8 @@
       "Ante el árbitro arbitrador."
     ],
     "correcta": 0,
-    "explicacion": "El citado puede reconocer, no concurrir o negar."
+    "explicacion": "El citado puede reconocer, no concurrir o negar.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-040",
@@ -517,7 +556,8 @@
       "Reemplaza la demanda."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al explicar los documentos y los libros."
+    "explicacion": "La guía lo dice al explicar los documentos y los libros.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-041",
@@ -530,7 +570,8 @@
       "Se pide una medida prejudicial."
     ],
     "correcta": 0,
-    "explicacion": "Si la ley manda sumario, no se elige el ordinario por ser más largo."
+    "explicacion": "Si la ley manda sumario, no se elige el ordinario por ser más largo.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-042",
@@ -543,7 +584,8 @@
       "Solo en el arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "Sin emplazamiento no corre el plazo para contestar."
+    "explicacion": "Sin emplazamiento no corre el plazo para contestar.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-043",
@@ -556,7 +598,8 @@
       "Del incidente a la demanda."
     ],
     "correcta": 0,
-    "explicacion": "Réplica es del demandante; dúplica, del demandado. Van antes de la conciliación."
+    "explicacion": "Réplica es del demandante; dúplica, del demandado. Van antes de la conciliación.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-044",
@@ -569,7 +612,8 @@
       "Después de la sentencia de casación."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra el orden que da el párrafo de comprensión."
+    "explicacion": "Así cierra el orden que da el párrafo de comprensión.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-045",
@@ -582,7 +626,8 @@
       "La legítima."
     ],
     "correcta": 0,
-    "explicacion": "La guía las conecta con la individualización que prepara el art. 273 n.° 1."
+    "explicacion": "La guía las conecta con la individualización que prepara el art. 273 n.° 1.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-046",
@@ -595,7 +640,8 @@
       "Prescriben en 18 días."
     ],
     "correcta": 0,
-    "explicacion": "Es un ejemplo de efecto sustantivo de la sola interposición."
+    "explicacion": "Es un ejemplo de efecto sustantivo de la sola interposición.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-047",
@@ -608,7 +654,8 @@
       "Debe ir en sumario."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo lista entre los efectos de fondo."
+    "explicacion": "La guía lo lista entre los efectos de fondo.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-048",
@@ -621,7 +668,8 @@
       "A comprobar que se llevan con regularidad."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo limita al futuro demandado y a esos asientos."
+    "explicacion": "La guía lo limita al futuro demandado y a esos asientos.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-049",
@@ -634,7 +682,8 @@
       "Se decreta en todo caso, como el n.° 5."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo separa de la exhibición irrestricta de los instrumentos públicos."
+    "explicacion": "La guía lo separa de la exhibición irrestricta de los instrumentos públicos.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-050",
@@ -647,7 +696,8 @@
       "Los cuatro plazos del ordinario."
     ],
     "correcta": 0,
-    "explicacion": "La caption de la guía habla de las cuatro del art. 290."
+    "explicacion": "La caption de la guía habla de las cuatro del art. 290.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-051",
@@ -660,7 +710,8 @@
       "Son una medida prejudicial."
     ],
     "correcta": 0,
-    "explicacion": "La guía se detiene en el juicio de primera instancia y en los árbitros, no en el detalle de la casación."
+    "explicacion": "La guía se detiene en el juicio de primera instancia y en los árbitros, no en el detalle de la casación.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-052",
@@ -673,7 +724,8 @@
       "No admite excepciones."
     ],
     "correcta": 0,
-    "explicacion": "La lista del 680 es la puerta. La substitución del 681 es excepcional."
+    "explicacion": "La lista del 680 es la puerta. La substitución del 681 es excepcional.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-053",
@@ -686,7 +738,8 @@
       "Solo acepta el arbitrador, no el de derecho."
     ],
     "correcta": 0,
-    "explicacion": "La guía tiene una sección de nombramiento y aceptación."
+    "explicacion": "La guía tiene una sección de nombramiento y aceptación.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-054",
@@ -699,7 +752,8 @@
       "Convertir al árbitro en partidor siempre."
     ],
     "correcta": 0,
-    "explicacion": "Es el ejemplo final de la sección de árbitros."
+    "explicacion": "Es el ejemplo final de la sección de árbitros.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-055",
@@ -712,7 +766,8 @@
       "Una medida del art. 273."
     ],
     "correcta": 0,
-    "explicacion": "Por eso no se confunde con la prejudicial, que es anterior al juicio."
+    "explicacion": "Por eso no se confunde con la prejudicial, que es anterior al juicio.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-056",
@@ -725,7 +780,8 @@
       "Queda como árbitro."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo pone como límite de la nulidad incidental."
+    "explicacion": "La guía lo pone como límite de la nulidad incidental.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-057",
@@ -738,7 +794,8 @@
       "Un registro del Conservador."
     ],
     "correcta": 0,
-    "explicacion": "Así lo caracteriza el párrafo de comprensión, frente al sumario y al arbitraje."
+    "explicacion": "Así lo caracteriza el párrafo de comprensión, frente al sumario y al arbitraje.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-058",
@@ -751,7 +808,8 @@
       "A las partes, sin juez."
     ],
     "correcta": 0,
-    "explicacion": "Jurisdicción sin imperio es la fórmula de la guía."
+    "explicacion": "Jurisdicción sin imperio es la fórmula de la guía.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-059",
@@ -764,7 +822,8 @@
       "La aceptación del árbitro."
     ],
     "correcta": 0,
-    "explicacion": "No es una cautela indefinida."
+    "explicacion": "No es una cautela indefinida.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-060",
@@ -777,7 +836,8 @@
       "Omitir el incidente."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra la lista de repaso."
+    "explicacion": "Así cierra la lista de repaso.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e01",
@@ -790,7 +850,8 @@
       "La precautoria se convierte en sentencia."
     ],
     "correcta": 0,
-    "explicacion": "Las prejudiciales no son el juicio. También existen las probatorias, cada una con sus artículos."
+    "explicacion": "Las prejudiciales no son el juicio. También existen las probatorias, cada una con sus artículos.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e02",
@@ -803,7 +864,8 @@
       "El árbitro que todavía no existe."
     ],
     "correcta": 0,
-    "explicacion": "Los números 1 a 4 exigen, además del art. 287, decir por qué la medida es necesaria para entrar al juicio. El número 5 se decreta en todo caso."
+    "explicacion": "Los números 1 a 4 exigen, además del art. 287, decir por qué la medida es necesaria para entrar al juicio. El número 5 se decreta en todo caso.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e03",
@@ -816,7 +878,8 @@
       "Lo trata como reconocimiento de firma."
     ],
     "correcta": 0,
-    "explicacion": "Los instrumentos públicos se exhiben de forma irrestricta. Los privados pueden limitarse. Si el actor pide copia, el art. 283 permite dejar la de las piezas conducentes."
+    "explicacion": "Los instrumentos públicos se exhiben de forma irrestricta. Los privados pueden limitarse. Si el actor pide copia, el art. 283 permite dejar la de las piezas conducentes.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e04",
@@ -829,7 +892,8 @@
       "La entrega al árbitro arbitrador."
     ],
     "correcta": 0,
-    "explicacion": "El art. 43 reserva el reconocimiento al juez de comercio. La medida deroga el secreto solo en lo pedido."
+    "explicacion": "El art. 43 reserva el reconocimiento al juez de comercio. La medida deroga el secreto solo en lo pedido.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e05",
@@ -842,7 +906,8 @@
       "Solo lo puede pedir el demandante, nunca quien teme ser demandado."
     ],
     "correcta": 0,
-    "explicacion": "La citación es personal, con día, hora y el juramento del art. 62. Puede reconocer, no ir o negar."
+    "explicacion": "La citación es personal, con día, hora y el juramento del art. 62. Puede reconocer, no ir o negar.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e06",
@@ -855,7 +920,8 @@
       "Nombra árbitro."
     ],
     "correcta": 0,
-    "explicacion": "Si igual le dio curso, cabe la excepción dilatoria. Acompañar documentos es facultativo, art. 255."
+    "explicacion": "Si igual le dio curso, cabe la excepción dilatoria. Acompañar documentos es facultativo, art. 255.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e07",
@@ -868,7 +934,8 @@
       "Pone 3 días, como si fuera siempre un incidente."
     ],
     "correcta": 0,
-    "explicacion": "El orden es demanda, emplazamiento, contestación, réplica, dúplica, conciliación si corresponde, prueba y sentencia."
+    "explicacion": "El orden es demanda, emplazamiento, contestación, réplica, dúplica, conciliación si corresponde, prueba y sentencia.",
+    "dificultad": "medio"
   },
   {
     "id": "procesal-e08",
@@ -881,7 +948,8 @@
       "La demanda extingue las medidas precautorias."
     ],
     "correcta": 0,
-    "explicacion": "También puede individualizar la cosa en las obligaciones alternativas cuando elige el acreedor, art. 1502 inciso 2."
+    "explicacion": "También puede individualizar la cosa en las obligaciones alternativas cuando elige el acreedor, art. 1502 inciso 2.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e09",
@@ -894,7 +962,8 @@
       "La reserva al arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "Si la ley prohíbe prorrogar, la demanda no crea esa competencia."
+    "explicacion": "Si la ley prohíbe prorrogar, la demanda no crea esa competencia.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e10",
@@ -907,7 +976,8 @@
       "Lo admite en la dúplica, sin requisitos."
     ],
     "correcta": 0,
-    "explicacion": "La reconvención no es un incidente ni una medida prejudicial."
+    "explicacion": "La reconvención no es un incidente ni una medida prejudicial.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e11",
@@ -920,7 +990,8 @@
       "Manda el juicio a arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "La falta de individualización que debió prepararse con el art. 273 número 1 también abre dilatorias, entre ellas las de capacidad y personería."
+    "explicacion": "La falta de individualización que debió prepararse con el art. 273 número 1 también abre dilatorias, entre ellas las de capacidad y personería.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e12",
@@ -933,7 +1004,8 @@
       "Lo manda al art. 273."
     ],
     "correcta": 0,
-    "explicacion": "El incidente es una cuestión accesoria, con pronunciamiento propio, dentro de un juicio que ya existe. No es casación ni demanda nueva."
+    "explicacion": "El incidente es una cuestión accesoria, con pronunciamiento propio, dentro de un juicio que ya existe. No es casación ni demanda nueva.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e13",
@@ -946,7 +1018,8 @@
       "Lo trata como medida prejudicial."
     ],
     "correcta": 0,
-    "explicacion": "La substitución del art. 681 solo permite cambiar de procedimiento en los casos que la norma dice."
+    "explicacion": "La substitución del art. 681 solo permite cambiar de procedimiento en los casos que la norma dice.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e14",
@@ -959,7 +1032,8 @@
       "Lo deja en el art. 273 número 5."
     ],
     "correcta": 0,
-    "explicacion": "Es el ejemplo del párrafo de comprensión del art. 680."
+    "explicacion": "Es el ejemplo del párrafo de comprensión del art. 680.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e15",
@@ -972,7 +1046,8 @@
       "Lo convierte en partidor por el solo pacto."
     ],
     "correcta": 0,
-    "explicacion": "El compromiso no muere con una de las partes: el art. 242 del COT cita a los herederos."
+    "explicacion": "El compromiso no muere con una de las partes: el art. 242 del COT cita a los herederos.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e16",
@@ -985,7 +1060,8 @@
       "Jueces de letras, por el solo pacto."
     ],
     "correcta": 0,
-    "explicacion": "El mixto combina los regímenes según lo pactado. No se inventa un tercer nombre para borrar la distinción."
+    "explicacion": "El mixto combina los regímenes según lo pactado. No se inventa un tercer nombre para borrar la distinción.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e17",
@@ -998,7 +1074,8 @@
       "Sentencia al primero."
     ],
     "correcta": 0,
-    "explicacion": "Son secciones distintas. El art. 242 cita a los herederos para que la muerte no extinga el compromiso."
+    "explicacion": "Son secciones distintas. El art. 242 cita a los herederos para que la muerte no extinga el compromiso.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e18",
@@ -1011,7 +1088,8 @@
       "Prohíbe todo arbitraje de contratos."
     ],
     "correcta": 0,
-    "explicacion": "La sección de materias existe para ese corte."
+    "explicacion": "La sección de materias existe para ese corte.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e19",
@@ -1024,7 +1102,8 @@
       "Extingue la cláusula."
     ],
     "correcta": 0,
-    "explicacion": "Capacidad y prohibiciones son otra sección: no basta ser abogado."
+    "explicacion": "Capacidad y prohibiciones son otra sección: no basta ser abogado.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e20",
@@ -1037,7 +1116,8 @@
       "La aceptación la hace el partidor."
     ],
     "correcta": 0,
-    "explicacion": "Hay una sección propia de nombramiento y aceptación."
+    "explicacion": "Hay una sección propia de nombramiento y aceptación.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e21",
@@ -1050,7 +1130,8 @@
       "Los plazos del ordinario."
     ],
     "correcta": 0,
-    "explicacion": "Si no se demanda en el plazo, la precautoria cae. No es una cautela indefinida."
+    "explicacion": "Si no se demanda en el plazo, la precautoria cae. No es una cautela indefinida.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e22",
@@ -1063,7 +1144,8 @@
       "Solo en el arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "Los 18 días se cuentan desde el emplazamiento, no desde que el abogado redactó el borrador."
+    "explicacion": "Los 18 días se cuentan desde el emplazamiento, no desde que el abogado redactó el borrador.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e23",
@@ -1076,7 +1158,8 @@
       "Un incidente de nulidad."
     ],
     "correcta": 0,
-    "explicacion": "Réplica es del demandante. Dúplica, del demandado. Van antes de la conciliación."
+    "explicacion": "Réplica es del demandante. Dúplica, del demandado. Van antes de la conciliación.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e24",
@@ -1089,7 +1172,8 @@
       "La deja para después de la sentencia."
     ],
     "correcta": 0,
-    "explicacion": "Después de la prueba viene la sentencia, no una nueva demanda."
+    "explicacion": "Después de la prueba viene la sentencia, no una nueva demanda.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e25",
@@ -1102,7 +1186,8 @@
       "Los reemplaza por el art. 273 número 5."
     ],
     "correcta": 0,
-    "explicacion": "La falta de documentos no es, por sí, falta de las menciones del art. 254."
+    "explicacion": "La falta de documentos no es, por sí, falta de las menciones del art. 254.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e26",
@@ -1115,7 +1200,8 @@
       "Reserva los dos efectos al arbitraje."
     ],
     "correcta": 0,
-    "explicacion": "Son ejemplos de efectos de fondo de la sola interposición, distintos de abrir la instancia."
+    "explicacion": "Son ejemplos de efectos de fondo de la sola interposición, distintos de abrir la instancia.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e27",
@@ -1128,7 +1214,8 @@
       "Es un incidente del juicio ya iniciado."
     ],
     "correcta": 0,
-    "explicacion": "También se limita a los asientos relacionados y a comprobar que se llevan con regularidad."
+    "explicacion": "También se limita a los asientos relacionados y a comprobar que se llevan con regularidad.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e28",
@@ -1141,7 +1228,8 @@
       "La reserva al sumario."
     ],
     "correcta": 0,
-    "explicacion": "La ponderación del tribunal mira el interés legítimo y la necesidad, para proteger el dominio."
+    "explicacion": "La ponderación del tribunal mira el interés legítimo y la necesidad, para proteger el dominio.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e29",
@@ -1154,7 +1242,8 @@
       "Los trata como medida prejudicial."
     ],
     "correcta": 0,
-    "explicacion": "Si el apunte los deja para después, no se inventan en esta guía."
+    "explicacion": "Si el apunte los deja para después, no se inventan en esta guía.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e30",
@@ -1167,7 +1256,8 @@
       "Deroga el art. 680."
     ],
     "correcta": 0,
-    "explicacion": "La lista del 680 es la puerta. La substitución es excepcional."
+    "explicacion": "La lista del 680 es la puerta. La substitución es excepcional.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e31",
@@ -1180,7 +1270,8 @@
       "Convierte al árbitro en albacea."
     ],
     "correcta": 0,
-    "explicacion": "No reemplaza el juicio sucesorio. Solo mantiene el encargo arbitral."
+    "explicacion": "No reemplaza el juicio sucesorio. Solo mantiene el encargo arbitral.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e32",
@@ -1193,7 +1284,8 @@
       "Lo convierte en árbitro."
     ],
     "correcta": 0,
-    "explicacion": "Quien causó el vicio tampoco puede pedir después esa nulidad."
+    "explicacion": "Quien causó el vicio tampoco puede pedir después esa nulidad.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e33",
@@ -1206,7 +1298,8 @@
       "Lo trata como reconvención."
     ],
     "correcta": 0,
-    "explicacion": "Por eso la prejudicial y el incidente no se intercambian."
+    "explicacion": "Por eso la prejudicial y el incidente no se intercambian.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e34",
@@ -1219,7 +1312,8 @@
       "El compromiso era nulo desde el principio."
     ],
     "correcta": 0,
-    "explicacion": "Jurisdicción sin imperio es la fórmula de la guía."
+    "explicacion": "Jurisdicción sin imperio es la fórmula de la guía.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e35",
@@ -1232,7 +1326,8 @@
       "Las hereda a los hijos."
     ],
     "correcta": 0,
-    "explicacion": "La aceptación tampoco sana una prohibición de la ley."
+    "explicacion": "La aceptación tampoco sana una prohibición de la ley.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e36",
@@ -1245,7 +1340,8 @@
       "Solo les deja la queja, en todo caso."
     ],
     "correcta": 0,
-    "explicacion": "Hay una sección de discusiones y recursos. No se contesta de memoria una lista única."
+    "explicacion": "Hay una sección de discusiones y recursos. No se contesta de memoria una lista única.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e37",
@@ -1258,7 +1354,8 @@
       "Una medida del art. 273 número 5."
     ],
     "correcta": 0,
-    "explicacion": "Si la ley manda otro, no se elige el ordinario por costumbre."
+    "explicacion": "Si la ley manda otro, no se elige el ordinario por costumbre.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e38",
@@ -1271,7 +1368,8 @@
       "La reserva a la casación."
     ],
     "correcta": 0,
-    "explicacion": "La conciliación no es prueba. Va antes, si corresponde."
+    "explicacion": "La conciliación no es prueba. Va antes, si corresponde.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e39",
@@ -1284,7 +1382,8 @@
       "Extingue la acción."
     ],
     "correcta": 0,
-    "explicacion": "Otra cosa es no darle curso cuando faltan las tres primeras menciones. Aquí no faltan."
+    "explicacion": "Otra cosa es no darle curso cuando faltan las tres primeras menciones. Aquí no faltan.",
+    "dificultad": "dificil"
   },
   {
     "id": "procesal-e40",
@@ -1297,6 +1396,7 @@
       "Omitir el incidente."
     ],
     "correcta": 0,
-    "explicacion": "Los 18 y los 6, y la exhibición frente a la prohibición de vender, son los pares que la guía no quiere mezclar."
+    "explicacion": "Los 18 y los 6, y la exhibición frente a la prohibición de vender, son los pares que la guía no quiere mezclar.",
+    "dificultad": "dificil"
   }
 ]

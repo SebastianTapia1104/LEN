@@ -10,7 +10,8 @@
       "El instrumento es la fuente de la obligación y el acuerdo es accesorio."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa el acuerdo del PDF o de la escritura. Comprar un libro de palabra ya es contrato aunque nadie imprima un documento."
+    "explicacion": "La guía separa el acuerdo del PDF o de la escritura. Comprar un libro de palabra ya es contrato aunque nadie imprima un documento.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-002",
@@ -23,7 +24,8 @@
       "Porque reemplaza a la ley como fuente exclusiva."
     ],
     "correcta": 0,
-    "explicacion": "El mapa del curso parte del contrato como acuerdo que obliga. El dominio, en la compraventa, se transfiere después, por la tradición."
+    "explicacion": "El mapa del curso parte del contrato como acuerdo que obliga. El dominio, en la compraventa, se transfiere después, por la tradición.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-003",
@@ -36,7 +38,8 @@
       "Que toda cláusula es de orden público."
     ],
     "correcta": 0,
-    "explicacion": "La guía contrapone acto, negocio y norma. Como norma, el contrato es ley para las partes, no para un tercero ajeno."
+    "explicacion": "La guía contrapone acto, negocio y norma. Como norma, el contrato es ley para las partes, no para un tercero ajeno.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-004",
@@ -49,7 +52,8 @@
       "Para decir que el SOAP no produce obligaciones."
     ],
     "correcta": 0,
-    "explicacion": "El párrafo de comprensión usa el SOAP para ver que acto, negocio y teoría normativa no clasifican todos los contratos del mismo modo."
+    "explicacion": "El párrafo de comprensión usa el SOAP para ver que acto, negocio y teoría normativa no clasifican todos los contratos del mismo modo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-005",
@@ -62,7 +66,8 @@
       "La forma escrita es requisito de existencia de cualquier contrato."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo formula así: basta el acuerdo, salvo que la ley exija forma."
+    "explicacion": "La guía lo formula así: basta el acuerdo, salvo que la ley exija forma.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-006",
@@ -75,7 +80,8 @@
       "Cede siempre ante una ley posterior, aunque no lo diga."
     ],
     "correcta": 0,
-    "explicacion": "Así resume la guía esos dos principios, junto con la buena fe."
+    "explicacion": "Así resume la guía esos dos principios, junto con la buena fe.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-007",
@@ -88,7 +94,8 @@
       "Cuando se usa un contrato de adhesión."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que no basta cumplir la letra si se frustra lo que la otra parte podía esperar."
+    "explicacion": "La guía dice que no basta cumplir la letra si se frustra lo que la otra parte podía esperar.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-008",
@@ -101,7 +108,8 @@
       "Es otro nombre del caso fortuito."
     ],
     "correcta": 0,
-    "explicacion": "La guía advierte que no se dé por admitida solo porque el caso parezca injusto. Hubo un proyecto para llevarla al art. 1546, no una regla vigente."
+    "explicacion": "La guía advierte que no se dé por admitida solo porque el caso parezca injusto. Hubo un proyecto para llevarla al art. 1546, no una regla vigente.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-009",
@@ -114,7 +122,8 @@
       "La imprevisión siempre da indemnización y el fortuito nunca."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice de frente: el fortuito impide cumplir; en la imprevisión el cumplimiento sigue siendo posible."
+    "explicacion": "La guía lo dice de frente: el fortuito impide cumplir; en la imprevisión el cumplimiento sigue siendo posible.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-010",
@@ -127,7 +136,8 @@
       "Permite al juez imponer el contrato a un extraño."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo formula así. La pauliana y la oblicua son excepciones, no la regla."
+    "explicacion": "La guía lo formula así. La pauliana y la oblicua son excepciones, no la regla.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-011",
@@ -140,7 +150,8 @@
       "Solo proceden entre las partes del contrato."
     ],
     "correcta": 0,
-    "explicacion": "La guía las presenta como excepción al efecto relativo."
+    "explicacion": "La guía las presenta como excepción al efecto relativo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-012",
@@ -153,7 +164,8 @@
       "Es un contrato real, que se perfecciona por la entrega."
     ],
     "correcta": 0,
-    "explicacion": "El cuadro separa dirigido y forzoso. El trabajo tiene piso de remuneración, pero el Estado no obliga a celebrarlo."
+    "explicacion": "El cuadro separa dirigido y forzoso. El trabajo tiene piso de remuneración, pero el Estado no obliga a celebrarlo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-013",
@@ -166,7 +178,8 @@
       "Exige escritura pública en todo caso."
     ],
     "correcta": 0,
-    "explicacion": "Así lo define el cuadro: es categoría doctrinaria y choca con la libertad de contratar."
+    "explicacion": "Así lo define el cuadro: es categoría doctrinaria y choca con la libertad de contratar.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-014",
@@ -179,7 +192,8 @@
       "La promesa unilateral de venta."
     ],
     "correcta": 0,
-    "explicacion": "El cuadro cita la sociedad conyugal del art. 135, el SOAP y el suministro eléctrico en la zona de concesión."
+    "explicacion": "El cuadro cita la sociedad conyugal del art. 135, el SOAP y el suministro eléctrico en la zona de concesión.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-015",
@@ -192,7 +206,8 @@
       "Es un contrato real."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que no es promesa: la promesa obliga a celebrar; el marco no asegura que haya pedidos."
+    "explicacion": "La guía dice que no es promesa: la promesa obliga a celebrar; el marco no asegura que haya pedidos.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-016",
@@ -205,7 +220,8 @@
       "Cuando las partes pueden modificarlo después."
     ],
     "correcta": 0,
-    "explicacion": "El apunte dice que, si hay mínimo exigible, nace crédito y el acuerdo deja de ser puramente normativo."
+    "explicacion": "El apunte dice que, si hay mínimo exigible, nace crédito y el acuerdo deja de ser puramente normativo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-017",
@@ -218,7 +234,8 @@
       "Es sinónimo de contrato de adhesión."
     ],
     "correcta": 0,
-    "explicacion": "La guía pide no confundirlo con el dirigido ni con el masivo. No se cambia por mutuo acuerdo, sino por ley."
+    "explicacion": "La guía pide no confundirlo con el dirigido ni con el masivo. No se cambia por mutuo acuerdo, sino por ley.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-018",
@@ -231,7 +248,8 @@
       "Porque el acto de consumo es siempre un contrato real."
     ],
     "correcta": 0,
-    "explicacion": "La guía sitúa la masificación en la producción a escala y habla de proveedor, consumidor y relación de consumo."
+    "explicacion": "La guía sitúa la masificación en la producción a escala y habla de proveedor, consumidor y relación de consumo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-019",
@@ -244,7 +262,8 @@
       "Convierte todo acto mercantil en acto de consumo."
     ],
     "correcta": 0,
-    "explicacion": "El apunte subraya que no dice lo mismo del proveedor, porque hay desequilibrio real."
+    "explicacion": "El apunte subraya que no dice lo mismo del proveedor, porque hay desequilibrio real.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-020",
@@ -257,7 +276,8 @@
       "Exige solo que haya precio en dinero."
     ],
     "correcta": 0,
-    "explicacion": "La síntesis de la guía lo dice así: cuatro requisitos copulativos, estrictos y taxativos."
+    "explicacion": "La síntesis de la guía lo dice así: cuatro requisitos copulativos, estrictos y taxativos.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-021",
@@ -270,7 +290,8 @@
       "Basta la buena fe para sanearla."
     ],
     "correcta": 0,
-    "explicacion": "El régimen parte de la ineficacia. Los requisitos son copulativos: si falta uno, no hay obligación de celebrar."
+    "explicacion": "El régimen parte de la ineficacia. Los requisitos son copulativos: si falta uno, no hay obligación de celebrar.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-022",
@@ -283,7 +304,8 @@
       "La promesa nunca consta por escrito y el marco siempre."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo formula al explicar el contrato marco."
+    "explicacion": "La guía lo formula al explicar el contrato marco.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-023",
@@ -296,7 +318,8 @@
       "Convertir un contrato consensual en solemne."
     ],
     "correcta": 0,
-    "explicacion": "La sección trata la interpretación como lectura del acuerdo, no como poder de reescribirlo."
+    "explicacion": "La sección trata la interpretación como lectura del acuerdo, no como poder de reescribirlo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-024",
@@ -309,7 +332,8 @@
       "Declarar nulo el contrato por ambigüedad."
     ],
     "correcta": 0,
-    "explicacion": "La guía mantiene la interpretación dentro de lo pactado y de las reglas legales, sin crear un contrato nuevo."
+    "explicacion": "La guía mantiene la interpretación dentro de lo pactado y de las reglas legales, sin crear un contrato nuevo.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-025",
@@ -322,7 +346,8 @@
       "El incumplimiento de un contrato."
     ],
     "correcta": 0,
-    "explicacion": "La guía distingue ese régimen de la falta de servicio y rechaza leer el solo daño como suficiente."
+    "explicacion": "La guía distingue ese régimen de la falta de servicio y rechaza leer el solo daño como suficiente.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-026",
@@ -335,7 +360,8 @@
       "El art. 1554."
     ],
     "correcta": 0,
-    "explicacion": "El apunte usa el 2314 como enunciado general y el 2329 y siguientes para las presunciones."
+    "explicacion": "El apunte usa el 2314 como enunciado general y el 2329 y siguientes para las presunciones.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-027",
@@ -348,7 +374,8 @@
       "La solidaridad de todos los demandados."
     ],
     "correcta": 0,
-    "explicacion": "La guía es explícita: no se presume la responsabilidad. La víctima sigue probando daño y causalidad."
+    "explicacion": "La guía es explícita: no se presume la responsabilidad. La víctima sigue probando daño y causalidad.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-028",
@@ -361,7 +388,8 @@
       "La del art. 2326, daño causado por un animal doméstico."
     ],
     "correcta": 0,
-    "explicacion": "El apunte marca de derecho el 2321 y el animal fiero del 2327. El 2320 es simplemente legal."
+    "explicacion": "El apunte marca de derecho el 2321 y el animal fiero del 2327. El 2320 es simplemente legal.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-029",
@@ -374,7 +402,8 @@
       "La falta de servicio del Estado."
     ],
     "correcta": 0,
-    "explicacion": "La víctima prueba el hecho ilícito del dependiente y se ahorra probar la negligencia del guardián."
+    "explicacion": "La víctima prueba el hecho ilícito del dependiente y se ahorra probar la negligencia del guardián.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-030",
@@ -387,7 +416,8 @@
       "Extingue la acción si no hubo notificación previa."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice: solo en los casos regulados se presume la culpa del dueño o de quien se sirve de la cosa."
+    "explicacion": "La guía lo dice: solo en los casos regulados se presume la culpa del dueño o de quien se sirve de la cosa.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-031",
@@ -400,7 +430,8 @@
       "La admite Alessandri como tesis clásica."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa acumulación, que se rechaza, de la opción, que es lo debatido."
+    "explicacion": "La guía separa acumulación, que se rechaza, de la opción, que es lo debatido.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-032",
@@ -413,7 +444,8 @@
       "Solo procede para los terceros que no contrataron."
     ],
     "correcta": 0,
-    "explicacion": "La guía fija dos límites: no eludir limitaciones ni distribución de riesgos, ni combinar lo más favorable de cada régimen."
+    "explicacion": "La guía fija dos límites: no eludir limitaciones ni distribución de riesgos, ni combinar lo más favorable de cada régimen.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-033",
@@ -426,7 +458,8 @@
       "Diez años, como la prescripción ordinaria."
     ],
     "correcta": 0,
-    "explicacion": "El apunte fija cuatro años. La Corte admite desplazamientos en el daño diferido y en el continuado."
+    "explicacion": "El apunte fija cuatro años. La Corte admite desplazamientos en el daño diferido y en el continuado.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-034",
@@ -439,7 +472,8 @@
       "Prescribe en un año."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita el art. 38 inciso 2 de la Constitución, el art. 42 de la Ley 18.575 y la Ley 18.695. No basta el solo daño."
+    "explicacion": "La guía cita el art. 38 inciso 2 de la Constitución, el art. 42 de la Ley 18.575 y la Ley 18.695. No basta el solo daño.",
+    "dificultad": "facil"
   },
   {
     "id": "civil-035",
@@ -452,7 +486,8 @@
       "No corre mientras el órgano exista."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita el Rol 104.688-2023 y separa la imprescriptibilidad de la nulidad de la acción de responsabilidad."
+    "explicacion": "La guía cita el Rol 104.688-2023 y separa la imprescriptibilidad de la nulidad de la acción de responsabilidad.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-036",
@@ -465,7 +500,8 @@
       "Se permuta una cosa por otra."
     ],
     "correcta": 0,
-    "explicacion": "El precepto define la venta por la obligación de dar y el precio en dinero. Perfeccionar no es entregar ni transferir el dominio."
+    "explicacion": "El precepto define la venta por la obligación de dar y el precio en dinero. Perfeccionar no es entregar ni transferir el dominio.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-037",
@@ -478,7 +514,8 @@
       "Con el pago del precio."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía separa la obligación de entregar y pagar, que nace con la escritura, de la tradición por inscripción."
+    "explicacion": "El ejemplo de la guía separa la obligación de entregar y pagar, que nace con la escritura, de la tradición por inscripción.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-038",
@@ -491,7 +528,8 @@
       "Transfiere el dominio por el consentimiento."
     ],
     "correcta": 0,
-    "explicacion": "La idea central es que perfeccionar no es ejecutar. La gente confunde el acuerdo con la entrega."
+    "explicacion": "La idea central es que perfeccionar no es ejecutar. La gente confunde el acuerdo con la entrega.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-039",
@@ -504,7 +542,8 @@
       "El incumplimiento del plazo de pago."
     ],
     "correcta": 0,
-    "explicacion": "La guía agrupa evicción y vicios como efectos distintos: una mira el derecho, la otra la calidad de la cosa."
+    "explicacion": "La guía agrupa evicción y vicios como efectos distintos: una mira el derecho, la otra la calidad de la cosa.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-040",
@@ -517,7 +556,8 @@
       "La lesión enorme del precio."
     ],
     "correcta": 0,
-    "explicacion": "No se confunden con la evicción. El vicio es un defecto de la cosa, no la pérdida del derecho."
+    "explicacion": "No se confunden con la evicción. El vicio es un defecto de la cosa, no la pérdida del derecho.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-041",
@@ -530,7 +570,8 @@
       "Transformar la venta en promesa."
     ],
     "correcta": 0,
-    "explicacion": "La sección final agrupa la resolución junto con los pactos accesorios y la lesión enorme, como reacciones distintas."
+    "explicacion": "La sección final agrupa la resolución junto con los pactos accesorios y la lesión enorme, como reacciones distintas.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-042",
@@ -543,7 +584,8 @@
       "Una cláusula de irresponsabilidad por dolo."
     ],
     "correcta": 0,
-    "explicacion": "El mapa de la guía lo lista junto con retroventa, retracto y lesión enorme, como pacto accesorio y no como otro contrato."
+    "explicacion": "El mapa de la guía lo lista junto con retroventa, retracto y lesión enorme, como pacto accesorio y no como otro contrato.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-043",
@@ -556,7 +598,8 @@
       "Procede en cualquier contrato gratuito."
     ],
     "correcta": 0,
-    "explicacion": "La guía, al hablar de ineficacia, dice que en la lesión enorme la cláusula penal no puede convertirse en el interés principal."
+    "explicacion": "La guía, al hablar de ineficacia, dice que en la lesión enorme la cláusula penal no puede convertirse en el interés principal.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-044",
@@ -569,7 +612,8 @@
       "Reemplaza la resolución."
     ],
     "correcta": 0,
-    "explicacion": "Así lo dice la sección de categorías, al separar la cláusula penal del contrato dirigido."
+    "explicacion": "Así lo dice la sección de categorías, al separar la cláusula penal del contrato dirigido.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-045",
@@ -582,7 +626,8 @@
       "Se admite para la culpa grave y se prohíbe para la leve."
     ],
     "correcta": 0,
-    "explicacion": "El apunte cita los arts. 1465, 1466 y 1682 para el dolo, y el art. 44 para la culpa grave."
+    "explicacion": "El apunte cita los arts. 1465, 1466 y 1682 para el dolo, y el art. 44 para la culpa grave.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-046",
@@ -595,7 +640,8 @@
       "Extingue la acción del art. 2332."
     ],
     "correcta": 0,
-    "explicacion": "La guía los separa de forma expresa."
+    "explicacion": "La guía los separa de forma expresa.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-047",
@@ -608,7 +654,8 @@
       "La subsidiariedad del guardián."
     ],
     "correcta": 0,
-    "explicacion": "Las excepciones que marca el apunte son la ruina de edificio de varios dueños y la cosa caída."
+    "explicacion": "Las excepciones que marca el apunte son la ruina de edificio de varios dueños y la cosa caída.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-048",
@@ -621,7 +668,8 @@
       "Prescribe en un año."
     ],
     "correcta": 0,
-    "explicacion": "El apunte la trata como excepción al art. 2317."
+    "explicacion": "El apunte la trata como excepción al art. 2317.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-049",
@@ -634,7 +682,8 @@
       "Solo obliga si el animal estaba encerrado."
     ],
     "correcta": 0,
-    "explicacion": "El apunte cita el art. 2327: «no será oído»."
+    "explicacion": "El apunte cita el art. 2327: «no será oído».",
+    "dificultad": "medio"
   },
   {
     "id": "civil-050",
@@ -647,7 +696,8 @@
       "Reserva la acción al Ministerio Público."
     ],
     "correcta": 0,
-    "explicacion": "Si amenaza a personas determinadas, solo ellas accionan. La popular es para el riesgo indeterminado."
+    "explicacion": "Si amenaza a personas determinadas, solo ellas accionan. La popular es para el riesgo indeterminado.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-051",
@@ -660,7 +710,8 @@
       "Convierte al asegurador en responsable solidario del delito."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita el art. 534 del Código de Comercio y distingue el seguro de personas, donde el cúmulo es admisible."
+    "explicacion": "La guía cita el art. 534 del Código de Comercio y distingue el seguro de personas, donde el cúmulo es admisible.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-052",
@@ -673,7 +724,8 @@
       "La falta de servicio reemplaza al art. 2314 en las empresas privadas."
     ],
     "correcta": 0,
-    "explicacion": "El apunte imputa esos deberes por el art. 2314 y dice que el análogo público es la falta de servicio."
+    "explicacion": "El apunte imputa esos deberes por el art. 2314 y dice que el análogo público es la falta de servicio.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-053",
@@ -686,7 +738,8 @@
       "Establece responsabilidad estricta."
     ],
     "correcta": 0,
-    "explicacion": "La guía reseña la lectura antigua, la de Alessandri y la investigación histórica, y dice que no está zanjado."
+    "explicacion": "La guía reseña la lectura antigua, la de Alessandri y la investigación histórica, y dice que no está zanjado.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-054",
@@ -699,7 +752,8 @@
       "Prescribe a los cinco años porque la información pasa a ser del receptor."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que la información no es de quien la recibió y que el preparatorio sirve para llegar al contrato definitivo."
+    "explicacion": "La guía dice que la información no es de quien la recibió y que el preparatorio sirve para llegar al contrato definitivo.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-055",
@@ -712,7 +766,8 @@
       "Carece de consentimiento."
     ],
     "correcta": 0,
-    "explicacion": "La guía usa la clasificación para saber qué régimen aplicar, y separa adhesión, dirigido y forzoso."
+    "explicacion": "La guía usa la clasificación para saber qué régimen aplicar, y separa adhesión, dirigido y forzoso.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-056",
@@ -725,7 +780,8 @@
       "Pierde la acción si no demandó la resolución."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al ordenar las reacciones: nulidad, simulación y fraude no desplazan el cumplimiento como primera vía."
+    "explicacion": "La guía lo dice al ordenar las reacciones: nulidad, simulación y fraude no desplazan el cumplimiento como primera vía.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-057",
@@ -738,7 +794,8 @@
       "No responden por omisiones."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra el apunte la falta de servicio."
+    "explicacion": "Así cierra el apunte la falta de servicio.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-058",
@@ -751,7 +808,8 @@
       "Un plazo indeterminado."
     ],
     "correcta": 0,
-    "explicacion": "El art. 1793 llama precio al dinero que el comprador da por la cosa. Otra cosa a cambio de otra cosa es permuta, no venta."
+    "explicacion": "El art. 1793 llama precio al dinero que el comprador da por la cosa. Otra cosa a cambio de otra cosa es permuta, no venta.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-059",
@@ -764,7 +822,8 @@
       "Reemplaza el pago del precio."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la casa lo muestra: la escritura crea la obligación; la inscripción adquiere el dominio."
+    "explicacion": "El ejemplo de la casa lo muestra: la escritura crea la obligación; la inscripción adquiere el dominio.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-060",
@@ -777,7 +836,8 @@
       "Aceptar la imprevisión como regla del Código."
     ],
     "correcta": 0,
-    "explicacion": "La guía la pone junto al consensualismo y la obligatoriedad: no basta la letra si se frustra la expectativa legítima."
+    "explicacion": "La guía la pone junto al consensualismo y la obligatoriedad: no basta la letra si se frustra la expectativa legítima.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e01",
@@ -790,7 +850,8 @@
       "Resolver el contrato de pleno derecho, porque todo desequilibrio grave extingue la obligación."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa imprevisión y caso fortuito. Aquí se puede cumplir; el precio se volvió gravoso. No hay regla general que autorice al juez a reescribirlo."
+    "explicacion": "La guía separa imprevisión y caso fortuito. Aquí se puede cumplir; el precio se volvió gravoso. No hay regla general que autorice al juez a reescribirlo.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e02",
@@ -803,7 +864,8 @@
       "Nulidad por objeto ilícito, porque el Estado intervino."
     ],
     "correcta": 0,
-    "explicacion": "El fortuito impide cumplir. La imprevisión supone que cumplir sigue siendo posible, aunque el equilibrio se haya roto."
+    "explicacion": "El fortuito impide cumplir. La imprevisión supone que cumplir sigue siendo posible, aunque el equilibrio se haya roto.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e03",
@@ -816,7 +878,8 @@
       "Que el juez pueda imponerle el contrato si el precio fue justo."
     ],
     "correcta": 0,
-    "explicacion": "El efecto relativo mira a quienes celebraron. La pauliana y la oblicua son excepciones, no la forma normal de vincular a un tercero."
+    "explicacion": "El efecto relativo mira a quienes celebraron. La pauliana y la oblicua son excepciones, no la forma normal de vincular a un tercero.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e04",
@@ -829,7 +892,8 @@
       "No, pero solo porque faltó el precio. El plazo es facultativo."
     ],
     "correcta": 0,
-    "explicacion": "El régimen parte de la ineficacia. Si falta uno de los cuatro, no hay obligación de celebrar el contrato prometido."
+    "explicacion": "El régimen parte de la ineficacia. Si falta uno de los cuatro, no hay obligación de celebrar el contrato prometido.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e05",
@@ -842,7 +906,8 @@
       "Compraventa ya perfeccionada de todo el stock anual."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que la promesa obliga a celebrar y el marco no. El marco deja de ser puramente normativo si nace un mínimo exigible, como en el take or pay."
+    "explicacion": "La guía dice que la promesa obliga a celebrar y el marco no. El marco deja de ser puramente normativo si nace un mínimo exigible, como en el take or pay.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e06",
@@ -855,7 +920,8 @@
       "Queda nulo por objeto ilícito."
     ],
     "correcta": 0,
-    "explicacion": "El apunte lo dice al explicar el take or pay: si hay mínimo exigible, nace crédito."
+    "explicacion": "El apunte lo dice al explicar el take or pay: si hay mínimo exigible, nace crédito.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e07",
@@ -868,7 +934,8 @@
       "Una promesa unilateral."
     ],
     "correcta": 0,
-    "explicacion": "El dirigido impone el contenido. El forzoso impone celebrar, y basta que obligue a una de las partes. El trabajo es el ejemplo de dirigido."
+    "explicacion": "El dirigido impone el contenido. El forzoso impone celebrar, y basta que obligue a una de las partes. El trabajo es el ejemplo de dirigido.",
+    "dificultad": "medio"
   },
   {
     "id": "civil-e08",
@@ -881,7 +948,8 @@
       "Efecto relativo, porque obliga a quien no participó en la oferta."
     ],
     "correcta": 0,
-    "explicacion": "El cuadro pone la OPA exitosa entre los forzosos, junto con la sociedad conyugal si no hay régimen alternativo y el SOAP."
+    "explicacion": "El cuadro pone la OPA exitosa entre los forzosos, junto con la sociedad conyugal si no hay régimen alternativo y el SOAP.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e09",
@@ -894,7 +962,8 @@
       "Caduca al terminar el periodo presidencial, porque el Estado no puede obligarse más allá."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa contrato ley, dirigido y masivo. La intangibilidad del contrato ley es reforzada."
+    "explicacion": "La guía separa contrato ley, dirigido y masivo. La intangibilidad del contrato ley es reforzada.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e10",
@@ -907,7 +976,8 @@
       "Impide las acciones colectivas."
     ],
     "correcta": 0,
-    "explicacion": "El apunte subraya que la ley no dice lo mismo del proveedor, porque el desequilibrio es real."
+    "explicacion": "El apunte subraya que la ley no dice lo mismo del proveedor, porque el desequilibrio es real.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e11",
@@ -920,7 +990,8 @@
       "Lesión enorme, cualquiera sea el precio."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía es exigir la cláusula y a la vez esconder el dato que la hacía útil."
+    "explicacion": "El ejemplo de la guía es exigir la cláusula y a la vez esconder el dato que la hacía útil.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e12",
@@ -933,7 +1004,8 @@
       "Cede siempre ante cualquier ley nueva, aunque no lo diga."
     ],
     "correcta": 0,
-    "explicacion": "Así resume la guía esos principios, junto con el consensualismo y la buena fe."
+    "explicacion": "Así resume la guía esos principios, junto con el consensualismo y la buena fe.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e13",
@@ -946,7 +1018,8 @@
       "Solo hay promesa, hasta que se imprima un PDF."
     ],
     "correcta": 0,
-    "explicacion": "El consensualismo es la regla. El instrumento es soporte, prueba o solemnidad, no el acuerdo."
+    "explicacion": "El consensualismo es la regla. El instrumento es soporte, prueba o solemnidad, no el acuerdo.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e14",
@@ -959,7 +1032,8 @@
       "Es un contrato real, que se perfecciona con la entrega de las llaves."
     ],
     "correcta": 0,
-    "explicacion": "Perfeccionar no es ejecutar. La venta no es contrato real."
+    "explicacion": "Perfeccionar no es ejecutar. La venta no es contrato real.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e15",
@@ -972,7 +1046,8 @@
       "Que el cuadro se tase en dinero solo para calcular la lesión."
     ],
     "correcta": 0,
-    "explicacion": "El precepto llama precio al dinero que el comprador da por la cosa."
+    "explicacion": "El precepto llama precio al dinero que el comprador da por la cosa.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e16",
@@ -985,7 +1060,8 @@
       "Lesión enorme en el primero y caso fortuito en el segundo."
     ],
     "correcta": 0,
-    "explicacion": "La evicción mira el derecho que un tercero hace valer. El vicio mira la calidad oculta de la cosa que ya se tiene."
+    "explicacion": "La evicción mira el derecho que un tercero hace valer. El vicio mira la calidad oculta de la cosa que ya se tiene.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e17",
@@ -998,7 +1074,8 @@
       "Imprevisión y caso fortuito."
     ],
     "correcta": 0,
-    "explicacion": "La resolución reacciona al incumplimiento. La lesión enorme reacciona al desequilibrio grave del precio, no a la mora."
+    "explicacion": "La resolución reacciona al incumplimiento. La lesión enorme reacciona al desequilibrio grave del precio, no a la mora.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e18",
@@ -1011,7 +1088,8 @@
       "Reemplaza la resolución y no se puede discutir."
     ],
     "correcta": 0,
-    "explicacion": "Así lo dice la guía al separar la cláusula penal del contrato dirigido, y al tratar la ineficacia."
+    "explicacion": "Así lo dice la guía al separar la cláusula penal del contrato dirigido, y al tratar la ineficacia.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e19",
@@ -1024,7 +1102,8 @@
       "Convierte al estacionamiento en asegurador."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita los arts. 1465, 1466 y 1682 para el dolo, y el art. 44 para la culpa grave. El seguro de responsabilidad es otra cosa: no exime, traslada el peso pecuniario."
+    "explicacion": "La guía cita los arts. 1465, 1466 y 1682 para el dolo, y el art. 44 para la culpa grave. El seguro de responsabilidad es otra cosa: no exime, traslada el peso pecuniario.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e20",
@@ -1037,7 +1116,8 @@
       "Obliga a demandar solo a la compañía, nunca al estacionamiento."
     ],
     "correcta": 0,
-    "explicacion": "La guía los separa de forma expresa."
+    "explicacion": "La guía los separa de forma expresa.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e21",
@@ -1050,7 +1130,8 @@
       "Se presume la falta de servicio."
     ],
     "correcta": 0,
-    "explicacion": "La guía es explícita: no se presume «la responsabilidad». Se presume la culpa. La víctima sigue con el daño y, en este régimen, con el hecho del dependiente."
+    "explicacion": "La guía es explícita: no se presume «la responsabilidad». Se presume la culpa. La víctima sigue con el daño y, en este régimen, con el hecho del dependiente.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e22",
@@ -1063,7 +1144,8 @@
       "Aplicable solo si el hijo habita la misma casa, igual que el 2320."
     ],
     "correcta": 0,
-    "explicacion": "El apunte marca de derecho el 2321 y el animal fiero del 2327. El 2320 es simplemente legal y exige, en su hipótesis, que el hijo habite la misma casa."
+    "explicacion": "El apunte marca de derecho el 2321 y el animal fiero del 2327. El 2320 es simplemente legal y exige, en su hipótesis, que el hijo habite la misma casa.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e23",
@@ -1076,7 +1158,8 @@
       "Exige que el animal estuviera encerrado."
     ],
     "correcta": 0,
-    "explicacion": "Así distingue la guía al fiero del animal doméstico."
+    "explicacion": "Así distingue la guía al fiero del animal doméstico.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e24",
@@ -1089,7 +1172,8 @@
       "La acción nace sin daño."
     ],
     "correcta": 0,
-    "explicacion": "Solo en los casos regulados se presume la culpa de quien es dueño o se sirve de la cosa."
+    "explicacion": "Solo en los casos regulados se presume la culpa de quien es dueño o se sirve de la cosa.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e25",
@@ -1102,7 +1186,8 @@
       "La acción prescribe en un año."
     ],
     "correcta": 0,
-    "explicacion": "La guía la lista, junto con la cosa caída, como excepción al art. 2317."
+    "explicacion": "La guía la lista, junto con la cosa caída, como excepción al art. 2317.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e26",
@@ -1115,7 +1200,8 @@
       "Solo se rechaza si no hay daño moral."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa la acumulación, que se rechaza siempre en la posición que considera más resistente, de la opción, que es lo debatido."
+    "explicacion": "La guía separa la acumulación, que se rechaza siempre en la posición que considera más resistente, de la opción, que es lo debatido.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e27",
@@ -1128,7 +1214,8 @@
       "Solo la da a los parientes, que no contrataron."
     ],
     "correcta": 0,
-    "explicacion": "Los terceros no contratantes no tienen opción: solo la vía aquiliana. Eso es concurso aparente, no opción."
+    "explicacion": "Los terceros no contratantes no tienen opción: solo la vía aquiliana. Eso es concurso aparente, no opción.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e28",
@@ -1141,7 +1228,8 @@
       "Prescribe en un año, como el transporte aéreo, que es la regla general."
     ],
     "correcta": 0,
-    "explicacion": "La guía fija cuatro años. La Corte admite desplazamientos en el daño diferido y en el continuado, que aquí no se plantean."
+    "explicacion": "La guía fija cuatro años. La Corte admite desplazamientos en el daño diferido y en el continuado, que aquí no se plantean.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e29",
@@ -1154,7 +1242,8 @@
       "La imprevisión contractual."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita el art. 38 inciso 2 de la Constitución, el art. 42 de la Ley 18.575 y la Ley 18.695. Hay que acreditar que el servicio no alcanzó el estándar."
+    "explicacion": "La guía cita el art. 38 inciso 2 de la Constitución, el art. 42 de la Ley 18.575 y la Ley 18.695. Hay que acreditar que el servicio no alcanzó el estándar.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e30",
@@ -1167,7 +1256,8 @@
       "Impide que corra el plazo mientras el órgano exista."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita el Rol 104.688-2023 y separa la nulidad, que recae sobre un acto inválido, de la acción de responsabilidad."
+    "explicacion": "La guía cita el Rol 104.688-2023 y separa la nulidad, que recae sobre un acto inválido, de la acción de responsabilidad.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e31",
@@ -1180,7 +1270,8 @@
       "La prohibición de demandar al Estado."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra la guía esa sección."
+    "explicacion": "Así cierra la guía esa sección.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e32",
@@ -1193,7 +1284,8 @@
       "Lo declara derogado."
     ],
     "correcta": 0,
-    "explicacion": "La guía concluye que no está zanjado."
+    "explicacion": "La guía concluye que no está zanjado.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e33",
@@ -1206,7 +1298,8 @@
       "La falta de servicio reemplaza al régimen privado."
     ],
     "correcta": 0,
-    "explicacion": "El análogo público es la falta de servicio, pero la empresa privada sigue en el juicio de culpa."
+    "explicacion": "El análogo público es la falta de servicio, pero la empresa privada sigue en el juicio de culpa.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e34",
@@ -1219,7 +1312,8 @@
       "El art. 1554 prohíbe el seguro de daños."
     ],
     "correcta": 0,
-    "explicacion": "En el seguro de personas la prestación no repara un daño determinado y el cúmulo es admisible. En el de daños, no."
+    "explicacion": "En el seguro de personas la prestación no repara un daño determinado y el cúmulo es admisible. En el de daños, no.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e35",
@@ -1232,7 +1326,8 @@
       "Exige un contrato previo."
     ],
     "correcta": 0,
-    "explicacion": "Si la amenaza es a personas determinadas, solo ellas accionan."
+    "explicacion": "Si la amenaza es a personas determinadas, solo ellas accionan.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e36",
@@ -1245,7 +1340,8 @@
       "Un acto sin consentimiento."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa adhesión, dirigido y forzoso. El formulario no obliga a celebrar."
+    "explicacion": "La guía separa adhesión, dirigido y forzoso. El formulario no obliga a celebrar.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e37",
@@ -1258,7 +1354,8 @@
       "Un pacto que prescribe a los cinco años porque la información pasó a ser del receptor."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que la información no es de quien la recibió y que el preparatorio sirve para llegar al contrato definitivo."
+    "explicacion": "La guía dice que la información no es de quien la recibió y que el preparatorio sirve para llegar al contrato definitivo.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e38",
@@ -1271,7 +1368,8 @@
       "La regla general de los contratos."
     ],
     "correcta": 0,
-    "explicacion": "La oblicua es la otra excepción que la guía menciona, para el perjuicio del acreedor."
+    "explicacion": "La oblicua es la otra excepción que la guía menciona, para el perjuicio del acreedor.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e39",
@@ -1284,7 +1382,8 @@
       "Pierde toda acción si no demandó la resolución el primer día."
     ],
     "correcta": 0,
-    "explicacion": "La guía ordena las reacciones: nulidad, simulación y fraude pauliano no desplazan el cumplimiento como primera vía."
+    "explicacion": "La guía ordena las reacciones: nulidad, simulación y fraude pauliano no desplazan el cumplimiento como primera vía.",
+    "dificultad": "dificil"
   },
   {
     "id": "civil-e40",
@@ -1297,6 +1396,7 @@
       "Extingue la solidaridad."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que la culpa extracontractual no se gradúa y, sin embargo, la gravedad de cada parte no es indiferente en el reparto del art. 2330."
+    "explicacion": "La guía dice que la culpa extracontractual no se gradúa y, sin embargo, la gravedad de cada parte no es indiferente en el reparto del art. 2330.",
+    "dificultad": "dificil"
   }
 ]

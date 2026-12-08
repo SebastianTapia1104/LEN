@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cuestionario</title>
-  <link rel="stylesheet" href="css/sitio.css?v=6">
+  <link rel="stylesheet" href="css/sitio.css?v=7">
 </head>
 <body class="quiz">
   <header class="sitio-bar">
@@ -40,10 +40,21 @@
             <option value="sucesorio">Derecho sucesorio</option>
           </select>
         </label>
-        <label class="campo">Cantidad de preguntas
-          <input id="cantidad" type="number" min="1" max="100" step="1" value="20" inputmode="numeric" required>
-          <span class="pista">Entre 1 y 100.</span>
-        </label>
+        <fieldset class="dificultades">
+          <legend>Cuántas de cada dificultad</legend>
+          <div class="dificultades-fila">
+            <label class="campo">Fáciles
+              <input id="facil" type="number" min="0" max="80" step="1" value="8" inputmode="numeric" required>
+            </label>
+            <label class="campo">Medias
+              <input id="medio" type="number" min="0" max="80" step="1" value="6" inputmode="numeric" required>
+            </label>
+            <label class="campo">Difíciles
+              <input id="dificil" type="number" min="0" max="80" step="1" value="6" inputmode="numeric" required>
+            </label>
+          </div>
+          <p class="pista">De 0 a 80 por dificultad. Si pides más de las que hay, entran todas las de ese grupo.</p>
+        </fieldset>
         <label class="campo" for="tiempo">Tiempo en minutos
           <input id="tiempo" type="number" min="1" step="1" value="15" inputmode="numeric" autocomplete="off">
         </label>
@@ -80,7 +91,7 @@
       </div>
     </section>
   </main>
-  <script src="js/nav.js?v=5"></script>
-  <script src="js/cuestionario.js?v=5"></script>
+  <script src="js/nav.js?v=7"></script>
+  <script src="js/cuestionario.js?v=7"></script>
 </body>
 </html>

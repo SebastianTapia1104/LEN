@@ -10,7 +10,8 @@
       "Solo describen la ética personal del empresario."
     ],
     "correcta": 0,
-    "explicacion": "La guía abre con la escasez y llega al orden público económico: las normas mueven incentivos, precios y cantidades."
+    "explicacion": "La guía abre con la escasez y llega al orden público económico: las normas mueven incentivos, precios y cantidades.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-002",
@@ -23,7 +24,8 @@
       "El tipo de cambio flotante."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que el apunte parte de la escasez y llega a la Constitución de 1980."
+    "explicacion": "La guía dice que el apunte parte de la escasez y llega a la Constitución de 1980.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-003",
@@ -36,7 +38,8 @@
       "Entregar la política fiscal al Banco Central."
     ],
     "correcta": 0,
-    "explicacion": "El apunte señala potestad reglamentaria, iniciativa exclusiva y comisiones de Hacienda."
+    "explicacion": "El apunte señala potestad reglamentaria, iniciativa exclusiva y comisiones de Hacienda.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-004",
@@ -49,7 +52,8 @@
       "Fija los impuestos."
     ],
     "correcta": 0,
-    "explicacion": "El párrafo de comprensión lo dice con el ejemplo del préstamo al gobierno recién emitido."
+    "explicacion": "El párrafo de comprensión lo dice con el ejemplo del préstamo al gobierno recién emitido.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-005",
@@ -62,7 +66,8 @@
       "Porque la Ley 21.253 derogó la autonomía."
     ],
     "correcta": 0,
-    "explicacion": "Ese es el ejemplo del párrafo de comprensión del Banco Central."
+    "explicacion": "Ese es el ejemplo del párrafo de comprensión del Banco Central.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-006",
@@ -75,7 +80,8 @@
       "La elaboración del presupuesto."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo cita así. En 1989 se suprimió el deber de propender al progreso de la economía."
+    "explicacion": "La guía lo cita así. En 1989 se suprimió el deber de propender al progreso de la economía.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-007",
@@ -88,7 +94,8 @@
       "Crea el Servicio de Impuestos Internos."
     ],
     "correcta": 0,
-    "explicacion": "La guía reparte: el 108 existencia, el 109 facultades y prohibiciones, la Ley 18.840 el estatuto."
+    "explicacion": "La guía reparte: el 108 existencia, el 109 facultades y prohibiciones, la Ley 18.840 el estatuto.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-008",
@@ -101,7 +108,8 @@
       "Deroga la Ley 18.840."
     ],
     "correcta": 0,
-    "explicacion": "Así lo resume la guía al lado del artículo 1 de la Ley 18.840."
+    "explicacion": "Así lo resume la guía al lado del artículo 1 de la Ley 18.840.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-009",
@@ -114,7 +122,8 @@
       "Derogar el artículo 109."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que la regla general no se deroga: se flexibiliza ante un shock, con acuerdo fundado e informe técnico."
+    "explicacion": "La guía dice que la regla general no se deroga: se flexibiliza ante un shock, con acuerdo fundado e informe técnico.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-010",
@@ -127,7 +136,8 @@
       "Aprueba el presupuesto del Banco como si fuera un servicio."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo menciona como voz, no como jefe del instituto."
+    "explicacion": "La guía lo menciona como voz, no como jefe del instituto.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-011",
@@ -140,7 +150,8 @@
       "La aprobación por mayoría simple."
     ],
     "correcta": 0,
-    "explicacion": "La guía advierte los dos redondeos. El otro porcentaje es el del Consejo, en diciembre de 2023."
+    "explicacion": "La guía advierte los dos redondeos. El otro porcentaje es el del Consejo, en diciembre de 2023.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-012",
@@ -153,7 +164,8 @@
       "Fin del tipo de cambio flotante."
     ],
     "correcta": 0,
-    "explicacion": "Sigue vigente la Constitución de 1980. Esa es la lectura del apunte."
+    "explicacion": "Sigue vigente la Constitución de 1980. Esa es la lectura del apunte.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-013",
@@ -166,7 +178,8 @@
       "La misma meta del 2% de la Reserva Federal, sin rango propio."
     ],
     "correcta": 0,
-    "explicacion": "El apunte habla de un rango habitual de 1% a 3% como preferible a la deflación y, más adelante, fija la meta chilena en 3% con un punto de margen."
+    "explicacion": "El apunte habla de un rango habitual de 1% a 3% como preferible a la deflación y, más adelante, fija la meta chilena en 3% con un punto de margen.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-014",
@@ -179,7 +192,8 @@
       "Porque la deflación aumenta el empleo de forma automática."
     ],
     "correcta": 0,
-    "explicacion": "Así lo explica la sección de fines e instrumentos."
+    "explicacion": "Así lo explica la sección de fines e instrumentos.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-015",
@@ -192,7 +206,8 @@
       "Compra deuda en el mercado primario."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al revés para la compra: comprar entrega liquidez. Vender contrae."
+    "explicacion": "La guía lo dice al revés para la compra: comprar entrega liquidez. Vender contrae.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-016",
@@ -205,7 +220,8 @@
       "El tipo de cambio oficial."
     ],
     "correcta": 0,
-    "explicacion": "La guía la llama precio al por mayor. La transmisión a créditos y depósitos no es instantánea."
+    "explicacion": "La guía la llama precio al por mayor. La transmisión a créditos y depósitos no es instantánea.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-017",
@@ -218,7 +234,8 @@
       "Prohibir las importaciones."
     ],
     "correcta": 0,
-    "explicacion": "El Consejo la recalibra en las reuniones de política monetaria."
+    "explicacion": "El Consejo la recalibra en las reuniones de política monetaria.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-018",
@@ -231,7 +248,8 @@
       "Paridad que fija el Ministro de Hacienda cada mes."
     ],
     "correcta": 0,
-    "explicacion": "Depreciar favorece exportaciones y encarece importaciones. Una depreciación acelerada traslada inflación a bienes importados."
+    "explicacion": "Depreciar favorece exportaciones y encarece importaciones. Una depreciación acelerada traslada inflación a bienes importados.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-019",
@@ -244,7 +262,8 @@
       "Es lo mismo que apreciar."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo contrapone con apreciar, que hace lo contrario."
+    "explicacion": "La guía lo contrapone con apreciar, que hace lo contrario.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-020",
@@ -257,7 +276,8 @@
       "Eliminar el mercado secundario."
     ],
     "correcta": 0,
-    "explicacion": "Las bancas centrales, dice el apunte, rechazan la meta de inflación cero o negativa."
+    "explicacion": "Las bancas centrales, dice el apunte, rechazan la meta de inflación cero o negativa.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-021",
@@ -270,7 +290,8 @@
       "El Banco fija impuestos más altos."
     ],
     "correcta": 0,
-    "explicacion": "En la recesión se invierte: se inyecta liquidez y se gasta lo ahorrado. Sin disciplina en la bonanza no hay margen en la crisis."
+    "explicacion": "En la recesión se invierte: se inyecta liquidez y se gasta lo ahorrado. Sin disciplina en la bonanza no hay margen en la crisis.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-022",
@@ -283,7 +304,8 @@
       "El presupuesto anual."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo es el parlamentario que no puede inventar un impuesto si la materia es de iniciativa exclusiva."
+    "explicacion": "El ejemplo es el parlamentario que no puede inventar un impuesto si la materia es de iniciativa exclusiva.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-023",
@@ -296,7 +318,8 @@
       "Entrega la iniciativa tributaria a los parlamentarios."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita sobre todo los artículos 1, 6, 7, 19, 20 y 109."
+    "explicacion": "La guía cita sobre todo los artículos 1, 6, 7, 19, 20 y 109.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-024",
@@ -309,7 +332,8 @@
       "Se regula solo por costumbre."
     ],
     "correcta": 0,
-    "explicacion": "Es el ejemplo del párrafo de comprensión del orden público económico."
+    "explicacion": "Es el ejemplo del párrafo de comprensión del orden público económico.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-025",
@@ -322,7 +346,8 @@
       "Se deroga la autonomía del Banco."
     ],
     "correcta": 0,
-    "explicacion": "El mapa del curso va de la escasez a las fallas, la regulación y el orden público."
+    "explicacion": "El mapa del curso va de la escasez a las fallas, la regulación y el orden público.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-026",
@@ -335,7 +360,8 @@
       "Un capítulo del Código Civil."
     ],
     "correcta": 0,
-    "explicacion": "Queda como última sección de la primera parte, después de la Constitución."
+    "explicacion": "Queda como última sección de la primera parte, después de la Constitución.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-027",
@@ -348,7 +374,8 @@
       "Cómo se calcula la legítima."
     ],
     "correcta": 0,
-    "explicacion": "Es la primera sección de la segunda parte, distinta del mapa penal o sucesorio."
+    "explicacion": "Es la primera sección de la segunda parte, distinta del mapa penal o sucesorio.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-028",
@@ -361,7 +388,8 @@
       "La compraventa del Código Civil."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa la primera parte monetaria de la segunda, fiscal y de sector externo."
+    "explicacion": "La guía separa la primera parte monetaria de la segunda, fiscal y de sector externo.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-029",
@@ -374,7 +402,8 @@
       "Están prohibidos por el artículo 108."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía es precisamente el parlamentario que no puede inventar un impuesto."
+    "explicacion": "El ejemplo de la guía es precisamente el parlamentario que no puede inventar un impuesto.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-030",
@@ -387,7 +416,8 @@
       "Se financia con emisión primaria ilimitada."
     ],
     "correcta": 0,
-    "explicacion": "La guía agrupa gasto e impuestos dentro de la iniciativa del Presidente."
+    "explicacion": "La guía agrupa gasto e impuestos dentro de la iniciativa del Presidente.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-031",
@@ -400,7 +430,8 @@
       "El tipo de cambio oficial."
     ],
     "correcta": 0,
-    "explicacion": "Sahd lo trata después del gasto y antes del sector externo."
+    "explicacion": "Sahd lo trata después del gasto y antes del sector externo.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-032",
@@ -413,7 +444,8 @@
       "Derogar la iniciativa exclusiva."
     ],
     "correcta": 0,
-    "explicacion": "La guía ya dijo que sin disciplina en la bonanza no hay margen en la crisis."
+    "explicacion": "La guía ya dijo que sin disciplina en la bonanza no hay margen en la crisis.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-033",
@@ -426,7 +458,8 @@
       "Las medidas prejudiciales."
     ],
     "correcta": 0,
-    "explicacion": "Es la última sección sustantiva de la segunda parte."
+    "explicacion": "Es la última sección sustantiva de la segunda parte.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-034",
@@ -439,7 +472,8 @@
       "Lo fija el presupuesto anual."
     ],
     "correcta": 0,
-    "explicacion": "La guía cita ese artículo como el que fija los fines."
+    "explicacion": "La guía cita ese artículo como el que fija los fines.",
+    "dificultad": "facil"
   },
   {
     "id": "economico-035",
@@ -452,7 +486,8 @@
       "Nombra a los ministros."
     ],
     "correcta": 0,
-    "explicacion": "La guía usa la analogía de la universidad, que aporta con docencia e investigación."
+    "explicacion": "La guía usa la analogía de la universidad, que aporta con docencia e investigación.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-036",
@@ -465,7 +500,8 @@
       "Un contrato forzoso con los bancos."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al explicar los instrumentos. El precio del título depende del nominal, del plazo y de la tasa de descuento."
+    "explicacion": "La guía lo dice al explicar los instrumentos. El precio del título depende del nominal, del plazo y de la tasa de descuento.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-037",
@@ -478,7 +514,8 @@
       "La acción pauliana."
     ],
     "correcta": 0,
-    "explicacion": "Así lista la sección de fines e instrumentos, junto al objetivo primario del artículo 3."
+    "explicacion": "Así lista la sección de fines e instrumentos, junto al objetivo primario del artículo 3.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-038",
@@ -491,7 +528,8 @@
       "Reemplaza al Consejo."
     ],
     "correcta": 0,
-    "explicacion": "El Consejo recalibra la tasa para anclar expectativas."
+    "explicacion": "El Consejo recalibra la tasa para anclar expectativas.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-039",
@@ -504,7 +542,8 @@
       "No hay constitución económica dispersa."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice después de consignar ambos rechazos."
+    "explicacion": "La guía lo dice después de consignar ambos rechazos.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-040",
@@ -517,7 +556,8 @@
       "En el artículo 254 del CPC."
     ],
     "correcta": 0,
-    "explicacion": "Así lo lista la sección de orden público económico."
+    "explicacion": "Así lo lista la sección de orden público económico.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-041",
@@ -530,7 +570,8 @@
       "El rechazo del plebiscito de 2022."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al hablar de la convergencia al 3%."
+    "explicacion": "La guía lo dice al hablar de la convergencia al 3%.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-042",
@@ -543,7 +584,8 @@
       "Son una operación de mercado abierto."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo anota al explicar la flotación."
+    "explicacion": "La guía lo anota al explicar la flotación.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-043",
@@ -556,7 +598,8 @@
       "La decide cada parlamentario."
     ],
     "correcta": 0,
-    "explicacion": "Los bancos se prestan cerca de esa tasa y la traspasan de a poco."
+    "explicacion": "Los bancos se prestan cerca de esa tasa y la traspasan de a poco.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-044",
@@ -569,7 +612,8 @@
       "Autorización del tribunal ordinario."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo detalla al explicar que no se puede comprar en el mercado primario."
+    "explicacion": "La guía lo detalla al explicar que no se puede comprar en el mercado primario.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-045",
@@ -582,7 +626,8 @@
       "Forma del testamento."
     ],
     "correcta": 0,
-    "explicacion": "Menchaca lista decretos, reglamentos y circulares como potestad reglamentaria."
+    "explicacion": "Menchaca lista decretos, reglamentos y circulares como potestad reglamentaria.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-046",
@@ -595,7 +640,8 @@
       "Reemplazar la iniciativa exclusiva."
     ],
     "correcta": 0,
-    "explicacion": "Es la tercera salida chilena, junto a la potestad reglamentaria y la iniciativa exclusiva."
+    "explicacion": "Es la tercera salida chilena, junto a la potestad reglamentaria y la iniciativa exclusiva.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-047",
@@ -608,7 +654,8 @@
       "No se menciona."
     ],
     "correcta": 0,
-    "explicacion": "El apunte prefiere un rango bajo a la inflación cero o a la deflación."
+    "explicacion": "El apunte prefiere un rango bajo a la inflación cero o a la deflación.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-048",
@@ -621,7 +668,8 @@
       "Sin meta numérica."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo contrasta al fijar el rango chileno de 2% a 4%."
+    "explicacion": "La guía lo contrasta al fijar el rango chileno de 2% a 4%.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-049",
@@ -634,7 +682,8 @@
       "Se trata de un impuesto."
     ],
     "correcta": 0,
-    "explicacion": "El precio depende del valor nominal, del plazo y de la tasa de descuento unida al riesgo."
+    "explicacion": "El precio depende del valor nominal, del plazo y de la tasa de descuento unida al riesgo.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-050",
@@ -647,7 +696,8 @@
       "Lo mismo que el encaje."
     ],
     "correcta": 0,
-    "explicacion": "Desde 1999 Chile flota y el Banco no fija la paridad."
+    "explicacion": "Desde 1999 Chile flota y el Banco no fija la paridad.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-051",
@@ -660,7 +710,8 @@
       "Entrega la política monetaria al Ministro."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que la regla general se flexibiliza ante un shock sistémico, no que se derogue."
+    "explicacion": "La guía dice que la regla general se flexibiliza ante un shock sistémico, no que se derogue.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-052",
@@ -673,7 +724,8 @@
       "En el artículo 1554 del Código Civil."
     ],
     "correcta": 0,
-    "explicacion": "Así lo dice la sección de Menchaca sobre el orden público económico."
+    "explicacion": "Así lo dice la sección de Menchaca sobre el orden público económico.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-053",
@@ -686,7 +738,8 @@
       "Solo del comercio exterior privado, sin la moneda."
     ],
     "correcta": 0,
-    "explicacion": "El texto que cita la guía dice pagos internos y externos."
+    "explicacion": "El texto que cita la guía dice pagos internos y externos.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-054",
@@ -699,7 +752,8 @@
       "Es la tasa de política monetaria."
     ],
     "correcta": 0,
-    "explicacion": "El artículo 19 le da voz. La autonomía sigue siendo la idea central."
+    "explicacion": "El artículo 19 le da voz. La autonomía sigue siendo la idea central.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-055",
@@ -712,7 +766,8 @@
       "Un plazo del Código Civil."
     ],
     "correcta": 0,
-    "explicacion": "Así lo dice el pasaje del Informe de Política Monetaria."
+    "explicacion": "Así lo dice el pasaje del Informe de Política Monetaria.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-056",
@@ -725,7 +780,8 @@
       "Es una operación de mercado abierto."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que depreciar favorece exportaciones y que apreciar hace lo contrario."
+    "explicacion": "La guía dice que depreciar favorece exportaciones y que apreciar hace lo contrario.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-057",
@@ -738,7 +794,8 @@
       "Sin plebiscito, no hay Banco Central."
     ],
     "correcta": 0,
-    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge."
+    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-058",
@@ -751,7 +808,8 @@
       "El Código de Comercio."
     ],
     "correcta": 0,
-    "explicacion": "La guía separa el 108, de existencia, del 109, de facultades y prohibiciones."
+    "explicacion": "La guía separa el 108, de existencia, del 109, de facultades y prohibiciones.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-059",
@@ -764,7 +822,8 @@
       "Regula el robo con fuerza."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice antes de pasar al artículo 3, que fija los fines."
+    "explicacion": "La guía lo dice antes de pasar al artículo 3, que fija los fines.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-060",
@@ -777,7 +836,8 @@
       "La parte especial penal."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo anuncia en el lema: primera parte Menchaca, segunda Sahd."
+    "explicacion": "La guía lo anuncia en el lema: primera parte Menchaca, segunda Sahd.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e01",
@@ -790,7 +850,8 @@
       "Quedó como regla permanente con la Ley 21.253."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo del párrafo de comprensión es precisamente prestarle al gobierno dinero recién emitido. La Ley 21.253 solo abrió, con requisitos, el mercado secundario."
+    "explicacion": "El ejemplo del párrafo de comprensión es precisamente prestarle al gobierno dinero recién emitido. La Ley 21.253 solo abrió, con requisitos, el mercado secundario.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e02",
@@ -803,7 +864,8 @@
       "Exige solo la palabra del Ministro, sin acuerdo del Consejo."
     ],
     "correcta": 0,
-    "explicacion": "La regla general no se deroga. Se flexibiliza ante un shock, y la compra primaria sigue fuera."
+    "explicacion": "La regla general no se deroga. Se flexibiliza ante un shock, y la compra primaria sigue fuera.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e03",
@@ -816,7 +878,8 @@
       "La fijación de los salarios."
     ],
     "correcta": 0,
-    "explicacion": "En 1989 se suprimió el deber de propender al progreso. La especialización funcional dice que el Banco aporta al crecimiento cumpliendo esos fines, no como agencia política."
+    "explicacion": "En 1989 se suprimió el deber de propender al progreso. La especialización funcional dice que el Banco aporta al crecimiento cumpliendo esos fines, no como agencia política.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e04",
@@ -829,7 +892,8 @@
       "Un techo de 1% sin piso."
     ],
     "correcta": 0,
-    "explicacion": "Una inflación baja lubrica precios relativos. El cero y la deflación son peores, en la preferencia del apunte."
+    "explicacion": "Una inflación baja lubrica precios relativos. El cero y la deflación son peores, en la preferencia del apunte.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e05",
@@ -842,7 +906,8 @@
       "La tasa de política monetaria es el tipo de cambio."
     ],
     "correcta": 0,
-    "explicacion": "La guía la llama precio al por mayor."
+    "explicacion": "La guía la llama precio al por mayor.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e06",
@@ -855,7 +920,8 @@
       "La operación fija el dólar."
     ],
     "correcta": 0,
-    "explicacion": "El precio del título depende del nominal, del plazo y de la tasa de descuento. Un título que promete 100 puede transarse en 80 si el mercado exige más retorno."
+    "explicacion": "El precio del título depende del nominal, del plazo y de la tasa de descuento. Un título que promete 100 puede transarse en 80 si el mercado exige más retorno.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e07",
@@ -868,7 +934,8 @@
       "Encarga la paridad al Ministro, mes a mes."
     ],
     "correcta": 0,
-    "explicacion": "Apreciar hace lo contrario: encarece las exportaciones y abarata las importaciones."
+    "explicacion": "Apreciar hace lo contrario: encarece las exportaciones y abarata las importaciones.",
+    "dificultad": "medio"
   },
   {
     "id": "economico-e08",
@@ -881,7 +948,8 @@
       "La entrada de divisas reduce siempre la masa monetaria."
     ],
     "correcta": 0,
-    "explicacion": "En la recesión se invierte el movimiento: se inyecta liquidez y se gasta lo ahorrado. Las divisas que se convierten a pesos aumentan la masa monetaria."
+    "explicacion": "En la recesión se invierte el movimiento: se inyecta liquidez y se gasta lo ahorrado. Las divisas que se convierten a pesos aumentan la masa monetaria.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e09",
@@ -894,7 +962,8 @@
       "Se lo permite si la indicación es de la Comisión de Hacienda."
     ],
     "correcta": 0,
-    "explicacion": "No hay un capítulo que se llame así. Las reglas están dispersas, sobre todo en los arts. 1, 6, 7, 19, 20 y 109."
+    "explicacion": "No hay un capítulo que se llame así. Las reglas están dispersas, sobre todo en los arts. 1, 6, 7, 19, 20 y 109.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e10",
@@ -907,7 +976,8 @@
       "Dice que ganó el apruebo."
     ],
     "correcta": 0,
-    "explicacion": "La guía advierte los dos redondeos. Sigue vigente la Constitución de 1980."
+    "explicacion": "La guía advierte los dos redondeos. Sigue vigente la Constitución de 1980.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e11",
@@ -920,7 +990,8 @@
       "Fin de la flotación."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra el pasaje de los plebiscitos."
+    "explicacion": "Así cierra el pasaje de los plebiscitos.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e12",
@@ -933,7 +1004,8 @@
       "El 19 de la Ley 18.840 es el que eleva la existencia."
     ],
     "correcta": 0,
-    "explicacion": "El art. 1 de la ley fija el estatuto. El art. 3, los fines."
+    "explicacion": "El art. 1 de la ley fija el estatuto. El art. 3, los fines.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e13",
@@ -946,7 +1018,8 @@
       "Lo convierte en presidente del Consejo."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo llama voz del Ministro."
+    "explicacion": "La guía lo llama voz del Ministro.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e14",
@@ -959,7 +1032,8 @@
       "La acción pauliana y la tasa máxima convencional."
     ],
     "correcta": 0,
-    "explicacion": "Van junto al objetivo primario del art. 3."
+    "explicacion": "Van junto al objetivo primario del art. 3.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e15",
@@ -972,7 +1046,8 @@
       "A la meta del 6%, que sería el rango."
     ],
     "correcta": 0,
-    "explicacion": "El Consejo recalibra la tasa para anclar expectativas. La inflación reciente se explica por costos internos y shocks externos de oferta."
+    "explicacion": "El Consejo recalibra la tasa para anclar expectativas. La inflación reciente se explica por costos internos y shocks externos de oferta.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e16",
@@ -985,7 +1060,8 @@
       "Derogar la iniciativa exclusiva."
     ],
     "correcta": 0,
-    "explicacion": "Es la misma idea de la frase: sin disciplina en la bonanza no hay margen en la crisis."
+    "explicacion": "Es la misma idea de la frase: sin disciplina en la bonanza no hay margen en la crisis.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e17",
@@ -998,7 +1074,8 @@
       "La prohíbe el art. 3."
     ],
     "correcta": 0,
-    "explicacion": "Depreciar favorece exportaciones y encarece importaciones."
+    "explicacion": "Depreciar favorece exportaciones y encarece importaciones.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e18",
@@ -1011,7 +1088,8 @@
       "Contrato ley, promesa y compraventa."
     ],
     "correcta": 0,
-    "explicacion": "Decretos, reglamentos y circulares son la potestad reglamentaria."
+    "explicacion": "Decretos, reglamentos y circulares son la potestad reglamentaria.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e19",
@@ -1024,7 +1102,8 @@
       "El art. 1554 del Código Civil."
     ],
     "correcta": 0,
-    "explicacion": "La constitución económica está dispersa. No hay un capítulo con ese nombre."
+    "explicacion": "La constitución económica está dispersa. No hay un capítulo con ese nombre.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e20",
@@ -1037,7 +1116,8 @@
       "Entrega la iniciativa tributaria a los parlamentarios."
     ],
     "correcta": 0,
-    "explicacion": "Las normas que más cita la guía son los arts. 1, 6, 7, 19, 20 y 109."
+    "explicacion": "Las normas que más cita la guía son los arts. 1, 6, 7, 19, 20 y 109.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e21",
@@ -1050,7 +1130,8 @@
       "La encarga al presupuesto."
     ],
     "correcta": 0,
-    "explicacion": "La Reserva Federal y el Banco Central Europeo se sitúan cerca del 2%, distinto del centro chileno de 3%."
+    "explicacion": "La Reserva Federal y el Banco Central Europeo se sitúan cerca del 2%, distinto del centro chileno de 3%.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e22",
@@ -1063,7 +1144,8 @@
       "La lesión enorme del Código Civil."
     ],
     "correcta": 0,
-    "explicacion": "Si el Banco vende, contrae. El precio no lo fija el presupuesto."
+    "explicacion": "Si el Banco vende, contrae. El precio no lo fija el presupuesto.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e23",
@@ -1076,7 +1158,8 @@
       "La elaboración de la ley de presupuestos."
     ],
     "correcta": 0,
-    "explicacion": "El texto que cita la guía dice pagos internos y externos."
+    "explicacion": "El texto que cita la guía dice pagos internos y externos.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e24",
@@ -1089,7 +1172,8 @@
       "Entrega la política monetaria al Ministro."
     ],
     "correcta": 0,
-    "explicacion": "La decisión exige la mayoría de los consejeros en ejercicio."
+    "explicacion": "La decisión exige la mayoría de los consejeros en ejercicio.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e25",
@@ -1102,7 +1186,8 @@
       "Ninguna de las dos está en los apuntes."
     ],
     "correcta": 0,
-    "explicacion": "La primera parte es Menchaca. La segunda, Sahd, abre con la teoría de la regulación."
+    "explicacion": "La primera parte es Menchaca. La segunda, Sahd, abre con la teoría de la regulación.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e26",
@@ -1115,7 +1200,8 @@
       "Cómo se calcula la legítima."
     ],
     "correcta": 0,
-    "explicacion": "El hilo común de los dos apuntes es que las instituciones cambian incentivos, precios y cantidades."
+    "explicacion": "El hilo común de los dos apuntes es que las instituciones cambian incentivos, precios y cantidades.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e27",
@@ -1128,7 +1214,8 @@
       "El tipo de cambio de 1999."
     ],
     "correcta": 0,
-    "explicacion": "De ahí llega al orden público económico de la Constitución de 1980."
+    "explicacion": "De ahí llega al orden público económico de la Constitución de 1980.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e28",
@@ -1141,7 +1228,8 @@
       "Lo financia con emisión primaria."
     ],
     "correcta": 0,
-    "explicacion": "La guía agrupa gasto e impuestos dentro de esa iniciativa."
+    "explicacion": "La guía agrupa gasto e impuestos dentro de esa iniciativa.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e29",
@@ -1154,7 +1242,8 @@
       "Un contrato de compraventa de títulos."
     ],
     "correcta": 0,
-    "explicacion": "Va después del gasto y antes del sector externo."
+    "explicacion": "Va después del gasto y antes del sector externo.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e30",
@@ -1167,7 +1256,8 @@
       "La derogación de la flotación."
     ],
     "correcta": 0,
-    "explicacion": "La guía contrapone los dos movimientos."
+    "explicacion": "La guía contrapone los dos movimientos.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e31",
@@ -1180,7 +1270,8 @@
       "Prohibir las importaciones."
     ],
     "correcta": 0,
-    "explicacion": "La transmisión a los créditos de la gente no es del mismo día."
+    "explicacion": "La transmisión a los créditos de la gente no es del mismo día.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e32",
@@ -1193,7 +1284,8 @@
       "La trata como deflación."
     ],
     "correcta": 0,
-    "explicacion": "Por eso el horizonte de convergencia no es inmediato."
+    "explicacion": "Por eso el horizonte de convergencia no es inmediato.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e33",
@@ -1206,7 +1298,8 @@
       "La autonomía se derogó en 1989."
     ],
     "correcta": 0,
-    "explicacion": "Eso es la especialización funcional."
+    "explicacion": "Eso es la especialización funcional.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e34",
@@ -1219,7 +1312,8 @@
       "La regla del balance estructural, que es la que crea el Banco."
     ],
     "correcta": 0,
-    "explicacion": "El 109 es el que delimita facultades y prohibiciones, no el que lo crea."
+    "explicacion": "El 109 es el que delimita facultades y prohibiciones, no el que lo crea.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e35",
@@ -1232,7 +1326,8 @@
       "Las dos están prohibidas incluso con informe técnico."
     ],
     "correcta": 0,
-    "explicacion": "La operación de mercado abierto ordinaria también es secundaria, y puede ser con títulos del propio Banco."
+    "explicacion": "La operación de mercado abierto ordinaria también es secundaria, y puede ser con títulos del propio Banco.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e36",
@@ -1245,7 +1340,8 @@
       "Es la tasa de política monetaria."
     ],
     "correcta": 0,
-    "explicacion": "La autonomía no se pierde porque el Ministro esté en la sala."
+    "explicacion": "La autonomía no se pierde porque el Ministro esté en la sala.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e37",
@@ -1258,7 +1354,8 @@
       "Sin plebiscito, no hay Banco."
     ],
     "correcta": 0,
-    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge."
+    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e38",
@@ -1271,7 +1368,8 @@
       "Solo describen la ética personal del empresario."
     ],
     "correcta": 0,
-    "explicacion": "Por eso un impuesto, una tasa o una paridad no son adornos: mueven decisiones."
+    "explicacion": "Por eso un impuesto, una tasa o una paridad no son adornos: mueven decisiones.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e39",
@@ -1284,7 +1382,8 @@
       "Autoriza la emisión primaria."
     ],
     "correcta": 0,
-    "explicacion": "Queda después de la Constitución, no en su lugar."
+    "explicacion": "Queda después de la Constitución, no en su lugar.",
+    "dificultad": "dificil"
   },
   {
     "id": "economico-e40",
@@ -1297,6 +1396,7 @@
       "Usa el margen de la Reserva Federal, cercano al 2%, como si fuera el chileno."
     ],
     "correcta": 0,
-    "explicacion": "El centro sigue siendo 3%. Estar sobre 4% es salir del rango, no demostrar que el rango no existe."
+    "explicacion": "El centro sigue siendo 3%. Estar sobre 4% es salir del rango, no demostrar que el rango no existe.",
+    "dificultad": "dificil"
   }
 ]

@@ -10,7 +10,8 @@
       "Fijar la competencia del tribunal."
     ],
     "correcta": 0,
-    "explicacion": "La guía dice que no se elige una y se olvida la otra. El 432 describe el apoderamiento; la tentativa vuelve a la parte general, salvo una regla como el 450."
+    "explicacion": "La guía dice que no se elige una y se olvida la otra. El 432 describe el apoderamiento; la tentativa vuelve a la parte general, salvo una regla como el 450.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-002",
@@ -23,7 +24,8 @@
       "El homicidio simple."
     ],
     "correcta": 0,
-    "explicacion": "La misma regla alcanza a otros párrafos solo cuando concurren las circunstancias del inciso primero de los arts. 449 ter o 449 quáter."
+    "explicacion": "La misma regla alcanza a otros párrafos solo cuando concurren las circunstancias del inciso primero de los arts. 449 ter o 449 quáter.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-003",
@@ -36,7 +38,8 @@
       "Regula la estafa por engaño."
     ],
     "correcta": 0,
-    "explicacion": "Sin ese apoderamiento no se entra a hurto ni a robo."
+    "explicacion": "Sin ese apoderamiento no se entra a hurto ni a robo.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-004",
@@ -49,7 +52,8 @@
       "Prescinden del ánimo de lucro."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al explicar el art. 432: no hay hurto ni robo culposo."
+    "explicacion": "La guía lo dice al explicar el art. 432: no hay hurto ni robo culposo.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-005",
@@ -62,7 +66,8 @@
       "Como sinónimo de la violencia."
     ],
     "correcta": 0,
-    "explicacion": "El sentido restringido es aumentar el patrimonio en dinero. El amplio incluye el ahorro de no comprar. El provecho no patrimonial queda como tesis minoritaria de la ayudantía."
+    "explicacion": "El sentido restringido es aumentar el patrimonio en dinero. El amplio incluye el ahorro de no comprar. El provecho no patrimonial queda como tesis minoritaria de la ayudantía.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-006",
@@ -75,7 +80,8 @@
       "Se aplica el art. 450 aunque no haya apoderamiento."
     ],
     "correcta": 0,
-    "explicacion": "Así lo anota la guía al distinguir lucro y animus domini."
+    "explicacion": "Así lo anota la guía al distinguir lucro y animus domini.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-007",
@@ -88,7 +94,8 @@
       "Convierte el hecho en hurto."
     ],
     "correcta": 0,
-    "explicacion": "El escalamiento y la fuerza en las cosas no se vuelven a contar: ya calificaron el art. 440."
+    "explicacion": "El escalamiento y la fuerza en las cosas no se vuelven a contar: ya calificaron el art. 440.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-008",
@@ -101,7 +108,8 @@
       "Es una agravante."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice en el repaso de piezas que se usan al calificar."
+    "explicacion": "La guía lo dice en el repaso de piezas que se usan al calificar.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-009",
@@ -114,7 +122,8 @@
       "Al año, como falta."
     ],
     "correcta": 0,
-    "explicacion": "La guía remite el cómputo al art. 104."
+    "explicacion": "La guía remite el cómputo al art. 104.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-010",
@@ -127,7 +136,8 @@
       "Se aplica al femicidio como arrebato."
     ],
     "correcta": 0,
-    "explicacion": "La clase lo apoya en el principio de inocencia."
+    "explicacion": "La clase lo apoya en el principio de inocencia.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-011",
@@ -140,7 +150,8 @@
       "Se cuentan dos veces, también como art. 13."
     ],
     "correcta": 0,
-    "explicacion": "El vínculo que ya es elemento del femicidio íntimo no se vuelve a contar como art. 13."
+    "explicacion": "El vínculo que ya es elemento del femicidio íntimo no se vuelve a contar como art. 13.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-012",
@@ -153,7 +164,8 @@
       "1 a 540 días."
     ],
     "correcta": 0,
-    "explicacion": "El slide dice 51-50. La guía usa 51 a 60 porque los tramos avanzan de 10 en 10 y la pena siguiente parte en 61."
+    "explicacion": "El slide dice 51-50. La guía usa 51 a 60 porque los tramos avanzan de 10 en 10 y la pena siguiente parte en 61.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-013",
@@ -166,7 +178,8 @@
       "En 20 años."
     ],
     "correcta": 0,
-    "explicacion": "La prisión llega hasta 60 días. Desde 61 días empieza el presidio o la reclusión menor."
+    "explicacion": "La prisión llega hasta 60 días. Desde 61 días empieza el presidio o la reclusión menor.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-014",
@@ -179,7 +192,8 @@
       "No existe en el apunte."
     ],
     "correcta": 0,
-    "explicacion": "Así cierra el cuadro de la pena en concreto."
+    "explicacion": "Así cierra el cuadro de la pena en concreto.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-015",
@@ -192,7 +206,8 @@
       "La estafa del art. 467."
     ],
     "correcta": 0,
-    "explicacion": "La guía titula así la figura: apropiación sin violencia, sin intimidación y sin fuerza en las cosas."
+    "explicacion": "La guía titula así la figura: apropiación sin violencia, sin intimidación y sin fuerza en las cosas.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-016",
@@ -205,7 +220,8 @@
       "Es un cuasidelito."
     ],
     "correcta": 0,
-    "explicacion": "La clase lo usa para mostrar que la escala patrimonial no siempre es intuitiva."
+    "explicacion": "La clase lo usa para mostrar que la escala patrimonial no siempre es intuitiva.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-017",
@@ -218,7 +234,8 @@
       "Una tenencia lícita previa."
     ],
     "correcta": 0,
-    "explicacion": "El bien jurídico sigue siendo la propiedad, más el daño a las cosas que se rompen para entrar."
+    "explicacion": "El bien jurídico sigue siendo la propiedad, más el daño a las cosas que se rompen para entrar.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-018",
@@ -231,7 +248,8 @@
       "Porque la víctima dispone por engaño."
     ],
     "correcta": 0,
-    "explicacion": "La tesis pluriofensiva, mayoritaria en la jurisprudencia según la ayudantía, suma intimidad y seguridad. Oliver no la comparte."
+    "explicacion": "La tesis pluriofensiva, mayoritaria en la jurisprudencia según la ayudantía, suma intimidad y seguridad. Oliver no la comparte.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-019",
@@ -244,7 +262,8 @@
       "Cualquier tarjeta mostrada a la vista."
     ],
     "correcta": 0,
-    "explicacion": "La llave verdadera sustraída es otra hipótesis: corresponde y fue sustraída al poseedor legítimo."
+    "explicacion": "La llave verdadera sustraída es otra hipótesis: corresponde y fue sustraída al poseedor legítimo.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-020",
@@ -257,7 +276,8 @@
       "Da lo mismo el momento."
     ],
     "correcta": 0,
-    "explicacion": "La clase apoya ese límite en el art. 439. Después, y con inmediatez, solo entra en el robo calificado."
+    "explicacion": "La clase apoya ese límite en el art. 439. Después, y con inmediatez, solo entra en el robo calificado.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-021",
@@ -270,7 +290,8 @@
       "El hurto falta."
     ],
     "correcta": 0,
-    "explicacion": "La caption de la guía lo dice así."
+    "explicacion": "La caption de la guía lo dice así.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-022",
@@ -283,7 +304,8 @@
       "Es hurto simple."
     ],
     "correcta": 0,
-    "explicacion": "Así lo anota el cuadro del robo con violencia."
+    "explicacion": "Así lo anota el cuadro del robo con violencia.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-023",
@@ -296,7 +318,8 @@
       "Solo castiga al funcionario."
     ],
     "correcta": 0,
-    "explicacion": "La ayudantía la lee como delito contra la libertad con la pena del robo."
+    "explicacion": "La ayudantía la lee como delito contra la libertad con la pena del robo.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-024",
@@ -309,7 +332,8 @@
       "Exige escalamiento."
     ],
     "correcta": 0,
-    "explicacion": "La víctima no alcanza a reaccionar y sí se entera, como en el lanzazo. La doctrina nacional lo trata como un hurto agravado por esa modalidad."
+    "explicacion": "La víctima no alcanza a reaccionar y sí se entera, como en el lanzazo. La doctrina nacional lo trata como un hurto agravado por esa modalidad.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-025",
@@ -322,7 +346,8 @@
       "Pierde la vida."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo contrario es el hurto, donde no entrega: le quitan la cosa."
+    "explicacion": "El ejemplo contrario es el hurto, donde no entrega: le quitan la cosa.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-026",
@@ -335,7 +360,8 @@
       "Hay violencia en las personas."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía es el cajero que se queda con el depósito que recibió para enterar."
+    "explicacion": "El ejemplo de la guía es el cajero que se queda con el depósito que recibió para enterar.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-027",
@@ -348,7 +374,8 @@
       "La muerte de la víctima."
     ],
     "correcta": 0,
-    "explicacion": "El incumplimiento contractual, dice la clase, se denuncia a menudo como estafa y no lo es."
+    "explicacion": "El incumplimiento contractual, dice la clase, se denuncia a menudo como estafa y no lo es.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-028",
@@ -361,7 +388,8 @@
       "Tiene que ser dinero del Fisco."
     ],
     "correcta": 0,
-    "explicacion": "En hurto y robo el objeto es siempre cosa corporal, mueble y ajena."
+    "explicacion": "En hurto y robo el objeto es siempre cosa corporal, mueble y ajena.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-029",
@@ -374,7 +402,8 @@
       "Un delito de funcionario."
     ],
     "correcta": 0,
-    "explicacion": "La guía pide distinguir vida dependiente e independiente para no tratar igual el aborto y la muerte de quien ya nació."
+    "explicacion": "La guía pide distinguir vida dependiente e independiente para no tratar igual el aborto y la muerte de quien ya nació.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-030",
@@ -387,7 +416,8 @@
       "El infanticidio, con plazo fijo de 48 horas."
     ],
     "correcta": 0,
-    "explicacion": "El apunte no fija plazo ni pena del infanticidio. No hay que inventarlos."
+    "explicacion": "El apunte no fija plazo ni pena del infanticidio. No hay que inventarlos.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-031",
@@ -400,7 +430,8 @@
       "Prisión de 1 a 60 días."
     ],
     "correcta": 0,
-    "explicacion": "El n.° 1, calificado, sube de presidio mayor en su grado máximo a presidio perpetuo."
+    "explicacion": "El n.° 1, calificado, sube de presidio mayor en su grado máximo a presidio perpetuo.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-032",
@@ -413,7 +444,8 @@
       "El auxilio también es impune."
     ],
     "correcta": 0,
-    "explicacion": "El auxilio al suicidio sí se castiga. En la ayudantía, la muerte del otro es condición objetiva de punibilidad."
+    "explicacion": "El auxilio al suicidio sí se castiga. En la ayudantía, la muerte del otro es condición objetiva de punibilidad.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-033",
@@ -426,7 +458,8 @@
       "Un plazo de viabilidad que el cuaderno fija en 24 semanas."
     ],
     "correcta": 0,
-    "explicacion": "La guía pide no inventar plazos de viabilidad que el cuaderno no da."
+    "explicacion": "La guía pide no inventar plazos de viabilidad que el cuaderno no da.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-034",
@@ -439,7 +472,8 @@
       "La mayoría de edad."
     ],
     "correcta": 0,
-    "explicacion": "El Pacto de San José y la ley 20.120 protegen desde la concepción. La clase fija como mayoritaria la anidación."
+    "explicacion": "El Pacto de San José y la ley 20.120 protegen desde la concepción. La clase fija como mayoritaria la anidación.",
+    "dificultad": "facil"
   },
   {
     "id": "penal-035",
@@ -452,7 +486,8 @@
       "El cohecho."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo usa en concurso real con el femicidio cuando mueren la mujer y el nasciturus."
+    "explicacion": "La guía lo usa en concurso real con el femicidio cuando mueren la mujer y el nasciturus.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-036",
@@ -465,7 +500,8 @@
       "La libertad sexual."
     ],
     "correcta": 0,
-    "explicacion": "El particular que paga puede tener su propio tipo y no ser un simple cómplice."
+    "explicacion": "El particular que paga puede tener su propio tipo y no ser un simple cómplice.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-037",
@@ -478,7 +514,8 @@
       "Cualquier particular."
     ],
     "correcta": 0,
-    "explicacion": "Notarios, conservadores, receptores y empleados a honorarios pueden ser empleados penales y no serlo para el Estatuto. El cargo de elección popular no obsta."
+    "explicacion": "Notarios, conservadores, receptores y empleados a honorarios pueden ser empleados penales y no serlo para el Estatuto. El cargo de elección popular no obsta.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-038",
@@ -491,7 +528,8 @@
       "No corre nunca."
     ],
     "correcta": 0,
-    "explicacion": "Si dentro de los seis meses asume otro cargo con facultades de dirección sobre el anterior, el plazo corre desde que cesa en este último."
+    "explicacion": "Si dentro de los seis meses asume otro cargo con facultades de dirección sobre el anterior, el plazo corre desde que cesa en este último.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-039",
@@ -504,7 +542,8 @@
       "No existe ejemplo en el apunte."
     ],
     "correcta": 0,
-    "explicacion": "El ejemplo de la guía es la prevaricación del juez. El impropio sí tiene tipo común, como la malversación frente al hurto."
+    "explicacion": "El ejemplo de la guía es la prevaricación del juez. El impropio sí tiene tipo común, como la malversación frente al hurto.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-040",
@@ -517,7 +556,8 @@
       "Remite al art. 1554."
     ],
     "correcta": 0,
-    "explicacion": "La contemporánea prefiere la incomunicabilidad extrema. Hay fallos de comunicabilidad extrema en el fraude al Fisco."
+    "explicacion": "La contemporánea prefiere la incomunicabilidad extrema. Hay fallos de comunicabilidad extrema en el fraude al Fisco.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-041",
@@ -530,7 +570,8 @@
       "La estafa se pena como crimen de perpetuo."
     ],
     "correcta": 0,
-    "explicacion": "El Anteproyecto de 2005 quería bajar ese robo por debajo del homicidio simple. La guía lo consigna como crítica, no como derecho vigente."
+    "explicacion": "El Anteproyecto de 2005 quería bajar ese robo por debajo del homicidio simple. La guía lo consigna como crítica, no como derecho vigente.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-042",
@@ -543,7 +584,8 @@
       "Solo si hay funcionario."
     ],
     "correcta": 0,
-    "explicacion": "Comparten el bien jurídico propiedad, más el daño a las cosas en el robo con fuerza."
+    "explicacion": "Comparten el bien jurídico propiedad, más el daño a las cosas en el robo con fuerza.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-043",
@@ -556,7 +598,8 @@
       "La vida del nasciturus."
     ],
     "correcta": 0,
-    "explicacion": "La estafa, en cambio, admite disposición sobre un objeto inmaterial."
+    "explicacion": "La estafa, en cambio, admite disposición sobre un objeto inmaterial.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-044",
@@ -569,7 +612,8 @@
       "Que la víctima no disponga."
     ],
     "correcta": 0,
-    "explicacion": "La doctrina clásica pedía puesta en escena. Hoy se discute cuánto basta, pero el apunte exige entidad."
+    "explicacion": "La doctrina clásica pedía puesta en escena. Hoy se discute cuánto basta, pero el apunte exige entidad.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-045",
@@ -582,7 +626,8 @@
       "Convierte el hecho en robo."
     ],
     "correcta": 0,
-    "explicacion": "El art. 467 lo dice: provecho patrimonial para sí o para un tercero."
+    "explicacion": "El art. 467 lo dice: provecho patrimonial para sí o para un tercero.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-046",
@@ -595,7 +640,8 @@
       "El art. 450."
     ],
     "correcta": 0,
-    "explicacion": "La vida es de disponibilidad casi nula. El cuerpo, en cambio, es más disponible."
+    "explicacion": "La vida es de disponibilidad casi nula. El cuerpo, en cambio, es más disponible.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-047",
@@ -608,7 +654,8 @@
       "No está en el programa."
     ],
     "correcta": 0,
-    "explicacion": "La ayudantía critica que los cuasidelitos se resuelvan casi solo con los arts. 490 y 492."
+    "explicacion": "La ayudantía critica que los cuasidelitos se resuelvan casi solo con los arts. 490 y 492.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-048",
@@ -621,7 +668,8 @@
       "Reservada al funcionario del art. 260."
     ],
     "correcta": 0,
-    "explicacion": "Las víctimas indirectas pueden denunciar. El titular del derecho es la persona misma."
+    "explicacion": "Las víctimas indirectas pueden denunciar. El titular del derecho es la persona misma.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-049",
@@ -634,7 +682,8 @@
       "El art. 432."
     ],
     "correcta": 0,
-    "explicacion": "Están en el Título V del Libro II y en el párrafo 4 del Título III."
+    "explicacion": "Están en el Título V del Libro II y en el párrafo 4 del Título III.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-050",
@@ -647,7 +696,8 @@
       "La prescripción corre solo desde el hecho, sin el cese."
     ],
     "correcta": 0,
-    "explicacion": "La guía sitúa esa ley como el giro de la respuesta penal, que sigue siendo subsidiaria de la administrativa."
+    "explicacion": "La guía sitúa esa ley como el giro de la respuesta penal, que sigue siendo subsidiaria de la administrativa.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-051",
@@ -660,7 +710,8 @@
       "Rige el art. 450."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo dice al abrir los delitos de funcionarios."
+    "explicacion": "La guía lo dice al abrir los delitos de funcionarios.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-052",
@@ -673,7 +724,8 @@
       "La estafa entre particulares."
     ],
     "correcta": 0,
-    "explicacion": "Es agravante específica de esos párrafos, no una asociación ilícita."
+    "explicacion": "Es agravante específica de esos párrafos, no una asociación ilícita.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-053",
@@ -686,7 +738,8 @@
       "El aborto."
     ],
     "correcta": 0,
-    "explicacion": "El fraude al Fisco, en una de las lecturas, queda en estafa si falta la cualidad."
+    "explicacion": "El fraude al Fisco, en una de las lecturas, queda en estafa si falta la cualidad.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-054",
@@ -699,7 +752,8 @@
       "El Banco Central y el Fisco."
     ],
     "correcta": 0,
-    "explicacion": "El art. 64 no resuelve si la cualidad se comunica: habla de circunstancias personales y de las de ejecución."
+    "explicacion": "El art. 64 no resuelve si la cualidad se comunica: habla de circunstancias personales y de las de ejecución.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-055",
@@ -712,7 +766,8 @@
       "Un delito de funcionario."
     ],
     "correcta": 0,
-    "explicacion": "El Anteproyecto quería convertir la sorpresa en agravante del hurto. La guía distingue esa propuesta del derecho vigente."
+    "explicacion": "El Anteproyecto quería convertir la sorpresa en agravante del hurto. La guía distingue esa propuesta del derecho vigente.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-056",
@@ -725,7 +780,8 @@
       "Una falta del art. 494."
     ],
     "correcta": 0,
-    "explicacion": "Así lo dice la clase al cerrar la estafa."
+    "explicacion": "Así lo dice la clase al cerrar la estafa.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-057",
@@ -738,7 +794,8 @@
       "Se aplica el art. 450."
     ],
     "correcta": 0,
-    "explicacion": "La clase deja discutido si, además del provecho típico, se exige lucro."
+    "explicacion": "La clase deja discutido si, además del provecho típico, se exige lucro.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-058",
@@ -751,7 +808,8 @@
       "Deroga el art. 391."
     ],
     "correcta": 0,
-    "explicacion": "La protección es diferencial. El aborto tiene pena menor que matar a un nacido."
+    "explicacion": "La protección es diferencial. El aborto tiene pena menor que matar a un nacido.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-059",
@@ -764,7 +822,8 @@
       "Los días del art. 494 bis."
     ],
     "correcta": 0,
-    "explicacion": "Por eso el cuadro tiene seis columnas y no una sola cifra por grado."
+    "explicacion": "Por eso el cuadro tiene seis columnas y no una sola cifra por grado.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-060",
@@ -777,7 +836,8 @@
       "No abrir el Código."
     ],
     "correcta": 0,
-    "explicacion": "El párrafo de comprensión de esa sección lo dice de forma expresa."
+    "explicacion": "El párrafo de comprensión de esa sección lo dice de forma expresa.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e01",
@@ -790,7 +850,8 @@
       "Exige que la cosa ya haya salido del lugar."
     ],
     "correcta": 0,
-    "explicacion": "La misma regla alcanza a otros párrafos solo cuando concurren las circunstancias del inciso primero de los arts. 449 ter o 449 quáter. El hurto simple no está en esa lista por el solo hecho de ser hurto."
+    "explicacion": "La misma regla alcanza a otros párrafos solo cuando concurren las circunstancias del inciso primero de los arts. 449 ter o 449 quáter. El hurto simple no está en esa lista por el solo hecho de ser hurto.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e02",
@@ -803,7 +864,8 @@
       "Es apropiación indebida, porque tuvo la maleta en las manos."
     ],
     "correcta": 0,
-    "explicacion": "Sin dolo de apoderarse de cosa ajena no se entra al art. 432."
+    "explicacion": "Sin dolo de apoderarse de cosa ajena no se entra al art. 432.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e03",
@@ -816,7 +878,8 @@
       "Convierte el hecho en robo con violencia."
     ],
     "correcta": 0,
-    "explicacion": "El lucro amplio de la jurisprudencia es cualquier utilidad avaluable del sujeto, no el provecho de un tercero sin nada para el autor."
+    "explicacion": "El lucro amplio de la jurisprudencia es cualquier utilidad avaluable del sujeto, no el provecho de un tercero sin nada para el autor.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e04",
@@ -829,7 +892,8 @@
       "Trata el disfraz como atenuante del art. 11 número 5."
     ],
     "correcta": 0,
-    "explicacion": "El escalamiento y la fuerza en las cosas ya están en el tipo. El disfraz, no."
+    "explicacion": "El escalamiento y la fuerza en las cosas ya están en el tipo. El disfraz, no.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e05",
@@ -842,7 +906,8 @@
       "La trata como agravante."
     ],
     "correcta": 0,
-    "explicacion": "Hay que leer el círculo que el artículo realmente cubre, no extenderlo."
+    "explicacion": "Hay que leer el círculo que el artículo realmente cubre, no extenderlo.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e06",
@@ -855,7 +920,8 @@
       "Lo deja impune."
     ],
     "correcta": 0,
-    "explicacion": "Después, y con inmediatez, solo entra en el calificado. El encabezado del 433 no es regla general."
+    "explicacion": "Después, y con inmediatez, solo entra en el calificado. El encabezado del 433 no es regla general.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e07",
@@ -868,7 +934,8 @@
       "La deja en hurto."
     ],
     "correcta": 0,
-    "explicacion": "La extorsión reformada en 2023 es la que no exige la inmediatez del 436, cuando se constriñe a una disposición patrimonial."
+    "explicacion": "La extorsión reformada en 2023 es la que no exige la inmediatez del 436, cuando se constriñe a una disposición patrimonial.",
+    "dificultad": "medio"
   },
   {
     "id": "penal-e08",
@@ -881,7 +948,8 @@
       "Es apropiación indebida."
     ],
     "correcta": 0,
-    "explicacion": "La ayudantía la lee como delito contra la libertad con la pena del robo."
+    "explicacion": "La ayudantía la lee como delito contra la libertad con la pena del robo.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e09",
@@ -894,7 +962,8 @@
       "Hurto falta del art. 494 bis, siempre."
     ],
     "correcta": 0,
-    "explicacion": "La doctrina nacional lo trata como un hurto agravado por esa modalidad. El lanzazo es el ejemplo: se entera y no alcanza a reaccionar."
+    "explicacion": "La doctrina nacional lo trata como un hurto agravado por esa modalidad. El lanzazo es el ejemplo: se entera y no alcanza a reaccionar.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e10",
@@ -907,7 +976,8 @@
       "Llama apropiación indebida al primero, porque el reloj estuvo un momento en sus manos."
     ],
     "correcta": 0,
-    "explicacion": "El incumplimiento de un contrato, sin ese engaño bastante, se denuncia a menudo como estafa y no lo es."
+    "explicacion": "El incumplimiento de un contrato, sin ese engaño bastante, se denuncia a menudo como estafa y no lo es.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e11",
@@ -920,7 +990,8 @@
       "Es cohecho."
     ],
     "correcta": 0,
-    "explicacion": "La clase no transcribe el artículo. Fija los elementos: tenencia previa y deber de devolver o destinar."
+    "explicacion": "La clase no transcribe el artículo. Fija los elementos: tenencia previa y deber de devolver o destinar.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e12",
@@ -933,7 +1004,8 @@
       "Es robo por sorpresa."
     ],
     "correcta": 0,
-    "explicacion": "Hacen falta engaño, error, disposición y perjuicio. El provecho puede ser para un tercero."
+    "explicacion": "Hacen falta engaño, error, disposición y perjuicio. El provecho puede ser para un tercero.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e13",
@@ -946,7 +1018,8 @@
       "La convierte en homicidio."
     ],
     "correcta": 0,
-    "explicacion": "También deja discutido si, además del provecho típico, se exige lucro."
+    "explicacion": "También deja discutido si, además del provecho típico, se exige lucro.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e14",
@@ -959,7 +1032,8 @@
       "Los pone en presidio mayor."
     ],
     "correcta": 0,
-    "explicacion": "Los tramos de la prisión avanzan de 10 en 10 y la pena siguiente empieza en 61. Por eso la guía no copia el 51-50."
+    "explicacion": "Los tramos de la prisión avanzan de 10 en 10 y la pena siguiente empieza en 61. Por eso la guía no copia el 51-50.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e15",
@@ -972,7 +1046,8 @@
       "La misma regla del art. 2332, cuatro años."
     ],
     "correcta": 0,
-    "explicacion": "No hay que invertir los plazos."
+    "explicacion": "No hay que invertir los plazos.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e16",
@@ -985,7 +1060,8 @@
       "Que las dos penas son multa."
     ],
     "correcta": 0,
-    "explicacion": "El Anteproyecto quería invertir esa relación. La guía lo consigna como crítica."
+    "explicacion": "El Anteproyecto quería invertir esa relación. La guía lo consigna como crítica.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e17",
@@ -998,7 +1074,8 @@
       "Convierte el hecho en homicidio culposo."
     ],
     "correcta": 0,
-    "explicacion": "La irreprochable conducta anterior es otra atenuante, y cae con condena firme, no con una denuncia."
+    "explicacion": "La irreprochable conducta anterior es otra atenuante, y cae con condena firme, no con una denuncia.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e18",
@@ -1011,7 +1088,8 @@
       "Infanticidio con un plazo de 48 horas que el cuaderno no trae."
     ],
     "correcta": 0,
-    "explicacion": "El art. 342 número 1, aborto con violencia y sin consentimiento, tiene presidio mayor en su grado mínimo, y la guía lo usa en concurso con el femicidio cuando mueren la mujer y el nasciturus."
+    "explicacion": "El art. 342 número 1, aborto con violencia y sin consentimiento, tiene presidio mayor en su grado mínimo, y la guía lo usa en concurso con el femicidio cuando mueren la mujer y el nasciturus.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e19",
@@ -1024,7 +1102,8 @@
       "Trata la vida como bien disponible."
     ],
     "correcta": 0,
-    "explicacion": "No hay eutanasia libre en el apunte. El cuerpo es más disponible que la vida."
+    "explicacion": "No hay eutanasia libre en el apunte. El cuerpo es más disponible que la vida.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e20",
@@ -1037,7 +1116,8 @@
       "Al primero, porque está conectado."
     ],
     "correcta": 0,
-    "explicacion": "Los signos de la ayudantía incluyen ausencia de movimiento, apnea y cese del tronco. No basta que deje de latir el corazón."
+    "explicacion": "Los signos de la ayudantía incluyen ausencia de movimiento, apnea y cese del tronco. No basta que deje de latir el corazón.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e21",
@@ -1050,7 +1130,8 @@
       "La cefalización como única tesis de la clase."
     ],
     "correcta": 0,
-    "explicacion": "La protección es diferencial. El aborto tiene pena menor que matar a un nacido."
+    "explicacion": "La protección es diferencial. El aborto tiene pena menor que matar a un nacido.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e22",
@@ -1063,7 +1144,8 @@
       "Nunca un notario."
     ],
     "correcta": 0,
-    "explicacion": "Notarios, conservadores, receptores y honorarios pueden ser empleados penales y no serlo para el Estatuto. El cargo de elección popular no obsta."
+    "explicacion": "Notarios, conservadores, receptores y honorarios pueden ser empleados penales y no serlo para el Estatuto. El cargo de elección popular no obsta.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e23",
@@ -1076,7 +1158,8 @@
       "Usa los cuatro años del art. 2332."
     ],
     "correcta": 0,
-    "explicacion": "Si dentro de los seis meses asume otro cargo con facultades de dirección sobre el anterior, el plazo corre desde que cesa en este último."
+    "explicacion": "Si dentro de los seis meses asume otro cargo con facultades de dirección sobre el anterior, el plazo corre desde que cesa en este último.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e24",
@@ -1089,7 +1172,8 @@
       "Se comunica la cualidad de pleno derecho, sin tesis en contra."
     ],
     "correcta": 0,
-    "explicacion": "El impropio sí tiene tipo común: la malversación frente al hurto o la apropiación, y el fraude al Fisco, en una lectura, frente a la estafa."
+    "explicacion": "El impropio sí tiene tipo común: la malversación frente al hurto o la apropiación, y el fraude al Fisco, en una lectura, frente a la estafa.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e25",
@@ -1102,7 +1186,8 @@
       "Prohíbe toda cooperación."
     ],
     "correcta": 0,
-    "explicacion": "La contemporánea prefiere la incomunicabilidad extrema. El art. 64 habla de circunstancias personales y de las de ejecución, y la guía dice que no zanja el problema."
+    "explicacion": "La contemporánea prefiere la incomunicabilidad extrema. El art. 64 habla de circunstancias personales y de las de ejecución, y la guía dice que no zanja el problema.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e26",
@@ -1115,7 +1200,8 @@
       "La agravante solo existe si hay asociación ilícita."
     ],
     "correcta": 0,
-    "explicacion": "Es agravante específica, no el tipo de asociación."
+    "explicacion": "Es agravante específica, no el tipo de asociación.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e27",
@@ -1128,7 +1214,8 @@
       "No, porque el robo con fuerza es una estafa."
     ],
     "correcta": 0,
-    "explicacion": "El robo con fuerza suma el daño a las cosas. El bien de base sigue siendo la propiedad."
+    "explicacion": "El robo con fuerza suma el daño a las cosas. El bien de base sigue siendo la propiedad.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e28",
@@ -1141,7 +1228,8 @@
       "Prescribe al año."
     ],
     "correcta": 0,
-    "explicacion": "El cómputo no parte del día del hecho antiguo, sino del cumplimiento o de la prescripción de esa condena."
+    "explicacion": "El cómputo no parte del día del hecho antiguo, sino del cumplimiento o de la prescripción de esa condena.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e29",
@@ -1154,7 +1242,8 @@
       "La trata como agravante."
     ],
     "correcta": 0,
-    "explicacion": "Los celos, en cambio, no son arrebato."
+    "explicacion": "Los celos, en cambio, no son arrebato.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e30",
@@ -1167,7 +1256,8 @@
       "Exige ganzúa en los dos casos."
     ],
     "correcta": 0,
-    "explicacion": "También es falsa la que no corresponde, la maestra y la extraviada o retenida."
+    "explicacion": "También es falsa la que no corresponde, la maestra y la extraviada o retenida.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e31",
@@ -1180,7 +1270,8 @@
       "Porque la víctima dispone por engaño."
     ],
     "correcta": 0,
-    "explicacion": "La profesora, en la ayudantía, usa la pluriofensividad para la carpa mientras haya gente. Oliver, atado al resguardo de una casa, no."
+    "explicacion": "La profesora, en la ayudantía, usa la pluriofensividad para la carpa mientras haya gente. Oliver, atado al resguardo de una casa, no.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e32",
@@ -1193,7 +1284,8 @@
       "Manda ir a la estafa."
     ],
     "correcta": 0,
-    "explicacion": "Así está en la caption de la guía."
+    "explicacion": "Así está en la caption de la guía.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e33",
@@ -1206,7 +1298,8 @@
       "Lo saca de las faltas y lo deja en crimen siempre."
     ],
     "correcta": 0,
-    "explicacion": "La guía lo usa para mostrar que la escala patrimonial no es intuitiva. A veces la pena del hurto supera la del robo con fuerza."
+    "explicacion": "La guía lo usa para mostrar que la escala patrimonial no es intuitiva. A veces la pena del hurto supera la del robo con fuerza.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e34",
@@ -1219,7 +1312,8 @@
       "Una falta del art. 494."
     ],
     "correcta": 0,
-    "explicacion": "No es la regla del art. 450."
+    "explicacion": "No es la regla del art. 450.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e35",
@@ -1232,7 +1326,8 @@
       "Lo condiciona al art. 450."
     ],
     "correcta": 0,
-    "explicacion": "Las víctimas indirectas pueden denunciar. La acción es pública."
+    "explicacion": "Las víctimas indirectas pueden denunciar. La acción es pública.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e36",
@@ -1245,7 +1340,8 @@
       "No está en el programa."
     ],
     "correcta": 0,
-    "explicacion": "Los cuasidelitos, dice esa crítica, se resuelven casi solo con los arts. 490 y 492."
+    "explicacion": "Los cuasidelitos, dice esa crítica, se resuelven casi solo con los arts. 490 y 492.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e37",
@@ -1258,7 +1354,8 @@
       "Los trata como faltas."
     ],
     "correcta": 0,
-    "explicacion": "Desde la ley 21.121 la respuesta penal de la corrupción crece, y sigue siendo subsidiaria de la administrativa, sin prejudicialidad."
+    "explicacion": "Desde la ley 21.121 la respuesta penal de la corrupción crece, y sigue siendo subsidiaria de la administrativa, sin prejudicialidad.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e38",
@@ -1271,7 +1368,8 @@
       "Banco y Fisco."
     ],
     "correcta": 0,
-    "explicacion": "El cohecho, la malversación y el fraude al Fisco protegen el ejercicio público y los caudales."
+    "explicacion": "El cohecho, la malversación y el fraude al Fisco protegen el ejercicio público y los caudales.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e39",
@@ -1284,7 +1382,8 @@
       "Infanticidio, aunque la víctima tenga cuarenta años."
     ],
     "correcta": 0,
-    "explicacion": "La pena que lee la ayudantía es presidio mayor en su grado medio a máximo. El número 1 sube hasta el presidio perpetuo."
+    "explicacion": "La pena que lee la ayudantía es presidio mayor en su grado medio a máximo. El número 1 sube hasta el presidio perpetuo.",
+    "dificultad": "dificil"
   },
   {
     "id": "penal-e40",
@@ -1297,6 +1396,7 @@
       "Copia el slide 51-50."
     ],
     "correcta": 0,
-    "explicacion": "Por eso no se puede contestar «presidio menor medio» sin decir el tramo interior."
+    "explicacion": "Por eso no se puede contestar «presidio menor medio» sin decir el tramo interior.",
+    "dificultad": "dificil"
   }
 ]
