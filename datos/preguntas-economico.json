@@ -1,1402 +1,3362 @@
 [
-  {
-    "id": "economico-001",
-    "tema": "Introducción",
-    "enunciado": "El hilo de los apuntes de Menchaca y Sahd es que las instituciones:",
-    "opciones": [
-      "Cambian incentivos, precios y cantidades.",
-      "Fijan el precio de cada bien por decreto.",
-      "Reemplazan el mercado por un plan único.",
-      "Solo describen la ética personal del empresario."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía abre con la escasez y llega al orden público económico: las normas mueven incentivos, precios y cantidades.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-002",
-    "tema": "Introducción",
-    "enunciado": "El punto de partida del apunte de Menchaca es:",
-    "opciones": [
-      "El problema de la escasez.",
-      "La autonomía del Banco Central.",
-      "El presupuesto de la Nación.",
-      "El tipo de cambio flotante."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía dice que el apunte parte de la escasez y llega a la Constitución de 1980.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-003",
-    "tema": "Autoridades",
-    "enunciado": "Una de las salidas chilenas al dilema entre deliberación y velocidad de los mercados es:",
-    "opciones": [
-      "Conservar la iniciativa exclusiva del Presidente.",
-      "Dejar que cualquier parlamentario cree impuestos por indicación.",
-      "Suprimir la potestad reglamentaria.",
-      "Entregar la política fiscal al Banco Central."
-    ],
-    "correcta": 0,
-    "explicacion": "El apunte señala potestad reglamentaria, iniciativa exclusiva y comisiones de Hacienda.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-004",
-    "tema": "Banco Central",
-    "enunciado": "El Banco Central, según la guía, no es un ministerio porque:",
-    "opciones": [
-      "La Constitución y la Ley 18.840 le dan autonomía y le prohíben financiar al Fisco por la vía fácil.",
-      "Depende jerárquicamente del Ministro de Hacienda.",
-      "Puede emitir para cubrir el déficit sin límite.",
-      "Fija los impuestos."
-    ],
-    "correcta": 0,
-    "explicacion": "El párrafo de comprensión lo dice con el ejemplo del préstamo al gobierno recién emitido.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-005",
-    "tema": "Banco Central",
-    "enunciado": "¿Por qué prestar al Fisco dinero recién emitido, sin respaldo, es el ejemplo que la guía rechaza?",
-    "opciones": [
-      "Porque aumenta el dinero y empuja la inflación.",
-      "Porque está prohibido comprar títulos en el mercado secundario.",
-      "Porque el Banco no puede tener consejeros.",
-      "Porque la Ley 21.253 derogó la autonomía."
-    ],
-    "correcta": 0,
-    "explicacion": "Ese es el ejemplo del párrafo de comprensión del Banco Central.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-006",
-    "tema": "Banco Central",
-    "enunciado": "El artículo 3 de la Ley 18.840 fija como fines:",
-    "opciones": [
-      "La estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos.",
-      "El progreso económico como deber principal.",
-      "La recaudación de impuestos.",
-      "La elaboración del presupuesto."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo cita así. En 1989 se suprimió el deber de propender al progreso de la economía.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-007",
-    "tema": "Banco Central",
-    "enunciado": "El artículo 108 de la Constitución:",
-    "opciones": [
-      "Eleva la existencia del instituto emisor.",
-      "Fija la tasa de política monetaria.",
-      "Prohíbe el encaje bancario.",
-      "Crea el Servicio de Impuestos Internos."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía reparte: el 108 existencia, el 109 facultades y prohibiciones, la Ley 18.840 el estatuto.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-008",
-    "tema": "Banco Central",
-    "enunciado": "El artículo 109 de la Constitución:",
-    "opciones": [
-      "Delimita las facultades financieras del Banco y sus prohibiciones.",
-      "Autoriza al Banco a comprar deuda fiscal en el mercado primario.",
-      "Entrega al Banco la iniciativa de los impuestos.",
-      "Deroga la Ley 18.840."
-    ],
-    "correcta": 0,
-    "explicacion": "Así lo resume la guía al lado del artículo 1 de la Ley 18.840.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-009",
-    "tema": "Banco Central",
-    "enunciado": "La Ley 21.253 permitió, en la crisis del COVID-19:",
-    "opciones": [
-      "Comprar en el mercado secundario títulos de deuda del Fisco, con requisitos, y no en el primario.",
-      "Comprar deuda fiscal en el mercado primario.",
-      "Financiar el déficit con emisión directa.",
-      "Derogar el artículo 109."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía dice que la regla general no se deroga: se flexibiliza ante un shock, con acuerdo fundado e informe técnico.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-010",
-    "tema": "Banco Central",
-    "enunciado": "El Ministro de Hacienda, según el artículo 19 de la Ley 18.840:",
-    "opciones": [
-      "Puede asistir al Consejo y hacer uso de la palabra.",
-      "Tiene voto dirimente en la tasa de política monetaria.",
-      "Nombra y remueve libremente a los consejeros.",
-      "Aprueba el presupuesto del Banco como si fuera un servicio."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo menciona como voz, no como jefe del instituto.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-011",
-    "tema": "Plebiscitos",
-    "enunciado": "La propuesta de la Convención Constitucional fue rechazada el 4 de septiembre de 2022. El apunte consigna:",
-    "opciones": [
-      "61,86% de rechazo y 38,14% de apruebo, y también el redondeo 62% y 38%.",
-      "Un único porcentaje, sin redondeo alternativo.",
-      "55,76% de rechazo.",
-      "La aprobación por mayoría simple."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía advierte los dos redondeos. El otro porcentaje es el del Consejo, en diciembre de 2023.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-012",
-    "tema": "Plebiscitos",
-    "enunciado": "El rechazo de las dos propuestas constitucionales lo lee el apunte como:",
-    "opciones": [
-      "Ratificación de la autonomía del Banco Central, de la iniciativa exclusiva y de la responsabilidad fiscal.",
-      "Mandato de financiar al Fisco con emisión.",
-      "Derogación de la Constitución de 1980.",
-      "Fin del tipo de cambio flotante."
-    ],
-    "correcta": 0,
-    "explicacion": "Sigue vigente la Constitución de 1980. Esa es la lectura del apunte.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-013",
-    "tema": "Inflación",
-    "enunciado": "La meta de inflación que el apunte fija para Chile es:",
-    "opciones": [
-      "3%, con un margen de un punto, esto es entre 2% y 4%.",
-      "Inflación cero.",
-      "1% a 3% como meta legal rígida, sin el 3% de centro.",
-      "La misma meta del 2% de la Reserva Federal, sin rango propio."
-    ],
-    "correcta": 0,
-    "explicacion": "El apunte habla de un rango habitual de 1% a 3% como preferible a la deflación y, más adelante, fija la meta chilena en 3% con un punto de margen.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-014",
-    "tema": "Inflación",
-    "enunciado": "¿Por qué el apunte prefiere una inflación baja y no la inflación cero?",
-    "opciones": [
-      "Porque una inflación moderada lubrica los precios relativos y estimula la inversión.",
-      "Porque la inflación alta reduce siempre el tipo de cambio.",
-      "Porque el artículo 3 ordena maximizar la inflación.",
-      "Porque la deflación aumenta el empleo de forma automática."
-    ],
-    "correcta": 0,
-    "explicacion": "Así lo explica la sección de fines e instrumentos.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-015",
-    "tema": "Política monetaria",
-    "enunciado": "Si el Banco Central vende títulos en operaciones de mercado abierto:",
-    "opciones": [
-      "Saca dinero y contrae.",
-      "Entrega liquidez y expande.",
-      "Fija el precio del dólar.",
-      "Compra deuda en el mercado primario."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo dice al revés para la compra: comprar entrega liquidez. Vender contrae.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-016",
-    "tema": "Política monetaria",
-    "enunciado": "La tasa de política monetaria es:",
-    "opciones": [
-      "La tasa de las operaciones del Banco con los bancos, a un día, no la tasa que la banca cobra a sus clientes.",
-      "La tasa máxima convencional.",
-      "El encaje que cada banco debe guardar.",
-      "El tipo de cambio oficial."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía la llama precio al por mayor. La transmisión a créditos y depósitos no es instantánea.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-017",
-    "tema": "Política monetaria",
-    "enunciado": "El Banco usa la tasa de política monetaria para:",
-    "opciones": [
-      "Llevar la inflación proyectada al 3% anual, dentro del rango de 2% a 4%.",
-      "Fijar el presupuesto fiscal.",
-      "Determinar el impuesto a la renta.",
-      "Prohibir las importaciones."
-    ],
-    "correcta": 0,
-    "explicacion": "El Consejo la recalibra en las reuniones de política monetaria.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-018",
-    "tema": "Tipo de cambio",
-    "enunciado": "Desde 1999, el régimen cambiario chileno que describe el apunte es:",
-    "opciones": [
-      "Flotación: el Banco no fija la paridad y puede intervenir de forma excepcional.",
-      "Tipo de cambio fijo frente al dólar.",
-      "Control permanente de cambios.",
-      "Paridad que fija el Ministro de Hacienda cada mes."
-    ],
-    "correcta": 0,
-    "explicacion": "Depreciar favorece exportaciones y encarece importaciones. Una depreciación acelerada traslada inflación a bienes importados.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-019",
-    "tema": "Tipo de cambio",
-    "enunciado": "Depreciar el peso, en el apunte:",
-    "opciones": [
-      "Favorece las exportaciones y encarece las importaciones.",
-      "Abarata las importaciones y frena las exportaciones.",
-      "No tiene efecto sobre el comercio.",
-      "Es lo mismo que apreciar."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo contrapone con apreciar, que hace lo contrario.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-020",
-    "tema": "Dinero",
-    "enunciado": "El fin primordial que el apunte asigna a la política monetaria es:",
-    "opciones": [
-      "Controlar la inflación y equilibrar el dinero en circulación con la oferta real de bienes.",
-      "Maximizar el gasto público.",
-      "Fijar los salarios.",
-      "Eliminar el mercado secundario."
-    ],
-    "correcta": 0,
-    "explicacion": "Las bancas centrales, dice el apunte, rechazan la meta de inflación cero o negativa.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-021",
-    "tema": "Ciclo",
-    "enunciado": "En el auge, la combinación que describe el apunte es:",
-    "opciones": [
-      "El Fisco ahorra y el Banco contrae.",
-      "El Fisco gasta el ahorro y el Banco inyecta liquidez.",
-      "Ambos expanden siempre.",
-      "El Banco fija impuestos más altos."
-    ],
-    "correcta": 0,
-    "explicacion": "En la recesión se invierte: se inyecta liquidez y se gasta lo ahorrado. Sin disciplina en la bonanza no hay margen en la crisis.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-022",
-    "tema": "Orden público económico",
-    "enunciado": "El orden público económico, en la guía, es:",
-    "opciones": [
-      "El conjunto de reglas constitucionales que encuadran la actividad económica, sin un capítulo que se llame así.",
-      "Un título de la Constitución de 1980 llamado constitución económica.",
-      "La Ley 18.840.",
-      "El presupuesto anual."
-    ],
-    "correcta": 0,
-    "explicacion": "El ejemplo es el parlamentario que no puede inventar un impuesto si la materia es de iniciativa exclusiva.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-023",
-    "tema": "Orden público económico",
-    "enunciado": "A diferencia de la Constitución de 1925, la de 1980:",
-    "opciones": [
-      "Trata de forma directa el orden público económico, con normas dispersas.",
-      "Concentra toda la constitución económica en un solo capítulo.",
-      "No menciona la propiedad ni la libertad de empresa.",
-      "Entrega la iniciativa tributaria a los parlamentarios."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía cita sobre todo los artículos 1, 6, 7, 19, 20 y 109.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-024",
-    "tema": "Iniciativa exclusiva",
-    "enunciado": "Un parlamentario no puede, por indicación, crear un impuesto cuando esa materia:",
-    "opciones": [
-      "Es de iniciativa exclusiva del Presidente.",
-      "Está entregada al Banco Central.",
-      "Figura en el artículo 3 de la Ley 18.840.",
-      "Se regula solo por costumbre."
-    ],
-    "correcta": 0,
-    "explicacion": "Es el ejemplo del párrafo de comprensión del orden público económico.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-025",
-    "tema": "Intervención",
-    "enunciado": "La intervención estatal que el curso estudia se justifica, en la lógica de los apuntes, cuando:",
-    "opciones": [
-      "Hay fallas que el mercado solo no corrige, sin que el Estado fije cada precio.",
-      "El Estado debe producir todos los bienes.",
-      "La escasez desaparece por decreto.",
-      "Se deroga la autonomía del Banco."
-    ],
-    "correcta": 0,
-    "explicacion": "El mapa del curso va de la escasez a las fallas, la regulación y el orden público.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-026",
-    "tema": "Ética",
-    "enunciado": "La ética económica, al cierre de Menchaca, se estudia como:",
-    "opciones": [
-      "El marco de cómo se usan las instituciones, no como un reemplazo de los precios y los incentivos.",
-      "Una derogación del orden público económico.",
-      "El deber del Banco de financiar al Fisco.",
-      "Un capítulo del Código Civil."
-    ],
-    "correcta": 0,
-    "explicacion": "Queda como última sección de la primera parte, después de la Constitución.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-027",
-    "tema": "Regulación",
-    "enunciado": "La teoría de la regulación, al abrir Sahd, pregunta:",
-    "opciones": [
-      "Cuándo y cómo el Estado interviene sin absorber el mercado.",
-      "Cómo el Banco Central dicta el presupuesto.",
-      "Qué testamento rige la herencia del empresario.",
-      "Cómo se calcula la legítima."
-    ],
-    "correcta": 0,
-    "explicacion": "Es la primera sección de la segunda parte, distinta del mapa penal o sucesorio.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-028",
-    "tema": "Política fiscal",
-    "enunciado": "La política fiscal, en Sahd, mira:",
-    "opciones": [
-      "Ingresos, gasto y la decisión de ahorrar o endeudarse.",
-      "Solo la tasa de política monetaria.",
-      "El encaje bancario.",
-      "La compraventa del Código Civil."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía separa la primera parte monetaria de la segunda, fiscal y de sector externo.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-029",
-    "tema": "Impuestos",
-    "enunciado": "Los impuestos, en el orden público económico del apunte:",
-    "opciones": [
-      "Quedan bajo la iniciativa del Presidente, no de una indicación parlamentaria libre.",
-      "Los crea cualquier diputado en la discusión particular.",
-      "Los fija el Consejo del Banco Central.",
-      "Están prohibidos por el artículo 108."
-    ],
-    "correcta": 0,
-    "explicacion": "El ejemplo de la guía es precisamente el parlamentario que no puede inventar un impuesto.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-030",
-    "tema": "Gasto",
-    "enunciado": "El gasto público, en esa misma lógica:",
-    "opciones": [
-      "También es materia en que la iniciativa presidencial encuadra lo que el Congreso puede disponer.",
-      "Lo decreta el Banco Central en la reunión de política monetaria.",
-      "No tiene relación con el ciclo económico.",
-      "Se financia con emisión primaria ilimitada."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía agrupa gasto e impuestos dentro de la iniciativa del Presidente.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-031",
-    "tema": "Presupuesto",
-    "enunciado": "El presupuesto, en la segunda parte, es:",
-    "opciones": [
-      "La ley que autoriza ingresos y gastos del período, no una facultad del Banco Central.",
-      "Un acuerdo del Consejo del Banco.",
-      "Un contrato de compraventa.",
-      "El tipo de cambio oficial."
-    ],
-    "correcta": 0,
-    "explicacion": "Sahd lo trata después del gasto y antes del sector externo.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-032",
-    "tema": "Balance estructural",
-    "enunciado": "La regla del balance estructural, en el apunte, sirve para:",
-    "opciones": [
-      "No gastar todo el ingreso extraordinario del auge y guardar margen para la crisis.",
-      "Obligar al Banco a comprar deuda primaria.",
-      "Fijar la inflación en cero.",
-      "Derogar la iniciativa exclusiva."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía ya dijo que sin disciplina en la bonanza no hay margen en la crisis.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-033",
-    "tema": "Sector externo",
-    "enunciado": "El sector externo, al cierre de Sahd, conecta:",
-    "opciones": [
-      "Tipo de cambio, comercio y flujos de capital con el resto de la política económica.",
-      "Solo los delitos de funcionarios.",
-      "La promesa de compraventa.",
-      "Las medidas prejudiciales."
-    ],
-    "correcta": 0,
-    "explicacion": "Es la última sección sustantiva de la segunda parte.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-034",
-    "tema": "Pagos",
-    "enunciado": "El normal funcionamiento de los pagos, junto con la estabilidad de la moneda:",
-    "opciones": [
-      "Es fin del Banco Central en el artículo 3 de la Ley 18.840.",
-      "Es un fin del Servicio de Impuestos Internos.",
-      "Desapareció con la Ley 21.253.",
-      "Lo fija el presupuesto anual."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía cita ese artículo como el que fija los fines.",
-    "dificultad": "facil"
-  },
-  {
-    "id": "economico-035",
-    "tema": "Autonomía",
-    "enunciado": "La especialización funcional del Banco, después de 1989, significa que:",
-    "opciones": [
-      "Aporta al crecimiento cumpliendo estabilidad de precios e idoneidad de los pagos, no como agencia política.",
-      "Debe propender al progreso de la economía como objetivo legal principal.",
-      "Elabora la ley de presupuestos.",
-      "Nombra a los ministros."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía usa la analogía de la universidad, que aporta con docencia e investigación.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-036",
-    "tema": "Mercado secundario",
-    "enunciado": "Las operaciones de mercado abierto del Banco son:",
-    "opciones": [
-      "Compra o venta facultativa de títulos en el mercado secundario.",
-      "Colocación de deuda fiscal en el mercado primario.",
-      "Fijación del impuesto al valor agregado.",
-      "Un contrato forzoso con los bancos."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo dice al explicar los instrumentos. El precio del título depende del nominal, del plazo y de la tasa de descuento.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-037",
-    "tema": "Encaje",
-    "enunciado": "Entre los instrumentos monetarios que nombra el apunte están:",
-    "opciones": [
-      "Regulaciones del crédito, operaciones de mercado abierto, descuento, redescuento y encaje.",
-      "Solo el tipo de cambio fijo.",
-      "Los impuestos directos.",
-      "La acción pauliana."
-    ],
-    "correcta": 0,
-    "explicacion": "Así lista la sección de fines e instrumentos, junto al objetivo primario del artículo 3.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-038",
-    "tema": "Expectativas",
-    "enunciado": "El Informe de Política Monetaria, en el apunte reciente:",
-    "opciones": [
-      "Orienta la convergencia al 3% anual en el horizonte de mediano plazo.",
-      "Fija la ley de presupuestos.",
-      "Deroga la flotación.",
-      "Reemplaza al Consejo."
-    ],
-    "correcta": 0,
-    "explicacion": "El Consejo recalibra la tasa para anclar expectativas.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-039",
-    "tema": "Constitución vigente",
-    "enunciado": "Tras los plebiscitos de 2022 y 2023, el apunte concluye que:",
-    "opciones": [
-      "Sigue vigente la Constitución de 1980.",
-      "Rige el texto de la Convención.",
-      "Rige el texto del Consejo Constitucional.",
-      "No hay constitución económica dispersa."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo dice después de consignar ambos rechazos.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-040",
-    "tema": "Igualdad",
-    "enunciado": "El apunte ubica la igualdad de derechos y oportunidades, entre otras normas, en:",
-    "opciones": [
-      "El artículo 19 números 2, 20, 21 y 22, y el artículo 109.",
-      "Solo en la Ley 18.840.",
-      "En el Código de Comercio.",
-      "En el artículo 254 del CPC."
-    ],
-    "correcta": 0,
-    "explicacion": "Así lo lista la sección de orden público económico.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-041",
-    "tema": "Shocks",
-    "enunciado": "La inflación reciente, según el apunte, se explica por:",
-    "opciones": [
-      "Costos internos y shocks externos de oferta.",
-      "Únicamente por la compra de títulos en el mercado primario.",
-      "La derogación del artículo 109.",
-      "El rechazo del plebiscito de 2022."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo dice al hablar de la convergencia al 3%.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-042",
-    "tema": "Liquidez",
-    "enunciado": "Entradas masivas de divisas que se convierten a pesos:",
-    "opciones": [
-      "Aumentan la masa monetaria.",
-      "Reducen siempre la inflación importada.",
-      "Fijan la paridad legal.",
-      "Son una operación de mercado abierto."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo anota al explicar la flotación.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-043",
-    "tema": "Transmisión",
-    "enunciado": "La transmisión de la tasa de política monetaria a los créditos:",
-    "opciones": [
-      "No es instantánea.",
-      "Es automática el mismo día.",
-      "La prohíbe el artículo 19 de la Ley 18.840.",
-      "La decide cada parlamentario."
-    ],
-    "correcta": 0,
-    "explicacion": "Los bancos se prestan cerca de esa tasa y la traspasan de a poco.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-044",
-    "tema": "Consejo",
-    "enunciado": "La compra excepcional de títulos fiscales bajo la Ley 21.253 exige:",
-    "opciones": [
-      "Acuerdo fundado de la mayoría de los consejeros en ejercicio e informe técnico previo.",
-      "La sola palabra del Ministro de Hacienda.",
-      "Una ley de quórum calificado cada vez.",
-      "Autorización del tribunal ordinario."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo detalla al explicar que no se puede comprar en el mercado primario.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-045",
-    "tema": "Decreto",
-    "enunciado": "El corte de gas que el apunte civil discute como caso fortuito no es materia del Banco; en económico, el decreto aparece como:",
-    "opciones": [
-      "Potestad reglamentaria del Ejecutivo, una de las salidas al dilema de la velocidad.",
-      "Reemplazo de la Constitución.",
-      "Instrumento del Consejo para fijar impuestos.",
-      "Forma del testamento."
-    ],
-    "correcta": 0,
-    "explicacion": "Menchaca lista decretos, reglamentos y circulares como potestad reglamentaria.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-046",
-    "tema": "Comisiones",
-    "enunciado": "Las comisiones de Hacienda de cada cámara, en el apunte, sirven para:",
-    "opciones": [
-      "Especializar la deliberación legislativa en materia económica.",
-      "Nombrar al Consejo del Banco Central.",
-      "Dictar la tasa de política monetaria.",
-      "Reemplazar la iniciativa exclusiva."
-    ],
-    "correcta": 0,
-    "explicacion": "Es la tercera salida chilena, junto a la potestad reglamentaria y la iniciativa exclusiva.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-047",
-    "tema": "Deflación",
-    "enunciado": "La deflación, en la preferencia del apunte:",
-    "opciones": [
-      "Es peor que una inflación baja y estable, porque no lubrica los precios relativos.",
-      "Es la meta del 3%.",
-      "Es el objetivo del artículo 109.",
-      "No se menciona."
-    ],
-    "correcta": 0,
-    "explicacion": "El apunte prefiere un rango bajo a la inflación cero o a la deflación.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-048",
-    "tema": "Reserva Federal",
-    "enunciado": "El apunte sitúa a la Reserva Federal y al Banco Central Europeo:",
-    "opciones": [
-      "Cerca del 2%, distinto del centro chileno de 3%.",
-      "En la misma meta chilena de 3% con un punto.",
-      "En inflación cero.",
-      "Sin meta numérica."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo contrasta al fijar el rango chileno de 2% a 4%.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-049",
-    "tema": "Títulos",
-    "enunciado": "Un título que promete 100 puede transarse en 80, según el apunte, si:",
-    "opciones": [
-      "El mercado exige más retorno, según plazo y riesgo.",
-      "El Banco lo compra en el mercado primario.",
-      "El Congreso fija ese descuento en la ley de presupuestos.",
-      "Se trata de un impuesto."
-    ],
-    "correcta": 0,
-    "explicacion": "El precio depende del valor nominal, del plazo y de la tasa de descuento unida al riesgo.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-050",
-    "tema": "Flotación",
-    "enunciado": "Usar el tipo de cambio contra la inflación es, en el apunte:",
-    "opciones": [
-      "Un instrumento monetario indirecto, con riesgo de distorsionar el comercio.",
-      "La regla permanente desde 1999.",
-      "Un deber del artículo 3.",
-      "Lo mismo que el encaje."
-    ],
-    "correcta": 0,
-    "explicacion": "Desde 1999 Chile flota y el Banco no fija la paridad.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-051",
-    "tema": "COVID",
-    "enunciado": "La flexibilización de la Ley 21.253:",
-    "opciones": [
-      "No deroga la prohibición general de financiar al Fisco.",
-      "Autoriza la compra en el mercado primario.",
-      "Suprime el informe técnico.",
-      "Entrega la política monetaria al Ministro."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía dice que la regla general se flexibiliza ante un shock sistémico, no que se derogue.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-052",
-    "tema": "Normas dispersas",
-    "enunciado": "No hay un capítulo único llamado constitución económica. Las normas están:",
-    "opciones": [
-      "Dispersas, sobre todo en los artículos 1, 6, 7, 19, 20 y 109.",
-      "Solo en la Ley de Presupuestos.",
-      "En el Código Penal.",
-      "En el artículo 1554 del Código Civil."
-    ],
-    "correcta": 0,
-    "explicacion": "Así lo dice la sección de Menchaca sobre el orden público económico.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-053",
-    "tema": "Pagos externos",
-    "enunciado": "El artículo 3 de la Ley 18.840 incluye los pagos:",
-    "opciones": [
-      "Internos y externos.",
-      "Solo internos.",
-      "Solo fiscales.",
-      "Solo del comercio exterior privado, sin la moneda."
-    ],
-    "correcta": 0,
-    "explicacion": "El texto que cita la guía dice pagos internos y externos.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-054",
-    "tema": "Palabra del Ministro",
-    "enunciado": "Que el Ministro de Hacienda hable en el Consejo:",
-    "opciones": [
-      "No convierte al Banco en un servicio dependiente.",
-      "Le da la mayoría para comprar deuda primaria.",
-      "Deroga el artículo 108.",
-      "Es la tasa de política monetaria."
-    ],
-    "correcta": 0,
-    "explicacion": "El artículo 19 le da voz. La autonomía sigue siendo la idea central.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-055",
-    "tema": "Horizonte",
-    "enunciado": "El horizonte de convergencia que el apunte reciente fija hacia el 3% es:",
-    "opciones": [
-      "El segundo semestre de 2027, con menor ritmo de actividad en el corto plazo.",
-      "El año 1999.",
-      "La fecha del plebiscito de 2022.",
-      "Un plazo del Código Civil."
-    ],
-    "correcta": 0,
-    "explicacion": "Así lo dice el pasaje del Informe de Política Monetaria.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-056",
-    "tema": "Apreciación",
-    "enunciado": "Apreciar el peso:",
-    "opciones": [
-      "Encarece las exportaciones y abarata las importaciones.",
-      "Favorece las exportaciones.",
-      "No altera el comercio.",
-      "Es una operación de mercado abierto."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía dice que depreciar favorece exportaciones y que apreciar hace lo contrario.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-057",
-    "tema": "Bonanza",
-    "enunciado": "La frase del apunte sobre el ciclo es:",
-    "opciones": [
-      "Sin disciplina en la bonanza, no hay margen en la crisis.",
-      "Sin emisión primaria, no hay presupuesto.",
-      "Sin tipo de cambio fijo, no hay exportaciones.",
-      "Sin plebiscito, no hay Banco Central."
-    ],
-    "correcta": 0,
-    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-058",
-    "tema": "Existencia",
-    "enunciado": "La existencia del Banco Central está elevada a la Constitución en:",
-    "opciones": [
-      "El artículo 108.",
-      "El artículo 19 número 24 solamente.",
-      "La Ley 21.253.",
-      "El Código de Comercio."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía separa el 108, de existencia, del 109, de facultades y prohibiciones.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-059",
-    "tema": "Estatuto",
-    "enunciado": "El artículo 1 de la Ley 18.840:",
-    "opciones": [
-      "Fija el estatuto del Banco Central.",
-      "Fija la meta numérica de inflación.",
-      "Crea el impuesto global complementario.",
-      "Regula el robo con fuerza."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo dice antes de pasar al artículo 3, que fija los fines.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-060",
-    "tema": "Dos partes",
-    "enunciado": "El cuestionario de esta asignatura sigue dos apuntes. La segunda parte es de:",
-    "opciones": [
-      "Jorge Sahd, y parte por la teoría de la regulación.",
-      "Tomás Menchaca, y parte por el Banco Central.",
-      "El Código Civil, y parte por la compraventa.",
-      "La parte especial penal."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo anuncia en el lema: primera parte Menchaca, segunda Sahd.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e01",
-    "tema": "Banco Central",
-    "enunciado": "El Ministro de Hacienda pide al Banco Central que le compre, en el mercado primario, pagarés recién emitidos por el Fisco para financiar el déficit del mes. No hay shock sistémico ni acuerdo del Consejo. Según la guía, esa operación:",
-    "opciones": [
-      "Es la vía fácil que la autonomía prohíbe: emitir o prestar sin respaldo para el Fisco empuja la inflación.",
-      "Es la operación ordinaria de mercado abierto.",
-      "La autoriza el art. 19 de la Ley 18.840 por el solo hecho de que el Ministro puede hablar en el Consejo.",
-      "Quedó como regla permanente con la Ley 21.253."
-    ],
-    "correcta": 0,
-    "explicacion": "El ejemplo del párrafo de comprensión es precisamente prestarle al gobierno dinero recién emitido. La Ley 21.253 solo abrió, con requisitos, el mercado secundario.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e02",
-    "tema": "Ley 21.253",
-    "enunciado": "Durante un shock, el Consejo quiere comprar títulos de deuda del Fisco. La mayoría funda el acuerdo y hay informe técnico. Un consejero propone comprarlos al Fisco mismo, en la colocación primaria, porque «el secundario es más lento». La Ley 21.253, en el apunte:",
-    "opciones": [
-      "Permite la compra en el mercado secundario abierto y prohíbe el primario.",
-      "Autoriza las dos puntas si hay informe técnico.",
-      "Deroga el art. 109.",
-      "Exige solo la palabra del Ministro, sin acuerdo del Consejo."
-    ],
-    "correcta": 0,
-    "explicacion": "La regla general no se deroga. Se flexibiliza ante un shock, y la compra primaria sigue fuera.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e03",
-    "tema": "Art. 3",
-    "enunciado": "Un proyecto de ley quiere encargarle al Banco Central recaudar el impuesto a la renta y elaborar el presupuesto, y dejar la estabilidad de la moneda como tarea secundaria. El art. 3 de la Ley 18.840 fija como fines:",
-    "opciones": [
-      "La estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos.",
-      "La recaudación y el presupuesto.",
-      "El progreso económico como deber principal, restaurado en 1989.",
-      "La fijación de los salarios."
-    ],
-    "correcta": 0,
-    "explicacion": "En 1989 se suprimió el deber de propender al progreso. La especialización funcional dice que el Banco aporta al crecimiento cumpliendo esos fines, no como agencia política.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e04",
-    "tema": "Meta",
-    "enunciado": "El Consejo proyecta la inflación en 6% y discute la tasa. Alguien propone fijar como meta el 0%, «para que no haya inflación». Otro recuerda el rango chileno. El apunte fija:",
-    "opciones": [
-      "Un centro de 3%, con un punto de margen, esto es entre 2% y 4%. La inflación cero no es la meta.",
-      "Inflación cero como objetivo del art. 3.",
-      "El 2% de la Reserva Federal, sin rango propio.",
-      "Un techo de 1% sin piso."
-    ],
-    "correcta": 0,
-    "explicacion": "Una inflación baja lubrica precios relativos. El cero y la deflación son peores, en la preferencia del apunte.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e05",
-    "tema": "TPM",
-    "enunciado": "Un banco comercial sube la tasa de los créditos hipotecarios el mismo día en que el Consejo sube la tasa de política monetaria, y el cliente dice que el Banco Central le fijó esa tasa. Según el apunte:",
-    "opciones": [
-      "El Banco no fija las tasas a los clientes. Fija la tasa de sus operaciones con los bancos, a un día, y la transmisión no es instantánea.",
-      "La tasa de política monetaria es la tasa máxima convencional.",
-      "El art. 19 de la Ley 18.840 obliga a traspasar el alza el mismo día.",
-      "La tasa de política monetaria es el tipo de cambio."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía la llama precio al por mayor.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e06",
-    "tema": "Mercado abierto",
-    "enunciado": "El Banco vende títulos suyos en el mercado secundario. Un analista dice que con eso inyecta liquidez. Según la guía:",
-    "opciones": [
-      "Vender saca dinero y contrae. Comprar entrega liquidez y expande.",
-      "Vender y comprar expanden por igual.",
-      "La venta es una compra de deuda fiscal en el primario.",
-      "La operación fija el dólar."
-    ],
-    "correcta": 0,
-    "explicacion": "El precio del título depende del nominal, del plazo y de la tasa de descuento. Un título que promete 100 puede transarse en 80 si el mercado exige más retorno.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e07",
-    "tema": "Flotación",
-    "enunciado": "Desde 1999 el peso se deprecia con fuerza y un exportador celebra, mientras el precio de los bienes importados sube. Alguien pide que el Banco fije de nuevo la paridad como regla permanente. El apunte:",
-    "opciones": [
-      "Describe flotación: el Banco no fija la paridad y solo puede intervenir de forma excepcional. Depreciar favorece exportaciones y encarece importaciones, y una depreciación acelerada traslada inflación a lo importado.",
-      "Mantiene un tipo de cambio fijo como régimen legal vigente.",
-      "Dice que depreciar abarata las importaciones.",
-      "Encarga la paridad al Ministro, mes a mes."
-    ],
-    "correcta": 0,
-    "explicacion": "Apreciar hace lo contrario: encarece las exportaciones y abarata las importaciones.",
-    "dificultad": "medio"
-  },
-  {
-    "id": "economico-e08",
-    "tema": "Ciclo",
-    "enunciado": "El cobre está alto, entra mucha divisa y el Fisco quiere gastar todo el ingreso extraordinario. El Banco, a la vez, discute si contrae. El apunte junta las dos políticas así:",
-    "opciones": [
-      "En el auge el Fisco ahorra y el Banco contrae. Sin disciplina en la bonanza no hay margen en la crisis.",
-      "En el auge ambos expanden.",
-      "El Banco fija los impuestos para esterilizar el cobre.",
-      "La entrada de divisas reduce siempre la masa monetaria."
-    ],
-    "correcta": 0,
-    "explicacion": "En la recesión se invierte el movimiento: se inyecta liquidez y se gasta lo ahorrado. Las divisas que se convierten a pesos aumentan la masa monetaria.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e09",
-    "tema": "Iniciativa",
-    "enunciado": "Un parlamentario, en una indicación, crea un impuesto nuevo y aumenta un gasto permanente. Invoca la libertad de deliberación. El orden público económico, en el ejemplo de la guía:",
-    "opciones": [
-      "Se lo impide cuando la materia es de iniciativa exclusiva del Presidente.",
-      "Se lo permite, porque no hay constitución económica.",
-      "Se lo encarga al Banco Central.",
-      "Se lo permite si la indicación es de la Comisión de Hacienda."
-    ],
-    "correcta": 0,
-    "explicacion": "No hay un capítulo que se llame así. Las reglas están dispersas, sobre todo en los arts. 1, 6, 7, 19, 20 y 109.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e10",
-    "tema": "Plebiscitos",
-    "enunciado": "Alguien cita «62% y 38%» para el plebiscito de septiembre de 2022 y otro cita «61,86% y 38,14%». Un tercero usa el 55,76% para esa misma fecha. El apunte:",
-    "opciones": [
-      "Consigna los dos redondeos del rechazo de 2022. El 55,76% es el rechazo del Consejo, el 17 de diciembre de 2023.",
-      "Tiene un solo porcentaje, sin redondeo.",
-      "Usa el 55,76% para 2022.",
-      "Dice que ganó el apruebo."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía advierte los dos redondeos. Sigue vigente la Constitución de 1980.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e11",
-    "tema": "Lectura del rechazo",
-    "enunciado": "Tras esos dos rechazos, un memorándum dice que el país quedó sin constitución y que el Banco perdió la autonomía. El apunte lee el resultado como:",
-    "opciones": [
-      "Ratificación de la autonomía del Banco, de la iniciativa exclusiva y de la responsabilidad fiscal, bajo la Constitución de 1980.",
-      "Derogación de la Constitución de 1980.",
-      "Mandato de financiar al Fisco con emisión primaria.",
-      "Fin de la flotación."
-    ],
-    "correcta": 0,
-    "explicacion": "Así cierra el pasaje de los plebiscitos.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e12",
-    "tema": "Art. 108 y 109",
-    "enunciado": "Hay que explicar en el examen qué artículo crea la existencia del Banco en la Constitución y cuál delimita sus facultades y prohibiciones. El orden de la guía es:",
-    "opciones": [
-      "El 108 eleva la existencia. El 109 delimita facultades y prohibiciones.",
-      "El 109 crea el Banco y el 108 le prohíbe el mercado secundario.",
-      "Los dos están solo en la Ley 18.840.",
-      "El 19 de la Ley 18.840 es el que eleva la existencia."
-    ],
-    "correcta": 0,
-    "explicacion": "El art. 1 de la ley fija el estatuto. El art. 3, los fines.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e13",
-    "tema": "Ministro",
-    "enunciado": "El Ministro entra a la sala del Consejo, habla y pide que bajen la tasa. No vota. Un alumno concluye que el Banco es un servicio dependiente. El art. 19 de la Ley 18.840:",
-    "opciones": [
-      "Le da voz, no el mando. La autonomía sigue.",
-      "Le da voto dirimente.",
-      "Le permite comprar deuda primaria.",
-      "Lo convierte en presidente del Consejo."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía lo llama voz del Ministro.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e14",
-    "tema": "Instrumentos",
-    "enunciado": "Enumeran los instrumentos monetarios del apunte y alguien incluye «el impuesto global complementario» y excluye el encaje. La lista de la guía es:",
-    "opciones": [
-      "Regulaciones del crédito, operaciones de mercado abierto, descuento, redescuento y encaje.",
-      "Solo el tipo de cambio fijo.",
-      "Los impuestos directos y el presupuesto.",
-      "La acción pauliana y la tasa máxima convencional."
-    ],
-    "correcta": 0,
-    "explicacion": "Van junto al objetivo primario del art. 3.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e15",
-    "tema": "Horizonte",
-    "enunciado": "El Informe de Política Monetaria que comenta el apunte reciente no promete el 3% para el mes que viene. Orienta la convergencia:",
-    "opciones": [
-      "Al 3% anual en el horizonte de mediano plazo, fijado para el segundo semestre de 2027, con menor actividad en el corto plazo.",
-      "Al 3% en 1999.",
-      "A inflación cero en el plebiscito siguiente.",
-      "A la meta del 6%, que sería el rango."
-    ],
-    "correcta": 0,
-    "explicacion": "El Consejo recalibra la tasa para anclar expectativas. La inflación reciente se explica por costos internos y shocks externos de oferta.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e16",
-    "tema": "Balance",
-    "enunciado": "El diseño de la regla del balance estructural, en la lógica del apunte, sirve para:",
-    "opciones": [
-      "No gastar todo el ingreso extraordinario del auge y guardar margen para la crisis.",
-      "Obligar al Banco a comprar deuda primaria.",
-      "Fijar la inflación en cero.",
-      "Derogar la iniciativa exclusiva."
-    ],
-    "correcta": 0,
-    "explicacion": "Es la misma idea de la frase: sin disciplina en la bonanza no hay margen en la crisis.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e17",
-    "tema": "Sector externo",
-    "enunciado": "Una depreciación se usa a propósito para bajar la inflación, como si fuera otro instrumento monetario. El apunte advierte que:",
-    "opciones": [
-      "Es un instrumento monetario indirecto y puede distorsionar el comercio. Desde 1999 el régimen es de flotación, no de paridad fija.",
-      "Es la regla permanente y no tiene costo.",
-      "Es lo mismo que el encaje.",
-      "La prohíbe el art. 3."
-    ],
-    "correcta": 0,
-    "explicacion": "Depreciar favorece exportaciones y encarece importaciones.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e18",
-    "tema": "Comisiones",
-    "enunciado": "El dilema del apunte es conciliar la deliberación democrática con la velocidad de los mercados. Las tres salidas chilenas que señala son:",
-    "opciones": [
-      "Potestad reglamentaria del Ejecutivo, iniciativa exclusiva y comisiones de Hacienda.",
-      "Entregar la política fiscal al Banco, suprimir los decretos y dejar que cualquier indicación cree impuestos.",
-      "Plebiscito, tipo de cambio fijo y encaje.",
-      "Contrato ley, promesa y compraventa."
-    ],
-    "correcta": 0,
-    "explicacion": "Decretos, reglamentos y circulares son la potestad reglamentaria.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e19",
-    "tema": "Igualdad",
-    "enunciado": "Preguntan dónde ubica el apunte la igualdad de derechos y oportunidades dentro del orden público económico. La guía apunta, entre otras normas, a:",
-    "opciones": [
-      "El art. 19 números 2, 20, 21 y 22, y el art. 109.",
-      "Solo la Ley 18.840.",
-      "El art. 254 del CPC.",
-      "El art. 1554 del Código Civil."
-    ],
-    "correcta": 0,
-    "explicacion": "La constitución económica está dispersa. No hay un capítulo con ese nombre.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e20",
-    "tema": "1925",
-    "enunciado": "Comparan la Constitución de 1925 con la de 1980 en materia económica. El apunte dice que la de 1980:",
-    "opciones": [
-      "Trata de forma directa el orden público económico, aunque las normas sigan dispersas.",
-      "Concentra toda la materia en un solo capítulo llamado constitución económica.",
-      "No menciona la propiedad ni la libertad de empresa.",
-      "Entrega la iniciativa tributaria a los parlamentarios."
-    ],
-    "correcta": 0,
-    "explicacion": "Las normas que más cita la guía son los arts. 1, 6, 7, 19, 20 y 109.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e21",
-    "tema": "Deflación",
-    "enunciado": "En una recesión los precios caen de manera sostenida. Un alumno dice que eso cumple mejor el art. 3 que una inflación de 3%. El apunte:",
-    "opciones": [
-      "Prefiere una inflación baja y estable. La deflación no lubrica los precios relativos.",
-      "Toma la deflación como meta.",
-      "La identifica con el rango de 2% a 4%.",
-      "La encarga al presupuesto."
-    ],
-    "correcta": 0,
-    "explicacion": "La Reserva Federal y el Banco Central Europeo se sitúan cerca del 2%, distinto del centro chileno de 3%.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e22",
-    "tema": "Título descontado",
-    "enunciado": "El Banco ofrece un título que promete 100. El mercado lo paga a 80. Alguien dice que el Banco «perdió» 20 por una prohibición constitucional. El apunte explica el descuento por:",
-    "opciones": [
-      "El plazo, el riesgo y la tasa que el mercado exige. No es una compra de deuda fiscal primaria.",
-      "La Ley 21.253, que obliga a vender bajo la par.",
-      "El art. 74 del Código Tributario.",
-      "La lesión enorme del Código Civil."
-    ],
-    "correcta": 0,
-    "explicacion": "Si el Banco vende, contrae. El precio no lo fija el presupuesto.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e23",
-    "tema": "Pagos",
-    "enunciado": "Se cae el sistema de pagos internos y el Banco se dedica solo a la inflación, dejando los pagos para el presupuesto. El art. 3 incluye:",
-    "opciones": [
-      "Los pagos internos y externos, junto con la estabilidad de la moneda.",
-      "Solo la inflación.",
-      "Solo los pagos fiscales.",
-      "La elaboración de la ley de presupuestos."
-    ],
-    "correcta": 0,
-    "explicacion": "El texto que cita la guía dice pagos internos y externos.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e24",
-    "tema": "COVID",
-    "enunciado": "Alguien resume la Ley 21.253 diciendo que «desde 2020 el Banco financia al Fisco». La guía corrige:",
-    "opciones": [
-      "No deroga la prohibición general. Abre una compra secundaria, excepcional, con acuerdo fundado e informe técnico.",
-      "Autoriza la compra primaria permanente.",
-      "Suprime el informe técnico.",
-      "Entrega la política monetaria al Ministro."
-    ],
-    "correcta": 0,
-    "explicacion": "La decisión exige la mayoría de los consejeros en ejercicio.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e25",
-    "tema": "Dos apuntes",
-    "enunciado": "El examen junta una pregunta de tasa de política monetaria con otra de regla fiscal. En la arquitectura de la guía:",
-    "opciones": [
-      "La tasa está en Menchaca, con el Banco. La regla fiscal y el presupuesto están en Sahd.",
-      "Las dos están en el Código Civil.",
-      "Sahd parte por el Banco y Menchaca por el presupuesto.",
-      "Ninguna de las dos está en los apuntes."
-    ],
-    "correcta": 0,
-    "explicacion": "La primera parte es Menchaca. La segunda, Sahd, abre con la teoría de la regulación.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e26",
-    "tema": "Regulación",
-    "enunciado": "Sahd no pide que el Estado fije cada precio. La pregunta de la teoría de la regulación, al abrir esa parte, es:",
-    "opciones": [
-      "Cuándo y cómo intervenir sin absorber el mercado.",
-      "Cómo el Banco dicta el presupuesto.",
-      "Qué testamento rige la herencia del empresario.",
-      "Cómo se calcula la legítima."
-    ],
-    "correcta": 0,
-    "explicacion": "El hilo común de los dos apuntes es que las instituciones cambian incentivos, precios y cantidades.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e27",
-    "tema": "Escasez",
-    "enunciado": "El primer caso del curso no es un artículo. Es un bien que no alcanza para todos los usos. Menchaca parte de:",
-    "opciones": [
-      "La escasez.",
-      "La autonomía del Banco.",
-      "El plebiscito de 2022.",
-      "El tipo de cambio de 1999."
-    ],
-    "correcta": 0,
-    "explicacion": "De ahí llega al orden público económico de la Constitución de 1980.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e28",
-    "tema": "Gasto",
-    "enunciado": "Un diputado quiere aumentar la subvención de un servicio en una indicación, sin mensaje del Ejecutivo. La misma lógica que impide inventar un impuesto:",
-    "opciones": [
-      "Encuadra el gasto en la iniciativa presidencial.",
-      "Lo deja libre porque el gasto no es tributo.",
-      "Lo entrega al Consejo del Banco.",
-      "Lo financia con emisión primaria."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía agrupa gasto e impuestos dentro de esa iniciativa.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e29",
-    "tema": "Presupuesto",
-    "enunciado": "Confunden la ley de presupuestos con un acuerdo del Consejo. En Sahd, el presupuesto es:",
-    "opciones": [
-      "La ley que autoriza ingresos y gastos del período, no un acto del Banco.",
-      "La tasa de política monetaria.",
-      "El tipo de cambio oficial.",
-      "Un contrato de compraventa de títulos."
-    ],
-    "correcta": 0,
-    "explicacion": "Va después del gasto y antes del sector externo.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e30",
-    "tema": "Apreciación",
-    "enunciado": "El peso se aprecia. Un importador de maquinaria gana y un exportador de fruta pierde competitividad. Eso coincide con:",
-    "opciones": [
-      "Apreciar encarece las exportaciones y abarata las importaciones.",
-      "Depreciar, que favorecería al exportador.",
-      "Una operación de mercado abierto que siempre expande.",
-      "La derogación de la flotación."
-    ],
-    "correcta": 0,
-    "explicacion": "La guía contrapone los dos movimientos.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e31",
-    "tema": "Expectativas",
-    "enunciado": "El Consejo sube la tasa aunque la inflación ya medida esté cerca del 3%, porque la proyección se escapa. La guía dice que la tasa se usa para:",
-    "opciones": [
-      "Llevar la inflación proyectada al 3% dentro del rango de 2% a 4%.",
-      "Castigar la inflación pasada aunque la proyección ya esté en meta.",
-      "Fijar el impuesto.",
-      "Prohibir las importaciones."
-    ],
-    "correcta": 0,
-    "explicacion": "La transmisión a los créditos de la gente no es del mismo día.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e32",
-    "tema": "Shocks de oferta",
-    "enunciado": "Sube el precio de los alimentos por una sequía y por fletes externos, sin que el Banco haya emitido para el Fisco. El apunte de la inflación reciente:",
-    "opciones": [
-      "La explica por costos internos y shocks externos de oferta, no solo por la compra primaria.",
-      "La atribuye únicamente a la Ley 21.253.",
-      "La niega si el art. 109 existe.",
-      "La trata como deflación."
-    ],
-    "correcta": 0,
-    "explicacion": "Por eso el horizonte de convergencia no es inmediato.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e33",
-    "tema": "Universidad",
-    "enunciado": "Para explicar por qué el Banco ya no tiene el deber de propender al progreso, la guía usa la idea de que:",
-    "opciones": [
-      "Una institución aporta cumpliendo su función específica, como una universidad con la docencia, y no convirtiéndose en agencia política.",
-      "El Banco debe elaborar el presupuesto para crecer.",
-      "El art. 3 ordena maximizar el empleo aunque suba la inflación.",
-      "La autonomía se derogó en 1989."
-    ],
-    "correcta": 0,
-    "explicacion": "Eso es la especialización funcional.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e34",
-    "tema": "Existencia",
-    "enunciado": "Derogar por ley ordinaria la existencia del Banco, sin tocar la Constitución, choca con:",
-    "opciones": [
-      "El art. 108, que eleva esa existencia.",
-      "El art. 19 de la Ley 18.840, que solo da voz al Ministro.",
-      "El art. 254 del CPC.",
-      "La regla del balance estructural, que es la que crea el Banco."
-    ],
-    "correcta": 0,
-    "explicacion": "El 109 es el que delimita facultades y prohibiciones, no el que lo crea.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e35",
-    "tema": "Secundario y primario",
-    "enunciado": "El Banco compra un bono del Fisco que ya circulaba entre bancos, no en la licitación del día de la emisión. Un crítico dice que eso es financiar al Fisco «igual que antes». La distinción del apunte es:",
-    "opciones": [
-      "El secundario no es la colocación primaria. La compra secundaria excepcional no repone la vía fácil.",
-      "No hay diferencia.",
-      "El primario es el único mercado que la Ley 21.253 abre.",
-      "Las dos están prohibidas incluso con informe técnico."
-    ],
-    "correcta": 0,
-    "explicacion": "La operación de mercado abierto ordinaria también es secundaria, y puede ser con títulos del propio Banco.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e36",
-    "tema": "Palabra y voto",
-    "enunciado": "El Ministro anuncia en el Consejo el sentido de su voto para la tasa. No es consejero. Ese anuncio:",
-    "opciones": [
-      "No es un voto. El art. 19 le permite hablar.",
-      "Empata el Consejo y decide la tasa.",
-      "Deroga el art. 108.",
-      "Es la tasa de política monetaria."
-    ],
-    "correcta": 0,
-    "explicacion": "La autonomía no se pierde porque el Ministro esté en la sala.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e37",
-    "tema": "Bonanza",
-    "enunciado": "Gastan el superávit del cobre y, cuando el precio cae, no hay caja ni espacio monetario. La frase del apunte que nombra ese error es:",
-    "opciones": [
-      "Sin disciplina en la bonanza, no hay margen en la crisis.",
-      "Sin emisión primaria, no hay presupuesto.",
-      "Sin tipo de cambio fijo, no hay exportaciones.",
-      "Sin plebiscito, no hay Banco."
-    ],
-    "correcta": 0,
-    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e38",
-    "tema": "Incentivos",
-    "enunciado": "El hilo que la guía pide no perder, desde la escasez hasta el sector externo, es que las normas:",
-    "opciones": [
-      "Cambian incentivos, precios y cantidades.",
-      "Fijan el precio de cada bien por decreto.",
-      "Reemplazan el mercado por un plan único.",
-      "Solo describen la ética personal del empresario."
-    ],
-    "correcta": 0,
-    "explicacion": "Por eso un impuesto, una tasa o una paridad no son adornos: mueven decisiones.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e39",
-    "tema": "Ética",
-    "enunciado": "Cierran Menchaca con la ética económica y un alumno la usa para saltarse el art. 109, porque «lo ético es financiar al Fisco». La sección:",
-    "opciones": [
-      "No reemplaza los precios, los incentivos ni las prohibiciones constitucionales.",
-      "Deroga el orden público económico.",
-      "Es un capítulo del Código Civil.",
-      "Autoriza la emisión primaria."
-    ],
-    "correcta": 0,
-    "explicacion": "Queda después de la Constitución, no en su lugar.",
-    "dificultad": "dificil"
-  },
-  {
-    "id": "economico-e40",
-    "tema": "Margen",
-    "enunciado": "La inflación está en 4,2%. Alguien dice que se incumplió la meta porque no está en 3,0 exacto. El rango del apunte:",
-    "opciones": [
-      "Tolera un punto alrededor del 3%, de 2% a 4%. 4,2% está fuera de ese rango, pero la meta no es un punto sin margen ni es cero.",
-      "Exige el 3,0 exacto, sin margen.",
-      "Considera cumplida cualquier cifra bajo 10%.",
-      "Usa el margen de la Reserva Federal, cercano al 2%, como si fuera el chileno."
-    ],
-    "correcta": 0,
-    "explicacion": "El centro sigue siendo 3%. Estar sobre 4% es salir del rango, no demostrar que el rango no existe.",
-    "dificultad": "dificil"
-  }
+ {
+  "id": "economico-f001",
+  "tema": "Escasez",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es el problema económico primario?",
+  "opciones": [
+   "El descalce entre medios relativamente escasos y necesidades humanas ilimitadas",
+   "La falta de dinero circulante en la economía",
+   "La existencia de impuestos demasiado altos",
+   "La imposibilidad de comerciar con otros países"
+  ],
+  "correcta": 0,
+  "explicacion": "La economía parte de que los recursos no alcanzan para todos los fines; el progreso no elimina la escasez porque las necesidades crecen."
+ },
+ {
+  "id": "economico-f002",
+  "tema": "Teoría del interés público",
+  "dificultad": "facil",
+  "enunciado": "Según la teoría del interés público, ¿por qué interviene el Estado?",
+  "opciones": [
+   "Para corregir fallas de mercado y maximizar el bienestar",
+   "Para favorecer a los grupos mejor organizados",
+   "Para aumentar el presupuesto de los burócratas",
+   "Para reemplazar siempre al mercado"
+  ],
+  "correcta": 0,
+  "explicacion": "Esta teoría ve al regulador como un agente benevolente que corrige lo que impide el óptimo."
+ },
+ {
+  "id": "economico-f003",
+  "tema": "Cooperación social",
+  "dificultad": "facil",
+  "enunciado": "¿En qué se institucionaliza la cooperación social que permite superar el límite individual?",
+  "opciones": [
+   "En la división del trabajo, la especialización y el intercambio",
+   "En la autarquía de cada familia",
+   "En la fijación estatal de las necesidades de cada persona",
+   "En la emisión de dinero sin respaldo"
+  ],
+  "correcta": 0,
+  "explicacion": "Nadie puede producirlo todo por sí solo; la cooperación se organiza mediante división del trabajo, especialización e intercambio."
+ },
+ {
+  "id": "economico-f004",
+  "tema": "Teoría del interés privado",
+  "dificultad": "facil",
+  "enunciado": "¿Cómo explica la regulación la teoría del interés privado?",
+  "opciones": [
+   "Como producto del mercado político, donde los grupos compiten por reglas favorables",
+   "Como respuesta neutral a las fallas de mercado",
+   "Como acto de un regulador siempre benevolente",
+   "Como una consecuencia de la libre competencia perfecta"
+  ],
+  "correcta": 0,
+  "explicacion": "Nace en la elección pública y la escuela de Chicago, y observa los incentivos privados detrás de la ley."
+ },
+ {
+  "id": "economico-f005",
+  "tema": "Objeto de la economía",
+  "dificultad": "facil",
+  "enunciado": "Para Becker, ¿qué es la economía?",
+  "opciones": [
+   "Un método aplicable a toda conducta humana, no solo a los mercados",
+   "Una ciencia exacta y determinista",
+   "Una materia limitada al estudio de los mercados de bienes",
+   "Una rama del derecho privado"
+  ],
+  "correcta": 0,
+  "explicacion": "Becker desplaza el acento del objeto tradicional al método de la elección racional, aplicable a toda conducta humana."
+ },
+ {
+  "id": "economico-f006",
+  "tema": "Captura regulatoria",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es la captura regulatoria?",
+  "opciones": [
+   "Que el órgano creado para el bienestar pase a servir a la industria que debía fiscalizar",
+   "Que el Estado compre a una empresa privada",
+   "Que un grupo asuma la conducción del Estado",
+   "Que el regulador prohíba toda actividad económica"
+  ],
+  "correcta": 0,
+  "explicacion": "Distingue al grupo de presión, que solo incide para obtener decisiones favorables."
+ },
+ {
+  "id": "economico-f007",
+  "tema": "Economía positiva",
+  "dificultad": "facil",
+  "enunciado": "¿Qué hace la economía positiva?",
+  "opciones": [
+   "Observa, describe y explica lo que es, sin juicios de valor",
+   "Prescribe qué reformas debe adoptar el gobierno",
+   "Califica de buenas o malas las leyes del mercado",
+   "Jerarquiza los fines según una ideología"
+  ],
+  "correcta": 0,
+  "explicacion": "La economía positiva se limita a lo que es y se califica de verdadera o falsa; la normativa es la que prescribe."
+ },
+ {
+  "id": "economico-f008",
+  "tema": "Críticas a la regulación",
+  "dificultad": "facil",
+  "enunciado": "¿Qué observa Peltzman sobre la teoría del interés público?",
+  "opciones": [
+   "Que identificar una falla de mercado no demuestra que intervenir sea legítimo",
+   "Que toda intervención es siempre ineficiente",
+   "Que los grupos de interés deben prohibirse",
+   "Que el Estado nunca falla"
+  ],
+  "correcta": 0,
+  "explicacion": "Un buen economista siempre puede construir una falla que justifique cualquier intervención."
+ },
+ {
+  "id": "economico-f009",
+  "tema": "Economía normativa",
+  "dificultad": "facil",
+  "enunciado": "¿Qué caracteriza a la economía normativa?",
+  "opciones": [
+   "Se funda en juicios de valor sobre cómo debería ser la economía",
+   "Se limita a describir hechos con método científico",
+   "Solo puede ser verdadera o falsa según la realidad",
+   "Estudia únicamente el comportamiento de las empresas"
+  ],
+  "correcta": 0,
+  "explicacion": "La economía normativa recomienda fines y medios y descansa en ética e ideología."
+ },
+ {
+  "id": "economico-f010",
+  "tema": "Criterio de Ogus",
+  "dificultad": "facil",
+  "enunciado": "Según Ogus, ¿qué debe hacer la autoridad si los costos de regular superan el beneficio?",
+  "opciones": [
+   "Abstenerse de intervenir y dejar el mercado con su imperfección",
+   "Intervenir igualmente para corregir la falla",
+   "Prohibir la actividad",
+   "Subir los impuestos al sector"
+  ],
+  "correcta": 0,
+  "explicacion": "La falla se pondera con los costos de diseñar, fiscalizar y cumplir la norma."
+ },
+ {
+  "id": "economico-f011",
+  "tema": "Microeconomía",
+  "dificultad": "facil",
+  "enunciado": "¿Qué estudia la microeconomía?",
+  "opciones": [
+   "Las decisiones de hogares y empresas, y los precios relativos de bienes específicos",
+   "El PIB, el empleo y el crecimiento agregados",
+   "La política monetaria y la cambiaria del país",
+   "El nivel general de precios de toda la economía"
+  ],
+  "correcta": 0,
+  "explicacion": "La microeconomía analiza decisiones individuales y precios y cantidades de bienes específicos; la macroeconomía mira variables agregadas."
+ },
+ {
+  "id": "economico-f012",
+  "tema": "Elección pública",
+  "dificultad": "facil",
+  "enunciado": "¿Qué sostiene Buchanan sobre burócratas y políticos?",
+  "opciones": [
+   "Que no cambian de naturaleza al entrar al gobierno y maximizan como los agentes privados",
+   "Que actúan siempre en favor del interés general",
+   "Que carecen de incentivos propios",
+   "Que son siempre mal intencionados"
+  ],
+  "correcta": 0,
+  "explicacion": "El político maximiza votos y reelección; el burócrata, presupuesto y facultades."
+ },
+ {
+  "id": "economico-f013",
+  "tema": "Análisis económico del derecho",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es la premisa central del análisis económico del derecho?",
+  "opciones": [
+   "Toda norma produce efectos económicos porque altera incentivos y costos",
+   "Las normas jurídicas no influyen en la conducta de las personas",
+   "Solo la libre competencia tiene efectos económicos",
+   "El derecho solo debe buscar justicia correctiva"
+  ],
+  "correcta": 0,
+  "explicacion": "El análisis económico del derecho estudia cómo las normas modifican incentivos, precios y cantidades."
+ },
+ {
+  "id": "economico-f014",
+  "tema": "Recursos comunes",
+  "dificultad": "facil",
+  "enunciado": "¿Qué distingue a un recurso común, como la pesca o un acuífero?",
+  "opciones": [
+   "No es exclusivo pero sí rival, y sin regulación se sobreexplota",
+   "Es no rival y no exclusivo",
+   "Es exclusivo y no rival",
+   "Se agota solo si el Estado lo produce"
+  ],
+  "correcta": 0,
+  "explicacion": "Esa es la tragedia de los comunes; no debe confundirse con el bien público."
+ },
+ {
+  "id": "economico-f015",
+  "tema": "Eficiencia de Pareto",
+  "dificultad": "facil",
+  "enunciado": "¿Qué exige la eficiencia de Pareto?",
+  "opciones": [
+   "Que no se pueda mejorar a alguien sin empeorar a otro",
+   "Que los ganadores compensen siempre a los perdedores",
+   "Que todos reciban el mismo ingreso",
+   "Que el Estado fije el precio de equilibrio"
+  ],
+  "correcta": 0,
+  "explicacion": "Pareto describe una situación en que toda mejora individual exige un perjuicio ajeno."
+ },
+ {
+  "id": "economico-f016",
+  "tema": "Iniciativa exclusiva",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es la diferencia entre moción y mensaje?",
+  "opciones": [
+   "La moción la presentan parlamentarios y el mensaje, el Presidente",
+   "La moción la presenta el Presidente y el mensaje, los parlamentarios",
+   "Ambos los presenta el Presidente, pero en cámaras distintas",
+   "La moción es para leyes y el mensaje, para reglamentos"
+  ],
+  "correcta": 0,
+  "explicacion": "En las materias de iniciativa exclusiva el Congreso no puede ingresar mociones."
+ },
+ {
+  "id": "economico-f017",
+  "tema": "Delación compensada",
+  "dificultad": "facil",
+  "enunciado": "¿Qué efecto tiene la delación compensada en un cartel?",
+  "opciones": [
+   "Exime o reduce la sanción de quien confiesa primero y aporta antecedentes",
+   "Aumenta la multa de quien confiesa primero",
+   "Impide que la Fiscalía Nacional Económica investigue",
+   "Obliga al cartel a mantener el acuerdo"
+  ],
+  "correcta": 0,
+  "explicacion": "Al premiar al primero que delata, rompe el acuerdo colusorio desde dentro, alterando el dilema del prisionero."
+ },
+ {
+  "id": "economico-f018",
+  "tema": "Presidencialismo reforzado",
+  "dificultad": "facil",
+  "enunciado": "¿Qué refleja el presidencialismo reforzado en la formación de la ley?",
+  "opciones": [
+   "Que el Presidente fija, conduce y ejecuta la agenda legislativa y presupuestaria",
+   "Que el Congreso decide solo el presupuesto",
+   "Que el Presidente no tiene facultades legislativas",
+   "Que los tribunales dictan las leyes económicas"
+  ],
+  "correcta": 0,
+  "explicacion": "Sus herramientas son iniciativa exclusiva, delegación, urgencias y veto."
+ },
+ {
+  "id": "economico-f019",
+  "tema": "Instituciones",
+  "dificultad": "facil",
+  "enunciado": "En la nueva economía institucional, ¿qué son las instituciones?",
+  "opciones": [
+   "Las reglas del juego, formales e informales, que moldean los incentivos",
+   "Únicamente los órganos públicos con personalidad jurídica",
+   "Solo las leyes escritas por el Congreso",
+   "Las empresas estatales de cada país"
+  ],
+  "correcta": 0,
+  "explicacion": "Las instituciones comprenden normas formales e informales y explican el desarrollo y la estabilidad de largo plazo."
+ },
+ {
+  "id": "economico-f020",
+  "tema": "Urgencias",
+  "dificultad": "facil",
+  "enunciado": "¿Cuántos días de plazo tiene una simple urgencia?",
+  "opciones": [
+   "30 días",
+   "6 días",
+   "15 días",
+   "60 días"
+  ],
+  "correcta": 0,
+  "explicacion": "La suma urgencia es de 15 días y la discusión inmediata, de 6."
+ },
+ {
+  "id": "economico-f021",
+  "tema": "Instituciones extractivas",
+  "dificultad": "facil",
+  "enunciado": "¿Qué caracteriza a las instituciones extractivas?",
+  "opciones": [
+   "Concentran poder y rentas en una minoría y desincentivan la inversión",
+   "Protegen la propiedad privada imparcial para todos",
+   "Fomentan el pluralismo político y la innovación",
+   "Aseguran igualdad ante la ley"
+  ],
+  "correcta": 0,
+  "explicacion": "Las extractivas dañan la certeza y estancan la economía; las inclusivas incentivan inversión y asignación eficiente."
+ },
+ {
+  "id": "economico-f022",
+  "tema": "Veto",
+  "dificultad": "facil",
+  "enunciado": "¿Qué quórum necesita el Congreso para insistir tras un veto del Presidente?",
+  "opciones": [
+   "Dos tercios de los miembros en ejercicio de cada cámara",
+   "Mayoría simple de los presentes",
+   "Mayoría absoluta del Senado",
+   "Unanimidad de ambas cámaras"
+  ],
+  "correcta": 0,
+  "explicacion": "Rige para los vetos sustitutivo, supresivo y aditivo."
+ },
+ {
+  "id": "economico-f023",
+  "tema": "Ministerio de Hacienda",
+  "dificultad": "facil",
+  "enunciado": "¿A qué se dedica principalmente el Ministerio de Hacienda?",
+  "opciones": [
+   "A la estabilidad macroeconómica y la sostenibilidad fiscal",
+   "Al fomento del turismo y de las mipymes",
+   "A la emisión de billetes y monedas",
+   "A fijar la tasa de política monetaria"
+  ],
+  "correcta": 0,
+  "explicacion": "Hacienda conduce la política fiscal, la Ley de Presupuestos, el endeudamiento y los fondos soberanos."
+ },
+ {
+  "id": "economico-f024",
+  "tema": "Ideas matrices",
+  "dificultad": "facil",
+  "enunciado": "¿Qué exige la regla de las ideas matrices a las indicaciones?",
+  "opciones": [
+   "Que guarden relación directa con la idea matriz del proyecto",
+   "Que las proponga siempre el Presidente",
+   "Que reduzcan el gasto público",
+   "Que se voten en una sola sesión"
+  ],
+  "correcta": 0,
+  "explicacion": "La regla busca evitar las leyes misceláneas que cuelgan materias ajenas."
+ },
+ {
+  "id": "economico-f025",
+  "tema": "Ley de Presupuestos",
+  "dificultad": "facil",
+  "enunciado": "¿Quién tiene la iniciativa exclusiva de la Ley de Presupuestos?",
+  "opciones": [
+   "El Presidente de la República",
+   "La Cámara de Diputados",
+   "El Senado",
+   "El Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "El artículo 65 reserva al Presidente la iniciativa en la Ley de Presupuestos."
+ },
+ {
+  "id": "economico-f026",
+  "tema": "Decreto con fuerza de ley",
+  "dificultad": "facil",
+  "enunciado": "¿Cómo se habilita al Presidente para dictar decretos con fuerza de ley?",
+  "opciones": [
+   "Mediante una ley delegatoria que fija materias delimitadas",
+   "Por decreto supremo propio",
+   "Por acuerdo del Consejo del Banco Central",
+   "Por resolución de la Contraloría"
+  ],
+  "correcta": 0,
+  "explicacion": "Se usa para textos refundidos y coordinados, como el Código del Trabajo."
+ },
+ {
+  "id": "economico-f027",
+  "tema": "Banco Central",
+  "dificultad": "facil",
+  "enunciado": "¿Qué naturaleza jurídica tiene el Banco Central de Chile?",
+  "opciones": [
+   "Es un organismo autónomo, técnico y de rango constitucional, con patrimonio propio",
+   "Es una subsecretaría dependiente de Hacienda",
+   "Es una empresa estatal sujeta a las órdenes del Presidente",
+   "Es un servicio dependiente del Congreso"
+  ],
+  "correcta": 0,
+  "explicacion": "El Banco Central es autónomo, de rango constitucional, con personalidad jurídica, patrimonio propio y duración indefinida."
+ },
+ {
+  "id": "economico-f028",
+  "tema": "Igualdad tributaria",
+  "dificultad": "facil",
+  "enunciado": "¿Qué establece el artículo 19 número 20 sobre los tributos?",
+  "opciones": [
+   "La igual repartición en proporción a las rentas o en la progresión que fije la ley",
+   "Que el Presidente puede crear impuestos por decreto",
+   "Que los impuestos se destinan siempre a un fin específico",
+   "Que solo se pagan tributos indirectos"
+  ],
+  "correcta": 0,
+  "explicacion": "También prohíbe tributos persecutorios y desproporcionados o confiscatorios."
+ },
+ {
+  "id": "economico-f029",
+  "tema": "Banco Central",
+  "dificultad": "facil",
+  "enunciado": "¿Qué monopolio tiene el Banco Central respecto del dinero?",
+  "opciones": [
+   "La emisión exclusiva de billetes y monedas",
+   "La fijación de las tasas que cobran los bancos a sus clientes",
+   "La recaudación de los impuestos",
+   "La administración de los presupuestos ministeriales"
+  ],
+  "correcta": 0,
+  "explicacion": "El Banco Central es el único emisor de billetes y monedas."
+ },
+ {
+  "id": "economico-f030",
+  "tema": "No discriminación económica",
+  "dificultad": "facil",
+  "enunciado": "¿Qué prohíbe el artículo 19 número 22?",
+  "opciones": [
+   "Que el Estado establezca diferencias arbitrarias en el trato económico",
+   "Que los particulares inviertan en el extranjero",
+   "Que existan empresas estatales",
+   "Que se cobren tarifas por servicios"
+  ],
+  "correcta": 0,
+  "explicacion": "Los beneficios o gravámenes especiales solo pueden darse por ley y sin arbitrariedad."
+ },
+ {
+  "id": "economico-f031",
+  "tema": "Artículo 109",
+  "dificultad": "facil",
+  "enunciado": "¿Qué prohíbe el artículo 109 de la Constitución, como regla general, al Banco Central?",
+  "opciones": [
+   "Otorgar crédito directo o indirecto al Fisco",
+   "Emitir billetes y monedas",
+   "Fijar la tasa de política monetaria",
+   "Actuar como prestamista de última instancia"
+  ],
+  "correcta": 0,
+  "explicacion": "La prohibición de financiar al Fisco evita el financiamiento monetario del déficit, causa histórica de hiperinflaciones."
+ },
+ {
+  "id": "economico-f032",
+  "tema": "Estado policía",
+  "dificultad": "facil",
+  "enunciado": "¿Qué funciones cumple el Estado policía o liberal clásico?",
+  "opciones": [
+   "Seguridad externa, orden interno, propiedad y contratos",
+   "Planificar la producción y los precios",
+   "Garantizar educación, salud y pensiones universales",
+   "Regular y supervisar mercados competitivos"
+  ],
+  "correcta": 0,
+  "explicacion": "Es el Estado gendarme del laissez faire, de intervención mínima."
+ },
+ {
+  "id": "economico-f033",
+  "tema": "Fines del Banco Central",
+  "dificultad": "facil",
+  "enunciado": "¿Cuáles son los fines del Banco Central según el artículo 3° de la Ley 18.840?",
+  "opciones": [
+   "La estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos",
+   "El pleno empleo y el crecimiento del PIB",
+   "La recaudación de impuestos y el control del gasto",
+   "La fijación de precios máximos de los bienes"
+  ],
+  "correcta": 0,
+  "explicacion": "El objetivo primario es la estabilidad de la moneda y la normalidad de los pagos."
+ },
+ {
+  "id": "economico-f034",
+  "tema": "Política económica",
+  "dificultad": "facil",
+  "enunciado": "¿Quién conduce la política fiscal?",
+  "opciones": [
+   "El Ministerio de Hacienda",
+   "El Banco Central",
+   "La Contraloría General",
+   "La Corte Suprema"
+  ],
+  "correcta": 0,
+  "explicacion": "La monetaria y la cambiaria las conduce el Banco Central."
+ },
+ {
+  "id": "economico-f035",
+  "tema": "Consejeros del Banco Central",
+  "dificultad": "facil",
+  "enunciado": "¿Cuánto duran en el cargo los consejeros del Banco Central?",
+  "opciones": [
+   "10 años",
+   "4 años",
+   "6 años",
+   "2 años"
+  ],
+  "correcta": 0,
+  "explicacion": "Los consejeros duran 10 años y se renuevan de a uno cada 2 años, desfasados del ciclo presidencial."
+ },
+ {
+  "id": "economico-f036",
+  "tema": "Política fiscal expansiva",
+  "dificultad": "facil",
+  "enunciado": "¿En qué consiste una política fiscal expansiva?",
+  "opciones": [
+   "En subir el gasto o bajar los impuestos para estimular la demanda",
+   "En contener el gasto y subir impuestos",
+   "En subir la tasa de política monetaria",
+   "En emitir dinero sin respaldo"
+  ],
+  "correcta": 0,
+  "explicacion": "Se usa en la recesión; la restrictiva enfría la demanda y frena la inflación."
+ },
+ {
+  "id": "economico-f037",
+  "tema": "Intervención conforme",
+  "dificultad": "facil",
+  "enunciado": "¿Qué caracteriza a una intervención estatal conforme?",
+  "opciones": [
+   "No suprime el mecanismo de precios: entra como un dato que los agentes asimilan",
+   "Fija precios que paralizan el mercado",
+   "Reemplaza la asignación libre por decisión burocrática",
+   "Prohíbe que los particulares contraten"
+  ],
+  "correcta": 0,
+  "explicacion": "Los impuestos y subsidios alteran precios relativos sin anular la libertad de decidir."
+ },
+ {
+  "id": "economico-f038",
+  "tema": "Estabilizadores automáticos",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es un estabilizador automático?",
+  "opciones": [
+   "El seguro de desempleo, que inyecta liquidez sin nueva ley",
+   "Un decreto de emergencia",
+   "La emisión del Banco Central",
+   "Una ley de reajuste del sueldo mínimo"
+  ],
+  "correcta": 0,
+  "explicacion": "Reaccionan solos al ciclo, sin trámite legislativo."
+ },
+ {
+  "id": "economico-f039",
+  "tema": "Precio máximo",
+  "dificultad": "facil",
+  "enunciado": "¿Qué provoca un precio máximo fijado bajo el precio de equilibrio?",
+  "opciones": [
+   "Escasez, porque sube la cantidad demandada y baja la ofrecida",
+   "Un exceso de oferta del bien",
+   "Una baja del costo de producción",
+   "Mayor inversión en el sector"
+  ],
+  "correcta": 0,
+  "explicacion": "El precio legal contradice al mercado: hay escasez, racionamiento y mercados negros."
+ },
+ {
+  "id": "economico-f040",
+  "tema": "Rezago monetario",
+  "dificultad": "facil",
+  "enunciado": "¿Cuánto suele tardar la transmisión de la política monetaria?",
+  "opciones": [
+   "Entre 12 y 18 meses",
+   "Menos de una semana",
+   "Entre 5 y 10 años",
+   "Es inmediata"
+  ],
+  "correcta": 0,
+  "explicacion": "El Banco mueve la tasa con agilidad, pero sus efectos sobre crédito, inflación y gasto tardan."
+ },
+ {
+  "id": "economico-f041",
+  "tema": "Planificación indicativa",
+  "dificultad": "facil",
+  "enunciado": "¿Qué hace la planificación indicativa?",
+  "opciones": [
+   "Induce con subsidios, franquicias y aranceles, dejando libertad jurídica de elegir",
+   "Fija cuotas obligatorias de producción",
+   "Prohíbe actividades y las reserva al Estado",
+   "Fija precios máximos imperativos"
+  ],
+  "correcta": 0,
+  "explicacion": "La indicativa orienta conductas por incentivos; la imperativa manda, prohíbe o fija."
+ },
+ {
+  "id": "economico-f042",
+  "tema": "Fondos soberanos",
+  "dificultad": "facil",
+  "enunciado": "¿Cuándo se acumula el Fondo de Estabilización Económica y Social?",
+  "opciones": [
+   "Cuando el cobre supera el precio de largo plazo",
+   "Cuando el déficit fiscal supera el 2%",
+   "Cuando el Banco Central sube la tasa",
+   "Cuando se reduce el gasto social"
+  ],
+  "correcta": 0,
+  "explicacion": "Financia déficits de baja recaudación o de crisis sin endeudarse de más."
+ },
+ {
+  "id": "economico-f043",
+  "tema": "Inflación",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es la inflación?",
+  "opciones": [
+   "Un alza generalizada y continua del nivel de precios",
+   "El alza del precio de un solo bien",
+   "Una caída generalizada de los precios",
+   "La disminución del producto durante dos trimestres"
+  ],
+  "correcta": 0,
+  "explicacion": "No basta el alza de un bien: la inflación es un aumento generalizado y sostenido del nivel de precios."
+ },
+ {
+  "id": "economico-f044",
+  "tema": "Fondo de Reserva de Pensiones",
+  "dificultad": "facil",
+  "enunciado": "¿Qué respalda el Fondo de Reserva de Pensiones?",
+  "opciones": [
+   "Obligaciones previsionales, como las garantías de la Pensión Garantizada Universal",
+   "El gasto operativo de los ministerios",
+   "Las reservas internacionales del Banco Central",
+   "El pago de la deuda externa"
+  ],
+  "correcta": 0,
+  "explicacion": "La Ley 20.128 regula acumulación, administración, retiro e inversión de estos fondos."
+ },
+ {
+  "id": "economico-f045",
+  "tema": "IPC",
+  "dificultad": "facil",
+  "enunciado": "¿Qué mide el IPC y quién lo calcula?",
+  "opciones": [
+   "La variación de una canasta de consumo de los hogares; lo calcula el INE",
+   "La variación del PIB real; lo calcula el Banco Central",
+   "El valor de las exportaciones; lo calcula Aduanas",
+   "La masa monetaria total; lo calcula Hacienda"
+  ],
+  "correcta": 0,
+  "explicacion": "El IPC del Instituto Nacional de Estadísticas mide la variación de una canasta de consumo y sirve para reajustes como la UF."
+ },
+ {
+  "id": "economico-f046",
+  "tema": "Concepto de impuesto",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es un impuesto?",
+  "opciones": [
+   "Una prestación obligatoria y pecuniaria, exigida por imperio, establecida por ley y sin contraprestación directa e inmediata",
+   "Un pago voluntario a cambio de un servicio determinado",
+   "Una multa por infringir una norma",
+   "Un préstamo forzoso con devolución a plazo"
+  ],
+  "correcta": 0,
+  "explicacion": "Se distingue de las tasas y de las multas, que son otros ingresos."
+ },
+ {
+  "id": "economico-f047",
+  "tema": "Recesión",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es una recesión?",
+  "opciones": [
+   "Una caída del nivel de actividad durante al menos dos trimestres consecutivos",
+   "Un alza de precios superior al 1.000% anual",
+   "Una caída generalizada de precios por exceso de oferta",
+   "Un déficit fiscal mayor al previsto"
+  ],
+  "correcta": 0,
+  "explicacion": "La recesión se define por la caída de la actividad por al menos dos trimestres seguidos."
+ },
+ {
+  "id": "economico-f048",
+  "tema": "Impuestos indirectos",
+  "dificultad": "facil",
+  "enunciado": "¿Qué impuesto es indirecto?",
+  "opciones": [
+   "El IVA, porque grava el consumo y se traslada en el precio",
+   "El global complementario",
+   "La primera categoría",
+   "El impuesto a la renta personal"
+  ],
+  "correcta": 0,
+  "explicacion": "En el directo el contribuyente soporta la carga; en el indirecto la traslada."
+ },
+ {
+  "id": "economico-f049",
+  "tema": "Funciones del dinero",
+  "dificultad": "facil",
+  "enunciado": "¿Qué problema del trueque resuelve el dinero como medio de intercambio?",
+  "opciones": [
+   "La doble coincidencia de deseos",
+   "La inflación de costos",
+   "La falta de especialización",
+   "El déficit fiscal"
+  ],
+  "correcta": 0,
+  "explicacion": "El dinero baja los costos de búsqueda y permite la especialización al eliminar la necesidad de coincidencia de deseos."
+ },
+ {
+  "id": "economico-f050",
+  "tema": "Impuesto progresivo",
+  "dificultad": "facil",
+  "enunciado": "¿Cómo funciona un impuesto progresivo?",
+  "opciones": [
+   "La tasa sube por tramos según la base imponible",
+   "Se paga una suma fija sin importar el monto",
+   "Se aplica un porcentaje constante",
+   "Se cobra solo a empresas"
+  ],
+  "correcta": 0,
+  "explicacion": "El global complementario es ejemplo, y no absorbe todo el ingreso marginal."
+ },
+ {
+  "id": "economico-f051",
+  "tema": "Multiplicador bancario",
+  "dificultad": "facil",
+  "enunciado": "¿Cómo se calcula el multiplicador teórico del dinero bancario?",
+  "opciones": [
+   "Como uno dividido por la tasa de encaje",
+   "Como la tasa de encaje por la velocidad de circulación",
+   "Como el encaje menos la tasa de interés",
+   "Como el circulante dividido por el PIB"
+  ],
+  "correcta": 0,
+  "explicacion": "Con encaje de 10% el multiplicador teórico es 10; con 20% es 5."
+ },
+ {
+  "id": "economico-f052",
+  "tema": "Unidad de caja",
+  "dificultad": "facil",
+  "enunciado": "¿Qué establece la unidad de caja?",
+  "opciones": [
+   "Que lo recaudado ingresa a los fondos generales de la Nación sin afectarse a un fin",
+   "Que cada impuesto se destina a un servicio específico",
+   "Que los municipios retienen todo lo recaudado",
+   "Que el Banco Central administra las arcas fiscales"
+  ],
+  "correcta": 0,
+  "explicacion": "La afectación solo se permite para la defensa nacional y ciertos tributos locales o regionales."
+ },
+ {
+  "id": "economico-f053",
+  "tema": "Criptoactivos",
+  "dificultad": "facil",
+  "enunciado": "¿Qué rasgo distingue a los criptoactivos como el Bitcoin del dinero?",
+  "opciones": [
+   "No tienen emisor soberano, curso legal ni banco central",
+   "Son emitidos por el Banco Central de Chile",
+   "Tienen poder liberatorio de deudas por ley",
+   "Su oferta se ajusta a la producción real"
+  ],
+  "correcta": 0,
+  "explicacion": "Son activos digitales descentralizados y volátiles, tratados como especulativos."
+ },
+ {
+  "id": "economico-f054",
+  "tema": "Gasto público",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es el gasto de capital?",
+  "opciones": [
+   "El que aumenta el patrimonio o la capacidad productiva",
+   "El que paga sueldos y consumo operativo",
+   "El que otorga subsidios sin contraprestación",
+   "El que sirve la deuda externa"
+  ],
+  "correcta": 0,
+  "explicacion": "El gasto corriente paga sueldos, compras de consumo y bienes operacionales."
+ },
+ {
+  "id": "economico-f055",
+  "tema": "Tasa de política monetaria",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es la tasa de política monetaria?",
+  "opciones": [
+   "La tasa de las operaciones del Banco Central con los bancos, a un día",
+   "La tasa que los bancos cobran a sus clientes por créditos",
+   "La tasa que paga el Fisco por sus bonos",
+   "La tasa máxima convencional"
+  ],
+  "correcta": 0,
+  "explicacion": "El Banco Central no fija las tasas a clientes: fija la de sus propias operaciones interbancarias, que se traspasa de a poco."
+ },
+ {
+  "id": "economico-f056",
+  "tema": "Gasto social",
+  "dificultad": "facil",
+  "enunciado": "¿A qué se destina el gasto social?",
+  "opciones": [
+   "A prestaciones básicas como salud, educación, vivienda y previsión",
+   "Al servicio de la deuda",
+   "A la defensa nacional",
+   "Solo a obras de infraestructura vial"
+  ],
+  "correcta": 0,
+  "explicacion": "Su focalización en los más vulnerables evita filtraciones, dado que los recursos son escasos."
+ },
+ {
+  "id": "economico-f057",
+  "tema": "Tres preguntas económicas",
+  "dificultad": "facil",
+  "enunciado": "¿Cuáles son las tres preguntas que toda sociedad debe responder?",
+  "opciones": [
+   "Qué producir, cómo producir y para quién producir",
+   "Cuánto recaudar, cuánto gastar y cuánto endeudarse",
+   "Qué imprimir, cuánto emitir y a quién prestar",
+   "Qué exportar, qué importar y a qué arancel"
+  ],
+  "correcta": 0,
+  "explicacion": "Los sistemas económicos se comparan por cómo resuelven qué, cómo y para quién producir."
+ },
+ {
+  "id": "economico-f058",
+  "tema": "Decreto de emergencia",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es el tope conjunto de gastos no previstos que autoriza el artículo 32 número 20?",
+  "opciones": [
+   "2% de los gastos autorizados en la Ley de Presupuestos del año",
+   "10% del PIB",
+   "5% de los ingresos del Fisco",
+   "15% de la deuda pública"
+  ],
+  "correcta": 0,
+  "explicacion": "Procede ante calamidad pública, agresión exterior o catástrofe."
+ },
+ {
+  "id": "economico-f059",
+  "tema": "Bienes públicos",
+  "dificultad": "facil",
+  "enunciado": "¿Qué caracteriza a un bien público?",
+  "opciones": [
+   "No rivalidad y no exclusión, como la defensa o el alumbrado",
+   "Que se agota al usarlo y se puede excluir",
+   "Que siempre es producido por el Estado",
+   "Que tiene un precio fijado por ley"
+  ],
+  "correcta": 0,
+  "explicacion": "Por el problema del polizón, el mercado los provee de menos."
+ },
+ {
+  "id": "economico-f060",
+  "tema": "Presupuesto",
+  "dificultad": "facil",
+  "enunciado": "¿Cuándo rige la Ley de Presupuestos?",
+  "opciones": [
+   "Desde el 1 de enero siguiente, no el día de su publicación",
+   "Desde su publicación en el Diario Oficial",
+   "Desde el 30 de septiembre",
+   "Desde el 1 de julio"
+  ],
+  "correcta": 0,
+  "explicacion": "El presupuesto cubre un período que coincide con el año calendario."
+ },
+ {
+  "id": "economico-f061",
+  "tema": "Libertad económica",
+  "dificultad": "facil",
+  "enunciado": "¿Qué protege el artículo 19 número 21, inciso primero?",
+  "opciones": [
+   "El derecho a desarrollar cualquier actividad económica no contraria a la moral, al orden público o a la seguridad nacional",
+   "El derecho de acceso a la salud pública o privada",
+   "La libertad de asociarse sin permiso previo",
+   "La protección del medio ambiente libre de contaminación"
+  ],
+  "correcta": 0,
+  "explicacion": "La licitud es la regla, siempre dentro de las normas legales que regulan la actividad."
+ },
+ {
+  "id": "economico-f062",
+  "tema": "Presupuesto",
+  "dificultad": "facil",
+  "enunciado": "¿Qué ocurre si el Congreso no despacha el proyecto de presupuestos en los 60 días?",
+  "opciones": [
+   "Rige el proyecto original del Presidente",
+   "Rige el presupuesto del año anterior sin cambios",
+   "Se convoca a plebiscito",
+   "El Banco Central fija el gasto"
+  ],
+  "correcta": 0,
+  "explicacion": "Si despacha, rige el proyecto con las modificaciones aprobadas."
+ },
+ {
+  "id": "economico-f063",
+  "tema": "Estado empresario",
+  "dificultad": "facil",
+  "enunciado": "¿Qué se exige para que el Estado desarrolle actividades empresariales?",
+  "opciones": [
+   "Una ley de quórum calificado que lo autorice",
+   "Un decreto supremo del Ministerio de Hacienda",
+   "Un acuerdo del Consejo del Banco Central",
+   "Una resolución de la Contraloría"
+  ],
+  "correcta": 0,
+  "explicacion": "El artículo 19 n° 21 inciso segundo exige ley de quórum calificado, y luego rige la legislación común."
+ },
+ {
+  "id": "economico-f064",
+  "tema": "Balance estructural",
+  "dificultad": "facil",
+  "enunciado": "¿Con qué ingresos se fija el gasto en la regla del balance estructural?",
+  "opciones": [
+   "Con los ingresos estructurales o de largo plazo, no con el precio ocasional del cobre",
+   "Con la recaudación efectiva del año",
+   "Con el precio spot del cobre",
+   "Con el déficit del año anterior"
+  ],
+  "correcta": 0,
+  "explicacion": "La regla aísla el gasto de la volatilidad del cobre y del ciclo."
+ },
+ {
+  "id": "economico-f065",
+  "tema": "Recurso de protección",
+  "dificultad": "facil",
+  "enunciado": "¿En qué plazo se interpone el recurso de protección?",
+  "opciones": [
+   "En 30 días corridos desde el acto u omisión o desde que se tuvo conocimiento cierto",
+   "En 5 días hábiles desde la publicación en el Diario Oficial",
+   "En 60 días hábiles desde el acto",
+   "En 15 días corridos desde la sentencia"
+  ],
+  "correcta": 0,
+  "explicacion": "El auto acordado fija 30 días corridos; fuera de plazo el recurso es inadmisible."
+ },
+ {
+  "id": "economico-f066",
+  "tema": "Arancel",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es el arancel legal general en Chile?",
+  "opciones": [
+   "6%",
+   "19%",
+   "0%",
+   "15%"
+  ],
+  "correcta": 0,
+  "explicacion": "El efectivo, tras tratados y reglas de origen, queda bajo el 1%."
+ },
+ {
+  "id": "economico-f067",
+  "tema": "Bien común",
+  "dificultad": "facil",
+  "enunciado": "¿Qué es el bien común en la ética económica?",
+  "opciones": [
+   "El orden que permite a cada persona alcanzar su fin personal en la mayor medida posible",
+   "La suma de los bienes particulares de cada individuo",
+   "El bienestar de la mayoría o del más fuerte",
+   "El engrandecimiento del Estado sobre las personas"
+  ],
+  "correcta": 0,
+  "explicacion": "Se rechazan tanto la versión individualista como la colectivista: la sociedad está al servicio de la persona."
+ },
+ {
+  "id": "economico-f068",
+  "tema": "Nación más favorecida",
+  "dificultad": "facil",
+  "enunciado": "¿Qué exige la cláusula de la nación más favorecida?",
+  "opciones": [
+   "Extender de forma automática e incondicional a los demás miembros toda ventaja concedida a un origen",
+   "Dar al producto importado el mismo trato que al nacional",
+   "Cobrar un arancel uniforme del 6%",
+   "Prohibir los tratados de libre comercio"
+  ],
+  "correcta": 0,
+  "explicacion": "Opera en la frontera; el trato nacional opera dentro del mercado."
+ },
+ {
+  "id": "economico-f069",
+  "tema": "Subsidiariedad",
+  "dificultad": "facil",
+  "enunciado": "¿Qué exige el principio de subsidiariedad?",
+  "opciones": [
+   "Que el Estado no asuma lo que los particulares pueden hacer y actúe a falta de ellos",
+   "Que el Estado produzca todos los bienes básicos",
+   "Que los particulares no participen en servicios básicos",
+   "Que el Estado cubra siempre un porcentaje fijo de cada servicio"
+  ],
+  "correcta": 0,
+  "explicacion": "El Estado interviene cuando los grupos intermedios o la persona no alcanzan el fin, y en tareas propias como defensa y justicia."
+ },
+ {
+  "id": "economico-f070",
+  "tema": "Trato nacional",
+  "dificultad": "facil",
+  "enunciado": "¿Qué exige el trato nacional?",
+  "opciones": [
+   "Que el producto importado no reciba trato menos favorable que el similar nacional",
+   "Que toda ventaja se extienda a todos los miembros",
+   "Que el arancel sea siempre cero",
+   "Que el Estado compre solo productos nacionales"
+  ],
+  "correcta": 0,
+  "explicacion": "Rige dentro del mercado, ya pagados los derechos aduaneros."
+ },
+ {
+  "id": "economico-f071",
+  "tema": "Libre competencia",
+  "dificultad": "facil",
+  "enunciado": "¿Qué tipifica el Decreto Ley N° 211?",
+  "opciones": [
+   "La colusión, el abuso de posición dominante y la competencia desleal",
+   "La evasión de impuestos y el contrabando",
+   "La quiebra y la insolvencia de las empresas",
+   "La usura y el cobro de intereses sobre el máximo"
+  ],
+  "correcta": 0,
+  "explicacion": "Juzga el Tribunal de Defensa de la Libre Competencia y fiscaliza la Fiscalía Nacional Económica."
+ },
+ {
+  "id": "economico-f072",
+  "tema": "OMC",
+  "dificultad": "facil",
+  "enunciado": "¿Cuándo nació la Organización Mundial del Comercio?",
+  "opciones": [
+   "El 1 de enero de 1995, como resultado de la Ronda Uruguay",
+   "En 1947, junto al GATT",
+   "En 1946, por la Carta de La Habana",
+   "En 2001, en la Ronda de Doha"
+  ],
+  "correcta": 0,
+  "explicacion": "Tiene sede en Ginebra y personalidad jurídica, a diferencia del GATT."
+ },
+ {
+  "id": "economico-f073",
+  "tema": "Patrón oro",
+  "dificultad": "facil",
+  "enunciado": "¿Qué ocurrió con el patrón oro en 1971?",
+  "opciones": [
+   "Se suspendió la convertibilidad del dólar en oro",
+   "Se creó el Banco Central de Chile",
+   "Se fijó el multiplicador del dinero bancario",
+   "Se prohibió el uso de la plata como moneda"
+  ],
+  "correcta": 0,
+  "explicacion": "El paso al dinero fiduciario se consolidó luego con el Acuerdo de Jamaica de 1976."
+ },
+ {
+  "id": "economico-f074",
+  "tema": "Valoración aduanera",
+  "dificultad": "facil",
+  "enunciado": "¿Cuál es la base del valor aduanero en Chile?",
+  "opciones": [
+   "El valor CIF en el lugar de entrada",
+   "El valor FOB en el puerto de embarque",
+   "El precio de mercado interno del bien",
+   "El arancel multiplicado por el flete"
+  ],
+  "correcta": 0,
+  "explicacion": "Se aplica aunque el contrato se haya pactado FOB; los gastos de transporte y seguro se adicionan."
+ },
+ {
+  "id": "economico-f075",
+  "tema": "Dinero fiduciario",
+  "dificultad": "facil",
+  "enunciado": "¿En qué se sostiene el dinero fiduciario?",
+  "opciones": [
+   "En la confianza, el curso legal y la capacidad productiva real",
+   "En lingotes de oro guardados por el Banco Central",
+   "En la convertibilidad obligatoria en metal",
+   "En el valor intrínseco del papel"
+  ],
+  "correcta": 0,
+  "explicacion": "El valor está en las instituciones, la solvencia fiscal y la economía productiva, no en reservas metálicas."
+ },
+ {
+  "id": "economico-f076",
+  "tema": "Salvaguardia",
+  "dificultad": "facil",
+  "enunciado": "¿Cuándo procede una salvaguardia?",
+  "opciones": [
+   "Ante un aumento de importaciones que causa o amenaza daño grave a la rama nacional, sin exigir práctica desleal",
+   "Cuando un exportador vende bajo su mercado interno",
+   "Cuando un Estado extranjero subsidia a su industria",
+   "Cuando el arancel efectivo es inferior al 1%"
+  ],
+  "correcta": 0,
+  "explicacion": "El antidumping y el derecho compensatorio sí se vinculan a prácticas desleales."
+ },
+ {
+  "id": "economico-f077",
+  "tema": "Tipo de cambio",
+  "dificultad": "facil",
+  "enunciado": "¿Qué régimen cambiario rige en Chile desde 1999?",
+  "opciones": [
+   "Flotación: el Banco Central no fija la paridad",
+   "Paridad fija con el dólar",
+   "Convertibilidad en oro",
+   "Control total de divisas por Hacienda"
+  ],
+  "correcta": 0,
+  "explicacion": "El Banco puede intervenir solo de forma excepcional según su ley orgánica."
+ },
+ {
+  "id": "economico-f078",
+  "tema": "DL 600",
+  "dificultad": "facil",
+  "enunciado": "¿Qué ocurrió con los contratos nuevos del DL 600 desde 2016?",
+  "opciones": [
+   "La Ley 20.780 los cerró; los vigentes siguen hasta su vencimiento",
+   "Se ampliaron a 30 años",
+   "Se trasladaron al Banco Central",
+   "Se convirtieron en tratados de libre comercio"
+  ],
+  "correcta": 0,
+  "explicacion": "El DL 600 daba invariabilidad tributaria como contrato-ley."
+ },
+ {
+  "id": "economico-f079",
+  "tema": "Banco Central",
+  "dificultad": "facil",
+  "enunciado": "¿Cuándo y con qué misión se creó el Banco Central de Chile?",
+  "opciones": [
+   "En 1925, con la Misión Kemmerer",
+   "En 1668, junto al Riksbank",
+   "En 1971, tras el fin de la convertibilidad",
+   "En 1989, al dictarse la Constitución"
+  ],
+  "correcta": 0,
+  "explicacion": "El Banco de Chile nació en 1925; la Ley 18.840 es de 1989 y reconfiguró su estatuto."
+ },
+ {
+  "id": "economico-f080",
+  "tema": "Inversión extranjera",
+  "dificultad": "facil",
+  "enunciado": "¿Qué umbral fija la Ley 20.848 para el inversionista extranjero?",
+  "opciones": [
+   "Igual o superior a 5.000.000 de dólares",
+   "Más de 10.000 dólares y menos de 5.000.000",
+   "Igual o superior a 100.000 dólares",
+   "Cualquier monto, sin umbral"
+  ],
+  "correcta": 0,
+  "explicacion": "Exige certificado, que otorga InvestChile; bajo ese monto rige el Capítulo XIV del Compendio de Normas de Cambios Internacionales."
+ },
+ {
+  "id": "economico-m001",
+  "tema": "Positiva y normativa",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál de estos enunciados es normativo?",
+  "opciones": [
+   "El salario mínimo debería elevarse para asegurar una vida digna a los trabajadores",
+   "Si un bien se encarece, la cantidad demandada tiende a bajar",
+   "Un precio máximo bajo el equilibrio genera escasez",
+   "Al subir la tasa de interés se encarece el crédito"
+  ],
+  "correcta": 0,
+  "explicacion": "Lo normativo prescribe un deber ser y se funda en valores; lo positivo se califica de verdadero o falso."
+ },
+ {
+  "id": "economico-m002",
+  "tema": "Teorías de la regulación",
+  "dificultad": "medio",
+  "enunciado": "¿Qué teoría explica una norma como el resultado de grupos organizados que compiten por rentas?",
+  "opciones": [
+   "La teoría del interés privado",
+   "La teoría del interés público",
+   "La teoría de la libre competencia perfecta",
+   "La teoría cuantitativa del dinero"
+  ],
+  "correcta": 0,
+  "explicacion": "La del interés público supone un regulador benevolente que corrige fallas."
+ },
+ {
+  "id": "economico-m003",
+  "tema": "Becker y Mankiw",
+  "dificultad": "medio",
+  "enunciado": "¿Qué distingue la definición de Becker de las de Samuelson y Mankiw?",
+  "opciones": [
+   "Desplaza el acento del objeto, los mercados, al método de la elección racional",
+   "Limita la economía al estudio del dinero",
+   "Niega que exista la escasez",
+   "Define la economía como una ciencia exacta"
+  ],
+  "correcta": 0,
+  "explicacion": "Ese método es la base epistemológica del análisis económico del derecho."
+ },
+ {
+  "id": "economico-m004",
+  "tema": "Crítica al interés público",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es una objeción a la teoría del interés público?",
+  "opciones": [
+   "Que el Estado también falla, por captura del regulador y clientelismo",
+   "Que ignora las fallas de mercado",
+   "Que supone que los grupos de interés dominan siempre",
+   "Que defiende la regulación inexistente"
+  ],
+  "correcta": 0,
+  "explicacion": "Es poco realista porque omite grupos de interés, búsqueda de rentas y conducta del burócrata."
+ },
+ {
+  "id": "economico-m005",
+  "tema": "Pareto y Kaldor-Hicks",
+  "dificultad": "medio",
+  "enunciado": "Una reforma deja a unos con ganancias que superan lo que pierden otros, y los ganadores podrían compensar a los perdedores. ¿Qué criterio satisface?",
+  "opciones": [
+   "Kaldor-Hicks, aunque no necesariamente Pareto",
+   "Pareto, porque nadie pierde",
+   "Ninguno, porque hay perdedores",
+   "Solo el criterio de la justicia correctiva"
+  ],
+  "correcta": 0,
+  "explicacion": "Kaldor-Hicks exige un saldo neto positivo con compensación posible; Pareto exige que nadie empeore."
+ },
+ {
+  "id": "economico-m006",
+  "tema": "Crítica al interés privado",
+  "dificultad": "medio",
+  "enunciado": "¿Qué le cuesta explicar a la teoría del interés privado?",
+  "opciones": [
+   "Leyes duras contra la industria, como el etiquetado nutricional, y desregulaciones sin grupo que las empuje",
+   "La existencia de lobby de sindicatos y gremios",
+   "La captura del regulador por la industria",
+   "Que los políticos busquen votos"
+  ],
+  "correcta": 0,
+  "explicacion": "También trata al Estado como bloque y subestima ideología, técnica y moral."
+ },
+ {
+  "id": "economico-m007",
+  "tema": "Artículo 2314",
+  "dificultad": "medio",
+  "enunciado": "¿Cómo lee el análisis económico el deber de indemnizar del artículo 2314 del Código Civil?",
+  "opciones": [
+   "Como asignación del costo de los accidentes e incentivo a un nivel de precaución",
+   "Como un impuesto sobre la renta",
+   "Como una barrera a la libre competencia",
+   "Como un precio máximo del daño"
+  ],
+  "correcta": 0,
+  "explicacion": "Además de justicia correctiva, la responsabilidad extracontractual incide en las conductas de cuidado."
+ },
+ {
+  "id": "economico-m008",
+  "tema": "Grupos de interés",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es la conclusión sobre los grupos de presión en democracia?",
+  "opciones": [
+   "Son legítimos; el problema no es que existan sino los mecanismos que llevan a la captura",
+   "Deben prohibirse para evitar la captura",
+   "Solo son legítimos los gremios empresariales",
+   "Su existencia prueba que el Estado fracasó"
+  ],
+  "correcta": 0,
+  "explicacion": "Ejercen asociación, expresión y petición, y forman parte del pluralismo democrático."
+ },
+ {
+  "id": "economico-m009",
+  "tema": "Colusión",
+  "dificultad": "medio",
+  "enunciado": "¿Por qué la sanción de la colusión debe ser severa?",
+  "opciones": [
+   "Porque la detección por la Fiscalía es poco probable y la sanción debe disuadir",
+   "Porque la colusión no daña a los consumidores",
+   "Porque las multas se destinan al Banco Central",
+   "Porque los carteles ya son detectados siempre"
+  ],
+  "correcta": 0,
+  "explicacion": "Se pondera el costo social con la probabilidad de detección."
+ },
+ {
+  "id": "economico-m010",
+  "tema": "Captura privada y pública",
+  "dificultad": "medio",
+  "enunciado": "Un partido lotea ministerios y desvía recursos hacia su clientela. ¿Qué tipo de captura es?",
+  "opciones": [
+   "Captura pública, del aparato estatal por un gobierno o facción",
+   "Captura privada, del poder económico sobre la norma",
+   "Captura cambiaria",
+   "Una falla de información asimétrica"
+  ],
+  "correcta": 0,
+  "explicacion": "La privada se vincula a vínculos opacos entre dinero y política y lobby sin control."
+ },
+ {
+  "id": "economico-m011",
+  "tema": "Impuestos pigouvianos",
+  "dificultad": "medio",
+  "enunciado": "¿Qué logra un impuesto pigouviano a una actividad contaminante?",
+  "opciones": [
+   "Que el emisor internalice la externalidad y se acerque al nivel socialmente óptimo",
+   "Que el Estado fije el precio del bien",
+   "Que el consumo del bien se prohíba",
+   "Que la contaminación pase a ser un bien público"
+  ],
+  "correcta": 0,
+  "explicacion": "Es una intervención conforme, porque opera como dato dentro del mecanismo de precios."
+ },
+ {
+  "id": "economico-m012",
+  "tema": "Elección pública",
+  "dificultad": "medio",
+  "enunciado": "Según Boettke, ¿cómo se distribuyen beneficios y costos en el proceso político?",
+  "opciones": [
+   "Los beneficios se concentran en grupos informados y los costos se dispersan entre votantes desorganizados",
+   "Los beneficios se dispersan y los costos se concentran",
+   "Ambos se reparten por igual",
+   "Los costos recaen solo en los grupos de presión"
+  ],
+  "correcta": 0,
+  "explicacion": "Los votantes son, para él, racionalmente ignorantes de la mayoría de los temas."
+ },
+ {
+  "id": "economico-m013",
+  "tema": "Instituciones informales",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál de estas es una institución informal en el sentido de North?",
+  "opciones": [
+   "Una convención o código de conducta que restringe la conducta sin texto estatal",
+   "Un decreto supremo",
+   "Un contrato escrito entre empresas",
+   "Una ley de la República"
+  ],
+  "correcta": 0,
+  "explicacion": "Las formales comprenden Constitución, leyes, reglamentos, decretos y contratos."
+ },
+ {
+  "id": "economico-m014",
+  "tema": "Iniciativa exclusiva",
+  "dificultad": "medio",
+  "enunciado": "Un diputado presenta una moción para reducir la tasa del IVA. ¿Es admisible?",
+  "opciones": [
+   "No, porque los tributos son de iniciativa exclusiva del Presidente",
+   "Sí, porque es materia de ley",
+   "Sí, si lo aprueba la mayoría de la cámara",
+   "Sí, si el Banco Central lo informa favorablemente"
+  ],
+  "correcta": 0,
+  "explicacion": "El Congreso puede aprobar, reducir o rechazar lo que propone el Ejecutivo, pero no iniciar estas materias."
+ },
+ {
+  "id": "economico-m015",
+  "tema": "Instituciones inclusivas",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es un rasgo de las instituciones inclusivas?",
+  "opciones": [
+   "Propiedad privada imparcial, igualdad ante la ley y pluralismo político",
+   "Poder y rentas concentrados en pocas manos",
+   "Desincentivo a la inversión por falta de certeza",
+   "Estancamiento sostenido del producto"
+  ],
+  "correcta": 0,
+  "explicacion": "Incentivan inversión, capacidades y asignación eficiente de recursos."
+ },
+ {
+  "id": "economico-m016",
+  "tema": "Idea matriz",
+  "dificultad": "medio",
+  "enunciado": "Un parlamentario indica un impuesto a los combustibles en la Ley de Presupuestos. ¿Qué vicios tiene?",
+  "opciones": [
+   "Invade la iniciativa exclusiva presidencial y no guarda relación con la idea matriz",
+   "Ninguno, si el Congreso lo aprueba",
+   "Solo carece de informe técnico",
+   "Contradice el principio de unidad de caja"
+  ],
+  "correcta": 0,
+  "explicacion": "Las indicaciones deben tener relación directa con el proyecto."
+ },
+ {
+  "id": "economico-m017",
+  "tema": "Críticas técnicas",
+  "dificultad": "medio",
+  "enunciado": "Una medida logra su fin, pero con un gasto desproporcionado respecto de otro medio más barato. ¿Qué crítica técnica se le formula?",
+  "opciones": [
+   "Ineficiencia asignativa",
+   "Inadecuación del instrumento",
+   "Incompatibilidad con otros fines",
+   "Falla de información asimétrica"
+  ],
+  "correcta": 0,
+  "explicacion": "La inadecuación supone que el medio no alcanza la meta; la incompatibilidad, que estorba otro fin prioritario."
+ },
+ {
+  "id": "economico-m018",
+  "tema": "Veto",
+  "dificultad": "medio",
+  "enunciado": "El Presidente propone eliminar un artículo del proyecto aprobado. ¿Qué tipo de veto es?",
+  "opciones": [
+   "Veto supresivo",
+   "Veto aditivo",
+   "Veto sustitutivo",
+   "Veto suspensivo"
+  ],
+  "correcta": 0,
+  "explicacion": "El aditivo incorpora disposiciones y el sustitutivo reemplaza un texto aprobado."
+ },
+ {
+  "id": "economico-m019",
+  "tema": "Salario mínimo",
+  "dificultad": "medio",
+  "enunciado": "Si el ingreso que busca la política pública supera lo que el mercado paga, ¿cómo se cubre la brecha sin destruir el empleo?",
+  "opciones": [
+   "Con subsidios focalizados al empleo o al ingreso a cargo del Estado",
+   "Cargándola íntegramente al empleador",
+   "Fijando un salario máximo",
+   "Prohibiendo los contratos por debajo del mínimo"
+  ],
+  "correcta": 0,
+  "explicacion": "Por subsidiariedad la brecha no se carga al empleador destruyendo el puesto."
+ },
+ {
+  "id": "economico-m020",
+  "tema": "Urgencias",
+  "dificultad": "medio",
+  "enunciado": "¿Qué plazo implica la suma urgencia?",
+  "opciones": [
+   "15 días",
+   "30 días",
+   "6 días",
+   "60 días"
+  ],
+  "correcta": 0,
+  "explicacion": "La discusión inmediata es la tramitación máxima, de 6 días."
+ },
+ {
+  "id": "economico-m021",
+  "tema": "Libertad e igualdad",
+  "dificultad": "medio",
+  "enunciado": "¿Qué diferencia a la libertad positiva de la negativa?",
+  "opciones": [
+   "La positiva exige capacidades y medios reales para ejercer derechos; la negativa es ausencia de coacción estatal",
+   "La positiva es la ausencia de coacción; la negativa exige medios reales",
+   "La positiva es propia del colectivismo y la negativa, del mercado",
+   "No hay diferencia: son sinónimos"
+  ],
+  "correcta": 0,
+  "explicacion": "Algo análogo ocurre con la igualdad absoluta, de resultados, y la de oportunidades, de punto de partida."
+ },
+ {
+  "id": "economico-m022",
+  "tema": "Mejora regulatoria",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es una pieza de la mejora regulatoria?",
+  "opciones": [
+   "La evaluación previa de impacto de costo y beneficio, con consulta pública",
+   "La eliminación de todo órgano de supervisión",
+   "La aprobación de normas sin consulta",
+   "El aumento de la complejidad para proteger a incumbentes"
+  ],
+  "correcta": 0,
+  "explicacion": "Si el costo supera el beneficio, lo eficiente es abstenerse de regular."
+ },
+ {
+  "id": "economico-m023",
+  "tema": "Razón del artículo 65",
+  "dificultad": "medio",
+  "enunciado": "¿Por qué se reserva al Presidente la iniciativa en gasto y tributos?",
+  "opciones": [
+   "Porque tiene la visión global de las arcas y busca evitar leyes desfinanciadas",
+   "Porque el Congreso carece de facultades para aprobar leyes",
+   "Para que los tribunales controlen el gasto",
+   "Para impedir que el Banco Central emita dinero"
+  ],
+  "correcta": 0,
+  "explicacion": "Aun así, el proyecto requiere aprobación parlamentaria: hay negociación entre poderes."
+ },
+ {
+  "id": "economico-m024",
+  "tema": "Rol del Estado",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es la característica del Estado subsidiario?",
+  "opciones": [
+   "Regula y fiscaliza, deja la iniciativa al privado y produce solo donde este no puede o no quiere",
+   "Gendarme de seguridad, propiedad y contratos únicamente",
+   "Interviene en qué, cómo y para quién producir",
+   "Reserva a sí mismo la producción de los bienes básicos"
+  ],
+  "correcta": 0,
+  "explicacion": "El Estado de bienestar, en cambio, interviene en las tres preguntas económicas."
+ },
+ {
+  "id": "economico-m025",
+  "tema": "Plazos del presupuesto",
+  "dificultad": "medio",
+  "enunciado": "¿Qué plazos operan para el proyecto de Ley de Presupuestos?",
+  "opciones": [
+   "Debe ingresar al Congreso antes del 30 de septiembre y quedar despachado antes del 30 de noviembre",
+   "Debe ingresar el 1 de enero y despacharse el 30 de junio",
+   "Debe ingresar el 30 de noviembre y despacharse el 31 de diciembre",
+   "Debe ingresar el 30 de marzo y despacharse el 30 de septiembre"
+  ],
+  "correcta": 0,
+  "explicacion": "La formulación técnica parte en la Dirección de Presupuestos y pasa por revisión presidencial."
+ },
+ {
+  "id": "economico-m026",
+  "tema": "Ramas de la política",
+  "dificultad": "medio",
+  "enunciado": "¿Quién conduce la política cambiaria?",
+  "opciones": [
+   "El Banco Central",
+   "El Ministerio de Hacienda",
+   "El Congreso",
+   "El Ministerio de Economía"
+  ],
+  "correcta": 0,
+  "explicacion": "La regulatoria la conducen el Ejecutivo y el Legislativo."
+ },
+ {
+  "id": "economico-m027",
+  "tema": "Reforma de 2020",
+  "dificultad": "medio",
+  "enunciado": "¿Qué permite la reforma de 2020 (Ley 21.253) respecto del Banco Central y la deuda fiscal?",
+  "opciones": [
+   "Comprar títulos del Fisco en el mercado secundario cuando lo exija de modo calificado el funcionamiento de los pagos o la estabilidad financiera",
+   "Comprar títulos del Fisco en el mercado primario sin limitación",
+   "Prestar directamente al Fisco ante cualquier déficit",
+   "Financiar libremente el gasto público"
+  ],
+  "correcta": 0,
+  "explicacion": "La regla general no se deroga: se flexibiliza ante un shock sistémico."
+ },
+ {
+  "id": "economico-m028",
+  "tema": "Instrumentos fiscales",
+  "dificultad": "medio",
+  "enunciado": "¿Por qué se dice que el impuesto es un instrumento indirecto y el gasto uno directo?",
+  "opciones": [
+   "Porque el impuesto altera el ingreso disponible y la decisión sigue en el particular, mientras el Fisco compra y demanda con el gasto",
+   "Porque el impuesto lo decide el Banco Central",
+   "Porque el gasto solo afecta a las empresas",
+   "Porque el impuesto no afecta el consumo"
+  ],
+  "correcta": 0,
+  "explicacion": "Más gasto desplaza la demanda agregada a la derecha; subir impuestos contrae consumo e inversión."
+ },
+ {
+  "id": "economico-m029",
+  "tema": "Efecto droga e impuesto",
+  "dificultad": "medio",
+  "enunciado": "Tras una emisión inorgánica, ¿qué es el efecto impuesto?",
+  "opciones": [
+   "La pérdida de poder adquisitivo por el ajuste de precios, que transfiere recursos al Fisco",
+   "El auge transitorio del gasto por ilusión de riqueza",
+   "El aumento de la recaudación por el IVA",
+   "La caída de la masa monetaria"
+  ],
+  "correcta": 0,
+  "explicacion": "Es un impuesto implícito y regresivo; el efecto droga es el auge de corto plazo."
+ },
+ {
+  "id": "economico-m030",
+  "tema": "Multiplicador del gasto",
+  "dificultad": "medio",
+  "enunciado": "¿Qué describe el multiplicador del gasto público?",
+  "opciones": [
+   "Que la inyección inicial se amplifica por la cadena de compras, salarios y consumo",
+   "Que el gasto reduce el ingreso de los hogares",
+   "Que el gasto siempre financia deuda",
+   "Que solo importa el primer desembolso"
+  ],
+  "correcta": 0,
+  "explicacion": "Bajar impuestos también multiplica, porque aumenta el ingreso disponible y la demanda."
+ },
+ {
+  "id": "economico-m031",
+  "tema": "Veto suspensivo",
+  "dificultad": "medio",
+  "enunciado": "¿Qué efecto tiene el veto suspensivo del Ministro de Hacienda sobre un acuerdo del Consejo?",
+  "opciones": [
+   "Lo suspende hasta 15 días, pero la unanimidad de los consejeros puede ratificarlo y aplicarlo de inmediato",
+   "Lo deja sin efecto definitivamente",
+   "Obliga al Consejo a retirar el acuerdo",
+   "Lo suspende por 90 días sin posibilidad de ratificación"
+  ],
+  "correcta": 0,
+  "explicacion": "El Consejo conserva la última palabra, por lo que se mantiene su autonomía."
+ },
+ {
+  "id": "economico-m032",
+  "tema": "Política contracíclica",
+  "dificultad": "medio",
+  "enunciado": "En una economía sobrecalentada con inflación, ¿qué política fiscal corresponde?",
+  "opciones": [
+   "Restrictiva: contener el gasto y subir impuestos para retirar liquidez",
+   "Expansiva: subir el gasto",
+   "Bajar impuestos para reanimar el consumo",
+   "Subir remuneraciones públicas"
+  ],
+  "correcta": 0,
+  "explicacion": "En la recesión se sube el gasto y se bajan impuestos."
+ },
+ {
+  "id": "economico-m033",
+  "tema": "Autonomía del Banco",
+  "dificultad": "medio",
+  "enunciado": "¿Qué modelo de relación con el Gobierno adoptó Chile para su autoridad monetaria?",
+  "opciones": [
+   "Autonomía constitucional calificada, que coordina sin subordinar al emisor",
+   "Dependencia del Ministerio de Hacienda",
+   "Subordinación al Presidente en la fijación de la tasa",
+   "Ausencia total de contacto con la política fiscal"
+  ],
+  "correcta": 0,
+  "explicacion": "La dependencia del Ejecutivo arriesga uso fiscal o electoral de la emisión."
+ },
+ {
+  "id": "economico-m034",
+  "tema": "Rezago fiscal",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es la diferencia entre el rezago fiscal y el monetario?",
+  "opciones": [
+   "El fiscal es interno e institucional, pues el proyecto de ley puede tardar meses o años; el monetario es ágil pero se transmite en 12 a 18 meses",
+   "El fiscal es inmediato y el monetario no existe",
+   "Ambos duran exactamente 12 meses",
+   "El monetario exige ley y el fiscal, no"
+  ],
+  "correcta": 0,
+  "explicacion": "Mide el desfase entre detectar el desequilibrio y su impacto en la economía real."
+ },
+ {
+  "id": "economico-m035",
+  "tema": "Intervención directa e indirecta",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál es una intervención indirecta o por inducción?",
+  "opciones": [
+   "Un arancel o un subsidio, que cambia rentabilidades y deja libertad de elegir",
+   "Una cuota de producción obligatoria",
+   "Una prohibición de importar",
+   "Un precio máximo imperativo"
+  ],
+  "correcta": 0,
+  "explicacion": "La directa o por compulsión manda, prohíbe u ordena una conducta."
+ },
+ {
+  "id": "economico-m036",
+  "tema": "Fondos soberanos",
+  "dificultad": "medio",
+  "enunciado": "¿Qué diferencia hay entre el FEES y el Fondo de Reserva de Pensiones?",
+  "opciones": [
+   "El primero estabiliza el ingreso fiscal cuando cae el cobre y el segundo respalda obligaciones previsionales",
+   "El primero respalda pensiones y el segundo estabiliza el cobre",
+   "Ambos financian el gasto operativo ministerial",
+   "El primero es un fondo del Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "Ambos están regulados por la Ley 20.128."
+ },
+ {
+  "id": "economico-m037",
+  "tema": "Precio máximo",
+  "dificultad": "medio",
+  "enunciado": "Si el Estado fija el precio del pan por debajo de su costo de producción, ¿qué cabe esperar?",
+  "opciones": [
+   "Escasez, racionamiento, mercados negros y mayor necesidad de fiscalizar",
+   "Mayor oferta y mejor calidad",
+   "Mayor inversión de las panaderías",
+   "Un nuevo equilibrio sin distorsiones"
+  ],
+  "correcta": 0,
+  "explicacion": "Además, tocar un precio repercute en otros mercados y tiende a acumular controles."
+ },
+ {
+  "id": "economico-m038",
+  "tema": "Ingresos del Estado",
+  "dificultad": "medio",
+  "enunciado": "¿Qué tipo de ingreso son los excedentes de CODELCO?",
+  "opciones": [
+   "Contractual, proveniente del patrimonio fiscal o utilidades de empresas públicas",
+   "Extracontractual, por el imperio tributario",
+   "Multas a beneficio fiscal",
+   "Indemnizaciones judiciales a favor del Fisco"
+  ],
+  "correcta": 0,
+  "explicacion": "Los impuestos, las tasas y las multas son extracontractuales."
+ },
+ {
+  "id": "economico-m039",
+  "tema": "Empresa eficiente",
+  "dificultad": "medio",
+  "enunciado": "En la tarifa de la distribución eléctrica, si la firma real es más eficiente que la empresa modelo, ¿qué ocurre?",
+  "opciones": [
+   "Obtiene un margen mayor que la rentabilidad razonable del modelo",
+   "El Estado le reduce la tarifa de inmediato",
+   "Debe compartir toda su ganancia con los consumidores",
+   "Pierde la concesión"
+  ],
+  "correcta": 0,
+  "explicacion": "Si es ineficiente asume la pérdida, de modo que se conserva el incentivo de la libre competencia."
+ },
+ {
+  "id": "economico-m040",
+  "tema": "Clasificación de impuestos",
+  "dificultad": "medio",
+  "enunciado": "¿Cuál de estos es un impuesto directo?",
+  "opciones": [
+   "El global complementario",
+   "El IVA",
+   "Los aranceles",
+   "Los timbres y estampillas"
+  ],
+  "correcta": 0,
+  "explicacion": "El directo grava renta o riqueza y no se traslada; el IVA se traslada en el precio."
+ },
+ {
+  "id": "economico-m041",
+  "tema": "Planificación imperativa",
+  "dificultad": "medio",
+  "enunciado": "El Estado prohíbe una actividad y la reserva a un organismo público. ¿Qué tipo de planificación es?",
+  "opciones": [
+   "Imperativa, porque sustituye la función asignativa del mercado",
+   "Indicativa, porque deja libertad de elegir",
+   "Intervención conforme, porque no altera precios",
+   "Política cambiaria"
+  ],
+  "correcta": 0,
+  "explicacion": "La indicativa solo induce mediante subsidios, franquicias y aranceles."
+ },
+ {
+  "id": "economico-m042",
+  "tema": "Según la tasa",
+  "dificultad": "medio",
+  "enunciado": "El IVA de 19% es un impuesto según la tasa:",
+  "opciones": [
+   "Proporcional, de porcentaje constante",
+   "Progresivo, por tramos",
+   "Fijo, de suma independiente del monto",
+   "Regresivo por definición legal"
+  ],
+  "correcta": 0,
+  "explicacion": "Los timbres son fijos y el global complementario es progresivo."
+ },
+ {
+  "id": "economico-m043",
+  "tema": "Términos de intercambio",
+  "dificultad": "medio",
+  "enunciado": "Si sube el precio del cobre que exporta Chile y el del petróleo que importa se mantiene, ¿qué ocurre con los términos de intercambio?",
+  "opciones": [
+   "Mejoran: con la misma cantidad exportada se importa más",
+   "Empeoran, porque Chile exporta más caro",
+   "No cambian, porque miden flujo de divisas",
+   "Se transforman en balanza de pagos"
+  ],
+  "correcta": 0,
+  "explicacion": "Los términos de intercambio miden precios relativos, no el flujo de divisas."
+ },
+ {
+  "id": "economico-m044",
+  "tema": "Unidad de caja",
+  "dificultad": "medio",
+  "enunciado": "¿Qué excepciones admite la prohibición de afectar un impuesto a un fin?",
+  "opciones": [
+   "La defensa nacional y los tributos locales o regionales para obras de desarrollo",
+   "El financiamiento de pensiones",
+   "El gasto en educación",
+   "Los impuestos a los combustibles"
+  ],
+  "correcta": 0,
+  "explicacion": "Por regla general lo recaudado ingresa a los fondos generales de la Nación."
+ },
+ {
+  "id": "economico-m045",
+  "tema": "Curva de Phillips",
+  "dificultad": "medio",
+  "enunciado": "¿Qué ilustra la curva de Phillips sobre los objetivos de política?",
+  "opciones": [
+   "Que estimular el empleo con política expansiva puede acelerar la inflación",
+   "Que empleo e inflación son objetivos independientes",
+   "Que ahorro e inversión son contradictorios",
+   "Que la política expansiva reduce siempre los precios"
+  ],
+  "correcta": 0,
+  "explicacion": "Es el ejemplo de objetivos contradictorios, que es la regla general por el costo de oportunidad."
+ },
+ {
+  "id": "economico-m046",
+  "tema": "Finalidad extrafiscal",
+  "dificultad": "medio",
+  "enunciado": "Un impuesto al tabaco que busca desincentivar el consumo, ¿qué finalidad persigue?",
+  "opciones": [
+   "Extrafiscal, como impuesto pigouviano",
+   "Solo fiscal",
+   "De estabilización cíclica",
+   "De redistribución progresiva"
+  ],
+  "correcta": 0,
+  "explicacion": "También lo es la exención de IVA en zonas francas, para poblamiento y soberanía."
+ },
+ {
+  "id": "economico-m047",
+  "tema": "Inflación de costos",
+  "dificultad": "medio",
+  "enunciado": "Un shock de costos desplaza la oferta agregada a la izquierda y suben los precios mientras caen producto y empleo. ¿Cómo se llama y qué riesgo trae contraer el dinero?",
+  "opciones": [
+   "Estanflación; contraer puede profundizar la recesión",
+   "Hiperinflación; contraer elimina la inflación",
+   "Deflación; contraer reanima la economía",
+   "Inflación de demanda; contraer baja el desempleo"
+  ],
+  "correcta": 0,
+  "explicacion": "La inflación de demanda sí se contiene contrayendo dinero."
+ },
+ {
+  "id": "economico-m048",
+  "tema": "Tipos de gasto",
+  "dificultad": "medio",
+  "enunciado": "El Aporte Familiar Permanente (bono de marzo) es, dentro del gasto público, un caso de:",
+  "opciones": [
+   "Transferencia o subsidio sin contraprestación",
+   "Inversión pública",
+   "Intereses de la deuda",
+   "Consumo de gobierno"
+  ],
+  "correcta": 0,
+  "explicacion": "La inversión pública es capital físico como vialidad y hospitales."
+ },
+ {
+  "id": "economico-m049",
+  "tema": "IPC y deflactor",
+  "dificultad": "medio",
+  "enunciado": "¿En qué se diferencia el deflactor del PIB del IPC?",
+  "opciones": [
+   "El deflactor excluye las importaciones y sus ponderaciones varían con la producción de cada año",
+   "El deflactor mide solo bienes importados",
+   "El IPC tiene ponderaciones variables cada mes",
+   "No hay diferencia: miden la misma canasta"
+  ],
+  "correcta": 0,
+  "explicacion": "El IPC incluye importaciones del consumo habitual y tiene ponderaciones fijas mientras rige la encuesta de presupuestos."
+ },
+ {
+  "id": "economico-m050",
+  "tema": "Gobierno central y general",
+  "dificultad": "medio",
+  "enunciado": "¿Qué comprende el gobierno general?",
+  "opciones": [
+   "El gobierno central más los gobiernos regionales y las municipalidades",
+   "Solo los ministerios",
+   "El gobierno central más el Banco Central",
+   "Solo las empresas públicas"
+  ],
+  "correcta": 0,
+  "explicacion": "El central abarca ministerios y servicios dependientes del Ejecutivo."
+ },
+ {
+  "id": "economico-m051",
+  "tema": "Multiplicador",
+  "dificultad": "medio",
+  "enunciado": "Con un depósito inicial de 1.000 y un encaje del 20%, ¿cuál es la masa depositaria máxima teórica?",
+  "opciones": [
+   "5.000",
+   "10.000",
+   "2.000",
+   "20.000"
+  ],
+  "correcta": 0,
+  "explicacion": "El multiplicador teórico es uno dividido por el encaje: 1/0,2 = 5."
+ },
+ {
+  "id": "economico-m052",
+  "tema": "Decreto de emergencia",
+  "dificultad": "medio",
+  "enunciado": "¿Quiénes firman el decreto de emergencia del artículo 32 número 20?",
+  "opciones": [
+   "El Presidente y todos los ministros en ejercicio",
+   "Solo el Presidente",
+   "El Presidente y el Ministro de Hacienda",
+   "El Presidente y el Contralor"
+  ],
+  "correcta": 0,
+  "explicacion": "Quien autorice un gasto violando la exigencia responde solidaria y personalmente."
+ },
+ {
+  "id": "economico-m053",
+  "tema": "Ecuación de cambio",
+  "dificultad": "medio",
+  "enunciado": "Si la masa monetaria se duplica y la cantidad de bienes y la velocidad se mantienen, ¿qué pasa con el nivel de precios según el monetarismo?",
+  "opciones": [
+   "Se duplica",
+   "Se reduce a la mitad",
+   "Se mantiene",
+   "Se vuelve cero"
+  ],
+  "correcta": 0,
+  "explicacion": "En el corto plazo V y Q se toman estables, por lo que un cambio de M se traslada a P."
+ },
+ {
+  "id": "economico-m054",
+  "tema": "Gasto permanente",
+  "dificultad": "medio",
+  "enunciado": "¿Puede la Ley de Presupuestos reducir por glosa un gasto mandado por una ley permanente?",
+  "opciones": [
+   "No, hace falta otra ley que modifique la norma de origen",
+   "Sí, si el Congreso lo decide por mayoría",
+   "Sí, si el Presidente lo propone",
+   "Sí, si hay déficit"
+  ],
+  "correcta": 0,
+  "explicacion": "El gasto variable, en cambio, se autoriza año a año."
+ },
+ {
+  "id": "economico-m055",
+  "tema": "Ley Fintec",
+  "dificultad": "medio",
+  "enunciado": "¿Qué hace la Ley 21.521 con los proveedores de servicios sobre criptoactivos?",
+  "opciones": [
+   "Los somete a la Comisión para el Mercado Financiero, sin darles curso legal",
+   "Los reconoce como moneda de curso legal",
+   "Los somete a la tuición exclusiva de Hacienda",
+   "Los prohíbe en todo el territorio"
+  ],
+  "correcta": 0,
+  "explicacion": "No les otorga poder liberatorio ni calidad de moneda."
+ },
+ {
+  "id": "economico-m056",
+  "tema": "Restricciones al Congreso",
+  "dificultad": "medio",
+  "enunciado": "En el presupuesto, ¿qué puede hacer el Congreso?",
+  "opciones": [
+   "Aprobar, reducir o rechazar el gasto variable propuesto, dentro de los límites",
+   "Aumentar la estimación presidencial de ingresos",
+   "Aumentar los gastos permanentes",
+   "Crear nuevos servicios públicos por moción"
+  ],
+  "correcta": 0,
+  "explicacion": "Aumentar gastos o crear servicios exige iniciativa del Presidente."
+ },
+ {
+  "id": "economico-m057",
+  "tema": "Descuento",
+  "dificultad": "medio",
+  "enunciado": "¿Sobre qué recaen el descuento y el redescuento?",
+  "opciones": [
+   "Sobre deuda privada, principalmente pagarés comerciales",
+   "Sobre bonos del Fisco",
+   "Sobre divisas del Banco Central",
+   "Sobre los depósitos del encaje"
+  ],
+  "correcta": 0,
+  "explicacion": "Entre privados, endosar un título no altera la masa monetaria."
+ },
+ {
+  "id": "economico-m058",
+  "tema": "Ley 20.128",
+  "dificultad": "medio",
+  "enunciado": "¿Qué debe hacer el Presidente dentro de los 90 días siguientes a asumir según el artículo 1° de la Ley 20.128?",
+  "opciones": [
+   "Establecer por decreto supremo de Hacienda las bases de su política fiscal, con pronunciamiento sobre el balance estructural",
+   "Presentar el proyecto de Ley de Presupuestos",
+   "Fijar la tasa de política monetaria",
+   "Designar a los consejeros del Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "La ley también regula el programa de contingencia contra el desempleo y los fondos soberanos."
+ },
+ {
+  "id": "economico-m059",
+  "tema": "Efectos de la tasa",
+  "dificultad": "medio",
+  "enunciado": "¿Qué efecto tiene un alza de la tasa de política monetaria?",
+  "opciones": [
+   "Encarece el crédito, desincentiva proyectos y contiene la inflación con rezago",
+   "Abarata el crédito y expande la actividad",
+   "Aumenta la masa monetaria",
+   "Favorece mantener inventarios"
+  ],
+  "correcta": 0,
+  "explicacion": "La baja de la tasa produce el efecto expansivo inverso."
+ },
+ {
+  "id": "economico-m060",
+  "tema": "Balance estructural",
+  "dificultad": "medio",
+  "enunciado": "¿Qué parámetros estima un comité de expertos independientes para el balance estructural?",
+  "opciones": [
+   "El PIB tendencial, el precio de referencia del cobre y el del molibdeno",
+   "La tasa de inflación y el tipo de cambio diario",
+   "El IPC y el déficit del año",
+   "La deuda externa y las reservas"
+  ],
+  "correcta": 0,
+  "explicacion": "Esos parámetros determinan los ingresos estructurales."
+ },
+ {
+  "id": "economico-m061",
+  "tema": "Tasas de interés",
+  "dificultad": "medio",
+  "enunciado": "¿Qué es el interés máximo convencional?",
+  "opciones": [
+   "El techo legal: la tasa corriente más un recargo",
+   "La tasa que paga el banco al depositante",
+   "El promedio de tasas fijado por el Banco Central",
+   "La diferencia entre colocación y captación"
+  ],
+  "correcta": 0,
+  "explicacion": "Protege al deudor y sanciona la usura; el spread es la diferencia entre colocación y captación."
+ },
+ {
+  "id": "economico-m062",
+  "tema": "Arancel efectivo",
+  "dificultad": "medio",
+  "enunciado": "¿Por qué el arancel efectivo de Chile es inferior al legal?",
+  "opciones": [
+   "Por la red de tratados y las reglas de origen",
+   "Porque el arancel legal fue derogado",
+   "Porque Aduanas lo reduce por resolución",
+   "Porque el Banco Central subsidia las importaciones"
+  ],
+  "correcta": 0,
+  "explicacion": "El bien con arancel legal de 6% puede entrar a 0% si hay acuerdo y se acredita el origen."
+ },
+ {
+  "id": "economico-m063",
+  "tema": "Teorema de Coase",
+  "dificultad": "medio",
+  "enunciado": "¿Qué exige el teorema de Coase para que la negociación privada asigne eficientemente una externalidad?",
+  "opciones": [
+   "Derechos de propiedad claramente delimitados, con costos de transacción bajos",
+   "Una prohibición estatal de la actividad",
+   "Un impuesto a la renta del emisor",
+   "Monopolio del bien afectado"
+  ],
+  "correcta": 0,
+  "explicacion": "Esa lógica funda permisos de emisión transables y cuotas individuales de pesca."
+ },
+ {
+  "id": "economico-m064",
+  "tema": "Nación más favorecida",
+  "dificultad": "medio",
+  "enunciado": "Chile otorga a un miembro de la OMC una rebaja arancelaria. ¿Qué principio obliga a extenderla a los demás miembros?",
+  "opciones": [
+   "La nación más favorecida",
+   "El trato nacional",
+   "La reciprocidad directa",
+   "La consolidación arancelaria"
+  ],
+  "correcta": 0,
+  "explicacion": "El trato nacional opera dentro del mercado."
+ },
+ {
+  "id": "economico-m065",
+  "tema": "Sistema, modelo y política",
+  "dificultad": "medio",
+  "enunciado": "En la distinción entre sistema, modelo y políticas, ¿qué es la economía social de mercado?",
+  "opciones": [
+   "Un modelo: la adaptación histórica de un país dentro del sistema de mercado",
+   "Un sistema distinto del mercado y de la planificación",
+   "Una política coyuntural",
+   "Un instrumento cambiario"
+  ],
+  "correcta": 0,
+  "explicacion": "El sistema es el marco abstracto; las políticas son los instrumentos de coyuntura."
+ },
+ {
+  "id": "economico-m066",
+  "tema": "GATT y OMC",
+  "dificultad": "medio",
+  "enunciado": "¿Qué diferencia a la OMC del GATT?",
+  "opciones": [
+   "La OMC tiene personalidad jurídica y abarca servicios y propiedad intelectual",
+   "El GATT tenía sede en Ginebra y la OMC no",
+   "El GATT fue creado en 1995",
+   "La OMC no resuelve controversias"
+  ],
+  "correcta": 0,
+  "explicacion": "El GATT, de 1947, no tenía personalidad de organismo y reguló el comercio hasta 1994."
+ },
+ {
+  "id": "economico-m067",
+  "tema": "Votos monetarios",
+  "dificultad": "medio",
+  "enunciado": "En una economía de mercado, ¿quién decide qué producir?",
+  "opciones": [
+   "Los consumidores con sus votos monetarios",
+   "La burocracia central",
+   "El Banco Central",
+   "El tribunal de libre competencia"
+  ],
+  "correcta": 0,
+  "explicacion": "Cómo producir lo decide la competencia y para quién, la oferta y demanda de factores."
+ },
+ {
+  "id": "economico-m068",
+  "tema": "Valor CIF",
+  "dificultad": "medio",
+  "enunciado": "En una importación pactada FOB, ¿cómo se determina la base del valor aduanero?",
+  "opciones": [
+   "Se adicionan transporte, carga, descarga, manipulación y seguro hasta el lugar de entrada, resultando el valor CIF",
+   "Se toma solo el precio FOB",
+   "Se toma el precio interno del bien",
+   "Se excluye el seguro"
+  ],
+  "correcta": 0,
+  "explicacion": "Así lo ordena el artículo 6° de la Ley 18.525."
+ },
+ {
+  "id": "economico-m069",
+  "tema": "Fallas de mercado",
+  "dificultad": "medio",
+  "enunciado": "Una vacuna que beneficia a terceros que no pagan por ella, ¿qué falla de mercado ilustra?",
+  "opciones": [
+   "Una externalidad positiva",
+   "Información asimétrica",
+   "Un monopolio natural",
+   "Un recurso común"
+  ],
+  "correcta": 0,
+  "explicacion": "Las externalidades pueden ser costos, como la contaminación, o beneficios que recaen en terceros."
+ },
+ {
+  "id": "economico-m070",
+  "tema": "Defensa comercial",
+  "dificultad": "medio",
+  "enunciado": "Un Estado extranjero otorga un sostén financiero que da ventaja no derivada de la eficiencia a sus exportadores. ¿Qué medida procede?",
+  "opciones": [
+   "Un derecho compensatorio, con sobretasa equivalente a la subvención",
+   "Un derecho antidumping",
+   "Una salvaguardia",
+   "Una cuota de importación obligatoria"
+  ],
+  "correcta": 0,
+  "explicacion": "El antidumping se aplica cuando el precio de exportación es menor al del mercado interno del exportador."
+ },
+ {
+  "id": "economico-m071",
+  "tema": "Expropiación",
+  "dificultad": "medio",
+  "enunciado": "¿Qué exige la Constitución para privar a alguien de su propiedad?",
+  "opciones": [
+   "Una ley que autorice la expropiación por utilidad pública o interés nacional, con indemnización previa por el daño patrimonial efectivamente causado",
+   "Un decreto del Ministerio de Hacienda con pago posterior",
+   "Una resolución de la Contraloría",
+   "El consentimiento escrito del Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "La indemnización se fija de común acuerdo o por sentencia de tribunales ordinarios."
+ },
+ {
+  "id": "economico-m072",
+  "tema": "Comisión de distorsiones",
+  "dificultad": "medio",
+  "enunciado": "¿Qué debe acreditar la Comisión para recomendar una medida de defensa comercial?",
+  "opciones": [
+   "La distorsión o el aumento masivo, el daño grave a la rama nacional y el nexo causal",
+   "Solo el aumento de importaciones",
+   "Solo el daño a un productor",
+   "Que el arancel efectivo sea menor a 1%"
+  ],
+  "correcta": 0,
+  "explicacion": "Los tres requisitos son copulativos; la decisión final es política."
+ },
+ {
+  "id": "economico-m073",
+  "tema": "Propiedad",
+  "dificultad": "medio",
+  "enunciado": "¿Qué distingue el derecho de propiedad del derecho a la propiedad?",
+  "opciones": [
+   "El primero protege el dominio ya constituido; el segundo es la aspiración de acceder al dominio",
+   "El primero es la aspiración de acceder al dominio; el segundo protege lo ya adquirido",
+   "Son idénticos en su contenido",
+   "El segundo da una acción cautelar sobre un bien determinado"
+  ],
+  "correcta": 0,
+  "explicacion": "El derecho a la propiedad no da acción sobre un bien específico."
+ },
+ {
+  "id": "economico-m074",
+  "tema": "Inversión extranjera",
+  "dificultad": "medio",
+  "enunciado": "Un inversionista no residente aporta 2.000.000 de dólares. ¿Qué vía rige?",
+  "opciones": [
+   "El Capítulo XIV del Compendio de Normas de Cambios Internacionales",
+   "La Ley 20.848",
+   "El DL 600, con invariabilidad por 20 años",
+   "No rige régimen alguno, por ser un monto bajo"
+  ],
+  "correcta": 0,
+  "explicacion": "La Ley 20.848 se aplica desde 5.000.000 de dólares."
+ },
+ {
+  "id": "economico-m075",
+  "tema": "Estado empresario",
+  "dificultad": "medio",
+  "enunciado": "¿Qué régimen aplica a la empresa estatal autorizada por ley de quórum calificado?",
+  "opciones": [
+   "La legislación común aplicable a los particulares, salvo excepciones justificadas por otra ley del mismo quórum",
+   "Un régimen tributario exclusivo sin competencia",
+   "La inmunidad frente a la libre competencia",
+   "La exención de la legislación laboral"
+  ],
+  "correcta": 0,
+  "explicacion": "Al empresario estatal se le quitan prerrogativas de imperio."
+ },
+ {
+  "id": "economico-m076",
+  "tema": "Balance estructural",
+  "dificultad": "medio",
+  "enunciado": "¿Qué permite la regla del balance estructural en el ciclo económico?",
+  "opciones": [
+   "Una política contracíclica: más gasto y menos impuestos en recesión, y contención del gasto y ahorro en el auge",
+   "Gastar todo lo recaudado en cada año",
+   "Seguir siempre el precio spot del cobre",
+   "Prohibir toda política fiscal expansiva"
+  ],
+  "correcta": 0,
+  "explicacion": "Da certidumbre para planificar programas con independencia del ingreso del año y obliga a guardar excedentes."
+ },
+ {
+  "id": "economico-m077",
+  "tema": "Protección ambiental",
+  "dificultad": "medio",
+  "enunciado": "¿Qué exige el recurso de protección para el medio ambiente (artículo 19 n° 8)?",
+  "opciones": [
+   "Que el acto u omisión sea ilegal y se impute a una autoridad o persona determinada",
+   "Basta que el acto sea arbitrario",
+   "Que lo interponga el Consejo de Defensa del Estado",
+   "Que se presente ante el Tribunal Constitucional"
+  ],
+  "correcta": 0,
+  "explicacion": "El inciso segundo del artículo 20 lo regula; los números 21 a 24 proceden por el inciso primero."
+ },
+ {
+  "id": "economico-m078",
+  "tema": "Control del presupuesto",
+  "dificultad": "medio",
+  "enunciado": "En la gestión presupuestaria, ¿qué función cumple la Contraloría en la etapa de control?",
+  "opciones": [
+   "Toma razón, audita y examina cuentas",
+   "Formula el proyecto de presupuestos",
+   "Fija los techos de gasto de cada ministerio",
+   "Aprueba el presupuesto en comisión mixta"
+  ],
+  "correcta": 0,
+  "explicacion": "La ejecución está a cargo del Ejecutivo, y el Congreso fiscaliza por comisiones e informes."
+ },
+ {
+  "id": "economico-m079",
+  "tema": "Justicias",
+  "dificultad": "medio",
+  "enunciado": "¿Qué exige la justicia conmutativa en el trabajo?",
+  "opciones": [
+   "Equivalencia entre la prestación laboral y la remuneración del empleador",
+   "Reparto de cargas y beneficios públicos, como el impuesto progresivo",
+   "Ordenar las conductas al bien común",
+   "Igualar los ingresos de todos"
+  ],
+  "correcta": 0,
+  "explicacion": "La distributiva reparte cargas y beneficios públicos; la general o legal ordena al bien común."
+ },
+ {
+  "id": "economico-m080",
+  "tema": "Estado de bienestar",
+  "dificultad": "medio",
+  "enunciado": "¿Qué rol asume el Estado de bienestar posterior a la Gran Depresión y a la Segunda Guerra?",
+  "opciones": [
+   "Interviene en qué, cómo y para quién producir, con paradigma keynesiano",
+   "Se limita a seguridad, propiedad y contratos",
+   "Produce solo donde el privado no puede o no quiere",
+   "Se abstiene de toda intervención"
+  ],
+  "correcta": 0,
+  "explicacion": "Su límite fue la presión de gasto y deuda por el bajo crecimiento y el envejecimiento."
+ },
+ {
+  "id": "economico-d001",
+  "tema": "Precio máximo y acumulación",
+  "dificultad": "dificil",
+  "enunciado": "El gobierno fija el precio del pan por debajo de su costo de producción. Las panaderías reducen la oferta, aparecen filas y un mercado paralelo, y se discute imponer cartillas de racionamiento. ¿Cómo se explica la situación?",
+  "opciones": [
+   "Es una intervención no conforme: genera escasez y empuja a nuevos controles por la interdependencia de los mercados",
+   "Es una intervención conforme, que solo agrega un dato al cálculo privado",
+   "Es planificación indicativa, porque deja libertad jurídica de elegir",
+   "Es un impuesto pigouviano que internaliza una externalidad"
+  ],
+  "correcta": 0,
+  "explicacion": "El precio legal contradice al mercado, obliga a fiscalizar y la distorsión en una variable empuja a intervenir otras."
+ },
+ {
+  "id": "economico-d002",
+  "tema": "Captura privada",
+  "dificultad": "dificil",
+  "enunciado": "Un gremio influyente logra que la regulación de entrada a su sector sea muy exigente, lo que protege a los actuales participantes y cierra el paso a nuevos competidores. ¿Qué fenómeno ilustra, según la teoría del interés privado?",
+  "opciones": [
+   "Captura regulatoria: la regla sirve a la industria y no al bienestar general",
+   "Una corrección de una falla de información",
+   "Una intervención conforme neutral",
+   "Un impuesto pigouviano"
+  ],
+  "correcta": 0,
+  "explicacion": "El grupo organizado obtiene una regla a su favor, concentrando beneficios y dispersando costos."
+ },
+ {
+  "id": "economico-d003",
+  "tema": "Salario mínimo y subsidiariedad",
+  "dificultad": "dificil",
+  "enunciado": "Se fija un salario mínimo muy por sobre la productividad marginal del trabajo no calificado. Un ministro propone cubrir la brecha con un subsidio focalizado al empleo. ¿Qué se puede afirmar?",
+  "opciones": [
+   "Sin el subsidio habría exceso de oferta de trabajo, y por subsidiariedad la brecha la cubre el Estado, no el empleador destruyendo el puesto",
+   "No habría efectos sobre el empleo, pues el fin ético cancela el efecto de mercado",
+   "Lo correcto es cargar la brecha íntegramente al empleador",
+   "El subsidio es una intervención no conforme porque fija el precio del trabajo"
+  ],
+  "correcta": 0,
+  "explicacion": "El fin de una remuneración digna no anula el efecto de mercado; el subsidio focalizado lo compatibiliza."
+ },
+ {
+  "id": "economico-d004",
+  "tema": "Captura pública",
+  "dificultad": "dificil",
+  "enunciado": "En un servicio de obras públicas se aumenta la dotación sin competencia técnica y se direccionan contratos a favor de allegados del gobierno de turno. ¿Qué tipo de captura es?",
+  "opciones": [
+   "Pública, del aparato estatal por un gobierno o facción mediante clientelismo",
+   "Privada, del poder económico sobre la norma",
+   "Una falla de mercado por externalidades",
+   "Un caso de delación compensada"
+  ],
+  "correcta": 0,
+  "explicacion": "La captura privada, en cambio, se vincula a conflictos de interés, financiamiento ilegal y lobby."
+ },
+ {
+  "id": "economico-d005",
+  "tema": "Críticas técnicas",
+  "dificultad": "dificil",
+  "enunciado": "Un programa reduce el precio de un bien básico, pero para lograrlo sube la inflación, que es otro fin prioritario del mismo Estado. ¿Qué crítica técnica se le formula?",
+  "opciones": [
+   "Incompatibilidad con otros fines",
+   "Ineficiencia asignativa",
+   "Inadecuación del instrumento",
+   "Captura regulatoria"
+  ],
+  "correcta": 0,
+  "explicacion": "Se alcanza el objetivo particular y a la vez se estorba otro fin prioritario."
+ },
+ {
+  "id": "economico-d006",
+  "tema": "Peltzman y Ogus",
+  "dificultad": "dificil",
+  "enunciado": "El regulador detecta una asimetría de información en un mercado, pero estima que diseñar, fiscalizar y cumplir la norma costaría más que el beneficio. ¿Qué corresponde según Ogus?",
+  "opciones": [
+   "Abstenerse de regular, aunque el mercado quede con su imperfección",
+   "Regular igualmente, porque la falla basta",
+   "Prohibir la actividad",
+   "Crear una empresa estatal en el rubro"
+  ],
+  "correcta": 0,
+  "explicacion": "Peltzman advierte que identificar una falla no demuestra que intervenir sea legítimo."
+ },
+ {
+  "id": "economico-d007",
+  "tema": "Banco Central y crisis",
+  "dificultad": "dificil",
+  "enunciado": "En una crisis, el Banco Central desea comprar bonos del Fisco directamente en su emisión para financiar un paquete de ayuda. Un consejero propone además hacerlo con informe técnico. ¿Qué es correcto?",
+  "opciones": [
+   "No puede: solo puede comprar en el mercado secundario, con acuerdo fundado de la mayoría de los consejeros en ejercicio e informe técnico previo",
+   "Puede, porque la reforma de 2020 derogó la prohibición",
+   "Puede, si lo autoriza el Ministro de Hacienda",
+   "Puede, siempre que el Senado ratifique la compra"
+  ],
+  "correcta": 0,
+  "explicacion": "La regla general del artículo 109 se flexibiliza solo ante un shock sistémico y no abarca el mercado primario."
+ },
+ {
+  "id": "economico-d008",
+  "tema": "Elección pública",
+  "dificultad": "dificil",
+  "enunciado": "Un burócrata promueve ampliar las facultades de fiscalización de su servicio, aumentando su presupuesto y prestigio. ¿Cómo lo explica la elección pública?",
+  "opciones": [
+   "Burócratas y políticos maximizan como los agentes privados: aquí, presupuesto, facultades y poder",
+   "Actúan siempre solo en favor del interés general",
+   "Es un caso de ignorancia racional de los votantes",
+   "Lo explica la tragedia de los comunes"
+  ],
+  "correcta": 0,
+  "explicacion": "Para Buchanan no cambian de naturaleza al entrar al gobierno; responden a incentivos políticos."
+ },
+ {
+  "id": "economico-d009",
+  "tema": "Veto de Hacienda",
+  "dificultad": "dificil",
+  "enunciado": "El Ministro de Hacienda suspende un acuerdo del Consejo del Banco Central. A los pocos días, todos los consejeros ratifican el acuerdo. ¿Qué ocurre?",
+  "opciones": [
+   "El acuerdo se aplica de inmediato, porque el Consejo conserva la última palabra",
+   "Debe esperarse el vencimiento de los 15 días",
+   "Queda sin efecto, por haber sido suspendido",
+   "Requiere el visto bueno del Presidente"
+  ],
+  "correcta": 0,
+  "explicacion": "La suspensión busca congruencia por hasta 15 días, pero la unanimidad de los consejeros ratifica el acuerdo."
+ },
+ {
+  "id": "economico-d010",
+  "tema": "Tipos de iniciativa",
+  "dificultad": "dificil",
+  "enunciado": "Un grupo de diputados propone por moción reestructurar un servicio público creando empleos rentados y aumentando el gasto. ¿Qué ocurre?",
+  "opciones": [
+   "Es inadmisible: crear servicios y empleos rentados es de iniciativa exclusiva del Presidente",
+   "Es admisible, porque los diputados pueden mocionar en toda materia",
+   "Es admisible si el Senado lo aprueba por unanimidad",
+   "Es admisible si el Banco Central lo informa"
+  ],
+  "correcta": 0,
+  "explicacion": "Las materias reservadas deben iniciarse por mensaje presidencial."
+ },
+ {
+  "id": "economico-d011",
+  "tema": "Emisión inorgánica",
+  "dificultad": "dificil",
+  "enunciado": "Un gobierno populista presiona al emisor para financiar un aumento del gasto con dinero nuevo sin aumento de la producción. Al principio hay auge y luego suben los precios. ¿Qué describe la secuencia?",
+  "opciones": [
+   "Un efecto droga seguido de un efecto impuesto, implícito y regresivo",
+   "Un efecto impuesto seguido de un auge sostenible",
+   "Una deflación seguida de recesión",
+   "Un aumento de la productividad financiado con deuda"
+  ],
+  "correcta": 0,
+  "explicacion": "Después los precios se ajustan: la pérdida de poder adquisitivo transfiere recursos al Fisco, que paga deudas nominales con dinero depreciado."
+ },
+ {
+  "id": "economico-d012",
+  "tema": "Ley miscelánea",
+  "dificultad": "dificil",
+  "enunciado": "Un proyecto sobre nombres de calles recibe una indicación que rebaja un impuesto. ¿Qué reglas se infringen?",
+  "opciones": [
+   "La idea matriz, porque no hay relación directa, y la iniciativa exclusiva en tributos",
+   "Solo la regla de urgencia",
+   "La unidad de caja",
+   "No infringe regla alguna, porque el Congreso puede indicar libremente"
+  ],
+  "correcta": 0,
+  "explicacion": "La regla busca eliminar las leyes misceláneas y evitar colgar favores de leyes importantes."
+ },
+ {
+  "id": "economico-d013",
+  "tema": "Estanflación",
+  "dificultad": "dificil",
+  "enunciado": "Un shock externo encarece los insumos: suben los precios, cae el producto y aumenta el desempleo. El Banco Central evalúa contraer fuertemente la liquidez. ¿Cuál es el análisis correcto?",
+  "opciones": [
+   "Es inflación de costos con estanflación; contraer puede profundizar la recesión",
+   "Es inflación de demanda; contraer resuelve todo sin costo",
+   "Es deflación; conviene expandir",
+   "Es hiperinflación; hay que fijar precios"
+  ],
+  "correcta": 0,
+  "explicacion": "En la de costos se desplaza la oferta agregada a la izquierda; la de demanda sí se contiene contrayendo dinero."
+ },
+ {
+  "id": "economico-d014",
+  "tema": "Decreto con fuerza de ley",
+  "dificultad": "dificil",
+  "enunciado": "El Congreso quiere que el Presidente ordene un texto del Código del Trabajo en un solo cuerpo coordinado. ¿Qué mecanismo se usa?",
+  "opciones": [
+   "Una ley delegatoria para dictar un decreto con fuerza de ley sobre materias delimitadas",
+   "Un decreto de emergencia del artículo 32 número 20",
+   "Un veto aditivo",
+   "Una moción parlamentaria con suma urgencia"
+  ],
+  "correcta": 0,
+  "explicacion": "Se usa para textos refundidos, coordinados y sistematizados."
+ },
+ {
+  "id": "economico-d015",
+  "tema": "IPC y deflactor",
+  "dificultad": "dificil",
+  "enunciado": "El precio internacional de un insumo importado, consumido por los hogares, sube con fuerza. ¿Cómo se refleja en los índices?",
+  "opciones": [
+   "En el IPC, que incluye importaciones del consumo habitual, y no en el deflactor del PIB, que las excluye",
+   "En el deflactor del PIB, y no en el IPC",
+   "En ambos de igual forma",
+   "En ninguno, porque son importaciones"
+  ],
+  "correcta": 0,
+  "explicacion": "El deflactor cubre bienes finales producidos en el país; el IPC mide la canasta de consumo."
+ },
+ {
+  "id": "economico-d016",
+  "tema": "Veto y urgencia",
+  "dificultad": "dificil",
+  "enunciado": "El Presidente veta un proyecto con una enmienda sustitutiva. ¿Qué quórum necesita el Congreso para insistir y qué plazo tendría una discusión inmediata?",
+  "opciones": [
+   "Dos tercios de los miembros en ejercicio de cada cámara; 6 días",
+   "Mayoría simple de los presentes; 30 días",
+   "Mayoría absoluta del Senado; 15 días",
+   "Unanimidad; 60 días"
+  ],
+  "correcta": 0,
+  "explicacion": "La simple urgencia es de 30 días y la suma urgencia, de 15."
+ },
+ {
+  "id": "economico-d017",
+  "tema": "Multiplicador bancario",
+  "dificultad": "dificil",
+  "enunciado": "Una persona deposita 2.000 en un banco con encaje legal de 20% y todo préstamo se vuelve a depositar. ¿Cuál es la masa depositaria máxima teórica y cuánto es creación adicional?",
+  "opciones": [
+   "10.000 en total, de los cuales 8.000 son adicionales",
+   "10.000 en total, de los cuales 10.000 son adicionales",
+   "5.000 en total, de los cuales 3.000 son adicionales",
+   "40.000 en total, de los cuales 38.000 son adicionales"
+  ],
+  "correcta": 0,
+  "explicacion": "El multiplicador teórico es 1/0,2 = 5; el efectivo es menor por el circulante no depositado y las reservas voluntarias."
+ },
+ {
+  "id": "economico-d018",
+  "tema": "Riesgo país",
+  "dificultad": "dificil",
+  "enunciado": "Un gobierno pierde disciplina fiscal y mantiene un déficit alto y persistente. ¿Cuál es la cadena de efectos?",
+  "opciones": [
+   "Sube el riesgo país, el mercado exige más retorno, se encarece el crédito del Fisco y de privados, y el servicio de la deuda absorbe gasto social e inversión",
+   "Baja el riesgo país y se abarata la deuda",
+   "El tipo de cambio se fija automáticamente",
+   "Se reduce la deuda por la sola emisión del Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "La iniciativa exclusiva del Presidente se concibió como factor de disciplina fiscal."
+ },
+ {
+  "id": "economico-d019",
+  "tema": "Ecuación de cambio",
+  "dificultad": "dificil",
+  "enunciado": "En un modelo con 2 unidades de dinero y 2 bienes, el precio es 1. Luego el dinero pasa a 4 y los bienes a 4. ¿Qué ocurre con el precio, suponiendo constante la velocidad?",
+  "opciones": [
+   "Se mantiene en 1",
+   "Sube a 2",
+   "Baja a 0,5",
+   "Sube a 4"
+  ],
+  "correcta": 0,
+  "explicacion": "El precio depende de la relación entre masa monetaria y bienes; si ambos se duplican, no varía."
+ },
+ {
+  "id": "economico-d020",
+  "tema": "Estabilizadores",
+  "dificultad": "dificil",
+  "enunciado": "Una recesión reduce las rentas de las personas y suben los cesantes. Sin ley nueva, ¿qué mecanismos amortiguan la caída?",
+  "opciones": [
+   "El impuesto progresivo, que baja la tasa efectiva, y el seguro de desempleo, que inyecta liquidez",
+   "Un decreto de emergencia y una nueva ley tributaria",
+   "La tasa de política monetaria, con efecto inmediato",
+   "El balance estructural, que prohíbe todo gasto"
+  ],
+  "correcta": 0,
+  "explicacion": "Son estabilizadores automáticos: reaccionan sin trámite legislativo."
+ },
+ {
+  "id": "economico-d021",
+  "tema": "Huida del dinero",
+  "dificultad": "dificil",
+  "enunciado": "En una inflación aguda la gente se desprende de la moneda apenas la recibe y la compra de bienes o divisas se acelera. ¿Qué variable y qué fenómeno están operando?",
+  "opciones": [
+   "La velocidad de circulación sube y se alimenta la espiral hiperinflacionaria",
+   "La velocidad de circulación cae y se contiene la inflación",
+   "La masa monetaria cae y baja el nivel de precios",
+   "El multiplicador baja y se frena el crédito"
+  ],
+  "correcta": 0,
+  "explicacion": "La hiperinflación, habitualmente sobre 1.000% anual, destruye el sistema de precios."
+ },
+ {
+  "id": "economico-d022",
+  "tema": "Rezagos",
+  "dificultad": "dificil",
+  "enunciado": "La economía se sobrecalienta. El Banco Central sube la tasa hoy y Hacienda estudia un proyecto de ley tributaria. ¿Qué rezagos se esperan?",
+  "opciones": [
+   "El monetario se transmite en 12 a 18 meses, y el fiscal depende del trámite legislativo, que puede tardar meses o años",
+   "El monetario es inmediato y el fiscal tarda exactamente 12 meses",
+   "Ambos son inmediatos",
+   "Ninguno tiene rezago"
+  ],
+  "correcta": 0,
+  "explicacion": "El rezago es el desfase entre detectar el desequilibrio y el impacto en la economía real."
+ },
+ {
+  "id": "economico-d023",
+  "tema": "Costo de oportunidad de la tasa",
+  "dificultad": "dificil",
+  "enunciado": "Una fábrica de calzado pide un crédito a una tasa inferior a la que rinden los títulos del Banco Central. ¿Cómo responde un banco racional?",
+  "opciones": [
+   "No lo otorga, porque puede colocar en títulos del emisor sin riesgo de impago a mejor tasa",
+   "Lo otorga, porque el Banco Central fija la tasa del crédito",
+   "Lo otorga, porque la tasa de política monetaria es el máximo convencional",
+   "Lo otorga, pues el encaje obliga a prestar"
+  ],
+  "correcta": 0,
+  "explicacion": "Al subir la tasa de política monetaria, prestar barato al privado deja de convenir."
+ },
+ {
+  "id": "economico-d024",
+  "tema": "Cobre y balance estructural",
+  "dificultad": "dificil",
+  "enunciado": "El cobre alcanza un precio muy alto por un año. Un ministro propone gastar ese mayor ingreso como si fuera permanente. ¿Qué responde la regla del balance estructural?",
+  "opciones": [
+   "El gasto se fija según los ingresos estructurales de largo plazo, y el exceso se ahorra en los fondos",
+   "El gasto debe seguir el precio spot del cobre",
+   "El pico de precio autoriza gastar sin límite",
+   "El exceso debe reducir los impuestos de inmediato"
+  ],
+  "correcta": 0,
+  "explicacion": "Un año de cobre caro no autoriza a tratar ese pico como ingreso permanente."
+ },
+ {
+  "id": "economico-d025",
+  "tema": "Corredor de tasas",
+  "dificultad": "dificil",
+  "enunciado": "Con una tasa de política monetaria de 5%, ¿entre qué valores se mueve el corredor, según la facilidad de liquidez y la de depósito?",
+  "opciones": [
+   "Entre 4,75% (piso) y 5,25% (techo)",
+   "Entre 4% (piso) y 6% (techo)",
+   "Entre 5% (piso) y 5,25% (techo)",
+   "Entre 3% (piso) y 4% (techo)"
+  ],
+  "correcta": 0,
+  "explicacion": "El techo es la tasa más 0,25 puntos y el piso, la tasa menos 0,25."
+ },
+ {
+  "id": "economico-d026",
+  "tema": "Déficit",
+  "dificultad": "dificil",
+  "enunciado": "Un ejercicio presenta gasto superior a la recaudación. ¿Cómo puede cubrirse?",
+  "opciones": [
+   "Con ahorro fiscal previo, con deuda de bonos o créditos multilaterales, o con una mezcla",
+   "Solo con emisión del Banco Central",
+   "Solo con la venta de tributos futuros",
+   "No puede cubrirse"
+  ],
+  "correcta": 0,
+  "explicacion": "La emisión directa para financiar el déficit está prohibida al Banco Central por el artículo 109."
+ },
+ {
+  "id": "economico-d027",
+  "tema": "Operaciones de mercado",
+  "dificultad": "dificil",
+  "enunciado": "La economía se sobrecalienta y el Banco Central quiere retirar liquidez. ¿Qué operación de mercado abierto realiza?",
+  "opciones": [
+   "Vende títulos propios, que sacan dinero y contraen",
+   "Compra títulos, que entregan liquidez y expanden",
+   "Descuenta pagarés privados",
+   "Baja el encaje y la tasa"
+  ],
+  "correcta": 0,
+  "explicacion": "La compra inyecta dinero y la venta lo retira."
+ },
+ {
+  "id": "economico-d028",
+  "tema": "Presupuesto",
+  "dificultad": "dificil",
+  "enunciado": "El Congreso no despacha el proyecto de Ley de Presupuestos en los 60 días. ¿Qué rige, y desde cuándo comenzará a regir la ley del año siguiente?",
+  "opciones": [
+   "Rige el proyecto original del Presidente, y la ley comienza a regir el 1 de enero",
+   "Rige el presupuesto del año anterior, y la ley comienza a regir el día de su publicación",
+   "No hay presupuesto hasta que el Congreso despache",
+   "Rige el proyecto del Congreso, y comienza el 30 de noviembre"
+  ],
+  "correcta": 0,
+  "explicacion": "El presupuesto cubre el año calendario y no rige el día de su publicación."
+ },
+ {
+  "id": "economico-d029",
+  "tema": "Tipo de cambio",
+  "dificultad": "dificil",
+  "enunciado": "El peso se deprecia de forma acelerada. ¿Qué efectos cabe esperar?",
+  "opciones": [
+   "Se favorecen las exportaciones, se encarecen las importaciones y se traslada inflación a bienes importados",
+   "Se encarecen las exportaciones y se abaratan las importaciones",
+   "Se abaratan las importaciones y baja la inflación",
+   "El Banco Central fija la paridad para corregirlo"
+  ],
+  "correcta": 0,
+  "explicacion": "Chile opera desde 1999 con régimen flotante, con intervención solo excepcional."
+ },
+ {
+  "id": "economico-d030",
+  "tema": "Gasto permanente",
+  "dificultad": "dificil",
+  "enunciado": "Una ley permanente manda pagar una prestación. La Ley de Presupuestos intenta reducirla mediante una glosa. ¿Qué cabe concluir?",
+  "opciones": [
+   "No puede alterarse por glosa; hace falta otra ley que modifique la norma de origen",
+   "Puede alterarse libremente por glosa",
+   "Solo puede alterarla el Banco Central",
+   "Puede alterarse con un decreto de emergencia"
+  ],
+  "correcta": 0,
+  "explicacion": "El gasto variable se autoriza año a año en el articulado o en las glosas."
+ },
+ {
+  "id": "economico-d031",
+  "tema": "Monopolio natural",
+  "dificultad": "dificil",
+  "enunciado": "Una distribuidora eléctrica real logra costos inferiores a los de la empresa eficiente del modelo tarifario. ¿Qué ocurre y por qué?",
+  "opciones": [
+   "Gana un margen mayor, y así se conserva el incentivo de la libre competencia",
+   "Debe devolver la ganancia al Fisco",
+   "Se le reduce la concesión",
+   "Pierde, porque la tarifa se fija sobre sus costos reales"
+  ],
+  "correcta": 0,
+  "explicacion": "La tarifa garantiza una rentabilidad razonable sobre los costos de la empresa modelo; si la real es ineficiente, asume la pérdida."
+ },
+ {
+  "id": "economico-d032",
+  "tema": "Congreso y presupuesto",
+  "dificultad": "dificil",
+  "enunciado": "En la tramitación del presupuesto, un grupo parlamentario quiere aumentar la estimación de ingresos y crear un nuevo gasto. ¿Qué es correcto?",
+  "opciones": [
+   "El Congreso no puede aumentar la estimación presidencial de ingresos, y los nuevos gastos son de iniciativa exclusiva del Presidente",
+   "Puede hacer ambas cosas por mayoría simple",
+   "Puede aumentar los ingresos, pero no los gastos",
+   "Puede crear gastos, pero no tocar los ingresos"
+  ],
+  "correcta": 0,
+  "explicacion": "El Parlamento puede aprobar, reducir o rechazar lo propuesto dentro de esos límites."
+ },
+ {
+  "id": "economico-d033",
+  "tema": "Clasificación de intervención",
+  "dificultad": "dificil",
+  "enunciado": "El Estado prohíbe importar un bien y, a la vez, otorga un subsidio a su productor local. ¿Cómo se clasifican?",
+  "opciones": [
+   "La prohibición es intervención directa y el subsidio, indirecta",
+   "Ambos son intervención indirecta",
+   "Ambos son intervención directa",
+   "La prohibición es indirecta y el subsidio, directo"
+  ],
+  "correcta": 0,
+  "explicacion": "La directa manda o prohíbe; la indirecta cambia rentabilidades y deja libertad jurídica de elegir."
+ },
+ {
+  "id": "economico-d034",
+  "tema": "Decreto de emergencia",
+  "dificultad": "dificil",
+  "enunciado": "Tras un terremoto se dicta un decreto que autoriza gastos no previstos por un monto superior al 2% de los autorizados y lo firman solo el Presidente y el Ministro de Hacienda. ¿Qué vicios hay?",
+  "opciones": [
+   "Excede el tope del 2% y falta la firma de todos los ministros; hay responsabilidad solidaria y posible malversación",
+   "Ninguno, porque la catástrofe lo habilita todo",
+   "Solo falta la firma del Contralor",
+   "Solo requiere un informe del Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "El artículo 32 número 20 exige firma del Presidente y de todos los ministros en ejercicio."
+ },
+ {
+  "id": "economico-d035",
+  "tema": "Empresa estatal",
+  "dificultad": "dificil",
+  "enunciado": "Se proyecta crear una empresa del Estado en un rubro hasta ahora privado. ¿Qué requisitos y régimen tiene?",
+  "opciones": [
+   "Ley de quórum calificado, de iniciativa exclusiva del Presidente, y luego se rige por la legislación común, salvo excepciones por otra ley del mismo quórum",
+   "Un decreto supremo y exención de la legislación común",
+   "Una ley ordinaria de iniciativa parlamentaria",
+   "Una resolución del Ministerio de Economía y trato tributario preferente"
+  ],
+  "correcta": 0,
+  "explicacion": "La iniciativa de esa ley es exclusiva del Presidente y requiere mayoría absoluta de diputados y senadores en ejercicio."
+ },
+ {
+  "id": "economico-d036",
+  "tema": "Unidad de caja",
+  "dificultad": "dificil",
+  "enunciado": "Se propone que lo recaudado por un impuesto a las bebidas se destine por ley íntegramente a un programa de salud. ¿Qué principio se afecta?",
+  "opciones": [
+   "La unidad de caja, que manda ingresar lo recaudado a los fondos generales de la Nación",
+   "La igualdad ante las cargas",
+   "La no discriminación económica",
+   "La libertad de empresa"
+  ],
+  "correcta": 0,
+  "explicacion": "Solo se exceptúan la defensa nacional y ciertos tributos locales o regionales."
+ },
+ {
+  "id": "economico-d037",
+  "tema": "Expropiación",
+  "dificultad": "dificil",
+  "enunciado": "Un servicio público toma un inmueble por resolución administrativa invocando utilidad pública y ofrece pagar después. ¿Qué rige?",
+  "opciones": [
+   "Es contrario a la Constitución: la privación exige ley que autorice la expropiación y pago previo del daño patrimonial efectivamente causado",
+   "Es válido, si se paga después",
+   "Es válido, porque la propiedad es un derecho sin límites",
+   "Es válido, si lo ordena el Ministro de Hacienda"
+  ],
+  "correcta": 0,
+  "explicacion": "La indemnización es previa y se fija de común acuerdo o por sentencia de tribunales ordinarios."
+ },
+ {
+  "id": "economico-d038",
+  "tema": "Impuesto indirecto",
+  "dificultad": "dificil",
+  "enunciado": "El vendedor declara y entera el IVA, pero lo incluye en el precio. ¿Quién soporta económicamente el impuesto y cómo se clasifica?",
+  "opciones": [
+   "El consumidor, y es un impuesto indirecto proporcional",
+   "El vendedor, y es un impuesto directo",
+   "El Fisco, y es un impuesto progresivo",
+   "El importador, y es un arancel"
+  ],
+  "correcta": 0,
+  "explicacion": "En el indirecto el sujeto que liquida traslada la carga en el precio."
+ },
+ {
+  "id": "economico-d039",
+  "tema": "Plazo de protección",
+  "dificultad": "dificil",
+  "enunciado": "Un empresario ve perturbada su libertad económica por un acto arbitrario de una autoridad y presenta el recurso de protección 45 días corridos después de tomar conocimiento cierto del acto. ¿Qué ocurre?",
+  "opciones": [
+   "Es inadmisible por extemporáneo, ya que el plazo es de 30 días corridos",
+   "Es admisible, porque el plazo es de 60 días hábiles",
+   "Es admisible, si el acto es arbitrario",
+   "Debe presentarse ante la Corte Suprema directamente"
+  ],
+  "correcta": 0,
+  "explicacion": "Contra la inadmisibilidad solo cabe reposición en tercero día."
+ },
+ {
+  "id": "economico-d040",
+  "tema": "Beneficio tributario zonal",
+  "dificultad": "dificil",
+  "enunciado": "Se quiere otorgar una exención de IVA a una zona extrema para favorecer el poblamiento. ¿Qué exigencias constitucionales se aplican?",
+  "opciones": [
+   "Solo por ley, sin discriminación arbitraria, y el costo del beneficio se estima cada año en la Ley de Presupuestos",
+   "Basta un decreto supremo",
+   "Basta una resolución del Servicio de Impuestos Internos",
+   "No hay exigencias, por ser extrafiscal"
+  ],
+  "correcta": 0,
+  "explicacion": "La finalidad extrafiscal incluye franquicias para zonas extremas."
+ },
+ {
+  "id": "economico-d041",
+  "tema": "Protección ambiental",
+  "dificultad": "dificil",
+  "enunciado": "Una empresa realiza un acto contaminante conforme a la ley pero que un vecino estima arbitrario. ¿Procede el recurso de protección por el artículo 19 n° 8?",
+  "opciones": [
+   "No, porque en materia ambiental el acto u omisión debe ser ilegal; no basta lo arbitrario",
+   "Sí, basta que el acto sea arbitrario",
+   "Sí, pero solo con informe del Banco Central",
+   "No, porque el medio ambiente no es una garantía constitucional"
+  ],
+  "correcta": 0,
+  "explicacion": "El medio ambiente procede por el inciso segundo del artículo 20."
+ },
+ {
+  "id": "economico-d042",
+  "tema": "Tipos de ingreso",
+  "dificultad": "dificil",
+  "enunciado": "Una multa a beneficio fiscal y las utilidades de BancoEstado son ingresos del Estado. ¿Cómo se clasifican?",
+  "opciones": [
+   "La multa es extracontractual y las utilidades son contractuales",
+   "Ambas son extracontractuales",
+   "La multa es contractual y las utilidades extracontractuales",
+   "Ambas son contractuales"
+  ],
+  "correcta": 0,
+  "explicacion": "Los extracontractuales nacen del imperio tributario y de la potestad sancionatoria."
+ },
+ {
+  "id": "economico-d043",
+  "tema": "Libre competencia",
+  "dificultad": "dificil",
+  "enunciado": "Tres empresas acuerdan precios. La primera se acerca a la Fiscalía Nacional Económica y aporta antecedentes. ¿Qué mecanismo entra en juego y quién juzga?",
+  "opciones": [
+   "La delación compensada puede eximirla o reducirle la sanción; juzga el Tribunal de Defensa de la Libre Competencia",
+   "La delación compensada la condena con más rigor; juzga la Contraloría",
+   "No hay efecto, y juzga el Banco Central",
+   "Se aplica un precio máximo; juzga el Presidente"
+  ],
+  "correcta": 0,
+  "explicacion": "La delación rompe el pacto desde dentro, y la fiscalización corresponde a la Fiscalía."
+ },
+ {
+  "id": "economico-d044",
+  "tema": "Modelos de Estado",
+  "dificultad": "dificil",
+  "enunciado": "Tras un período de crecimiento del gasto sin base tributaria, un Estado de bienestar duplica sus beneficiarios. ¿Qué riesgo se señala?",
+  "opciones": [
+   "Déficit, deuda recurrente y fragilidad de largo plazo, por falta de sostenibilidad",
+   "Superávit permanente",
+   "Mayor autonomía del emisor",
+   "Reducción de la inflación"
+  ],
+  "correcta": 0,
+  "explicacion": "Un arreglo es sostenible solo si sus compromisos caben en la capacidad real de financiamiento."
+ },
+ {
+  "id": "economico-d045",
+  "tema": "Legalidad",
+  "dificultad": "dificil",
+  "enunciado": "Una autoridad administrativa actúa sin norma que la habilite, y un particular celebra un contrato no prohibido por la ley. ¿Qué principio rige a cada uno?",
+  "opciones": [
+   "La autoridad solo puede hacer lo que la ley le permite; el particular, todo lo que no está prohibido",
+   "Ambos solo pueden hacer lo expresamente autorizado",
+   "Ambos pueden hacer todo lo no prohibido",
+   "La autoridad puede todo lo no prohibido y el particular solo lo autorizado"
+  ],
+  "correcta": 0,
+  "explicacion": "Los artículos 6° y 7° rigen en el derecho público; en el privado, la autonomía de la voluntad."
+ },
+ {
+  "id": "economico-d046",
+  "tema": "Acceso material",
+  "dificultad": "dificil",
+  "enunciado": "Chile exporta carne a un país con arancel de 0% por tratado, pero la certificación de los frigoríficos se dilata y la carne no puede entrar. ¿Qué distinción ilustra?",
+  "opciones": [
+   "Acceso formal frente a acceso material: un arancel cero no garantiza el comercio",
+   "Nación más favorecida frente a trato nacional",
+   "Dumping frente a subvención",
+   "Arancel directo frente a indirecto"
+  ],
+  "correcta": 0,
+  "explicacion": "El acceso formal es la tasa del tratado; el material es el permiso real."
+ },
+ {
+  "id": "economico-d047",
+  "tema": "Igualdad",
+  "dificultad": "dificil",
+  "enunciado": "Para reducir la desigualdad educativa, un político propone deteriorar la calidad de la educación privada. ¿Qué crítica se le formula desde la igualdad sustantiva?",
+  "opciones": [
+   "Que la igualdad no se logra empeorando a quien está mejor, sino elevando a quien está peor",
+   "Que la igualdad exige equiparar resultados y renta",
+   "Que la igualdad solo es formal",
+   "Que el Estado no puede intervenir en educación"
+  ],
+  "correcta": 0,
+  "explicacion": "Es más justo dar patines a quien no los tiene que quitárselos a quien ya los usa."
+ },
+ {
+  "id": "economico-d048",
+  "tema": "Barreras no arancelarias",
+  "dificultad": "dificil",
+  "enunciado": "Un país prohíbe un producto agrícola por un riesgo fitosanitario con base científica. Otro bloquea el mismo producto sin fundamento, solo para proteger a sus productores. ¿Cómo se distinguen?",
+  "opciones": [
+   "La primera es una medida legítima; la segunda, proteccionismo encubierto",
+   "Ambas son legítimas",
+   "Ambas son proteccionismo encubierto",
+   "La primera es dumping; la segunda, salvaguardia"
+  ],
+  "correcta": 0,
+  "explicacion": "La medida legítima tutela salud, vida animal o vegetal o medio ambiente con base científica."
+ },
+ {
+  "id": "economico-d049",
+  "tema": "Derechos sociales",
+  "dificultad": "dificil",
+  "enunciado": "Una persona con recursos suficientes exige al Estado vivienda gratuita. ¿Qué argumento ético-económico se opone?",
+  "opciones": [
+   "Detrae recursos de quienes tienen más necesidad, y los derechos sociales se realizan en la mayor medida posible y por subsidiariedad",
+   "El Estado crea riqueza de la nada y puede financiar todo",
+   "Los derechos sociales son derechos subjetivos exigibles de inmediato",
+   "El derecho obliga a donar lo sobrante"
+  ],
+  "correcta": 0,
+  "explicacion": "A lo imposible nadie está obligado, y financiar todo por vía estatal trae inflación y descapitalización."
+ },
+ {
+  "id": "economico-d050",
+  "tema": "Principios de la OMC",
+  "dificultad": "dificil",
+  "enunciado": "Un miembro de la OMC aplica un impuesto interno más alto a la bebida importada que a la similar nacional, ya pagados los derechos de aduana. ¿Qué principio infringe?",
+  "opciones": [
+   "El trato nacional",
+   "La nación más favorecida",
+   "La consolidación arancelaria",
+   "La reciprocidad en la frontera"
+  ],
+  "correcta": 0,
+  "explicacion": "La nación más favorecida opera en la frontera entre países extranjeros."
+ },
+ {
+  "id": "economico-d051",
+  "tema": "Solidaridad",
+  "dificultad": "dificil",
+  "enunciado": "¿Puede la ley obligar a donar lo que sobra tras cubrir necesidades vitales y decoro familiar?",
+  "opciones": [
+   "No: hay un deber moral de solidaridad, pero el derecho no puede imponer la caridad",
+   "Sí, porque la solidaridad es una obligación legal exigible",
+   "Sí, mediante el impuesto progresivo, que equivale a donar",
+   "No, porque invertir creando empleo es contrario al bien común"
+  ],
+  "correcta": 0,
+  "explicacion": "Derecho y ética tienen ámbitos distintos; la coacción invadiría la conciencia."
+ },
+ {
+  "id": "economico-d052",
+  "tema": "Excepciones a la nación más favorecida",
+  "dificultad": "dificil",
+  "enunciado": "Dos países forman una zona de libre comercio y se otorgan preferencias que no extienden a los demás miembros de la OMC. ¿Es válido?",
+  "opciones": [
+   "Sí, pues el artículo XXIV del GATT habilita zonas de libre comercio y uniones aduaneras",
+   "No, porque la nación más favorecida es absoluta",
+   "No, porque el trato nacional lo prohíbe",
+   "Sí, pero solo si es temporal por 5 años"
+  ],
+  "correcta": 0,
+  "explicacion": "Los principios no son absolutos; el problema es cuándo la excepción encubre discriminación."
+ },
+ {
+  "id": "economico-d053",
+  "tema": "Subsidiariedad",
+  "dificultad": "dificil",
+  "enunciado": "Si los particulares cubren una parte mínima de la educación, el Estado cubre el resto. ¿Se viola la subsidiariedad?",
+  "opciones": [
+   "No: el criterio es cualitativo, y respetarlo mantiene el pluralismo y la libertad de las familias",
+   "Sí, porque el Estado nunca puede cubrir la mayor parte",
+   "Sí, salvo que cubra exactamente el 50%",
+   "No, porque la subsidiariedad es un principio sin contenido"
+  ],
+  "correcta": 0,
+  "explicacion": "Lo relevante es que el Estado supla lo que los particulares no alcanzan, no un porcentaje."
+ },
+ {
+  "id": "economico-d054",
+  "tema": "Valor aduanero",
+  "dificultad": "dificil",
+  "enunciado": "Un importador pacta una compra FOB y paga él mismo el flete y el seguro. ¿Cómo se determina la base del arancel ad valorem en Chile?",
+  "opciones": [
+   "Sobre el valor CIF en el lugar de entrada, adicionando flete y seguro al FOB",
+   "Solo sobre el valor FOB",
+   "Sobre el precio de reventa interna",
+   "Sobre el valor que fije el Banco Central"
+  ],
+  "correcta": 0,
+  "explicacion": "Rige el artículo 6° de la Ley 18.525, aunque el contrato sea FOB."
+ },
+ {
+  "id": "economico-d055",
+  "tema": "Salario justo",
+  "dificultad": "dificil",
+  "enunciado": "Un trabajador produce, en el margen, 500.000 al mes, y la ley le exigiría pagar bastante más. ¿Qué dos criterios de justicia del salario están en tensión?",
+  "opciones": [
+   "El subjetivo, que requiere una vida digna de la familia, y el objetivo, que remunera la productividad marginal",
+   "El conmutativo y el distributivo, ambos sobre productividad",
+   "El de Pareto y el de Kaldor-Hicks",
+   "El corriente y el máximo convencional"
+  ],
+  "correcta": 0,
+  "explicacion": "La brecha se cubre con subsidiariedad: subsidios focalizados o transferencias."
+ },
+ {
+  "id": "economico-d056",
+  "tema": "Salvaguardia y dumping",
+  "dificultad": "dificil",
+  "enunciado": "Las importaciones de un producto aumentan de forma masiva e imprevista y causan daño grave a la rama nacional, sin que haya práctica desleal. ¿Qué medida procede?",
+  "opciones": [
+   "Una salvaguardia",
+   "Un derecho antidumping",
+   "Un derecho compensatorio",
+   "Una cuota de producción nacional obligatoria"
+  ],
+  "correcta": 0,
+  "explicacion": "El antidumping presupone precio de exportación menor al del mercado interno del exportador."
+ },
+ {
+  "id": "economico-d057",
+  "tema": "Sistema planificado",
+  "dificultad": "dificil",
+  "enunciado": "Un país fija desde el centro qué, cuánto y cómo se produce, el Estado es dueño de los medios de producción y los precios no reflejan escasez. ¿Qué sistema es y cómo se manifiesta la escasez?",
+  "opciones": [
+   "Planificación central; se manifiesta en filas y racionamiento más que en alzas de precios",
+   "Economía de mercado; se manifiesta en el alza de precios",
+   "Una economía mixta como tercer sistema; no hay escasez",
+   "Un modelo de economía social de mercado; se manifiesta en la inflación"
+  ],
+  "correcta": 0,
+  "explicacion": "En el mercado, la escasez se ve en el alza de precios; en la planificación, en la fila."
+ },
+ {
+  "id": "economico-d058",
+  "tema": "Requisitos de la medida",
+  "dificultad": "dificil",
+  "enunciado": "La Comisión constata un aumento de importaciones, pero no logra acreditar daño grave a la rama nacional ni nexo causal. ¿Puede recomendar una medida?",
+  "opciones": [
+   "No, porque los tres requisitos son copulativos",
+   "Sí, basta el aumento de importaciones",
+   "Sí, si el Presidente lo desea",
+   "Sí, si hay un grupo de interés que lo pide"
+  ],
+  "correcta": 0,
+  "explicacion": "Propone al Presidente por intermedio del Ministro de Hacienda; la investigación es técnica y la decisión posterior, política."
+ },
+ {
+  "id": "economico-d059",
+  "tema": "Frontera de posibilidades",
+  "dificultad": "dificil",
+  "enunciado": "Una economía opera en un punto dentro de su frontera de posibilidades de producción. ¿Qué indica?",
+  "opciones": [
+   "Ineficiencia: pudo producir más con los mismos recursos y tecnología",
+   "Eficiencia máxima",
+   "Un punto inalcanzable con la tecnología actual",
+   "Que no existe escasez"
+  ],
+  "correcta": 0,
+  "explicacion": "Sobre la frontera hay eficiencia; fuera, lo inalcanzable; la pendiente es el costo de oportunidad."
+ },
+ {
+  "id": "economico-d060",
+  "tema": "Inversión extranjera",
+  "dificultad": "dificil",
+  "enunciado": "Un inversionista no residente transfiere 8.000.000 de dólares para un proyecto en Chile. ¿Qué vía rige y qué obtiene?",
+  "opciones": [
+   "La Ley 20.848, con certificado que otorga InvestChile y garantías de acceso al mercado cambiario formal, remesa y no discriminación",
+   "El DL 600, con invariabilidad por 10 años",
+   "El Capítulo XIV, por ser mayor a 10.000 dólares",
+   "No rige régimen alguno, por tratarse de capital extranjero"
+  ],
+  "correcta": 0,
+  "explicacion": "Los contratos nuevos del DL 600 se cerraron desde 2016."
+ },
+ {
+  "id": "economico-d061",
+  "tema": "Externalidad ambiental",
+  "dificultad": "dificil",
+  "enunciado": "Una industria contamina un río sin asumir el costo, y el afectado y la empresa tienen derechos claros y pueden negociar. Desde Coase, ¿cuál es la salida y el obstáculo?",
+  "opciones": [
+   "La negociación privada asigna eficientemente; el obstáculo son los costos de transacción",
+   "Prohibir toda industria cercana a ríos",
+   "Un precio máximo para el bien producido",
+   "La negociación privada nunca es eficiente"
+  ],
+  "correcta": 0,
+  "explicacion": "Ante externalidades ambientales no se prohíbe toda industria: se asignan derechos y se internalizan costos."
+ },
+ {
+  "id": "economico-d062",
+  "tema": "DL 600",
+  "dificultad": "dificil",
+  "enunciado": "Una empresa firmó un contrato bajo el DL 600 antes de 2016. ¿Qué ocurre con él?",
+  "opciones": [
+   "Sigue vigente hasta su vencimiento, aunque los nuevos contratos se cerraron",
+   "Quedó anulado desde 2016",
+   "Se transformó en un contrato de la Ley 20.848",
+   "Pasó a regirse por el Capítulo XIV"
+  ],
+  "correcta": 0,
+  "explicacion": "El DL 600 era un contrato-ley de invariabilidad tributaria."
+ },
+ {
+  "id": "economico-d063",
+  "tema": "Ética y economía",
+  "dificultad": "dificil",
+  "enunciado": "Alguien afirma que la ley de la oferta y la demanda es inmoral y liberal. ¿Qué se responde?",
+  "opciones": [
+   "Es un error de categoría: los enunciados positivos se califican de verdaderos o falsos; el juicio moral recae en acciones, leyes e instituciones",
+   "Es acertado: el mercado es malo en abstracto",
+   "Es acertado: toda ley económica es keynesiana o liberal",
+   "Es erróneo porque la economía no tiene relación alguna con la ética"
+  ],
+  "correcta": 0,
+  "explicacion": "Juzgar moralmente la oferta y la demanda es tan impropio como juzgar la ley de gravedad."
+ },
+ {
+  "id": "economico-d064",
+  "tema": "Geopolítica económica",
+  "dificultad": "dificil",
+  "enunciado": "Un país licita un cable submarino de telecomunicaciones y la oferta más barata viene de una empresa estatal extranjera. ¿Qué criterio debe ponderarse además de la eficiencia?",
+  "opciones": [
+   "La seguridad económica: dependencia tecnológica, datos soberanos y eventuales represalias",
+   "Solo el precio, porque el derecho económico se agota en precios y aranceles",
+   "Únicamente el origen de los fondos",
+   "El arancel efectivo del bien"
+  ],
+  "correcta": 0,
+  "explicacion": "Se acepta, en ciertos casos, más costo a cambio de menos vulnerabilidad."
+ },
+ {
+  "id": "economico-d065",
+  "tema": "Etapas de la política",
+  "dificultad": "dificil",
+  "enunciado": "En el proceso de elaboración de la política económica, ¿en qué etapa se jerarquizan los fines con juicios de valor?",
+  "opciones": [
+   "En la selección de objetivos, propia de la ciencia y la filosofía política",
+   "En el conocimiento de la realidad, propio de la economía positiva",
+   "En la ejecución",
+   "En la evaluación y control"
+  ],
+  "correcta": 0,
+  "explicacion": "La autoridad primero jerarquiza fines y luego diseña el instrumento menos distorsivo."
+ },
+ {
+  "id": "economico-d066",
+  "tema": "Gasto y legalidad",
+  "dificultad": "dificil",
+  "enunciado": "Un servicio público quiere desembolsar un gasto no contemplado en la Ley de Presupuestos ni en ley especial. ¿Qué se afirma?",
+  "opciones": [
+   "Está prohibido: ningún órgano desembolsa gasto sin autorización previa de la Ley de Presupuestos o de una ley especial",
+   "Es válido si lo ordena su jefe de servicio",
+   "Es válido si lo autoriza el Banco Central",
+   "Es válido si hay saldo en caja"
+  ],
+  "correcta": 0,
+  "explicacion": "La iniciativa de proyectos que involucren gasto es exclusiva del Presidente."
+ },
+ {
+  "id": "economico-d067",
+  "tema": "Tecnología adecuada",
+  "dificultad": "dificil",
+  "enunciado": "En un país con mano de obra abundante y capital caro, ¿qué tecnología es más adecuada?",
+  "opciones": [
+   "Producir con trabajo, porque la tecnología adecuada depende de la dotación de factores",
+   "Automatizar siempre, porque es el estándar universal",
+   "Importar la tecnología más avanzada sin considerar costos",
+   "Prohibir la inversión en capital"
+  ],
+  "correcta": 0,
+  "explicacion": "Donde la mano de obra es cara conviene automatizar; donde es abundante y el capital caro, conviene producir con trabajo."
+ },
+ {
+  "id": "economico-d068",
+  "tema": "Gasto social",
+  "dificultad": "dificil",
+  "enunciado": "Un ministerio cuenta como gasto social tanto la prestación al ciudadano como el costo de administrarla. Si la administración es más eficiente, ¿qué ocurre?",
+  "opciones": [
+   "Se queda menos en la burocracia y más llega al beneficiario",
+   "El gasto social aumenta necesariamente",
+   "La focalización pierde relevancia",
+   "Disminuye el gasto de capital del Fisco"
+  ],
+  "correcta": 0,
+  "explicacion": "Como los recursos son escasos, la focalización en los más vulnerables evita filtraciones."
+ },
+ {
+  "id": "economico-d069",
+  "tema": "Ahorro y consumo",
+  "dificultad": "dificil",
+  "enunciado": "Un país tiene más ahorro interno del que puede colocar en inversión local. ¿Cómo lo corrige el sector externo?",
+  "opciones": [
+   "Colocando el exceso de ahorro en el exterior",
+   "Recurriendo a crédito externo para cubrirlo",
+   "Atrayendo inversión extranjera que compre bienes locales",
+   "Prohibiendo exportar"
+  ],
+  "correcta": 0,
+  "explicacion": "Si falta ahorro se cubre con crédito externo; si falta demanda, con inversión extranjera o exportaciones; si sobra ahorro, se coloca afuera."
+ },
+ {
+  "id": "economico-d070",
+  "tema": "Recursos comunes",
+  "dificultad": "dificil",
+  "enunciado": "Un acuífero sin regulación es sobreexplotado por quienes lo utilizan, pues cada uno puede extraer y el recurso se agota. ¿Qué falla es y en qué se distingue de un bien público?",
+  "opciones": [
+   "Tragedia de los comunes: el recurso es rival y no exclusivo, a diferencia del bien público, que no se agota con el uso",
+   "Un monopolio natural: es exclusivo y no rival",
+   "Una externalidad positiva: es no rival y exclusivo",
+   "Información asimétrica: ambos son iguales"
+  ],
+  "correcta": 0,
+  "explicacion": "La regulación estatal evita la sobreexplotación."
+ },
+ {
+  "id": "economico-d071",
+  "tema": "Objetivos de política",
+  "dificultad": "dificil",
+  "enunciado": "¿Cuál es un ejemplo de objetivos complementarios?",
+  "opciones": [
+   "Más ahorro, que baja el costo del crédito, sube la inversión y expande la oferta",
+   "Estimular el empleo y a la vez frenar la inflación sin costo",
+   "Pleno empleo y estabilidad de precios, siempre contradictorios",
+   "Crecimiento y balanza de pagos, que son independientes en la práctica"
+  ],
+  "correcta": 0,
+  "explicacion": "La independencia absoluta casi no existe por el flujo circular."
+ },
+ {
+  "id": "economico-d072",
+  "tema": "Política fiscal expansiva",
+  "dificultad": "dificil",
+  "enunciado": "En una recesión, el Estado baja impuestos. ¿Qué cadena de efectos se espera?",
+  "opciones": [
+   "Aumenta el ingreso disponible, la demanda, las ventas y el empleo, y vuelve a multiplicarse",
+   "Disminuye el ingreso disponible y la demanda",
+   "Baja el consumo y sube el ahorro obligatorio",
+   "Se contrae la actividad y baja la inflación"
+  ],
+  "correcta": 0,
+  "explicacion": "En bonanza o inflación se suben, para retirar liquidez."
+ },
+ {
+  "id": "economico-d073",
+  "tema": "Mercado y monopolio",
+  "dificultad": "dificil",
+  "enunciado": "Una empresa fija precios sobre el nivel competitivo y restringe la producción. ¿Qué falla de mercado es y qué función estatal corresponde?",
+  "opciones": [
+   "Monopolio o poder de mercado; corregir la falla y defender la libre competencia",
+   "Bien público; redistribuir mediante el gasto social",
+   "Información asimétrica; estabilizar los ciclos",
+   "Externalidad positiva; subsidiar el consumo"
+  ],
+  "correcta": 0,
+  "explicacion": "La eficiencia es la función estatal frente a monopolios y externalidades."
+ },
+ {
+  "id": "economico-d074",
+  "tema": "Seguridad social",
+  "dificultad": "dificil",
+  "enunciado": "Un grupo de parlamentarios propone por moción mejorar los beneficios de seguridad social del personal en retiro. ¿Qué ocurre?",
+  "opciones": [
+   "Es inadmisible, porque esa materia es de iniciativa exclusiva del Presidente",
+   "Es admisible, por ser beneficio social",
+   "Es admisible si la Contraloría lo informa",
+   "Es admisible si el Banco Central lo informa"
+  ],
+  "correcta": 0,
+  "explicacion": "El Congreso no puede iniciar estas materias, pero sí aprobar, reducir o rechazar lo que el Ejecutivo propone."
+ },
+ {
+  "id": "economico-d075",
+  "tema": "Sistemas y estado",
+  "dificultad": "dificil",
+  "enunciado": "Un país planifica el pleno empleo asignando puestos desde el Estado y otro lo busca con incentivos a la inversión privada. ¿Qué muestra la comparación?",
+  "opciones": [
+   "Que los objetivos se parecen entre sistemas y lo que cambia es el instrumento",
+   "Que los sistemas persiguen fines opuestos",
+   "Que solo el mercado busca el pleno empleo",
+   "Que la planificación no persigue bienestar"
+  ],
+  "correcta": 0,
+  "explicacion": "El fin básico es aumentar el bienestar económico general."
+ },
+ {
+  "id": "economico-d076",
+  "tema": "Financiamiento político",
+  "dificultad": "dificil",
+  "enunciado": "Una campaña recauda fondos de unos pocos grandes aportantes. ¿Cuál es el riesgo regulatorio y qué hace el ordenamiento?",
+  "opciones": [
+   "La concentración en pocos aportantes favorece la captura; se prohíben aportes de personas jurídicas y se topa el gasto electoral",
+   "Recaudar es siempre ilícito; se prohíbe toda campaña",
+   "No hay riesgo, porque el financiamiento político es irrelevante",
+   "El riesgo es la ignorancia racional; se permiten aportes ilimitados"
+  ],
+  "correcta": 0,
+  "explicacion": "Recaudar para una campaña no es por sí ilícito."
+ },
+ {
+  "id": "economico-d077",
+  "tema": "Acumulación de controles",
+  "dificultad": "dificil",
+  "enunciado": "Un ministerio mantiene un control de precios cuya necesidad ya desapareció, porque sus funcionarios no quieren perder atribuciones, y además el mercado exige riesgo e iniciativa que el control evita. ¿Qué explican estas razones?",
+  "opciones": [
+   "Por qué las intervenciones tienden a acumularse y es difícil volver al sistema de precios",
+   "Por qué toda intervención es conforme",
+   "Por qué el Banco Central debe fijar el control",
+   "Por qué los precios activos señalan escasez"
+  ],
+  "correcta": 0,
+  "explicacion": "Resistencia burocrática y preferencia por la seguridad por sobre el progreso explican la persistencia de los controles."
+ },
+ {
+  "id": "economico-d078",
+  "tema": "Antidumping",
+  "dificultad": "dificil",
+  "enunciado": "Un exportador vende en Chile a un precio inferior al de su propio mercado interno, para desplazar a los productores locales y luego subir precios. ¿Qué instrumento procede?",
+  "opciones": [
+   "Un derecho antidumping",
+   "Un derecho compensatorio",
+   "Una salvaguardia",
+   "Un arancel fijo del 6%"
+  ],
+  "correcta": 0,
+  "explicacion": "El compensatorio responde a subvenciones estatales extranjeras; la salvaguardia no exige práctica desleal."
+ },
+ {
+  "id": "economico-d079",
+  "tema": "Patrón oro",
+  "dificultad": "dificil",
+  "enunciado": "En 1929 la economía necesitaba más liquidez para evitar quiebras y desempleo, pero la oferta de dinero dependía del metal. ¿Qué rigidez del patrón oro se manifestó y qué solución terminó consolidándose?",
+  "opciones": [
+   "La imposibilidad de expandir liquidez; con el tiempo se consolidó el dinero fiduciario con tipos de cambio flotantes",
+   "Una inflación excesiva por exceso de oro; se consolidó el patrón plata",
+   "La falta de confianza en el papel; se consolidó el trueque",
+   "El exceso de liquidez; se consolidó la convertibilidad total"
+  ],
+  "correcta": 0,
+  "explicacion": "La convertibilidad se suspendió en 1971 y el Acuerdo de Jamaica de 1976 suprimió el patrón oro en el FMI."
+ },
+ {
+  "id": "economico-d080",
+  "tema": "Capítulo XIV",
+  "dificultad": "dificil",
+  "enunciado": "¿A qué operaciones no se aplica el Capítulo XIV del Compendio de Normas de Cambios Internacionales?",
+  "opciones": [
+   "A las de bancos establecidos en Chile",
+   "A las de personas naturales residentes en el exterior",
+   "A las de personas jurídicas domiciliadas en el exterior",
+   "A las de montos superiores a 10.000 dólares"
+  ],
+  "correcta": 0,
+  "explicacion": "Rige para montos mayores a 10.000 y menores a 5.000.000 de dólares, con transferencia por el mercado formal e información al Banco Central."
+ }
 ]
