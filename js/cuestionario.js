@@ -153,8 +153,8 @@
   formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
     var pedidas = Math.floor(Number(document.getElementById("cantidad").value));
-    if (!pedidas || pedidas < 1) {
-      aviso.textContent = "Escribe cuántas preguntas quieres, con un número mayor que cero.";
+    if (!pedidas || pedidas < 1 || pedidas > 100) {
+      aviso.textContent = "Escribe entre 1 y 100 preguntas.";
       return;
     }
     var minutos = 0;

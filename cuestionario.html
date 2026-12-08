@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cuestionario</title>
-  <link rel="stylesheet" href="css/sitio.css?v=4">
+  <link rel="stylesheet" href="css/sitio.css?v=5">
 </head>
 <body class="quiz">
   <header class="sitio-bar">
@@ -41,7 +41,8 @@
           </select>
         </label>
         <label class="campo">Cantidad de preguntas
-          <input id="cantidad" type="number" min="1" step="1" value="20" inputmode="numeric" required>
+          <input id="cantidad" type="number" min="1" max="100" step="1" value="20" inputmode="numeric" required>
+          <span class="pista">Entre 1 y 100.</span>
         </label>
         <label class="campo" for="tiempo">Tiempo en minutos
           <input id="tiempo" type="number" min="1" step="1" value="15" inputmode="numeric" autocomplete="off">
@@ -79,7 +80,7 @@
       </div>
     </section>
   </main>
-  <script src="js/nav.js?v=4"></script>
-  <script src="js/cuestionario.js?v=4"></script>
+  <script src="js/nav.js?v=5"></script>
+  <script src="js/cuestionario.js?v=5"></script>
 </body>
 </html>

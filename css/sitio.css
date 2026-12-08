@@ -140,13 +140,31 @@ body:has(.sitio-bar) h3 {
 .portal main { max-width: 980px; margin: 0 auto; padding: 36px 20px 72px; }
 .portal h1 { font-size: 42px; line-height: 1.1; margin: 12px 0; }
 .portal .lede { font-size: 19px; color: #5c564c; max-width: 62ch; }
+.portal-bloque { margin-top: 36px; }
+.portal-bloque h2 {
+  margin: 0 0 14px;
+  font-family: "Segoe UI", Calibri, sans-serif;
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #6e2e2a;
+}
 .portal-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
   gap: 14px;
-  margin-top: 28px;
 }
-.portal-grid a.card {
+.portal-otras {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid #e4dccf;
+}
+.portal-otras .portal-bloque { margin-top: 0; }
+.portal a.card {
   display: block;
   padding: 18px 16px 16px;
   background: #fffdf9;
@@ -156,9 +174,12 @@ body:has(.sitio-bar) h3 {
   color: inherit;
   text-decoration: none;
 }
-.portal-grid a.card:hover { border-color: #6e2e2a; }
-.portal-grid strong { display: block; font-size: 22px; margin-bottom: 6px; }
-.portal-grid span { color: #5c564c; font-family: "Segoe UI", Calibri, sans-serif; font-size: 15px; }
+.portal a.card:hover { border-color: #6e2e2a; }
+.portal a.card strong { display: block; font-size: 22px; margin-bottom: 6px; }
+.portal a.card span { color: #5c564c; font-family: "Segoe UI", Calibri, sans-serif; font-size: 15px; }
+@media (max-width: 720px) {
+  .portal-otras { grid-template-columns: 1fr; }
+}
 .kicker {
   font-family: "Segoe UI", Calibri, sans-serif;
   font-size: 12px;
@@ -192,15 +213,26 @@ body:has(.sitio-bar) h3 {
 .quiz select,
 .quiz input[type="number"] {
   display: block;
+  box-sizing: border-box;
   width: 100%;
+  height: 44px;
   margin-top: 6px;
-  min-height: 44px;
-  padding: 8px 10px;
+  padding: 0 12px;
   border: 1px solid #e4dccf;
   border-radius: 8px;
   background: white;
+  color: #1c1915;
+  font-family: "Segoe UI", Calibri, sans-serif;
+  font-size: 16px;
+  line-height: 42px;
 }
 .quiz input[type="number"]:disabled { background: #f3efe8; color: #8a8175; }
+.quiz .pista {
+  display: block;
+  margin-top: 6px;
+  color: #8a8175;
+  font-size: 13px;
+}
 .quiz .check-tiempo {
   display: flex;
   align-items: center;
