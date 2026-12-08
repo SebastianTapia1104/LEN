@@ -148,7 +148,7 @@
    "Un grado menos",
    "Dos grados menos",
    "Tres grados menos",
-   "Ninguna rebaja"
+   "Sin rebaja alguna"
   ],
   "correcta": 0,
   "explicacion": "El autor en tentativa se castiga con un grado menos que el autor del delito consumado."
@@ -803,7 +803,7 @@
   "dificultad": "facil",
   "enunciado": "¿Cómo se define la muerte?",
   "opciones": [
-   "Abolición total e irreversible de todas las funciones encefálicas",
+   "Abolición total e irreversible de las funciones encefálicas",
    "Cese del latido del corazón",
    "Pérdida de conciencia momentánea",
    "Ausencia de movimiento voluntario por un minuto"
@@ -1099,7 +1099,7 @@
   "opciones": [
    "Inhabilitación absoluta perpetua",
    "Inhabilitación absoluta temporal en grado mínimo",
-   "Ninguna inhabilitación",
+   "Sin inhabilitación alguna",
    "Inhabilitación especial temporal"
   ],
   "correcta": 0,
@@ -1224,7 +1224,7 @@
   "enunciado": "En la reiteración de delitos de la misma especie, ¿qué regla prevé el art. 351 del Código Procesal Penal?",
   "opciones": [
    "Se impone la pena de las infracciones estimadas como una sola, aumentada en uno o dos grados",
-   "Se acumulan materialmente todas las penas",
+   "Se acumulan materialmente las penas de cada delito",
    "Se aplica solo la pena del delito más leve",
    "Se impone la pena del delito más grave sin aumento"
   ],
@@ -1253,7 +1253,7 @@
   "opciones": [
    "Se aplica la más grave en ese caso concreto y el tribunal puede aumentarla en un grado",
    "Se aplica la pena más leve",
-   "Se suman todas las penas",
+   "Se suman las penas de cada circunstancia",
    "Se aplica la pena de multa"
   ],
   "correcta": 0,
@@ -3142,8 +3142,8 @@
   "enunciado": "¿Qué ocurre con las lesiones leves en un robo con violencia y con el art. 398?",
   "opciones": [
    "Las leves quedan absorbidas y el art. 398 queda fuera del art. 433 n.° 3, porque su conducta no es la violencia física del robo",
-   "Todas elevan el robo al art. 433",
-   "Todas quedan en concurso real",
+   "Cada una eleva el robo al art. 433",
+   "Cada una queda en concurso real",
    "El art. 398 se aplica al robo con homicidio"
   ],
   "correcta": 0,
@@ -3157,7 +3157,7 @@
   "opciones": [
    "La salud es disponible y el consentimiento destipifica; el auxilio al suicidio muestra que la propia muerte no se puede encargar",
    "Ambas son totalmente disponibles",
-   "Ninguna es disponible",
+   "Ni la salud ni la vida son disponibles",
    "La vida es más disponible que la salud"
   ],
   "correcta": 0,
@@ -3269,7 +3269,7 @@
   "opciones": [
    "Inhabilitación absoluta perpetua",
    "Inhabilitación absoluta temporal en su grado mínimo",
-   "Ninguna",
+   "Sin pena adicional",
    "Relegación"
   ],
   "correcta": 0,
