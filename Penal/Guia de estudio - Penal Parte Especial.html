@@ -1,0 +1,1672 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía de estudio · Penal parte especial</title>
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4dccf;
+      --paper: #f7f3ec;
+      --card: #fffdf9;
+      --accent: #6e2e2a;
+      --accent-soft: #f3e6e2;
+      --gold: #8a6a32;
+      --gold-soft: #f6f0e2;
+      --blue-soft: #e7eef3;
+      --ok: #1f4d3a;
+      --ok-soft: #e5f2eb;
+      --warn: #7a4b12;
+      --warn-soft: #f8efdf;
+      --sidebar: 280px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #4d1d1a; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: var(--sidebar) 1fr;
+      min-height: 100vh;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      align-self: start;
+      height: 100vh;
+      overflow: auto;
+      padding: 28px 22px 40px;
+      background: #2a211c;
+      color: #f4efe6;
+    }
+    nav p {
+      margin: 0 0 18px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c8b8a4;
+    }
+    nav ol { margin: 0; padding: 0; list-style: none; }
+    nav li { margin: 0; }
+    nav a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 0;
+      color: #f4efe6;
+      text-decoration: none;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.35;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    nav a:hover { color: #f0d7a4; }
+    nav .sub { padding-left: 14px; color: #d9cbbd; font-size: 13.5px; }
+
+    main { padding: 42px 7vw 80px; max-width: 980px; }
+
+    .kicker {
+      margin: 0 0 8px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 42px;
+      line-height: 1.12;
+      font-weight: 700;
+    }
+    .lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 19px; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .meta li {
+      padding: 6px 10px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 56px 0 14px;
+      padding-top: 8px;
+      font-size: 30px;
+      line-height: 1.2;
+      scroll-margin-top: 16px;
+    }
+    h3 { margin: 28px 0 8px; font-size: 22px; scroll-margin-top: 16px; }
+    p { margin: 0 0 12px; max-width: 72ch; }
+    ul, ol { margin: 0 0 14px; padding-left: 1.25em; }
+    li { margin: 4px 0; }
+    li::marker { color: var(--accent); }
+
+    .note {
+      margin: 28px 0 8px;
+      padding: 12px 14px;
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14.5px;
+    }
+
+    .map {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 8px 0 8px;
+    }
+    .map article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 14px 12px;
+    }
+    .map strong { display: block; margin-bottom: 4px; }
+    .map span {
+      display: block;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14px;
+    }
+
+    .callout {
+      margin: 16px 0;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+    }
+    .callout.law { background: var(--blue-soft); }
+    .callout.warn { background: var(--warn-soft); }
+    .callout.ok { background: var(--ok-soft); }
+    .callout .label {
+      display: block;
+      margin-bottom: 4px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .callout.law .label { color: #1d4a68; }
+    .callout.warn .label { color: var(--warn); }
+    .callout.ok .label { color: var(--ok); }
+    .callout p:last-child { margin-bottom: 0; }
+
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 8px 0 16px;
+    }
+    table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      margin: 0;
+      background: var(--card);
+      font-size: 16px;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    th {
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: #f3eee6;
+    }
+    caption {
+      caption-side: bottom;
+      padding-top: 6px;
+      text-align: left;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+    }
+
+    .flow {
+      margin: 8px 0 16px;
+      padding: 0;
+      list-style: none;
+    }
+    .flow li {
+      position: relative;
+      margin: 0;
+      padding: 12px 14px 12px 58px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .flow li + li { margin-top: 10px; }
+    .flow li::before {
+      content: counter(step);
+      counter-increment: step;
+      position: absolute;
+      left: 14px;
+      top: 12px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14px;
+      line-height: 28px;
+      text-align: center;
+    }
+    .flow { counter-reset: step; }
+    .flow strong { display: block; }
+    .flow span { color: var(--muted); font-size: 16px; }
+
+    .checklist { list-style: none; padding: 0; margin: 0 0 14px; }
+    .checklist li {
+      margin: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-height: 44px;
+      padding: 12px 4px;
+      cursor: pointer;
+    }
+    .checklist input {
+      width: 22px;
+      height: 22px;
+      margin: 2px 0 0;
+      flex: none;
+      accent-color: var(--accent);
+    }
+
+    .index-toggle,
+    .index-close,
+    .backdrop { display: none; }
+
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+    }
+
+    @media (max-width: 960px) {
+      .layout { display: block; }
+      .map { grid-template-columns: 1fr; }
+      main { padding: 28px 18px 96px; max-width: none; }
+      h1 { font-size: 32px; }
+      nav {
+        position: fixed;
+        z-index: 30;
+        top: 0;
+        left: 0;
+        width: min(320px, 88vw);
+        height: 100vh;
+        height: 100dvh;
+        transform: translateX(-105%);
+        transition: transform 0.2s ease;
+        box-shadow: none;
+      }
+      nav.is-open {
+        transform: none;
+        box-shadow: 8px 0 28px rgba(0, 0, 0, 0.28);
+      }
+      .index-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .index-head p { margin: 0; }
+      .index-close {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 12px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+        background: transparent;
+        color: #f4efe6;
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 14px;
+      }
+      .index-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        z-index: 25;
+        right: 16px;
+        bottom: 16px;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 18px;
+        border: 0;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fffdf9;
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 15px;
+        box-shadow: 0 8px 20px rgba(80, 30, 26, 0.28);
+      }
+      .backdrop {
+        position: fixed;
+        z-index: 20;
+        inset: 0;
+        background: rgba(28, 25, 21, 0.45);
+      }
+      .backdrop:not([hidden]) { display: block; }
+    }
+
+    @media print {
+      body { background: white; font-size: 12pt; }
+      .layout { display: block; }
+      nav, .index-toggle, .index-close, .backdrop { display: none !important; }
+      main { max-width: none; padding: 0; }
+      .map { break-inside: avoid; }
+      h2 { break-after: avoid; }
+      .callout, table, .flow li, .checklist li { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body data-guia="penal">
+  <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>
+  <div class="backdrop" hidden></div>
+  <div class="layout">
+    <nav id="indice" aria-label="Índice">
+      <div class="index-head">
+        <p>Penal especial</p>
+        <button type="button" class="index-close">Cerrar</button>
+      </div>
+      <ol>
+        <li><a href="#portada">Portada</a></li>
+        <li><a href="#mapa">Mapa de la materia</a></li>
+        <li><a href="#relacion">1. Parte general y especial</a></li>
+        <li><a class="sub" href="#relacion-normas">Normas de conducta y de sanción</a></li>
+        <li><a class="sub" href="#relacion-funciones">Integradora y paréntesis</a></li>
+        <li><a class="sub" href="#relacion-sistema">Bien jurídico y estructuras</a></li>
+        <li><a href="#penas">2. Determinación de la pena</a></li>
+        <li><a class="sub" href="#penas-escala">Escala y participación</a></li>
+        <li><a class="sub" href="#penas-especial">Reglas de la parte especial</a></li>
+        <li><a class="sub" href="#penas-concursos">Concursos y non bis in idem</a></li>
+        <li><a href="#sistema">3. Sistema patrimonial</a></li>
+        <li><a class="sub" href="#sistema-titulo">Título IX</a></li>
+        <li><a class="sub" href="#sistema-comun">Columna del art. 432</a></li>
+        <li><a href="#hurto">4. Hurto</a></li>
+        <li><a class="sub" href="#hurto-simple">Hurto simple</a></li>
+        <li><a class="sub" href="#hurto-iter">Iter criminis</a></li>
+        <li><a class="sub" href="#hurto-pena">Penalidad y falta</a></li>
+        <li><a class="sub" href="#hurto-agravado">Hurto agravado</a></li>
+        <li><a href="#fuerza">5. Robo con fuerza</a></li>
+        <li><a class="sub" href="#fuerza-lugares">Lugar y medios</a></li>
+        <li><a class="sub" href="#fuerza-iter">Iter, concursos y figuras vecinas</a></li>
+        <li><a href="#violencia">6. Robo con violencia</a></li>
+        <li><a class="sub" href="#violencia-simple">Robo simple</a></li>
+        <li><a class="sub" href="#violencia-calificado">Robos calificados</a></li>
+        <li><a class="sub" href="#violencia-asimilados">Piratería y extorsión</a></li>
+        <li><a href="#sorpresa">7. Robo por sorpresa</a></li>
+        <li><a href="#inmateriales">8. Estafa y apropiación indebida</a></li>
+        <li><a class="sub" href="#estafa">Estafa</a></li>
+        <li><a class="sub" href="#apropiacion">Apropiación indebida</a></li>
+        <li><a href="#vida">9. Delitos contra la vida</a></li>
+        <li><a class="sub" href="#vida-limites">Inicio, independencia y muerte</a></li>
+        <li><a class="sub" href="#homicidio-simple">Homicidio simple</a></li>
+        <li><a class="sub" href="#homicidio-calificado">Homicidio calificado</a></li>
+        <li><a class="sub" href="#parricidio">Parricidio y femicidio</a></li>
+        <li><a href="#lesiones">10. Lesiones</a></li>
+        <li><a href="#sexuales">11. Delitos sexuales</a></li>
+        <li><a class="sub" href="#sexuales-bj">Bien jurídico y modelo</a></li>
+        <li><a class="sub" href="#violacion">Violación</a></li>
+        <li><a class="sub" href="#estupro">Estupro</a></li>
+        <li><a class="sub" href="#abuso">Abusos sexuales</a></li>
+        <li><a class="sub" href="#sexuales-concursos">Concursos y pena</a></li>
+        <li><a href="#funcionarios">12. Delitos de funcionarios</a></li>
+        <li><a class="sub" href="#funcionario-concepto">Empleado público y participación</a></li>
+        <li><a class="sub" href="#cohecho">Cohecho y concusión</a></li>
+        <li><a href="#sintesis">Cuadro de síntesis</a></li>
+        <li><a href="#repaso">Lista de repaso</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <header id="portada">
+        <p class="kicker">Guía de estudio · Segundo semestre 2025</p>
+        <h1>Derecho penal parte especial</h1>
+        <p class="lede">Clases de Tania Guajardo y Sebastián Contreras, integradas con la ayudantía de Percy Watts y Ryan Larenas. La parte especial se estudia por institución y por delito, y la parte general entra solo cuando hace falta para aplicar el tipo.</p>
+        <ul class="meta">
+          <li>Profesores: Tania Guajardo y Sebastián Contreras</li>
+          <li>Ayudantía: Percy Watts y Ryan Larenas</li>
+          <li>Segundo semestre 2025</li>
+          <li>Actividad práctica de casos: 20 % (oral)</li>
+          <li>Solemne: 30 % (escrita)</li>
+          <li>Examen: 50 % (escrito)</li>
+        </ul>
+      </header>
+
+      <p class="note">Cuando un matiz está solo en una fuente, la guía lo dice («en la clase» o «en la ayudantía»). Las penas son las que los apuntes transcriben. Donde un cuadro posterior no coincide con el artículo copiado en el apunte, manda el texto del artículo.</p>
+
+      <section id="mapa">
+        <h2>Mapa de la materia</h2>
+        <div class="map">
+          <article>
+            <strong>1. Cómo se leen las dos partes</strong>
+            <span>Norma de conducta y norma de sanción, función integradora y de paréntesis, bien jurídico y modo de agresión.</span>
+          </article>
+          <article>
+            <strong>2. Pena, solo para aplicar</strong>
+            <span>Escala, participación, iter, y las reglas que desplazan a los arts. 65 a 69 en los delitos patrimoniales.</span>
+          </article>
+          <article>
+            <strong>3. Propiedad</strong>
+            <span>Hurto como base. Robo con fuerza, con violencia y por sorpresa. Estafa y apropiación indebida.</span>
+          </article>
+          <article>
+            <strong>4. Vida y lesiones</strong>
+            <span>Vida dependiente e independiente. Homicidio simple y calificado, parricidio, femicidio, escala de lesiones.</span>
+          </article>
+          <article>
+            <strong>5. Delitos sexuales</strong>
+            <span>Modelo de coacción. Violación, estupro, abuso propio, impropio y agravado. En la ayudantía, profesor Contreras.</span>
+          </article>
+          <article>
+            <strong>6. Funcionarios</strong>
+            <span>Administración pública, empleado del art. 260, cohecho y concusión. En la ayudantía, profesor Contreras.</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="relacion">
+        <h2>1. Parte general y parte especial</h2>
+        <p>La parte general dice cuándo hay delito (típico, antijurídico y culpable), bajo qué título se responde y cómo se adjudica la pena. Sola no contiene delitos. La parte especial describe las conductas prohibidas y las penas de cada figura. Aplicar solo los elementos del hurto, y olvidar la culpabilidad o el iter, deja el caso a medias: es una sumatoria.</p>
+        <p>Si no existiera la parte general, cada tipo tendría que cargar la imputabilidad, la conciencia de la ilicitud, las causales de justificación, el iter criminis y la autoría. El resultado sería un tipo escuálido, imposible de aplicar, o uno exageradamente largo. En la ayudantía el ejercicio es el auxilio al suicidio de Pascuala: sin reglas de autoría, la defensa podría decir que el tipo habla de una sola persona y que solo responde quien entrega los medicamentos.</p>
+
+        <h3 id="relacion-normas">Normas de conducta y de sanción</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>De «el que mate a otro» se reconstruye la prohibición: abstenerse de matar. Esa norma de conducta está en la parte especial, se dirige al ciudadano y opera ex ante. La pena del tipo es la norma de sanción, dirigida al juez, que se aplica ex post con las reglas de la parte general.</p>
+        </div>
+        <ul>
+          <li><strong>Parte especial, ex ante.</strong> Anuncia la conducta prohibida y la pena. Protege bienes jurídicos. Se conecta con la conciencia de la ilicitud: hay que poder saber antes qué está prohibido.</li>
+          <li><strong>Parte general, ex post.</strong> Reglas de imputación (dolo, culpa, iter, culpabilidad, concursos) para que el juez adjudique la responsabilidad. Las penas están en la especial; las reglas para fijarlas, en la general.</li>
+        </ul>
+        <p>En la práctica el primer operador (Carabineros, fiscal) pregunta si el hecho es delito y cuál: secuestro, sustracción de menores, amenazas. Eso es parte especial. La defensa entra por la general (por ejemplo, privación de razón). El juez, al pedir una cautelar, hace una prognosis de pena y vuelve a la general, sobre todo a los concursos. En la clase, saltarse el art. 220 (injuria) y absolver por una idea de bien jurídico tomada del art. 11 es el error de la sentencia colombiana de la jueza.</p>
+        <p>En la ayudantía ese caso de 2011 se completa con otros dos, y con la pregunta de si podría pasar en Chile. En los delitos de peligro abstracto, sí: se absuelve porque «no se lesionó el bien jurídico» y se deja de mirar el tipo vigente. El caso de 1963 absolvió un acceso carnal con menor de 15 años porque el bien jurídico sería la honestidad sexual y la mujer no era virgen. En Chile, el acceso de un adulto a un menor de 14 años es violación impropia aunque la víctima diga que consintió. El de 1965 impuso una pena menor que la de la parte especial aplicando la general: una vez tipificada la conducta, el juez aplica la ley como es. El ejemplo chileno de la ayudantía es circular por autopista concesionada con la patente oculta: se puede discutir el bien jurídico y, aun así, el tipo está vigente.</p>
+
+        <h3 id="relacion-funciones">Función integradora y función de paréntesis</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>Las dos fuentes no describen igual qué función da prioridad a cuál parte. Conviene poder decir las dos versiones.</caption>
+            <thead>
+              <tr>
+                <th>Función</th>
+                <th>En la clase</th>
+                <th>En la ayudantía</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Integradora</td>
+                <td>La parte general es el tronco y la especial, las ramas. La general absorbe y tiene preeminencia: todo surgiría de ella.</td>
+                <td>Se sigue de lo especial a lo general. Jakobs organiza primero la especial. La profesora la ve más cerca de cómo se trabajan los casos hoy.</td>
+              </tr>
+              <tr>
+                <td>De paréntesis</td>
+                <td>La general complementa sin dominar: A × (B + C + D). Cada delito trae su norma concreta y la general se incluye en él, sin que el delito nazca de la general. Se presenta como más acorde a la legitimidad democrática: el intérprete no reemplaza al legislador si un tipo alteró la regla general.</td>
+                <td>Lo que está antes del paréntesis se aplica a todos los delitos de adentro. El problema es que puede dar resultados contradictorios, y rendiría sobre todo en delitos tradicionales de bienes individuales.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>La clase cierra la unidad diciendo que, en la lógica de aplicación, la parte especial tiene prioridad sobre la general. Binding, solo en la ayudantía, pide dominar primero la especial: la teoría del delito se construyó para bienes individuales (lesiones, homicidio) y no calza igual con bienes colectivos, delitos de peligro y punibilidad adelantada (lavado, tráfico, ley de control de armas: quien portaba un arma de fogueo quedó en delito durante la ventana en que la ley nueva ya regía y el plazo para regularizar todavía corría). Maurach exige que cada tema de la parte general tenga capacidad de rendimiento respecto de cada delito de la especial.</p>
+
+        <h3 id="relacion-sistema">Bien jurídico y estructuras de realización</h3>
+        <p>Sánchez-Ostiz propone dejar el catálogo y estudiar por dos ejes. El bien jurídico es el interés relevante para el plan de vida, de tal entidad que el derecho penal tipifica una conducta. El derecho penal llega cuando el delito ya se cometió, salvo que se crea en la prevención (matiz de la ayudantía).</p>
+        <div class="table-scroll">
+          <table>
+            <caption>Eje 1. Tres clases de bien jurídico. Los ejemplos entre paréntesis son los del apunte.</caption>
+            <thead>
+              <tr>
+                <th>Clase</th>
+                <th>Qué es</th>
+                <th>Ejemplos del apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Personales primarios</td>
+                <td>Identificación inmediata con la persona. Condición de que exista una persona.</td>
+                <td>Vida, salud, integridad física, indemnidad, libertad, intimidad, integridad moral. Homicidio, secuestro, violación.</td>
+              </tr>
+              <tr>
+                <td>Personales secundarios</td>
+                <td>No se conectan de inmediato con el cuerpo, pero sí de modo mediato. Permiten el desarrollo.</td>
+                <td>Patrimonio, inviolabilidad del domicilio, honor, relaciones familiares. Hurto, robo, usurpación.</td>
+              </tr>
+              <tr>
+                <td>Funcionales</td>
+                <td>Instituciones que aseguran el disfrute de los otros dos. La discusión está aquí: hay quien los dejaría solo en el derecho administrativo sancionador.</td>
+                <td>Administración pública, administración de justicia, hacienda, orden socioeconómico, fe pública, estado civil. Delitos económicos y de crimen organizado, a menudo de peligro y de bien colectivo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Eje 2. Toda realización debería caber en uno de estos tres modos:</p>
+        <ul>
+          <li><strong>Violencia.</strong> Anula o doblega la voluntad por fuerza física o intimidación. Robo con violencia, agresión sexual, coacción.</li>
+          <li><strong>Error.</strong> Ataca la capacidad cognitiva. La víctima actúa, pero sobre una realidad falsa. Estafa. En la ayudantía el engaño puede ser de hecho o valorativo.</li>
+          <li><strong>Desobediencia.</strong> Incumple un mandato sin necesidad de herir a otra persona. Delito tributario. Grupo pequeño, vecino de lo administrativo.</li>
+        </ul>
+        <p>Juntar bien jurídico y estructura permite comparar delitos, ver coincidencias, interpretar un tipo dudoso y detectar lagunas. La analogía sigue prohibida en derecho penal; el parecido sirve como argumento dogmático, no como fuente de pena. Dentro de un mismo bien se parte de una figura base y se agregan elementos: en la propiedad, el hurto; en la vida, el homicidio simple, y de ahí parricidio, infanticidio y las demás calificaciones. Un inmueble no se hurta, porque el objeto del hurto es mueble. En el delito pluriofensivo se estudia en el lugar donde el Código lo puso: el robo con resultado de muerte está entre los delitos contra la propiedad y se agrava por ese resultado. Si el homicidio no se concreta, falta el resultado y no es esa figura calificada.</p>
+        <div class="callout ok">
+          <span class="label">Para el examen</span>
+          <p>Primero el tipo de la parte especial (bien jurídico y estructura). La parte general entra en lo que ese tipo no resuelve: iter, autoría, culpabilidad, pena. En la ayudantía, la relación entre las dos partes se centra en la tipicidad.</p>
+        </div>
+      </section>
+
+      <section id="penas">
+        <h2>2. Determinación de la pena</h2>
+        <p>El repaso de la clase no es un catálogo de casos. Deja las variables que hay que recorrer cuando el tipo de la parte especial ya está calificado. La pena legal se fija siempre para el delito consumado. Después se ajusta por edad, participación, iter y circunstancias, salvo que una regla especial de la parte especial lo impida.</p>
+
+        <h3 id="penas-escala">Escala, participación e iter</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>Rebaja por participación y por grado de ejecución, según el cuadro de la clase. Parte de la pena del consumado.</caption>
+            <thead>
+              <tr>
+                <th>Grado de ejecución</th>
+                <th>Autor</th>
+                <th>Cómplice</th>
+                <th>Encubridor</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Consumado</td>
+                <td>Pena completa</td>
+                <td>Un grado menos</td>
+                <td>Dos grados menos</td>
+              </tr>
+              <tr>
+                <td>Tentativa</td>
+                <td>Un grado menos</td>
+                <td>Dos grados menos</td>
+                <td>Tres grados menos</td>
+              </tr>
+              <tr>
+                <td>Frustración</td>
+                <td>Dos grados menos</td>
+                <td>Tres grados menos</td>
+                <td>Cuatro grados menos</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>Cuadro de la clase para la pena en concreto. Cada grado se parte en mínimo y máximo. Presidio perpetuo simple: libertad condicional a los 20 años. Calificado: a los 40. En la diapositiva, el último tramo de la prisión dice «51-50 días»; el resto de la escala sube de diez en diez y la siguiente pena parte en 61, así que el tramo coherente es 51 a 60 días.</caption>
+            <thead>
+              <tr>
+                <th>Pena</th>
+                <th>Grado mínimo, mínimum</th>
+                <th>Grado mínimo, máximum</th>
+                <th>Grado medio, mínimum</th>
+                <th>Grado medio, máximum</th>
+                <th>Grado máximo, mínimum</th>
+                <th>Grado máximo, máximum</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Prisión</td>
+                <td>1 a 10 días</td>
+                <td>11 a 20 días</td>
+                <td>21 a 30 días</td>
+                <td>31 a 40 días</td>
+                <td>41 a 50 días</td>
+                <td>51 a 60 días</td>
+              </tr>
+              <tr>
+                <td>Presidio o reclusión menor</td>
+                <td>61 a 300 días</td>
+                <td>301 a 540 días</td>
+                <td>541 a 818 días</td>
+                <td>819 días a 3 años</td>
+                <td>3 años y 1 día a 4 años</td>
+                <td>4 años y 1 día a 5 años</td>
+              </tr>
+              <tr>
+                <td>Presidio o reclusión mayor</td>
+                <td>5 años y 1 día a 7 años y 6 meses (183 días)</td>
+                <td>7 años, 6 meses y 1 día (184 días) a 10 años</td>
+                <td>10 años y 1 día a 12 años y 6 meses (183 días)</td>
+                <td>12 años, 6 meses y 1 día (184 días) a 15 años</td>
+                <td>15 años y 1 día a 17 años y 6 meses (183 días)</td>
+                <td>17 años, 6 meses y 1 día (184 días) a 20 años</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Dentro de un grado divisible, el cuadro de la clase parte el grado en mínimo y máximo (por ejemplo, mayor mínimo: 5 años y 1 día a 7 años y 6 meses, y de ahí a 10 años). Si la pena tiene un solo grado y no hay modificatorias, se recorre toda la extensión. Si hay dos grados, la regla cambia: una atenuante sin agravante impide el grado superior; una agravante sin atenuante impide el grado mínimo; dos o más atenuantes permiten bajar uno, dos o tres grados respecto del mínimo; dos o más agravantes permiten subir. Si hay de las dos, compensación racional.</p>
+        <p>Una atenuante muy calificada, con pena de un grado, puede bajar un grado; con pena de dos grados, puede imponer la inferior en grado al mínimo. Cero y cero: se recorre toda la extensión.</p>
+
+        <h3 id="penas-especial">Reglas propias de la parte especial</h3>
+        <p>Antes de aplicar los arts. 65 a 69 hay que preguntar si el delito está en un grupo que los aparta. El repaso enumera, entre otras, estas variables: mayoría de edad (Código Penal o ley especial) o minoría (ley 20.084); adulto que se vale de un menor (art. 72); participación (arts. 14 a 17); iter, incluida la conspiración y la proposición (arts. 7 y 8), y los delitos que se castigan como consumados aunque no lo estén (art. 450; ley 20.000); atenuantes y agravantes, y si se comunican (art. 64); prescripción de la reincidencia de los nums. 15 y 16 del art. 12 (art. 104); parentesco (art. 13); actuar en grupo en delitos contra la propiedad; edad de la víctima en delitos sexuales; eximentes incompletas (art. 11 n.° 1 o art. 73); concurso real o ideal (arts. 74 y 75); reiteración (art. 351 del Código Procesal Penal o art. 74); unificación (art. 164 del Código Orgánico de Tribunales); delitos que obligan a la pena superior en grado (el repaso cita el art. 400 y agravantes del art. 19 de la ley 20.000); aumento facultativo (hurtos, art. 447); condición de la víctima (art. 12 n.° 22 y art. 69 bis); normas que rebajan (arts. 142 bis y 456); media prescripción (art. 103).</p>
+        <div class="callout law">
+          <span class="label">Arts. 449 y 450</span>
+          <p>En los párrafos 1 a 4 ter del Título IX, salvo los arts. 448 inciso primero, 448 quinquies y 456 bis A, no se consideran los arts. 65 a 69, excepto el 68 ter. El tribunal fija la cuantía dentro del grado o grados legales según el número y la entidad de las atenuantes y agravantes y la extensión del mal causado, y lo fundamenta. El art. 449 bis agrava, sin ser tipo autónomo, el haber actuado en una agrupación de dos o más personas destinada a cometer esos hechos, siempre que no sea asociación ilícita.</p>
+          <p>El art. 450 castiga como consumados, desde la tentativa, los delitos del párrafo 2 y el art. 440. La misma regla alcanza a los párrafos 3, 4, 4 bis y 4 ter cuando concurren las circunstancias del inciso primero de los arts. 449 ter o 449 quáter.</p>
+        </div>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>En el robo con fuerza en lugar habitado del ejercicio de clase hay desistimiento voluntario y el iter real es tentativa, pero el art. 450 obliga a penar como consumado. El desistimiento del art. 7 inciso final exige que sea voluntario, definitivo y oportuno. Hay marcos rígidos en los que la atenuante no rebaja: el apunte avisa que se ven más adelante y no los lista todos.</p>
+        </div>
+        <p>Otras piezas que el repaso usa al calificar: el disfraz (art. 12 n.° 10) puede agravar el robo con fuerza porque no es elemento del tipo; el escalamiento y la fuerza en las cosas, no, porque ya calificaron el art. 440. La excusa del art. 489 no cubre el robo ni a tíos y sobrinos. La reincidencia del art. 12 nums. 15 y 16 prescribe a los 10 años si fue crimen y a los 5 si fue simple delito (art. 104), contados desde el cumplimiento o la prescripción de la condena. La irreprochable conducta anterior cae con una condena firme; denuncias y salidas alternativas sin condena no la destruyen (principio de inocencia, en el ejercicio de la clase). La confesión espontánea pudiendo huir es el art. 11 n.° 8; la colaboración sustancial, el n.° 9. Los celos no son arrebato del art. 11 n.° 5, y en el femicidio el art. 390 quinquies prohíbe esa atenuante. El vínculo que es elemento del femicidio íntimo no se vuelve a contar como art. 13.</p>
+        <p>La cualidad personal no se comunica. En el ejercicio de la clase, quien mata a su polola responde por femicidio íntimo; la coautora que no tiene esa relación responde por homicidio calificado. El ensañamiento que solo ejecuta una de ellas no se imputa a la otra. Si el homicidio calificado ya se calificó por alevosía, el ensañamiento se computa como agravante genérica del art. 12 n.° 4 (art. 63).</p>
+        <p>Secuestro extorsivo, en el mismo repaso: se consuma al privar de libertad; el pago del rescate es agotamiento, no consumación. Menos de 15 días no activa la agravación de duración del art. 141 inciso 4.°. Si el autor devuelve a la víctima espontáneamente, sin condición, dentro de los tres primeros días y sin lesiones ni daño, el inciso final rebaja un grado. El ejercicio pide calcular desde presidio mayor en su grado máximo (15 años y 1 día a 20 años) y, tras esa rebaja, mayor en su grado medio (10 años y 1 día a 15 años), recorrible entero si no hay modificatorias. En la ayudantía, al comparar con el robo con retención, el art. 141 se transcribe con otro escalón: simple, presidio o reclusión menor en su grado máximo; para rescate, exigencias o más de 24 horas, mayor en su grado mínimo a medio; más de quince días o daño grave, mayor en su grado medio a máximo; y si además hay homicidio, violación o lesiones de los arts. 395, 396 y 397 n.° 1, presidio perpetuo a perpetuo calificado.</p>
+
+        <h3 id="penas-concursos">Concursos y non bis in idem</h3>
+        <ul>
+          <li><strong>Art. 74.</strong> Concurso real: hechos independientes, penas que se acumulan. En el repaso, femicidio y aborto del nasciturus, bienes personalísimos de titulares distintos.</li>
+          <li><strong>Art. 75.</strong> Concurso ideal o medial. La clase lo usa en las estafas y otros delitos patrimoniales por medios inmateriales, cuando uno es medio del otro.</li>
+          <li><strong>Art. 351 del Código Procesal Penal.</strong> Reiteración de delitos de la misma especie en una misma causa: la pena de las infracciones estimadas como una sola, aumentada en uno o dos grados. En el ejercicio de tres estafas, la clase la prefiere al art. 74 por ser más favorable, y admite el art. 74 si este lo fuera más. En la ayudantía, la regla práctica de los concursos es aplicar lo más beneficioso.</li>
+          <li><strong>Art. 451.</strong> Regla propia de la reiteración de hurtos, aunque sean faltas, contra la misma persona o contra distintas en la misma casa, local, centro comercial, feria, recinto o lugar: se suma el importe y se impone el grado superior. Es sin perjuicio del art. 447. No reemplaza al 351 en otros delitos.</li>
+          <li><strong>Art. 453.</strong> Si en un hecho concurren circunstancias con pena distinta, se aplica la más grave en ese caso concreto (se comparan las penas concretas, no los marcos abstractos) y el tribunal puede aumentarla en un grado. Esa facultad casi no se usa, por la severidad ya existente.</li>
+        </ul>
+        <div class="callout warn">
+          <span class="label">Non bis in idem</span>
+          <p>No se valora dos veces el mismo hecho: ni para calificar el tipo y otra vez como agravante genérica, ni como elemento de un delito y otra vez como elemento de otro (embarazo que ya es el aborto; parentesco que ya es el femicidio; fuego que ya es el medio del incendio o de la alevosía). La reincidencia específica exige la misma naturaleza y el mismo bien jurídico: un hurto anterior no reincide sobre un femicidio.</p>
+        </div>
+      </section>
+
+      <section id="sistema">
+        <h2>3. Sistema patrimonial</h2>
+        <p>El patrimonio es bien secundario. No es un fin personalísimo, pero el apunte lo trata como derecho penal nuclear: está desde que se tipifica el derecho, junto a la vida y la integridad sexual. La discusión no es si deben ser delito, sino la amplitud y la intensidad de la pena. Chile protege la propiedad con recurso de protección e incluso, se critica en la clase, la propiedad sobre derechos que nacen de los contratos.</p>
+        <p>Principios que la clase exige a cualquier reforma: lesividad, intervención mínima (necesidad, subsidiariedad y fragmentariedad) y proporcionalidad. Solo se sancionan los ataques más peligrosos: apoderamiento subrepticio, violento o fraudulento. Si el conflicto se resuelve en sede civil o por protección, la pena no es necesaria. La bagatela, de poco interés frente al costo de perseguirla, o no se persigue o es falta. En la ayudantía se agrega que ha habido agendas cortas solo para subir penas, y que el comiso sin condena y la extinción de dominio (Perú, Colombia) tensionan la idea clásica de propiedad. En Chile la carga de probar el origen ilícito no se invierte como en esos regímenes.</p>
+
+        <h3 id="sistema-bien">Qué se protege</h3>
+        <ul>
+          <li><strong>Concepción jurídica.</strong> Solo derechos y obligaciones. El daño es perder un derecho, aunque económicamente no importe.</li>
+          <li><strong>Concepción económica.</strong> Todo lo que está bajo poder fáctico y se puede avaluar, aunque no tenga reconocimiento jurídico. Incluiría lo ilícito.</li>
+          <li><strong>Concepción personal o funcional.</strong> El patrimonio sirve al desarrollo. No basta la baja contable: tiene que frustrarse el fin del titular.</li>
+          <li><strong>Concepción mixta, dominante.</strong> Cosas con valor monetario unidas al titular por un vínculo jurídico, o con apariencia de tal. Excluye las relaciones ilícitas. Lo de tenencia ilícita no se denuncia.</li>
+        </ul>
+        <p>Propiedad y patrimonio no son lo mismo. La propiedad recae sobre una cosa específica; el patrimonio es una universalidad. El hurto es contra la propiedad. La estafa, contra el patrimonio: en la ayudantía, vaciar la cuenta y dejar la línea de crédito usada afecta la universalidad, no solo la cosa. Hay una tesis monista (el patrimonio lo engloba todo) y una dualista (delitos contra la propiedad y delitos contra el patrimonio).</p>
+        <p>En Chile no se está obligado a proteger solo el dominio civil ni el patrimonio como universalidad abstracta. Se protege la relación patrimonial de hecho, la esfera de custodia: dominio, posesión y mera tenencia. El arrendatario de un auto, mero tenedor, denuncia la encerrona. Reservar la tutela a quien tiene título regular favorece a quien puede regularizar.</p>
+        <p>¿Propiedad o posesión? Tesis de la propiedad (dominante en España): se pierde la utilidad de la cosa; argumentos, el valor como medida de la pena, la falta de voluntad del dueño y el hurto de posesión. Tesis de la posesión (García Arán, Muñoz Conde): la posesión precede y se disocia; el consentimiento que destipifica puede venir del poseedor; se consuma con la disponibilidad, sin llegar al dominio. En los conceptos con contenido civil, la doctrina dominante no es ni formalista ni autonomista a priori: interpretación teleológica caso a caso. Lo del mundo real se lee en sentido natural; lo que es exclusivo de otra rama conserva su sentido; lo jurídico no exclusivo admite lectura autónoma.</p>
+        <p>Los animales, en la clase, son cosas: sustraerlos puede ser hurto o robo, no secuestro. La ley Cholito castiga el maltrato, y destruir la cosa propia en general no es delito: ahí hay un roce. Si se retiene al animal solo para extorsionar al dueño, sin ánimo de señor y dueño, falta el <em>animus rem sibi habendi</em> y el hurto o el robo quedan atípicos. El objeto, además, necesita valor de intercambio. El valor de afecto no arma la pena del hurto.</p>
+
+        <h3 id="sistema-titulo">Título IX y crítica</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>Mapa del Título IX, Libro II, según la clase. No todos los párrafos se desarrollan como tipo en el curso.</caption>
+            <thead>
+              <tr>
+                <th>Párrafo</th>
+                <th>Figura</th>
+                <th>Qué agrega el apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>1</td>
+                <td>Hurto</td>
+                <td>Apropiación de mueble ajeno, sin violencia, intimidación ni fuerza.</td>
+              </tr>
+              <tr>
+                <td>2</td>
+                <td>Robo con violencia o intimidación</td>
+                <td>Apropiación más violencia o intimidación. Incluye el robo por sorpresa, la piratería y la extorsión.</td>
+              </tr>
+              <tr>
+                <td>3</td>
+                <td>Robo con fuerza en las cosas</td>
+                <td>Apropiación más lugar determinado más medio comisivo determinado. Más elementos que el robo con violencia.</td>
+              </tr>
+              <tr>
+                <td>4</td>
+                <td>Hurto agravado</td>
+                <td>El mismo hurto, con un vínculo que baja la custodia: trabajo, hotel, transporte.</td>
+              </tr>
+              <tr>
+                <td>4 bis</td>
+                <td>Abigeato</td>
+                <td>Robo de animales. La clase lo nombra; no lo desmenuza.</td>
+              </tr>
+              <tr>
+                <td>5</td>
+                <td>Disposiciones comunes</td>
+                <td>Arts. 449 y siguientes. Estatuto especial de pena.</td>
+              </tr>
+              <tr>
+                <td>5 bis</td>
+                <td>Receptación</td>
+                <td>Exige un hurto o robo precedente. Basta «no pudiendo menos que saber». Busca secar el mercado de lo robado.</td>
+              </tr>
+              <tr>
+                <td>6</td>
+                <td>Usurpación</td>
+                <td>Inmuebles. No es hurto porque el hurto es de muebles: se ocupa, se entra, se construye.</td>
+              </tr>
+              <tr>
+                <td>7 y 8</td>
+                <td>Defraudaciones, estafas y otros engaños</td>
+                <td>La víctima entrega, engañada. De aquí en adelante, en la clase, se habla de patrimonio y no solo de propiedad.</td>
+              </tr>
+              <tr>
+                <td>9 a 11</td>
+                <td>Incendio y estragos, daños, disposiciones generales</td>
+                <td>Destrucción, sin apropiación. El incendio de lo propio es delito por la seguridad común. En los daños prima el ataque patrimonial. La profesora los sacaría del título.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Otra clasificación de la clase: delitos de apropiación (hurto, robo, receptación, abigeato, usurpación, defraudaciones y estafas); sin medios que afecten otros bienes (hurto, estafa, abigeato, receptación, usurpación, defraudaciones); con esos medios (robo con violencia, con fuerza y por sorpresa); de destrucción (incendios, estragos y daños). También se distingue lucro y mero perjuicio. En la ayudantía, el enriquecimiento es por apoderamiento (cosas) o por defraudación (patrimonio), y el robo por sorpresa se ubica como apoderamiento sin violencia pero con peligro.</p>
+        <p>Modelo germánico, el de Chile, Argentina, España y Alemania: hurto y robo son delitos distintos. La fuerza en las cosas es una clase de robo, no un hurto agravado. Modelo romano (Colombia, México, Francia): un mismo nombre, y la violencia califica. La crítica chilena es que el robo con fuerza en lugar no habitado, o sobre bienes nacionales, no amenaza la integridad y se parece al hurto. Lo que sí se acerca al robo clásico es la fuerza en lugar habitado, por el riesgo para quien vive ahí. El sistema romano se entiende mejor, pero diluye el mensaje de gravedad.</p>
+        <div class="callout warn">
+          <span class="label">Proporcionalidad, en la clase</span>
+          <p>El robo con violencia simple (art. 436 inciso 1.°) tiene pena superior al homicidio simple (art. 391 n.° 2). El hurto-falta (art. 494 bis) lleva pena privativa de libertad, a diferencia de las demás faltas, que solo llevan multa. A veces la pena del hurto supera la del robo con fuerza. La doctrina nacional trata el robo por sorpresa como un hurto: no hay violencia, intimidación ni fuerza, solo la pérdida de la cosa. El art. 234 inciso 2.° del Código español, que hacía hurto la reiteración de tres faltas en un año, se cita como derecho penal de autor. El Anteproyecto de 2005 baja el robo con violencia por debajo del homicidio simple, pasa la fuerza en lugar no habitado y en bienes nacionales a agravación del hurto, convierte la sorpresa en agravante del hurto, elimina los marcos múltiples del hurto y el art. 447, y junta las estafas en un solo artículo. Sigue autonomizando la fuerza en lugar habitado, lo que la clase censura, y mantiene hurto con privación y multa copulativas frente a un robo que solo tiene privación.</p>
+        </div>
+        <p>Historia breve de la clase, tomada de Oliver: 1817, muerte y azotes a los ladrones; 1837, ley de hurto de animales, antecedente del abigeato; 1849, ley general de hurtos y robos, 46 artículos, de matriz española; 1875, Código vigente, de base belga. Ley 11.625 (1954): saca la cuantía del robo y la deja en el hurto, y endurece penas. Ley 19.450 (1996): la cuantía pasa a unidades tributarias mensuales. Ley 19.734 (2001): desaparece la pena de muerte del robo calificado y entra el presidio perpetuo calificado. Más de treinta y una reformas del Título IX.</p>
+        <p>Diagnóstico de la clase: fortalezas, el patrimonio como bien nuclear y la existencia de disposiciones comunes. Debilidades, el casuismo (encerrona, leyes con nombre), las desproporciones y las reformas. Oportunidad, el Anteproyecto de 2005. Amenazas, la prevención general negativa y la resistencia a descriminalizar, incluida la compra habitual de especies robadas.</p>
+
+        <h3 id="sistema-comun">Columna común: el art. 432</h3>
+        <div class="callout law">
+          <span class="label">Art. 432</span>
+          <p>El que sin la voluntad de su dueño y con ánimo de lucrarse se apropia cosa mueble ajena usando de violencia o intimidación en las personas o de fuerza en las cosas, comete robo. Si faltan la violencia, la intimidación y la fuerza, el delito se califica de hurto.</p>
+        </div>
+        <p>No hay robo que no cumpla primero los requisitos del hurto. Si aparece un medio del robo, deja de ser hurto. El robo por sorpresa es una figura chilena añadida a esa pareja. Portonazo y encerrona, en la ayudantía, son robo con violencia o intimidación: la fuerza en las cosas no recae sobre cualquier objeto. El celular sacado de la mochila en el metro, sin que la víctima se entere, es hurto. El lanzazo es robo por sorpresa.</p>
+        <ul>
+          <li><strong>Verbo rector: apropiarse.</strong> Hacer propia la cosa, sujetarla al poder propio. No es lo mismo que sustraer. Sustraer es sacar de la esfera de custodia; apropiarse exige, además, ánimo de señor y dueño. Hurto y robo no transfieren el dominio: el dueño o el mero tenedor con título siguen siendo titulares y la cosa, si aparece, se restituye.</li>
+          <li><strong>Parte objetiva y parte subjetiva.</strong> Sin sustracción no hay apropiación. Con sustracción y sin ánimo de señor y dueño, tampoco. En la apropiación indebida hay ánimo de señor y dueño sin sustracción, porque la cosa se entrega.</li>
+          <li><strong>Sin la voluntad de su dueño.</strong> No «contra» la voluntad: en el hurto el dueño puede no enterarse. «Dueño» incluye al mero tenedor. La carga de probar la falta de voluntad es de quien acusa. La voluntad del dueño vuelve el hecho penalmente irrelevante.</li>
+          <li><strong>Ánimo de lucro y ánimo de señor y dueño.</strong> Son adicionales al dolo. No hay hurto ni robo culposo. El dolo es directo respecto de apropiarse. En la clase, una tesis hace del lucro el género y del <em>animus domini</em> la especie; otra los trata como independientes. El lucro restringido es aumentar el patrimonio en dinero; el amplio, cualquier utilidad avaluable, incluido el ahorro de no comprar. La jurisprudencia chilena recibe el sentido amplio, siempre con avalúo comercial. Una tesis minoritaria, en la ayudantía, incluye el provecho no patrimonial, como el portonazo para entrar a una banda. El «lucrarse» del art. 432 exige provecho del sujeto activo: si se lleva el celular para que otro lo venda y él no obtiene nada, el tipo queda estrecho. En la práctica de encerronas hechas por adolescentes como prueba de ingreso, la ayudantía señala que se imputa asociación ilícita junto con los robos.</li>
+          <li><strong>Objeto.</strong> Cosa corporal, mueble y ajena, avaluable en dinero. La electricidad (colgados) es un hurto especial sobre algo que no es mueble aprensible. Criptoactivos: no hay cosa corporal y el valor varía; la ayudantía lo deja como problema abierto de la pena del hurto.</li>
+          <li><strong>Sujeto.</strong> Común, salvo los hurtos agravados, en los que la cualidad (vínculo laboral o de hospedaje) importa. El dueño no hurta su cosa; si se la quita a quien la tiene legítimamente, el apunte remite al hurto de posesión.</li>
+          <li><strong>Esfera de custodia.</strong> Relación fáctica, no el dominio civil. La chaqueta en la silla de la discoteca, la mochila dejada para ir al baño y el auto en el estacionamiento del mall siguen en custodia. Abandonar es romperla voluntariamente. La clave del caso dudoso, en la ayudantía, es en qué momento se rompe la custodia anterior y se constituye otra.</li>
+          <li><strong>Hurto de uso.</strong> Atípico si se usa y se restituye, porque no hay señor y dueño. En la ayudantía las condiciones son copulativas: uso breve e inmediato (no para dentro de un año), sin destruir la cosa, y restitución apenas terminado el uso. El verbo rector de la parte especial prima.</li>
+        </ul>
+      </section>
+
+      <section id="hurto">
+        <h2>4. Hurto</h2>
+        <p>Apropiación de cosa mueble ajena, con valor comercial, sin la voluntad del dueño y con ánimo de lucro, y sin violencia, intimidación, sorpresa ni fuerza legal en las cosas. El apunte distingue hurto simple, agravado, de hallazgo, de posesión y especiales por el objeto. Desarrolla los tres primeros grupos y nombra el de hallazgo sin desarmarlo.</p>
+
+        <h3 id="hurto-simple">Hurto simple</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>Hurto simple, art. 432 en su hipótesis sin medios de robo.</caption>
+            <thead>
+              <tr>
+                <th>Punto</th>
+                <th>Contenido del apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bien jurídico</td>
+                <td>Propiedad en sentido penal: esfera de custodia. Bien secundario. Monofensivo, a diferencia del robo con violencia.</td>
+              </tr>
+              <tr>
+                <td>Conducta</td>
+                <td>Apropiarse. Sustracción más ánimo de señor y dueño.</td>
+              </tr>
+              <tr>
+                <td>Elementos</td>
+                <td>Cosa corporal mueble ajena; sin voluntad del dueño; ánimo de lucro; dolo directo de apropiarse. Dolo eventual solo cabe, en la clase y en la ayudantía, respecto del valor y del consentimiento del dueño. Sin culpa. El valor no tiene que conocerse al peso: basta una aproximación, y desconocer el precio exacto no deja el hecho impune.</td>
+              </tr>
+              <tr>
+                <td>Objeto material</td>
+                <td>Cosa ajena avaluable en dinero (valor de mercado, no de afecto). No la res nullius. La res derelictae pasa al Fisco y sigue siendo ajena; lo extraviado sigue siendo del dueño. Las cosas comunes (aire, mar, orillas) no se apropian. El bien nacional de uso público inmueble no se hurta; si fuera mueble, sigue siendo ajeno. La cuota de copropiedad no autoriza a llevarse el todo.</td>
+              </tr>
+              <tr>
+                <td>Iter criminis</td>
+                <td>Mera actividad para la profesora y para la mayoría de la doctrina nacional. No hay frustración, salvo el hurto-falta. Tentativa: cuando empieza a romperse la custodia ajena o a constituirse una nueva. Consumación: rota la custodia anterior y constituida otra. El aprovechamiento (venta) es agotamiento.</td>
+              </tr>
+              <tr>
+                <td>Penalidad</td>
+                <td>Art. 446, según el valor. Siempre simple delito, siempre con multa. Art. 447, aumento facultativo de un grado.</td>
+              </tr>
+              <tr>
+                <td>Concursos</td>
+                <td>Art. 451 en la reiteración de hurtos del mismo lugar o de la misma persona. Frente al art. 351 del Código Procesal Penal y al art. 74, lo más favorable. La multa es a beneficio fiscal.</td>
+              </tr>
+              <tr>
+                <td>Delimitaciones</td>
+                <td>Fuerza física que no está en el catálogo del robo con fuerza (arrancar una planta) sigue siendo hurto: fuerza natural y fuerza legal no coinciden. Hurto famélico: la conducta es la misma; la justificación es el estado de necesidad del art. 10 n.° 7, y en la ayudantía también se menciona la fuerza moral irresistible. La jurisprudencia exige que la sustracción sea el único medio y que se hayan agotado otros. El vino sustraído por una persona alcohólica, en principio, no es famélico, salvo necesidad vital genuina. Sujeto común, nunca el dueño. Excusa del art. 489.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="hurto-iter">Iter criminis y supermercado</h3>
+        <p>Teorías históricas, en la ayudantía: <em>contrectatio</em> (tocar), <em>aprehensio</em> (asir), <em>amotio</em> o <em>amatio</em> (mover), <em>ablatio</em> (sacar del lugar), <em>illatio</em> (llevar al destino previsto), <em>locupletatio</em> (aprovechar). Oliver critica la <em>illatio</em>. La tesis que la profesora manda leer es la del rompimiento de la custodia anterior y la constitución de una nueva. En la calle, mover la cosa y sacarla del lugar consuma. Hay que mirar si la esfera era cerrada, abierta o abstracta.</p>
+        <p>En el supermercado las cosas están expuestas para ser tomadas, así que el hito no es el mismo que el bolsillo. La postura mayoritaria, de clase y de ayudantía, consuma al pasar la línea de cajas sin pagar. Guardar la especie en la ropa o en la mochila es tentativa. Hay tribunales que tratan el hurto de supermercado como delito de resultado; la profesora mantiene que es de mera actividad. En la ayudantía, una lectura minoritaria tiene por frustrado el caso en que el guardia detiene a quien ya hizo de su parte y pasa la caja. El legislador del art. 494 bis sí pena el hurto-falta frustrado, y la ayudantía lo anota como un fallo de técnica: se pena un estado que la figura, de mera actividad, no admite.</p>
+        <div class="callout law">
+          <span class="label">Art. 489. Excusa legal absolutoria</span>
+          <p>Están exentos de responsabilidad criminal, y sujetos solo a la civil, por los hurtos, defraudaciones o daños que recíprocamente se causaren: consanguíneos en toda la línea recta; consanguíneos colaterales hasta el segundo grado; afines en toda la línea recta; cónyuges; convivientes civiles. No cubre a los extraños que participen, ni los daños entre cónyuges del párrafo anterior, ni el caso en que la víctima sea mayor de sesenta años. No cubre el robo. Hermanos sí; tíos y sobrinos, no.</p>
+        </div>
+        <div class="callout law">
+          <span class="label">Art. 454</span>
+          <p>Se presume autor del robo o hurto aquel en cuyo poder se encuentre la cosa, salvo que justifique su legítima adquisición o que la irreprochable conducta anterior establezca una presunción en contrario. El texto completo está en la ayudantía; la clase lo enuncia para el hurto.</p>
+        </div>
+        <p>Hurto de posesión, art. 471 n.° 1: el propietario sustrae la cosa a quien la tiene legítimamente. El de hallazgo queda nombrado y sin desarrollo en estos apuntes. Hurtos especiales por el objeto, solo en la ayudantía: pelos, plumas, crines o cerdas (los cita como art. 449, número que en la clase es la regla de determinación de pena: conviene no mezclar las dos citas); expedientes (art. 4 de la ley 5.507), hoy casi sin expediente de papel; energía eléctrica (art. 137 del DFL 1 de 1982).</p>
+
+        <h3 id="hurto-pena">Penalidad y hurto-falta</h3>
+        <div class="callout law">
+          <span class="label">Art. 446 y art. 494 bis</span>
+          <p>Más de 400 UTM: presidio menor en su grado máximo y multa de 21 a 30 UTM. Más de 40 UTM (y, en el escalón que arma la clase, hasta 400): presidio menor en sus grados medio a máximo y multa de 11 a 15 UTM. Más de 4 y hasta 40 UTM: presidio menor en su grado medio y multa de 6 a 10 UTM. Más de media UTM y hasta 4: presidio menor en su grado mínimo y multa de cinco UTM. Hasta media UTM: art. 494 bis, prisión en su grado mínimo a medio y multa de 1 a 4 UTM. La falta frustrada se castiga solo con esa multa, conmutable por trabajo en beneficio de la comunidad (máximo ocho horas semanales, de preferencia fuera de la jornada). Si el mayor de edad se prevale de un menor, la pena del mayor sube un grado. La reincidencia en hurto-falta frustrado duplica la multa; dos o más reincidencias la triplican. Esa agravante prescribe según el art. 104 y, tratándose de faltas, en seis meses.</p>
+        </div>
+        <p>La clase aproxima, para el ejercicio: sobre unos $2.800.000, 541 días a 5 años; entre unos $280.000 y $2.800.000, 541 días a 3 años; entre unos $35.000 y $280.000, 61 a 540 días. En la ayudantía la UTM de referencia es $69.265, de modo que media UTM ronda los $35.000, con multa de unos $350.000 en el tramo bajo del delito. El valor se fija al día 1. Si no se prueba ni lo estiman peritos, el art. 455 permite regulación prudencial. La clase exige que el valor se haya ventilado en el juicio: lo que no se discutió no puede aparecer en la sentencia (lo cita como art. 340). En el robo el monto no gradúa el tipo, pero puede pesar en la extensión del mal del art. 449.</p>
+        <p>Ejemplo de la ayudantía sobre el art. 451: 150 sustracciones de $10.000 en la misma bodega suman $1.500.000, tramo de más de 4 y hasta 40 UTM (541 días a 3 años). El grado superior de esa regla lleva al tramo siguiente, presidio menor medio a máximo (541 días a 5 años) y multa de 11 a 15 UTM. Esa ficción es la del delito continuado. Nació, recuerda la ayudantía, en jurisprudencia italiana, para no sumar cientos de hurtos contra la misma persona.</p>
+
+        <h3 id="hurto-agravado">Hurto agravado</h3>
+        <div class="callout law">
+          <span class="label">Art. 447</span>
+          <p>En los casos del artículo anterior podrá aplicarse la pena inmediatamente superior en grado. Es facultativo. Cuatro hipótesis: dependiente, criado o sirviente asalariado, en la casa en que sirve o en la que lo llevó el patrón; obrero, oficial o aprendiz en la casa, taller o almacén de quien lo emplea, o quien trabaja habitualmente en la casa donde hurtó; posadero, fondista u otra persona que hospeda, en cosas llevadas a la posada; patrón o comandante de buque, lanchero, conductor o bodeguero de tren, guarda almacenes, carruajero, carretero o arriero, en cosas puestas en su buque, carro o bodega.</p>
+        </div>
+        <p>Lo común es la confianza y la baja de la custodia. Por eso no se suma la agravante genérica de abuso de confianza (art. 12 n.° 7): non bis in idem. Si el hecho no cabe en ninguna de las cuatro hipótesis, la agravante genérica sigue disponible. El ejemplo de la clase es el trabajador sin contrato: no es el dependiente del numeral primero, y sí puede discutirse el art. 12 n.° 7.</p>
+        <ul>
+          <li><strong>Famulato o hurto doméstico.</strong> En la ayudantía, el sujeto pasivo son quienes viven en la casa o concurren de modo usual. Si el empleado le roba a otro sirviente, la doctrina que recoge el apunte niega el agravado. Puede ser una casa distinta, si el patrón lo llevó. El fundamento es de quién se abusa la confianza.</li>
+          <li><strong>Hurto del trabajador.</strong> Dos lecturas del sujeto: solo obrero, oficial o aprendiz (la analógica in malam partem estaría vedada) o trabajadores en general. Oliver defiende la segunda, y también cualquier establecimiento comercial, no solo casa, taller o almacén. No se aplica si la cosa es de un compañero y no hay abuso de la confianza del empleador. El famulato impropio es quien trabaja con habitualidad (jardinero, encerador), no la primera vez. Oliver lo extiende a quien limpia las oficinas de un bufete.</li>
+          <li><strong>Posadero.</strong> Oliver incluye a quien hospeda y al encargado, no a los empleados del hotel, porque no son ellos quienes hospedan. No alcanza a quien entra sin ser huésped. Da igual la duración. Si la cosa se entregó en depósito y se la apropia el depositario, es apropiación indebida.</li>
+          <li><strong>Transportista y bodeguero.</strong> Oliver: dueños o encargados de transporte terrestre o marítimo, no de aeronaves, y no los subordinados. El pasajero que lleva la especie consigo es el sujeto pasivo. Si la entregó en depósito, el depositario que se la queda comete apropiación indebida; un tercero, hurto.</li>
+        </ul>
+      </section>
+
+      <section id="fuerza">
+        <h2>5. Robo con fuerza en las cosas</h2>
+        <p>Es un hurto más dos requisitos copulativos: un lugar de los que la ley nombra y el medio comisivo previsto para ese lugar. Si el lugar y el medio no calzan, sobrevive el hurto. La fuerza es normativa: no toda fuerza física sirve, solo la del catálogo. Tiene una cara objetiva (vencer el resguardo) y una subjetiva (hacerlo para apropiarse). Debe ser inmediatamente anterior a la apropiación, para entrar o para abrir, no para asegurar la impunidad ni para salir.</p>
+        <p>Bien jurídico: el mismo que el hurto, la propiedad, más el daño a las cosas que se rompen para entrar. Por eso hurto y robo con fuerza pueden ser de la misma especie a efectos del art. 12 n.° 16 y del art. 351 del Código Procesal Penal. En el lugar habitado hay debate. La tesis pluriofensiva, mayoritaria en la jurisprudencia según la ayudantía, suma intimidad y seguridad de quienes viven ahí; Oliver no la comparte y explica la pena mayor por el esfuerzo contra una barrera más intensa. La profesora, en la ayudantía, usa la pluriofensividad para tratar como lugar habitado la carpa o la casa rodante mientras haya gente. Oliver, atado al resguardo propio de una casa, no les daría ese lugar. La pena más alta del art. 440 se justifica, en la clase, por la intimidad y la custodia intensificada del domicilio. La doctrina propone suprimir la autonomía y dejar una agravante del hurto, con un plus si el lugar es habitado.</p>
+
+        <h3 id="fuerza-lugares">Lugar y medios</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>Lugar, medios y pena. El medio de un artículo no se traslada por analogía a otro.</caption>
+            <thead>
+              <tr>
+                <th>Figura</th>
+                <th>Lugar</th>
+                <th>Medios</th>
+                <th>Pena del apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Art. 440</td>
+                <td>Habitado, destinado a la habitación o dependencias. Habitado: donde la persona hace su vida, aunque no esté en ese momento. Destinado: puede llegar gente a habitar (arriendo, Airbnb). La segunda vivienda, en la ayudantía, es habitada si hay gente; si es evidente que nadie viene hace tiempo, se discute el dolo. Dependencia: distancia e interconexión con la casa. El estacionamiento al lado de la casa sí; la casucha lejana de escombros, discutible. No exige dominio regular: también la vivienda en una toma.</td>
+                <td>Escalamiento externo: vía no destinada al efecto, forado, rompimiento de pared o techos, fractura de puertas o ventanas. Llaves falsas, verdadera sustraída, ganzúas o instrumentos semejantes, para entrar. Engaño: seducción de doméstico, nombre supuesto o simulación de autoridad (fuerza ficta). El cuerpo debe entrar entero; si solo entra un brazo, es hurto. La fuerza es para ingresar, no para un mueble interior. Puerta abierta y caja fuerte fracturada adentro: no es este medio.</td>
+                <td>Presidio mayor en su grado mínimo (5 años y 1 día a 10 años). Desde la tentativa se pena como consumado (art. 450).</td>
+              </tr>
+              <tr>
+                <td>Art. 442</td>
+                <td>No habitado: cerrado, y no sirve de morada. Oficina, mall, universidad, bodega, local. El cuidador que pernocta en una pieza delimitada dentro del campus: esa pieza puede ser lugar habitado.</td>
+                <td>Escalamiento externo, para entrar. Fractura interior de puertas, armarios, arcas u otros muebles cerrados o sellados. Llaves, ganzúas o semejantes, para entrar o para abrir muebles. El escalamiento interno, para pasar de una pieza a otra ya estando dentro, queda fuera y sobrevive el hurto. Desmontar sin romper es hurto. Usar llave falsa para abrir, sin romper, una habitación interior: laguna, y el apunte lo deja en hurto.</td>
+                <td>Presidio menor en sus grados medio a máximo (541 días a 5 años).</td>
+              </tr>
+              <tr>
+                <td>Art. 443</td>
+                <td>Bien nacional de uso público, sitio no destinado a la habitación (sin barrera perimetral: calle, parque, estacionamiento abierto) o interior de vehículo. Incorporado en 1954 por los autos en la calle. El sitio no es lo mismo que el lugar: el lugar está delimitado.</td>
+                <td>Llaves falsas o verdaderas sustraídas, ganzúas o semejantes. Fractura de puertas, vidrios, cierros, candados u otros dispositivos, sobre el resguardo de la cosa y no sobre la cosa misma. Medios de tracción (grúa, remolque).</td>
+                <td>La del art. 442. Si recae sobre vehículo motorizado, terrestre, marítimo o aéreo: presidio menor en su grado máximo. La apropiación del vehículo con maniobra distractora para que la víctima lo abandone, fuera de los casos del art. 436: la misma pena del inciso anterior. Si se interrumpe un servicio público o domiciliario (electricidad, gas, agua, alcantarillado, aguas lluvia, telecomunicaciones): el grado máximo. Si afecta a una cantidad relevante de usuarios en un poblado: presidio mayor en su grado mínimo.</td>
+              </tr>
+              <tr>
+                <td>Art. 443 bis</td>
+                <td>Cajero automático, dispensador o contenedor de dinero, o el dinero y valores que contienen. Atiende al objeto, no al lugar: distorsión que la clase y la ayudantía critican. El escalamiento solo cabe si el cajero está en un lugar cerrado.</td>
+                <td>Medios de los nums. 1.° y 2.° del art. 440; fractura, destrucción o daño del cajero o de sus dispositivos con instrumentos contundentes o cortantes, incluidos medios químicos; tracción.</td>
+                <td>Presidio menor en su grado máximo. Ley 20.601, de 2012. En la ayudantía, la baja de estos robos se atribuye a la tinta obligatoria de la CMF, no al alza de penas.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Escalamiento, en el art. 440: vía no destinada (la ventana pequeña sí; el ventanal que se usa como puerta, discutible; la gatera, vía no destinada a personas), forado hecho por el propio autor, rompimiento de pared o techo, fractura (romper lo sólido). En un condominio, saltar el muro y llevarse cosas del jardín sin un medio del art. 440 es un caso abierto: si el muro da al patio, cabe con más facilidad; si da a una calle interior, se discute.</p>
+        <p>Llaves falsas: la que no corresponde a la cerradura, la maestra, la duplicada sin consentimiento, la extraviada o retenida indebidamente. Llave verdadera sustraída: corresponde y fue sustraída al poseedor legítimo. Ganzúa: alambre u objeto que abre. Tarjetas, códigos y mandos a distancia se leen por su función. En la ayudantía, sustraer la tarjeta de acceso no queda impune. Engaño del art. 440 n.° 3: el doméstico no debe estar al tanto; si lo está, autoría y participación ordinarias. El nombre supuesto no es un mero alias: es una identidad que justifica el ingreso. La simulación de autoridad no exige uniforme.</p>
+        <div class="callout law">
+          <span class="label">Art. 444 y art. 445</span>
+          <p>Se presume autor de tentativa de robo a quien se introduzca con forado, fractura, escalamiento, llave falsa, llave verdadera sustraída o ganzúa en aposento, casa o edificio habitado o destinado a la habitación, o en sus dependencias. Es presunción simplemente legal (admite prueba en contrario, art. 47 inciso 3.° del Código Civil). La clase la tiene por incompatible con la presunción de inocencia (art. 19 n.° 3 inciso 7.° de la Constitución) y por inaplicable en un sistema de libertad de prueba. Si no estuviera, el hecho podría ser violación de morada.</p>
+          <p>Art. 445: fabricar, expender o tener llaves falsas, ganzúas u otros instrumentos destinados conocidamente al robo, sin descargo suficiente. Pena, en la ayudantía: presidio menor en su grado mínimo. Es acto preparatorio penado y delito de peligro concreto: hay que acreditar el destino, no basta la tenencia. Se critica porque carga al imputado la prueba de la licitud.</p>
+        </div>
+
+        <h3 id="fuerza-iter">Iter, tipicidad subjetiva y concursos</h3>
+        <ul>
+          <li><strong>Tipicidad subjetiva.</strong> Dolo directo de apoderarse y de burlar el resguardo. Ánimo de señor y dueño y ánimo de lucro. Sobre otros elementos puede bastar el dolo eventual. Sin culpa. Las agravaciones (vehículo, corte de suministro) deben ser imputables al menos a título de dolo eventual.</li>
+          <li><strong>Iter.</strong> Mera actividad: no hay frustración. Preparatorios impunes, salvo el art. 445. Tentativa: se empieza a anular el resguardo (romper el vidrio, forzar la chapa, escalar) sin haber la apropiación. Consumación: superado el resguardo, se rompe la custodia anterior y se constituye otra. La misma discusión del hurto sobre si hace falta trasladar la cosa.</li>
+          <li><strong>Concursos.</strong> El daño que es el propio medio (forado, fractura) queda absorbido: concurso aparente, consunción, no especialidad. El daño o el incendio que excede lo necesario para entrar (el fósforo al irse) puede ser concurso real. La violación de morada del robo en lugar habitado se consume en el robo. Usurpación de nombre (art. 214) y de funciones (art. 213), cuando el ingreso es por esas vías, también en concurso aparente. Cabe delito continuado si hay homogeneidad.</li>
+        </ul>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>Tarjeta magnética: se acepta como llave; usarla en un cajero, que no abre un lugar sino un mecanismo, es otro problema de calificación. Alarmas: unos las meten en «otros dispositivos de protección» del art. 443; otros exigen que el dispositivo impida físicamente el acceso. Biometría (huella, iris, voz): en la ayudantía la profesora las asimila a llaves; hay poca jurisprudencia chilena. La simulación de autoridad para que entreguen la cosa, según Oliver en la ayudantía, puede ser robo con violencia (art. 439, violencia ficta); la profesora la subsume en el robo en lugar habitado si sirve para entrar.</p>
+        </div>
+      </section>
+
+      <section id="violencia">
+        <h2>6. Robo con violencia o intimidación</h2>
+        <p>Art. 432 más violencia o intimidación en las personas. Párrafo 2 del Título IX. Es el robo más grave. Aquí la pluriofensividad no se discute: siempre la propiedad y la libertad de actuación (autodeterminación). La posición mayoritaria que cita la clase (Brandariz, Politoff, Matus y Ramírez) suma seguridad e integridad física y psíquica. La posición que la clase llama «del autor», y que la ayudantía atribuye a Bascuñán y recoge Oliver, ve en el robo simple solo patrimonio y libertad: la violencia y la intimidación son medios coactivos, no un ataque a la seguridad física. El plus respecto del hurto es la suma del injusto de hurto y del injusto de coacción. Consecuencia práctica: hurto y este robo no son de la misma especie para el art. 351 del Código Procesal Penal ni para el art. 12 n.° 16. Los calificados añaden vida, integridad sexual, salud o libertad ambulatoria, según la figura. La Corte Suprema, citada en la clase (1 de junio de 2006, rol 5.007-2003), exige que la voluntad del ofendido se doblegue.</p>
+        <p>La conducta es doble: apropiarse y emplear el medio. Si el medio vence la resistencia, hay sustracción. Si sirve para que la víctima entregue la cosa o diga dónde está, hay recepción coercitiva, sin sustracción (Mañalich, en la clase). La relación entre medio y apropiación es funcional, no solo subjetiva: conseguir la entrega, la indicación o la falta de resistencia, o facilitar, consolidar o asegurar la apropiación.</p>
+        <ul>
+          <li><strong>Violencia.</strong> Energía física sobre el cuerpo. No es violencia la fuerza sobre cosas, salvo que la cosa sea extensión del cuerpo (un respirador). Propia: sobre el cuerpo de la víctima de la apropiación. Impropia: narcóticos, hipnosis u equivalente, sin fuerza física; puede concursar con el delito de la ley 20.000 de hacer consumir a otro sin que se dé cuenta. Ficta, art. 439: alegar orden falsa de autoridad o fingirse ministro de justicia o funcionario para obtener la entrega o la manifestación de la cosa. Violencia no es sinónimo de lesión: basta un empujón. Decir palabras, o un mensaje, no es la violencia de este robo.</li>
+          <li><strong>Intimidación.</strong> Estado de conmoción psicológica de la víctima. La amenaza es conducta del autor. No toda intimidación viene de una amenaza, ni toda amenaza intimida. Puede bastar mostrar un arma. Requisitos del apunte: inmediatez entre el mal y la entrega (eso lo separa de la amenaza condicional del art. 296); el mal puede caer sobre la víctima o un tercero; palabras, gestos o actos concluyentes; mal grave y dependiente de la voluntad del autor; verosímil para la víctima según un juicio ex ante del hombre medio. Como el bien es la libertad de actuación, la idoneidad objetiva del arma es irrelevante. El extraterrestre que «se la va a llevar» no intimida a una persona media.</li>
+          <li><strong>Cuándo.</strong> Antes, para facilitar: ya es tentativa. Durante: lo más frecuente. Después, solo en el robo calificado, para la impunidad o para consolidar, y con inmediatez: el encabezado del art. 433 asimila al robo un concurso de hurto y coacción. En el robo simple el medio va antes o durante, no después. La clase apoya ese límite en el art. 439 y dice que el encabezado del 433 no es regla general.</li>
+        </ul>
+
+        <h3 id="violencia-simple">Robo simple</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>Art. 436 inciso 1.°. Figura subsidiaria: si el resultado es de los del art. 433, se va al calificado.</caption>
+            <thead>
+              <tr>
+                <th>Punto</th>
+                <th>Contenido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bien jurídico</td>
+                <td>Propiedad y libertad de actuación. Integridad, solo en la lectura mayoritaria, y no como lesión necesaria.</td>
+              </tr>
+              <tr>
+                <td>Conducta</td>
+                <td>Apropiación del art. 432 mediante violencia o intimidación, antes o durante.</td>
+              </tr>
+              <tr>
+                <td>Elementos</td>
+                <td>Los comunes del hurto, más el medio coercitivo con relación funcional. Sin tope mínimo de violencia. Tope máximo: lesiones menos graves (art. 399). Las leves y las menos graves quedan absorbidas.</td>
+              </tr>
+              <tr>
+                <td>Objeto</td>
+                <td>Cosa mueble ajena. El valor es indiferente. La cuantía salió del robo con la ley 11.625, de 1954.</td>
+              </tr>
+              <tr>
+                <td>Iter</td>
+                <td>Mera actividad. Frustración imposible. Tentativa: empieza la violencia, la intimidación o la ruptura de custodia. Consumación: nueva custodia. No hace falta trasladar la cosa, precisa la ayudantía.</td>
+              </tr>
+              <tr>
+                <td>Penalidad</td>
+                <td>Presidio mayor en sus grados mínimo a máximo (5 años y 1 día a 20 años), cualquiera sea el valor.</td>
+              </tr>
+              <tr>
+                <td>Concursos</td>
+                <td>Lesiones graves o más: art. 433. Amenaza condicional sin inmediatez de la entrega: art. 296, no este robo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="violencia-calificado">Robos calificados</h3>
+        <div class="callout law">
+          <span class="label">Art. 433, texto transcrito en ambos apuntes</span>
+          <p>La violencia o la intimidación puede ser anterior, para facilitar; coetánea; o posterior, para la impunidad. 1.° Presidio mayor en su grado máximo a presidio perpetuo calificado, si con motivo u ocasión del robo se comete además homicidio o violación. 2.° Presidio mayor en su grado máximo a presidio perpetuo, si se cometen lesiones de los arts. 395, 396 y 397 número 1.°. 3.° Presidio mayor en su grado medio a máximo, si hay lesiones del art. 397 número 2.° o las víctimas son retenidas bajo rescate o por un lapso mayor que el necesario para cometer el delito.</p>
+        </div>
+        <div class="callout warn">
+          <span class="label">No confundir el número del artículo</span>
+          <p>Un cuadro posterior de la clase, y un tramo de la ayudantía, colocan castración, mutilación y lesiones gravísimas en el n.° 1 y les asignan un marco «de mayor en grado medio a perpetuo calificado». El artículo que los dos apuntes copian las deja en el n.° 2, con mayor en su grado máximo a perpetuo, sin calificado. Homicidio y violación quedan en el n.° 1. Conviene contestar con el texto copiado.</p>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>Cada calificado, con el vínculo y el dolo que el apunte exige. «Con motivo»: el resultado es medio para robar (matar para robar), dolo directo. «Con ocasión»: el resultado asegura la ejecución o la impunidad (matar al robar), y basta el dolo eventual donde el apunte lo admite.</caption>
+            <thead>
+              <tr>
+                <th>Figura</th>
+                <th>Bien que se añade</th>
+                <th>Regla del apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Homicidio</td>
+                <td>Vida humana independiente</td>
+                <td>Tipo complejo. «Homicidio» incluye el calificado y excluye la muerte fortuita y la culposa. No incluye el parricidio: subsidiariedad, y se aplica la pena del parricidio, más grave. Varias muertes: un solo robo con homicidio; el exceso pesa en la cuantía (art. 69). Dolo directo si es «con motivo»; eventual si es «con ocasión». El ánimo de lucro solo mira la apropiación. Consumación: apropiación y homicidio consumados; si falta uno, concurso según las reglas generales. El art. 450 es cuestionable aquí. Si se mata y solo después surge el ánimo de sustraer, hay homicidio y hurto en concurso real, no el 433. La clase critica que se equiparen el homicidio preordenado y el circunstancial, y que la pena iguale violación y lesiones gravísimas. Propone derogarlo y crear un homicidio calificado por la muerte orientada a otro delito. En el derecho comparado suele ser asesinato, no delito patrimonial. El Anteproyecto chileno agrava el homicidio calificado cuando la muerte es con motivo u ocasión de un robo.</td>
+              </tr>
+              <tr>
+                <td>Violación</td>
+                <td>Libertad o indemnidad sexual</td>
+                <td>Misma pena del n.° 1. La clase, siguiendo al autor, dice que no es un tipo sino una regla de penalidad: entre la apropiación y el acceso carnal no hay conexión típica, solo «con ocasión», después de los actos de apropiación. «Con motivo» no cabe. Comprende los arts. 361 y 362, no el art. 365 bis. El art. 450 no se aplica, porque no sería «delito». Exige ambos resultados consumados y dolo directo de los dos. Se critica la equiparación con el homicidio, con la violación con homicidio, y que la violación de menor de 14 quede igualada a la de mayor cuando además hay robo. Oliver, en la ayudantía, propone tratarla como regla de determinación de pena. El fundamento que reconoce la clase es solo preventivo general negativo.</td>
+              </tr>
+              <tr>
+                <td>Castración, mutilación y lesiones gravísimas</td>
+                <td>Salud e integridad</td>
+                <td>Arts. 395, 396 y 397 n.° 1, en el n.° 2 del art. 433. Sí es tipo complejo, a diferencia de la violación en la lectura de la clase. Castración y mutilación exigen dolo directo («maliciosamente»). Las gravísimas admiten dolo eventual, y solo en la hipótesis «con ocasión»; «con motivo» sigue siendo dolo directo. Ambos resultados consumados. El art. 450 no se aplica. Se critica que la mutilación de miembro menos importante, de pena inferior a las lesiones simplemente graves, reciba el trato de la castración.</td>
+              </tr>
+              <tr>
+                <td>Lesiones simplemente graves</td>
+                <td>Salud e integridad</td>
+                <td>Art. 397 n.° 2: enfermedad o incapacidad para el trabajo por más de treinta días. Pena del n.° 3. No incluye el art. 398 (sustancias nocivas), de conducta distinta. Aunque el numeral no lo repite, hay que leer el vínculo «con motivo u ocasión». Dolo directo o eventual según ese vínculo. Delito complejo.</td>
+              </tr>
+              <tr>
+                <td>Retención</td>
+                <td>Libertad ambulatoria</td>
+                <td>Bajo rescate (un precio, no necesariamente dinero, a la víctima o a un tercero) o por más tiempo del necesario para el robo. La clase lee el exceso como más de un día y critica que 24 horas sea demasiado: el robo simple ya trae una privación breve, absorbida. Dolo directo. Lo decisivo es el ánimo de apropiación al inicio: si está, robo con retención; si no, concurso entre un delito contra la libertad y un hurto o robo. En la ayudantía, retener a los empleados de un banco las horas que exige el botín, o unas horas más para huir, sigue siendo este robo y no secuestro, porque el dolo era robar. El secuestro simple no exige rescate (puede ser contexto de violencia intrafamiliar). Si el tiempo no excede lo necesario y no hay rescate, no se califica.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Modelo comparado, en la clase: España, desde 1995, resuelve por concurso y aprecia cada desvalor. Chile, Argentina y Ecuador califican el robo con una pena unitaria. La clase propone derogar el robo con homicidio y el robo con violación, y prever una atenuación cuando la violencia es de escasa entidad, al modo del art. 242.4 del Código español.</p>
+        <p>Autoría, en la ayudantía, en una línea: es partícipe quien conoce y está de acuerdo. El apunte no desarrolla más esa frase.</p>
+
+        <h3 id="violencia-asimilados">Piratería y extorsión</h3>
+        <div class="callout law">
+          <span class="label">Arts. 434 y 438</span>
+          <p>Piratería: los que cometieren actos de piratería serán castigados con presidio mayor en su grado mínimo a presidio perpetuo. Es el abordaje de un barco, no la falsificación. Está asimilada por el carácter coercitivo.</p>
+          <p>Extorsión: el que, para obtener un provecho patrimonial para sí o para un tercero, constriña a otro con violencia o intimidación a suscribir, otorgar o entregar un instrumento público o privado que importe una obligación estimable en dinero, o a ejecutar, omitir o tolerar cualquier otra acción que importe una disposición patrimonial en perjuicio suyo o de un tercero, será castigado con las penas de este párrafo para el culpable de robo. Reformada en 2023. No exige la inmediatez del art. 436: el cobro sucesivo a un comerciante cabe aquí. En la ayudantía se la lee como delito contra la libertad con la pena del robo.</p>
+        </div>
+      </section>
+
+      <section id="sorpresa">
+        <h2>7. Robo por sorpresa</h2>
+        <div class="callout law">
+          <span class="label">Art. 436 incisos 2.° y 3.°</span>
+          <p>Se considerará robo, con presidio menor en sus grados medio a máximo, la apropiación de dinero u otras especies que los ofendidos lleven consigo, cuando se proceda por sorpresa, o aparentando riñas en lugares de concurrencia, o con otras maniobras dirigidas a causar agolpamiento o confusión.</p>
+          <p>También es robo, con presidio menor en su grado máximo, la apropiación de vehículos motorizados por sorpresa, por distracción de la víctima o por maniobra cuyo objeto sea que abandone el vehículo, al ingresar o al hacer abandono de un lugar habitado, destinado a la habitación o sus dependencias, o del lugar de trabajo. Si hay violencia o intimidación, rige el inciso primero.</p>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>Art. 436 inciso 2.°. El inciso 3.° es la hipótesis del vehículo, con otra pena y otro momento.</caption>
+            <thead>
+              <tr>
+                <th>Punto</th>
+                <th>Contenido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bien jurídico</td>
+                <td>En la clase, la doctrina nacional lo trata como hurto: no hay otro bien además de la propiedad, y debería ser a lo sumo una agravante, como en Colombia e Italia. En la ayudantía hay una lectura que suma integridad física por el peligro del arrebato, y una minoritaria que deja solo el patrimonio. La profesora no lo iguala al hurto: la víctima se percata y, si reacciona, puede ser agredida.</td>
+              </tr>
+              <tr>
+                <td>Conducta</td>
+                <td>Apropiarse de lo que la víctima lleva consigo. El plus es el arrebato, no la clandestinidad.</td>
+              </tr>
+              <tr>
+                <td>Elementos</td>
+                <td>Los del art. 432, sin violencia coercitiva, sin intimidación y sin fuerza en las cosas, más una modalidad: sorpresa (lanzazo: la víctima no alcanza a reaccionar y sí se entera); riña aparente, simulada, con pluralidad de agentes, unos fingen y otros sustraen; maniobras de agolpamiento o confusión, cláusula más amplia, que puede dirigirse incluso a una sola persona.</td>
+              </tr>
+              <tr>
+                <td>Objeto material</td>
+                <td>Dinero u otras especies que se llevan consigo: puestas, en el bolsillo, en la mano o colgadas. En el inciso 3.°, el vehículo motorizado en el momento de entrar o salir de la habitación o del trabajo.</td>
+              </tr>
+              <tr>
+                <td>Iter criminis</td>
+                <td>El apunte no le arma una escala distinta de la del robo. El art. 450 alcanza al párrafo 2, así que desde la tentativa se pena como consumado. La frustración, como en el robo simple, no cabe en un delito de mera actividad.</td>
+              </tr>
+              <tr>
+                <td>Penalidad</td>
+                <td>Presidio menor medio a máximo, sin mirar el valor. Se parece, dice la clase, al hurto de más de unos $2.800.000. Vehículo del inciso 3.°: presidio menor en su grado máximo. El art. 443 inciso 3.° cubre la maniobra distractora sobre el vehículo fuera de estos casos del 436, con la pena de su inciso anterior.</td>
+              </tr>
+              <tr>
+                <td>Delimitaciones</td>
+                <td>Carterista que saca del bolsillo sin que la víctima note: hurto. Arrebatar la mochila que la víctima tiene tomada: robo por sorpresa. Sacar la mochila que no tiene tomada, sin arrebato: puede ser hurto. Tironear y que la víctima caiga, si la fuerza no iba a coaccionar sino a quitar la cosa: sorpresa, no violencia. Si el mal es coercitivo (empujar para doblegar y que entregue), es robo con violencia. Lesiones: el índice de la ayudantía anuncia el punto y el texto no lo desarrolla; en el robo simple, las menos graves quedan absorbidas y las del art. 397 suben al 433.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="inmateriales">
+        <h2>8. Estafa y apropiación indebida</h2>
+        <p>Hasta aquí los medios eran materiales: se sustrae. En los inmateriales la víctima entrega. La sesión es de clase, a cargo del ayudante. El epígrafe «delitos contra la propiedad» se queda corto: el derecho penal patrimonial usa la concepción mixta, y el art. 19 n.° 24 de la Constitución (bienes corporales o incorporales) es más ancho que el tipo. Los incumplimientos contractuales se denuncian a menudo como estafa y no lo son.</p>
+
+        <h3 id="estafa">Estafa</h3>
+        <div class="callout law">
+          <span class="label">Art. 467, texto nuevo de la ley 21.595</span>
+          <p>El que para obtener provecho patrimonial para sí o para un tercero, mediante engaño, provocare un error en otro, haciéndolo incurrir en una disposición patrimonial consistente en ejecutar, omitir o tolerar alguna acción en perjuicio suyo o de un tercero, será sancionado: presidio menor en su grado máximo y multa de 21 a 300 UTM, si el perjuicio excede de 400 UTM y no pasa de 40.000; presidio menor medio a máximo y multa de 11 a 15 UTM, si excede de 40 y no pasa de 400; presidio menor en su grado medio y multa de 6 a 10 UTM, si excede de 4 y no pasa de 40; presidio menor en su grado mínimo y multa de cinco UTM, si excede de 1 y no pasa de 4. Si el perjuicio excede de 40.000 UTM: presidio menor en su grado máximo a presidio mayor en su grado mínimo, y multa de 300 a 500 UTM.</p>
+        </div>
+        <ol class="flow">
+          <li>
+            <strong>Engaño</strong>
+            <span>La doctrina clásica pedía puesta en escena. Hoy se discute cuánto basta, pero no cualquier mentira: hace falta entidad que ponga en peligro el bien jurídico. Es activo; si puede ser omisivo, se discute. Se mira el caso.</span>
+          </li>
+          <li>
+            <strong>Error</strong>
+            <span>Falso concepto o ignorancia de la realidad, de una norma, de un hecho o de una persona. Se discute si es elemento autónomo o parte del engaño. Balmaceda muestra víctimas que disponen sin ese error, o con un error de otro origen.</span>
+          </li>
+          <li>
+            <strong>Disposición patrimonial</strong>
+            <span>Ejecutar, omitir o tolerar. El objeto puede ser inmaterial (derechos hereditarios). En hurto y robo el objeto es siempre cosa corporal, mueble y ajena.</span>
+          </li>
+          <li>
+            <strong>Perjuicio y nexo</strong>
+            <span>Se compara el patrimonio antes y después. Incluye el daño emergente. El lucro cesante se discute. Sin nexo entre los eslabones no hay estafa. El provecho puede ser para un tercero. Sujeto activo común.</span>
+          </li>
+        </ol>
+        <p>Es delito de enriquecimiento por medio inmaterial, de comunicación más que de expresión; si exige lucro además del provecho típico, la clase lo deja discutido. Si el fin es la venganza o cobrarse de un deudor, puede faltar ánimo de lucro aunque el patrimonio aumente. Con otros delitos patrimoniales inmateriales el concurso suele ser ideal o medial (art. 75). El casuismo de los antiguos arts. 467 a 473 es, en la clase, de lo que el Anteproyecto quería reemplazar por un solo tipo.</p>
+
+        <h3 id="apropiacion">Apropiación indebida</h3>
+        <div class="table-scroll">
+          <table>
+            <caption>La clase no transcribe el artículo. Estos son los elementos que sí fija.</caption>
+            <thead>
+              <tr>
+                <th>Punto</th>
+                <th>Contenido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bien jurídico</td>
+                <td>Patrimonio, no propiedad en sentido estricto. Si el ataque es sobre inmuebles se habla de propiedad, y si es sobre dinero, de patrimonio: el objeto que el apunte exige, con todo, es mueble.</td>
+              </tr>
+              <tr>
+                <td>Conducta</td>
+                <td>Apropiarse o distraer. Hipótesis alternativas. No hay sustracción: la cosa se recibió.</td>
+              </tr>
+              <tr>
+                <td>Elementos</td>
+                <td>Título previo de mera tenencia (arriendo, comodato) que reconoce dominio ajeno y deber de restituir. Abuso de la confianza de que se devolvería. Sujeto especial: quien prometió devolver. Si al celebrar el contrato no había dolo y después decide quedársela, el mero incumplimiento civil no es delito; con dolo posterior, sí es apropiación indebida. El ayudante tiene el lucro por irrelevante, porque apropiarse de lo ajeno aumenta el patrimonio.</td>
+              </tr>
+              <tr>
+                <td>Objeto material</td>
+                <td>Cosa mueble. No hay apropiación indebida de inmuebles. Tiene que existir obligación de restituir. Si el huésped entregó la maleta en depósito, el hotelero que se la queda no comete el hurto del art. 447: comete esta figura.</td>
+              </tr>
+              <tr>
+                <td>Iter y resultado</td>
+                <td>Se discute si el resultado es elemento del tipo. La jurisprudencia, anota la clase, suele tratarlo como condición objetiva de punibilidad.</td>
+              </tr>
+              <tr>
+                <td>Delimitación</td>
+                <td>En la estafa y en esta figura la víctima entrega. En el hurto y en el robo se sustrae. El fraude por abuso de confianza es quedarse con lo que ya se posee a título legítimo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="vida">
+        <h2>9. Delitos contra la vida</h2>
+        <p>Bien primario y piedra angular: sin la vida no se ejercen los demás derechos. El homicidio es el <em>mala in se</em> de la ayudantía: la muerte es irreversible, causada por un tercero y contra la voluntad de la víctima. Se protege la vida como proceso biológico, no el derecho constitucional a la vida ni la calidad migratoria, la libertad o el tiempo que le quede a la persona. Da igual que la víctima sea privada de libertad: el Estado debe mantenerla viva e incluso prevenir el suicidio. Están en el Título VIII del Libro II. La ayudantía critica que no abran el Código, que el abandono de personas quede raro (no es solo lesión de la vida: también integridad, y es de peligro), y que los cuasidelitos se resuelvan casi solo con los arts. 490 y 492.</p>
+        <p>El art. 19 n.° 1 de la Constitución asegura la vida y la integridad, y la vida del que está por nacer. Hay recurso de protección frente a perturbación o amenaza. El homicidio es de acción penal pública. Las víctimas indirectas pueden denunciar; el titular del derecho es la persona misma.</p>
+        <p>La vida es de disponibilidad casi nula. Por eso no hay acuerdos reparatorios en estos delitos, salvo bienes disponibles o cuasidelitos (matiz procesal de la ayudantía). Ossandón: es un valor absoluto y prejurídico, condición de los demás derechos, con disponibilidad muy limitada. El cuerpo, en cambio, es más disponible: las perforaciones se permiten. No hay eutanasia libre. El suicidio es impune para quien muere porque no hay a quién castigar, no porque la vida esté disponible. El auxilio al suicidio sí se castiga, y en la ayudantía la muerte del otro es condición objetiva de punibilidad: si no se logra, no se pena. Vender órganos está prohibido. La clase contrapone una lectura de derecho natural, que pone la vida por encima de la regla, y una positivista, más abierta a disponer.</p>
+        <p>Titularidad. Tesis convencional o jurídico-positiva: persona es quien el ordenamiento dice, por acuerdo social. Tesis esencialista o funcionalista, en la clase: la dignidad se reconoce por ser humano, no por una capacidad. La ayudantía separa la esencialista (Ossandón: se es persona por ser humano) de una funcionalista de capacidades (autoconciencia, sentir, racionalidad), y anota el problema de la convencional: confunde manifestación externa y lo que distingue a un humano. De estas tesis depende, en ambos apuntes, qué puede decirse del aborto.</p>
+        <p>Figuras que el programa nombra y estos apuntes no desarmen: aborto (vida dependiente, pena menor que la de matar a un nacido), infanticidio (vida ya independiente y de corta edad; el texto no fija plazo ni pena), auxilio al suicidio y homicidio atenuado. El repaso de penas sí usa el art. 342 n.° 1, aborto con violencia y sin consentimiento de la mujer, con presidio mayor en su grado mínimo, en concurso real con el femicidio cuando muere la mujer y el nasciturus.</p>
+
+        <h3 id="vida-limites">Inicio, vida independiente y muerte</h3>
+        <ul>
+          <li><strong>Cuándo empieza.</strong> Tres hitos en la ayudantía: cefalización (coherente con la muerte cerebral), implantación en el útero, concepción. El Pacto de San José y la ley 20.120 protegen desde la concepción. La tesis mayoritaria que fija la clase es la anidación. En otros países, la implantación es casi unánime por la viabilidad; en Chile la otra lectura no es tan minoritaria como parece. El aborto cubre hasta la separación. Proteger desde la concepción no obliga, dice la ayudantía, a penar igual la muerte del óvulo fecundado y la del adulto: la protección es diferencial.</li>
+          <li><strong>Vida independiente.</strong> Funciones respiratorias y circulatorias propias. Ossandón: expulsado por completo y vivo de modo autónomo al menos un instante. No exige, en la lectura penal, cortar el cordón: exigirlo abría una laguna entre el aborto (ya nació) y el homicidio (todavía unido). Tesis civilista de la clase: sobrevivir un momento ya separado, con el cordón cortado. Otra tesis: basta pasar el canal de parto. El corte separa aborto, infanticidio y homicidio, y también la imputación médica según la muerte sea antes o después del parto.</li>
+          <li><strong>Muerte.</strong> Abolición total e irreversible de todas las funciones encefálicas. No basta que deje de latir el corazón, ni es vida la persona solo conectada. Ley de donación de órganos y ley 20.584: acreditan más que definen. En la ayudantía, los signos son ausencia de movimiento voluntario durante una hora, apnea de tres minutos tras desconectar el ventilador y cese del tronco encefálico. La clase deja una zona gris: la desconexión programada, y el rechazo de un tratamiento cuando no se busca la muerte como tal. Enfoques ontológico (qué es la vida) y normativista (qué decide la sociedad): el criterio cerebral mezcla los dos.</li>
+        </ul>
+        <p>El sistema, en la ayudantía, combina protección inmediata (delitos contra la vida) y protección conjunta (figuras de otro título que se califican si hay muerte, como el robo con homicidio). Hay delitos de lesión y de peligro (abandono de menores). Se sancionan dolo y culpa. La tasa de homicidios consumados por 100.000 habitantes es el índice que el apunte usa: Chile histórico en torno a 4,5, alza a 6,7 en 2022 y baja a 5,8 en el informe que comentan. Una tasa baja también puede esconder un reparto territorial entre organizaciones, no necesariamente menos violencia.</p>
+
+        <h3 id="homicidio-simple">Homicidio simple</h3>
+        <div class="callout law">
+          <span class="label">Art. 391</span>
+          <p>El que mate a otro y no esté comprendido en los arts. 390, 390 bis y 390 ter. N.° 1, calificado: presidio mayor en su grado máximo a presidio perpetuo, si concurre alevosía, premio o promesa remuneratoria (o beneficio económico o de otra naturaleza en provecho propio o de un tercero), veneno, ensañamiento o premeditación conocida. N.° 2, simple: presidio mayor en su grado medio a máximo en cualquier otro caso. La ayudantía lee ese marco como 10 años y 1 día a 20 años, y anota que la misma pena aparece en el art. 3 de la ley 20.000 y en la violación de menor de 14 años.</p>
+        </div>
+        <div class="table-scroll">
+          <table>
+            <caption>Homicidio simple. Figura base y residual de los delitos contra la vida independiente.</caption>
+            <thead>
+              <tr>
+                <th>Punto</th>
+                <th>Contenido</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Bien jurídico</td>
+                <td>La vida. No cambia de cantidad según la edad o la enfermedad de la víctima.</td>
+              </tr>
+              <tr>
+                <td>Conducta</td>
+                <td>Matar. Delito de resultado material: la conducta y la muerte se separan en el tiempo y en el espacio. Cabe acción y omisión. El tipo no describe el medio: a diferencia del robo, «el que mate a otro» cubre infinitas formas.</td>
+              </tr>
+              <tr>
+                <td>Elementos</td>
+                <td>Sujeto activo y pasivo comunes. La víctima es un ser humano nacido con vida independiente y vivo al momento del hecho. Disparar a un cadáver no es homicidio; exhumar es otro delito. Nexo causal. Faz negativa: que no sea parricidio, femicidio, infanticidio ni homicidio calificado. «En cualquier otro caso» es subsidiariedad expresa (Ossandón): el mismo hecho cabe en el simple y en el especial, y se aplica el especial.</td>
+              </tr>
+              <tr>
+                <td>Medios</td>
+                <td>Materiales (arma, golpes, cuchillo) e inmateriales (un impacto psíquico capaz de matar). Directos: idóneos e inmediatos. Los indirectos quedan remitidos al material de clase, sin desarrollo en el apunte.</td>
+              </tr>
+              <tr>
+                <td>Tipicidad subjetiva</td>
+                <td>Dolo en todas sus formas y culpa. El calificado, solo dolo directo. Ánimo de matar: cubre víctima, conducta, resultado y nexo. La teoría de la aceptación separa el dolo eventual de la culpa consciente por el elemento volitivo: el autor acepta la muerte. Cabe la tentativa con dolo eventual. Homicidio preterintencional: dolo de lesionar y resultado de muerte. El error en la persona no excluye el reproche.</td>
+              </tr>
+              <tr>
+                <td>Causalidad</td>
+                <td>En la clase: conditio sine qua non (sin la conducta no está el resultado) más imputación objetiva (Roxin). Se responde por el riesgo desaprobado que se creó y que se realizó, no por todo antecedente. Quien vende armas en el mercado negro puede responder por ese tráfico y no, por eso solo, por el homicidio que otro comete con el arma.</td>
+              </tr>
+              <tr>
+                <td>Iter</td>
+                <td>Por ser de resultado, admite tentativa y frustración. Antes de la muerte, homicidio frustrado si las lesiones iban a matar: la fiscalía empuja el homicidio frustrado y la defensa, las lesiones.</td>
+              </tr>
+              <tr>
+                <td>Omisión</td>
+                <td>Omisión impropia: el art. 391 no impone una conducta activa, y junto al art. 1 permite matar no haciendo. Requisitos de la ayudantía: que el no hacer quepa en «matar»; nexo (la acción omitida habría evitado la muerte con probabilidad que raya en la seguridad); evitabilidad; posición de garante. Fuentes: la ley (padres, tutor, Estado; el Ejército respecto del conscripto; Gendarmería si se quema la cárcel; la dirección del hospital; el colegio mientras el niño está allí), la familia, el contrato (prevencionista, enfermera, salvavidas, cuidador) y la aceptación voluntaria (el médico que atiende el infarto en el supermercado y la enfermera que no inyecta). Los padres no son garantes de lo que ocurre en el colegio en su ausencia. La violación no cabe por omisión: el acceso carnal es de propia mano. Omisión propia es la que el tipo describe como no hacer (no prestar auxilio, abandono).</td>
+              </tr>
+              <tr>
+                <td>Concursos</td>
+                <td>Con el calificado, el parricidio y el femicidio, concurso aparente: especialidad o absorción. La cualidad de padre no se comunica. Quien ayuda a matar al padre, sin esa relación, responde por homicidio simple. Si el autor no sabe que la víctima es su padre, la jurisprudencia exige ese conocimiento y deja el hecho en homicidio simple, aunque el Código no lo escriba.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 id="homicidio-calificado">Homicidio calificado</h3>
+        <p>Misma conducta, mismos sujetos, mismo objeto y mismos medios que el simple. No es un tipo autónomo ni mezcla otro bien jurídico: cambia el modo de matar. «Asesinato» es voz popular e histórica (la ayudantía recorre el origen medieval, el encargo y la tendencia actual a mirar el móvil: etnia, religión, género, orientación sexual). En Chile la doctrina lo llama homicidio calificado. Basta una circunstancia. Dos o más no suben la calificación (art. 63, lectura amplia): la circunstancia que describe el delito no agrava otra vez. Siguen siendo independientes para comunicarse a los partícipes, y solo a quien las conoció y compartió. Todo el calificado exige dolo directo. Quedan fuera la culpa y el dolo eventual. El resultado de muerte tiene que ligarse a la circunstancia; si la persona muere por otra causa, puede quedar homicidio simple.</p>
+        <ul>
+          <li><strong>Alevosía.</strong> Art. 12 n.° 1: a traición (ocultar la intención o quebrar una lealtad) o sobre seguro (evitar todo riesgo propio). Modalidades de la ayudantía: súbita, proditoria (acecho), de prevalimiento y estado de indefensión. Lo decisivo es si la víctima o un tercero podían defenderse. Criterios objetivo (la indefensión), subjetivo (la vileza) y mixto (hay que buscar aprovechar ese estado). Si la indefensión es inherente al ataque a un niño o a una persona con discapacidad, el art. 63 inciso 2.° impide usarla como calificante. La ayudantía trata como variables de alevosía la astucia, el fraude o el disfraz, el auxilio de gente armada, la superioridad de sexo o de fuerzas, y la noche o el despoblado. Si el despoblado ya sirvió para afirmar la alevosía, no se pide otra vez como agravante.</li>
+          <li><strong>Premio, promesa o beneficio.</strong> Acuerdo entre quien encarga y quien ejecuta, en la hipótesis clásica. La reforma de 2023 agrega el beneficio económico o de otra naturaleza, propio o de un tercero: no solo dinero (favores sexuales, la validación para entrar a una organización). La profesora vincula el beneficio no dinerario a algo todavía avaluable. La conspiración para este homicidio calificado es punible: acto preparatorio que la ley pena.</li>
+          <li><strong>Veneno.</strong> Sustancia que, en poca cantidad y según la víctima (alergia, intolerancia), puede matar. Química o mecánica; el ejemplo tradicional es el vidrio molido. Vías: ingestión, inyección, absorción, aspiración. Tiene que administrarse sin que la víctima advierta el carácter letal.</li>
+          <li><strong>Ensañamiento.</strong> Aumentar deliberada e inhumanamente el dolor del ofendido, más allá del medio de matar. La víctima tiene que estar viva: sobre el cadáver no hay ensañamiento. Elemento objetivo (sufrimiento excesivo e innecesario) y subjetivo (buscar ese aumento). Tiene que haber homicidio. El art. 150, que la ayudantía cita para el sufrimiento grave, no se transcribe.</li>
+          <li><strong>Premeditación conocida.</strong> Reflexión previa, con tiempo para arrepentirse, y frialdad: no se deja al azar. La profesora habla de un dolo reforzado. La doctrina la critica como superflua; sigue en el Código. No suma un bien jurídico.</li>
+        </ul>
+        <p>Concursos aparentes con el simple, el parricidio y el femicidio: manda la especialidad del vínculo, o la absorción por la pena mayor. Si la muerte es con ocasión del robo, art. 433; si se entró a matar con una calificante y la apropiación no era el fin, homicidio calificado. La violación con homicidio no se rehace como ensañamiento: el dolor de la violación es de la violación. En el parricidio, además de la vida, está en juego la convivencia familiar, el lugar donde ese riesgo no se espera.</p>
+
+        <h3 id="parricidio">Parricidio y femicidio</h3>
+        <div class="callout law">
+          <span class="label">Arts. 390, 390 bis y 390 ter</span>
+          <p>Parricidio: el que, conociendo las relaciones que los ligan, mate a su padre, madre o hijo, a cualquier otro ascendiente o descendiente, o a quien es o ha sido su cónyuge o conviviente. Presidio mayor en su grado máximo a presidio perpetuo calificado.</p>
+          <p>Art. 390 bis: el hombre que matare a una mujer que es o ha sido su cónyuge o conviviente, o con quien tiene o ha tenido un hijo en común, con la misma pena. La misma pena, si la mata en razón de tener o haber tenido con ella una relación de pareja sentimental o sexual sin convivencia. En el repaso de la clase, el pololeo sin convivencia basta y no se exige vivir juntos. El art. 390 quinquies impide, en el femicidio, la atenuante de arrebato del art. 11 n.° 5.</p>
+          <p>Art. 390 ter: el hombre que matare a una mujer en razón de su género, con presidio mayor en su grado máximo a presidio perpetuo. Hay razón de género si la muerte es consecuencia de la negativa a una relación sentimental o sexual; de que la víctima ejerza o haya ejercido la prostitución u otro oficio sexual; si se cometió tras violencia sexual, sin perjuicio del art. 372 bis; si el motivo es la orientación sexual, la identidad o la expresión de género; o si hay subordinación por relaciones desiguales de poder, o una intención evidente de discriminación.</p>
+        </div>
+        <p>En la ayudantía, el 390 y el 390 bis se parecen tanto en situaciones y en pena que el parecido «no tiene mucho sentido». El 390 ter es otro: lo que califica es el género, con un catálogo. El 390 exige conocer el vínculo. El femicidio de estos artículos exige un hombre y una mujer. El homicidio calificado cede ante ellos por especialidad cuando el vínculo está en el tipo, y ese vínculo no se revalora como art. 13.</p>
+      </section>
+
+      <section id="lesiones">
+        <h2>10. Lesiones</h2>
+        <p>Bien jurídico distinto de la vida. Durante mucho tiempo se dijo integridad física. Los textos actuales, y la ayudantía, hablan de salud individual: no solo lo visible en el cuerpo, también la enfermedad y, de a poco, lo psíquico. En la práctica chilena ese paso se nota sobre todo en la violencia intrafamiliar, donde también aparece la violencia económica; el Código de 1874 sigue escrito en clave corporal. La salud pública es otro bien, colectivo (art. 318, diseminación de patógenos; la discusión sobre drogas). La profesora no mete todo el consumo en ese saco: hay permisos y la edad es un factor demasiado grueso. Los bienes colectivos, dice la ayudantía, se protegen como peligro, porque no se «lesiona» una abstracción. Estos tipos lesionan un bien individual.</p>
+        <p>A diferencia de la vida, la salud es disponible. El consentimiento de la víctima destipifica: cirugía, tatuaje, deporte dentro de lo aceptado en ese deporte. Solo se consiente lo que se conoce. El auxilio al suicidio muestra el límite inverso: ni la propia muerte se puede encargar. La prohibición de traficar órganos no niega esa disponibilidad: se justifica por el acceso igualitario y por el incentivo perverso (tener hijos para extraer órganos). Hay leyes especiales de pena más grave que el apunte nombra sin desarmarlas: ley Emilia (lesiones tras conducir en estado de ebriedad) y ley de violencia intrafamiliar. Del art. 401 bis hacia abajo (lesiones a profesionales y funcionarios) basta saber que existe. El tramo de estudio que fija la ayudantía va del art. 395 al 403 sexies.</p>
+        <p>Son delitos de resultado, instantáneos y de sujeto común. La gravedad se mide por lo que le pasó al cuerpo. Hace falta certificado médico del resultado y después imputar ese resultado al autor. El dolo directo es la regla que enuncia la ayudantía. Si la castración o la mutilación se producen por negligencia, no entran en los arts. 395 y 396: van al cuasidelito de lesiones.</p>
+        <div class="table-scroll">
+          <table>
+            <caption>Escala de mayor a menor, con las penas que la ayudantía transcribe. «Obra» excluye lo verbal.</caption>
+            <thead>
+              <tr>
+                <th>Figura</th>
+                <th>Resultado</th>
+                <th>Pena y dolo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Art. 395. Castración</td>
+                <td>Amputación o cercenamiento de órganos genitales. Ya no se exige impotencia para el coito o para reproducirse: hay otras formas de reproducirse. Crimen.</td>
+                <td>Presidio mayor en sus grados mínimo a medio. Maliciosamente: dolo directo.</td>
+              </tr>
+              <tr>
+                <td>Art. 396 inciso 1.° Miembro importante</td>
+                <td>Mutilación que deja al paciente en la imposibilidad de valerse por sí mismo o de ejecutar las funciones naturales que antes ejecutaba. «Valerse» se discute caso a caso (aseo, trabajo, vida diaria). Se discute siempre con el art. 397. No hace falta conocer la vida particular de la víctima: el dolo directo recae sobre mutilar.</td>
+                <td>Presidio menor en su grado máximo a presidio mayor en su grado mínimo. Dolo directo. Simple delito o crimen, según el tramo.</td>
+              </tr>
+              <tr>
+                <td>Art. 396 inciso 2.° Miembro menos importante</td>
+                <td>Ejemplos del tipo: un dedo o una oreja. Qué dedo, y si el del pie equivale al de la mano, se discute.</td>
+                <td>Presidio menor en sus grados mínimo a medio.</td>
+              </tr>
+              <tr>
+                <td>Art. 397 n.° 1. Lesiones gravísimas</td>
+                <td>Herir, golpear o maltratar de obra, y que el ofendido quede demente, inútil para el trabajo, impotente, impedido de algún miembro importante o notablemente deforme. Un golpe en la cabeza puede dejar la demencia.</td>
+                <td>Presidio mayor en su grado mínimo. Crimen. Pena compuesta, a diferencia del marco por grados del art. 396.</td>
+              </tr>
+              <tr>
+                <td>Art. 397 n.° 2. Simplemente graves</td>
+                <td>Enfermedad o incapacidad para el trabajo por más de treinta días. Exige certificado. Aquí empieza la escala de días.</td>
+                <td>Presidio menor en su grado medio. Simple delito.</td>
+              </tr>
+              <tr>
+                <td>Art. 398</td>
+                <td>La ayudantía lo agrupa con los medios de las lesiones graves: administrar sustancias nocivas o abusar de la credulidad. No transcribe la pena. En el robo, la clase lo excluye del art. 433 n.° 3 porque la conducta no es la violencia física del robo.</td>
+                <td>El apunte no fija el marco en el desarrollo de las lesiones.</td>
+              </tr>
+              <tr>
+                <td>Art. 399. Menos graves</td>
+                <td>Figura básica: todo lo que no es castración, mutilación, gravísima ni simplemente grave. La ayudantía ubica aquí, de modo aproximado, la incapacidad que supera la de la falta y no llega a treinta días.</td>
+                <td>Relegación o presidio menores en sus grados mínimos, o multa de 11 a 20 UTM. Simple delito aunque lleve multa.</td>
+              </tr>
+              <tr>
+                <td>Art. 494 n.° 5. Leves</td>
+                <td>Las que el tribunal no considere del art. 399, atendidas la calidad de las personas y las circunstancias. La ayudantía usa como referencia menos de siete o diez días. En ningún caso son leves las cometidas contra las personas del art. 5.° de la ley de violencia intrafamiliar, ni contra las del inciso primero del art. 403 bis.</td>
+                <td>Multa de 1 a 4 UTM. Falta.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>«Maliciosamente», en la ayudantía, califica la mutilación misma, no por fuerza el resultado funcional posterior. Las lesiones menos graves ya pueden cometerse a título de cuasidelito. Con el homicidio, el límite práctico es el que ya se dijo: fiscalía hacia homicidio frustrado si la lesión podía matar; defensa hacia lesiones.</p>
+      </section>
+
+      <section id="sexuales">
+        <h2>11. Delitos sexuales</h2>
+        <p>Esta unidad está solo en la ayudantía, profesor Contreras. Las estadísticas del Ministerio Público que comenta sitúan los hechos en contextos de familia y de confianza, con más autores hombres y más víctimas mujeres y menores. El alza de denuncias no prueba alza de comisión, y hay cifra negra. La prueba es difícil: muchos abusos no dejan marca; la muestra biológica y la herida tienen una ventana corta; a menudo es palabra contra palabra; quedan sesgos (ebriedad, ropa) que han llevado a anular sentencias por infracción de la sana crítica. Parte de los delitos es de acción penal pública previa instancia particular.</p>
+        <p>El índice de la ayudantía los ubica en el título XVII del Libro II, y al entrar a la violación habla del párrafo V del título VII. El epígrafe que transcribe es el de crímenes y simples delitos contra el orden de las familias, contra la moralidad pública y contra la integridad sexual. No todo lo del título es delito sexual: el aborto está ahí y no lo es. Fuera del título también se protege lo sexual: robo con violación, secuestro o sustracción de menores calificados. Hasta 1999 el modelo era de honestidad. En 2004 entra la integridad sexual en el epígrafe. La reforma de 2010 amplió la incapacidad para oponerse, antes leída solo como incapacidad física de resistir.</p>
+
+        <h3 id="sexuales-bj">Bien jurídico y modelo de coacción</h3>
+        <p>Moralidad pública y orden de las familias se descartan como bienes de estos delitos: son cánones colectivos, y Rodríguez Collado los tiene por inconstitucionales a la luz de la lesividad. El Estado está al servicio de la persona. El incesto del art. 375 es el residuo que Cury leía como tabú, no como bien jurídico. Hasta 1999 las relaciones homosexuales consentidas entre hombres eran delito; la diferencia de edad con las lesbianas se derogó por igualdad.</p>
+        <p>Libertad sexual: autodeterminarse en materia sexual y no ser obligado. No explica el ataque al menor de 7 años, que no ejerce esa libertad, ni a quien está en coma, ni el incesto o la prostitución adolescente consentida, ni por qué la violación pena más que el abuso si en ambos cede la misma libertad. Indemnidad sexual: no sufrir daño físico, psíquico o emocional por un acto abusivo; los daños pueden tardar años, y por eso importan la unidad de víctimas, la entrevista videograbada y no declarar frente al imputado. Intangibilidad: no ser usado como medio del deseo ajeno, para quien no puede ejercer libertad ni experimentar daño (coma profundo). Hay quien habla de indemnidad en sentido amplio, compatible con la «integridad sexual» del epígrafe.</p>
+        <p>Chile sigue el modelo de coacción. No basta la falta de consentimiento: tienen que concurrir las modalidades del tipo (fuerza, intimidación, y las demás). El modelo de consentimiento, que gana en el derecho comparado y que empujan instancias internacionales, pone la ausencia de consentimiento en el centro, sin modalidades extra. Dentro de ese modelo, «no es no» (Alemania: hay consentimiento hasta que se manifiesta que no) y consentimiento afirmativo (hace falta un sí). El paso de un modelo a otro no siempre agrava la pena; España es el ejemplo de la ayudantía. El consentimiento se renueva y se puede revocar. Pedir un condón ante una violación inminente no es consentir el acceso. El consentimiento válido excluye la tipicidad, no la antijuridicidad. El error sobre el consentimiento es error de tipo; no hay violación imprudente, así que el error, vencible o invencible, deja el hecho impune a título de violación.</p>
+        <p>Clasificación de Ossandón: violación; estupro; abuso sexual propio (hay contacto o afectación corporal); abuso sexual impropio (exhibicionismo y exposición, sin ese contacto); delitos ligados a la prostitución y a la pornografía infantil. El apunte desarrolla los cuatro primeros.</p>
+
+        <h3 id="violacion">Violación propia e impropia</h3>
+        <div class="callout law">
+          <span class="label">Arts. 361 y 362</span>
+          <p>Violación propia, art. 361: acceder carnalmente, por vía vaginal, anal o bucal, a una persona mayor de catorce años, con fuerza o intimidación; o cuando la víctima está privada de sentido o se aprovecha su incapacidad para oponerse; o cuando se abusa de su enajenación o trastorno mental. Pena: presidio mayor en su grado mínimo a medio (5 años y 1 día a 15 años). Las modalidades son alternativas: varias a la vez siguen siendo una violación.</p>
+          <p>Violación impropia, art. 362: el mismo acceso a una persona menor de catorce años, aunque no concurra ninguna circunstancia del artículo anterior. Pena: presidio mayor en sus grados medio a máximo (10 años y 1 día a 20 años). La edad es cronológica, no mental.</p>
+        </div>
+        <ul>
+          <li><strong>Acceso.</strong> Introducción del pene en vagina, ano o boca. Otros orificios, objetos, dedos o animales no son violación: pueden ser abuso sexual agravado, que tiene la misma pena. No cabe comisión por omisión. Consumación mayoritaria: <em>inmissio penis</em>, el traspaso de los labios menores, del esfínter o de los labios de la boca; basta una parte del pene, sin eyaculación ni satisfacción. <em>Coniunctio membrorum</em> (mero roce) e <em>inmissio seminis</em> (eyaculación) no tienen autores actuales. El acceso bucal no es menos grave. Si el pene flácido basta en la vía bucal, se discute.</li>
+          <li><strong>Sujetos.</strong> Doctrina mayoritaria: solo el hombre accede, por el tenor literal. La mujer que se hace acceder, o el hombre que se hace acceder, quedan en una laguna de violación y la jurisprudencia los castiga como abuso sexual. Sector minoritario: también puede ser sujeto activo quien se hace acceder. Hermafroditismo y equivalente funcional de un pene: la ayudantía dice que se incluyen. Sujeto pasivo: persona viva, hombre o mujer; en el propio, mayor de 14 años. La necrofilia va a otros tipos. Sujeto común a efectos de comunicabilidad, aunque el ejecutor material del acceso sea hombre: la coautoría de la fuerza, la intimidación o la privación de sentido puede ser de un hombre o de una mujer.</li>
+          <li><strong>Fuerza.</strong> Violencia material para anular o vencer la voluntad contraria. <em>Vis absoluta</em>: anulación total. <em>Vis de hecho</em>: violencia que no suprime del todo, y que anuncia más fuerza si hay más resistencia. No se exige que la víctima resista: el tipo no lo dice, y exigirlo la expone. Basta fuerza sobre quien no adhiere. Puede ir contra una defensa, contra la voluntad ya manifestada, o porque el autor está convencido de que habrá oposición. La fuerza sobre un tercero o sobre la puerta puede ser intimidación. No tiene que durar todo el acceso. Tapar la boca, empujar o sujetar es fuerza, aunque no haya golpes.</li>
+          <li><strong>Intimidación.</strong> Postura tradicional, mayoritaria (Matus, Ramírez, Aguilar, Etcheberry, y la jurisprudencia): violencia moral, amenaza real, verosímil, grave, inminente, sobre la víctima o un tercero, y determinante. Postura minoritaria: la intimidación es el estado de la víctima y puede existir sin amenaza nueva (miedo previo, sola presencia, aspecto, antecedentes, lugar y tiempo). El art. 366 quáter contrapone intimidación y amenazas. La sentencia rol 4115-2002 niega intimidación al temor referencial al padre en un contexto de pobreza o promiscuidad, si no hay amenaza.</li>
+          <li><strong>Privación de sentido.</strong> Pérdida de conciencia por causa no patológica, no necesariamente total: basta que no pueda percibir el acto y consentir. Origen indiferente: agresor, víctima, tercero o accidente (drogas, alcohol, hipnosis, golpe, sueño). Un fallo tiene por acreditado el efecto aunque la causa no se aclare.</li>
+          <li><strong>Incapacidad para oponerse.</strong> Desde 2010, física o psicológica. Permanente (tetraplejia) o temporal (estar amarrada). El autor debe conocerla y usarla para el acceso. La jurisprudencia mete aquí el examen ginecológico abusivo: engaño, confianza y posición que impide oponerse. Tiene que ser tan grave como las otras modalidades del 361, y ser ausencia de consentimiento, no el consentimiento viciado del estupro. El límite con el abuso por sorpresa es difuso.</li>
+          <li><strong>Enajenación o trastorno.</strong> Causa patológica, permanente o transitoria (psicosis, oligofrenia, paranoia, esquizofrenia, epilepsia). Lo decisivo es la intensidad. Una anomalía menor es estupro (art. 363 n.° 1), no violación: Santibáñez ubicaba ahí el síndrome de Down, protegido solo hasta los 18 años. «Abusar» exige aprovechar la condición. Sin ese requisito, la persona con trastorno no podría tener relaciones sexuales.</li>
+          <li><strong>Dolo.</strong> Garrido Montt: siempre directo. Matus: directo en el acceso y eventual en las modalidades. Collado, que el profesor tiene por la más razonable: directo o eventual, salvo los nums. 2 y 3, porque «abusar» exige dolo directo. No se exige ánimo libidinoso; el tipo no lo dice y no hay jurisprudencia que lo pida.</li>
+          <li><strong>Iter.</strong> Mera actividad: dogmáticamente no hay frustración, aunque la jurisprudencia llame violación frustrada a lo que está a un paso. Tentativa: sí, cuando ya se ejecutó la modalidad y falta el acceso, o cuando la conducta se fracciona. Imposibilidad física (desproporción, impotencia): tentativa absolutamente impropia, impune como violación, y punible como abuso; la jurisprudencia a veces igual dice violación frustrada.</li>
+          <li><strong>Autoría mediata.</strong> Un sector la niega por ser delito de propia mano. Rodríguez Collado y Ossandón la admiten: apuntar a uno para que acceda a otro. Caben la inducción, la complicidad y el encubrimiento.</li>
+          <li><strong>Antijuridicidad y culpabilidad.</strong> El consentimiento opera en la tipicidad. El débito conyugal como ejercicio legítimo de un derecho está abandonado. Caben las causales de inimputabilidad e inexigibilidad. Error de prohibición: solo, en la práctica que cuenta el apunte, sobre la prohibición de la relación con menor de 14 años en ciertos contextos culturales.</li>
+        </ul>
+        <p>En la impropia el consentimiento del menor es irrelevante: presunción de derecho, y el bien es la indemnidad o incluso la intangibilidad. Si además hay una modalidad del 361, el tipo sigue siendo el 362; la modalidad puede pesar en el mal causado al determinar la pena. El error sobre la edad es error de tipo y, sin figura imprudente, impune; el dolo eventual sobre la edad sí pena. Se critica equiparar la edad de hombres y mujeres, y que el tipo se despegue del inicio más precoz de la actividad sexual.</p>
+        <div class="callout law">
+          <span class="label">Art. 4 de la ley de responsabilidad penal adolescente</span>
+          <p>No se puede iniciar la persecución por los arts. 362, 366 bis, 366 quáter y 367 quáter inciso segundo cuando el hecho es con un menor de 14 años, no concurren circunstancias de los arts. 361 o 363, y la diferencia de edad es menor de dos años en el art. 362, o menor de tres en los demás. Si la diferencia es inferior y no están esas modalidades, el hecho queda impune. El art. 365 (sodomía) está en la regla y el apunte lo anota como derogado.</p>
+        </div>
+
+        <h3 id="estupro">Estupro</h3>
+        <div class="callout law">
+          <span class="label">Art. 363</span>
+          <p>Acceso carnal, por las tres vías, a una persona menor de edad y mayor de catorce años, con presidio menor en su grado máximo a presidio mayor en su grado mínimo, si se abusa de una anomalía o perturbación mental, aun transitoria, que por su menor entidad no sea enajenación o trastorno; de una relación de dependencia (custodia, educación, cuidado o relación laboral, enumeración ejemplar); del grave desamparo en que se encuentra la víctima; o si se la engaña abusando de su inexperiencia o ignorancia sexual.</p>
+        </div>
+        <p>No es una violación menor ni una figura residual. En la violación falta la voluntad; en el estupro hay voluntad viciada por engaño o por superioridad. El acceso, el sujeto activo hombre, la autoría y el iter de mera actividad se trasladan desde la violación. El agresor puede ser menor de edad. La voluntad viciada es elemento objetivo: el error sobre ella es error de tipo y lleva a la impunidad. Se critica que el consentimiento viciado solo se proteja entre 14 y 18 años, sobre todo en la discapacidad mental que no llega a enajenación. El caso Karadima se usa en la ayudantía para ese límite: relaciones de dependencia intensa entre adultos quedaron fuera.</p>
+        <p>No basta la situación objetiva de superioridad. El autor tiene que conocerla y aprovecharla para obtener el consentimiento. El vínculo es entre autor y víctima, no con un tercero. La situación puede crearla el autor, el azar o un tercero. La mera diferencia de edad no acredita subordinación. No se exige formalidad ni antigüedad de la relación.</p>
+        <ul>
+          <li><strong>Anomalía menor.</strong> Alteración patológica de lo cognitivo o volitivo. La víctima todavía puede anuir, sin la lucidez común. Algunos meten aquí al adolescente de 14 a 18 años drogado o alcoholizado. «Aun transitoria»: Collado y Ossandón leen cuadros permanentes que se agudizan; Aguilar no. No se prohíbe toda relación sexual de esa persona: se prohíbe el abuso.</li>
+          <li><strong>Dependencia.</strong> Los ejemplos del tipo no son taxativos. Caben sectas, organizaciones religiosas y estructuras militares. La relación laboral solo es típica como estupro si la víctima tiene entre 14 y 18 años. Es la modalidad más común.</li>
+          <li><strong>Grave desamparo.</strong> Económico, de cuidado, menores en situación de calle. Puede ser transitorio. Debe existir al momento del hecho y ser grave. No importa quién lo creó.</li>
+          <li><strong>Engaño.</strong> Dos requisitos: engañar, y hacerlo abusando de la inexperiencia o ignorancia sexual. El error tiene que recaer sobre la connotación sexual del acto. Mentiras ajenas a ese sentido (matrimonio futuro, secreto, estado civil, pago) son irrelevantes para la doctrina actual. Etcheberry todavía usaba la promesa de matrimonio, hoy abandonada. El engaño debe ser idóneo según la víctima concreta. Aquí el límite de 18 años se defiende: se presume más experiencia después.</li>
+        </ul>
+        <p>Faz subjetiva: sin imprudencia. Como todas las modalidades exigen abuso, se lee como dolo directo. Sobre la edad, el grado de la anomalía o la gravedad del desamparo, algunos bastan con una aproximación o una sospecha; Collado, si el tipo pide dolo directo, exige conocimiento cabal.</p>
+
+        <h3 id="abuso">Abusos sexuales</h3>
+        <p>En la doctrina chilena, abuso sexual es compeler a una actividad sexual no deseada, distinta del acceso carnal de violación o estupro. «Propio» significa afectación corporal; «impropio», exposición sin ese contacto. No es la pareja propio/impropio de la violación. Ramírez y Matus todavía usan «impropio» para el abuso del menor de 14 años: el profesor pide no mezclar los vocabularios. Los arts. son 366, 366 bis, 366 ter, 366 quáter y 365 bis. Las penas de memoria que el profesor marca como necesarias son, sobre todo, la del abuso por sorpresa.</p>
+        <div class="callout law">
+          <span class="label">Art. 366 ter. Acción sexual</span>
+          <p>Cualquier acto de significación sexual y de relevancia, realizado mediante contacto corporal con la víctima, o que haya afectado los genitales, el ano o la boca, aunque no haya contacto corporal.</p>
+        </div>
+        <p>Tres filtros. Significación sexual: no la define la víctima. Criterio subjetivo (Matus y Ramírez: ánimo libidinoso), criticado porque el tipo no exige ese ánimo y porque penaría el tocamiento inocuo que solo excita al autor. Criterio objetivo (Kirchner): lo que la comunidad, en un tiempo y lugar, reconoce como expresión del instinto sexual. El examen ginecológico ajustado a la norma no es acción sexual aunque el médico se excite; si se desvía, el contexto decide. Relevancia: potencial de afectar la indemnidad, según edad, sexo y circunstancias, no cualquier molestia ni el honor. Aproximación corporal: contacto, aunque no sea zona erógena (genitales apoyados en el hombro en la micro), o afectación de genitales, ano o boca sin contacto (objetos, o determinar a otro a masturbarse en una videollamada). Forzar a desvestirse, sin esa afectación, no es acción sexual de este artículo.</p>
+        <p>Quedan dentro, en la lectura sistemática que salva la laguna: accesos en los que el autor es quien se hace acceder; equivalentes de la cópula (masturbación entre las piernas); masturbación forzada; necrofilia o bestialidad con intervención de la víctima; besos en zona erógena; succión de genitales; tocamientos impúdicos si son relevantes. Quedan fuera: contemplación lasciva, palabras o gestos obscenos, exhibicionismo. Esa lectura sistemática está en tensión con la legalidad, y el apunte lo dice.</p>
+        <div class="table-scroll">
+          <table>
+            <caption>Modalidades del abuso con afectación corporal. El sentido de cada medio es el mismo que en la violación o en el estupro.</caption>
+            <thead>
+              <tr>
+                <th>Figura</th>
+                <th>Qué exige</th>
+                <th>Pena que da el apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Art. 366 bis. Menor de 14</td>
+                <td>Acción sexual distinta del acceso carnal. Sin modalidad adicional. Cualquier acto del art. 366 ter. Sujeto activo y pasivo, hombre o mujer. El profesor la llama a veces abuso sexual impropio por paralelo con la violación: es la edad, no la falta de contacto.</td>
+                <td>Presidio menor en su grado máximo a presidio mayor en su grado mínimo.</td>
+              </tr>
+              <tr>
+                <td>Art. 366 inciso 1.°</td>
+                <td>Mayor de 14 años y una circunstancia del art. 361.</td>
+                <td>Presidio menor en su grado máximo.</td>
+              </tr>
+              <tr>
+                <td>Art. 366 inciso 2.°</td>
+                <td>Mayor de 14 y menor de 18, y una circunstancia del art. 363.</td>
+                <td>La misma del inciso primero.</td>
+              </tr>
+              <tr>
+                <td>Art. 366 inciso 3.° Sorpresa</td>
+                <td>Mayor de 14 años. Sorpresa: aprovechar la desprevención. «U otra maniobra que no suponga consentimiento»: para unos es superflua; para otros abriría vulnerabilidad de mayores de 18. El profesor no compra esa segunda lectura, porque sería consentimiento viciado y aquí se exige ausencia de consentimiento. Figura residual. No exige lugar público; el fallo que lo exigió está criticado. Se distingue de la incapacidad para oponerse porque en la sorpresa no hay un dato contextual añadido (el examen médico sí lo tiene: asimetría e información). La jurisprudencia pide furtividad, intempestividad y brevedad.</td>
+                <td>Presidio menor en su grado mínimo a medio (61 días a 3 años). Es la pena que el profesor pide tener presente, porque es inferior a las otras.</td>
+              </tr>
+              <tr>
+                <td>Art. 365 bis. Agravado</td>
+                <td>Introducción de objetos de cualquier índole, por vía vaginal, anal o bucal, o utilización de animales con esa introducción. Un objeto es un cuerpo sólido apto para sustituir al pene. Doctrina mayoritaria (Collado, Matus, Rodríguez): el dedo y las partes del cuerpo no son «objetos»; la jurisprudencia los acepta, y la historia de la ley incluye el puño. El verbo es introducir: cabe que la víctima sea obligada a introducírselo. El animal tiene que introducir una parte o sus genitales; que lengüetee es abuso del art. 366. Medios: los del 361, o ninguno si la víctima es menor de 14, o los del 363 si tiene entre 14 y 18. Dolo directo, sin elemento subjetivo adicional.</td>
+                <td>Con una circunstancia del 361: presidio mayor en su grado mínimo a medio. Menor de 14: presidio mayor en cualquiera de sus grados. Con una del 363 y víctima mayor de 14 y menor de edad: presidio menor en su grado máximo a presidio mayor en su grado mínimo.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Faz subjetiva del abuso propio: «abusivamente» se lee como dolo directo. Sobre la edad y las circunstancias fácticas de la modalidad, algunos admiten dolo eventual. No hay ánimo lascivo típico. La discusión de si el dolo debe querer un acceso carnal que no se logró es, para Ossandón, inútil: el mismo hecho puede ser violación tentada y abuso consumado, y se resuelve por concurso aparente. Iter: mera actividad, sin frustración, con tentativa. Hay tentativa tanto al empezar la modalidad (privar de sentido, intimidar) como al empezar el contacto. Autoría: caben los arts. 15, 16 y 17, y la historia de la ley del art. 366 ter se usa a favor de la autoría mediata.</p>
+        <p>Abuso sexual impropio, art. 366 quáter. Antes, corrupción de menores. Protege el desarrollo sexual del menor. No hay contacto decisivo: la víctima es observadora, o es determinada a actuar delante de otro sin que el autor intervenga en el acto. Si interviene, pasa a abuso propio, estupro o violación. El menor tiene que poder percibir (no el ciego y sordomudo, ni el desarrollo embrionario, en la opinión del profesor). El tipo exige el propósito de procurar la excitación sexual propia o de otro, y ese elemento, escrito en el inciso primero, se extiende a todas las conductas. Dolo directo; sobre la edad, cabe dolo eventual.</p>
+        <ul>
+          <li><strong>Inciso 1.°.</strong> Acciones de significación sexual ante un menor de 14 años, sin realizar una acción sexual del art. 366 ter. Exhibicionismo agravado. Presidio menor en su grado medio a máximo. Cualquier medio para lograr que presencie, incluidos el engaño y la fuerza. También a distancia, por medio electrónico (inciso 5.°).</li>
+          <li><strong>Inciso 2.°.</strong> Determinar al menor de 14 a realizar acciones de significación sexual delante del autor o de otro, o hacerle ver o escuchar pornografía o espectáculos de ese carácter. Presidio menor en su grado máximo. No basta el desnudo: en la jurisprudencia se exige algo más (masturbación presenciada). Pornografía: material grotesco, genitales en primer plano, sexo explícito, sin relato artístico. Una foto de un pene erecto configuró el concepto en el fallo que comentan; la mera foto de senos, parece que no.</li>
+          <li><strong>Inciso 3.°.</strong> Determinar al menor de 14 a enviar, entregar o exhibir imágenes o grabaciones de acciones sexuales suyas o de otro menor de 14, o de sus genitales o los de otro menor de 14. Misma pena. Es la hipótesis cercana al <em>child grooming</em>, y aquí la conducta ya es de imágenes.</li>
+          <li><strong>Mayor de 14 y menor de 18.</strong> Las mismas conductas, si concurre el n.° 1 del art. 361 (solo fuerza o intimidación: el apunte encuentra raro que no estén las otras modalidades), una circunstancia del art. 363, o amenazas de los arts. 296 y 297. Mismas penas.</li>
+          <li><strong>Agravante final.</strong> Falsear identidad o edad sube un grado. Si sin ese falseamiento el delito no podía cometerse, es inherente y el art. 63 impide contarla otra vez. Se añadió por el grooming.</li>
+        </ul>
+
+        <h3 id="sexuales-concursos">Concursos, violación con homicidio y pena</h3>
+        <p>Delito continuado: la jurisprudencia en general lo rechaza porque el bien es personalísimo. Collado y Oliver admiten un caso estrecho: varios ataques a la misma persona aprovechando la misma situación de amedrentamiento o de incapacidad que se mantiene. Una sentencia de la Corte de Valparaíso, de octubre del año del apunte, lo aplicó por razones probatorias. La acusación suele decir «entre tal y tal fecha» sin horas, y los tribunales igual condenan; la fiscalía pide reiteración y la defensa, continuado.</p>
+        <div class="callout law">
+          <span class="label">Art. 372 bis</span>
+          <p>El que, con ocasión de violación, cometiere además homicidio en la persona de la víctima, será castigado con presidio perpetuo a presidio perpetuo calificado. Si el autor es hombre y la víctima mujer, el delito se llama violación con femicidio. Ese nombre es, en el consenso que recoge el apunte, simbólico, y sirve a las estadísticas de violencia de género.</p>
+        </div>
+        <ul>
+          <li><strong>Objeto.</strong> Violación del 361 o del 362, no estupro ni abuso. Víctima viva al acceder. Homicidio en cualquiera de sus figuras, incluso infanticidio, pero en la misma persona. Matar a quien acude a auxiliar no es este delito. «Con ocasión»: tesis mayoritaria en la jurisprudencia, mismo contexto de tiempo y lugar; queda fuera matar días después para evitar la denuncia. Collado exige que el homicidio ocurra con ocasión de actos ejecutivos de la violación (la asfixia en la penetración bucal). El profesor desestima esa tesis: «con ocasión» tiene que significar lo mismo en todos los delitos complejos, y es raro que un acto sea a la vez ejecutivo del robo y de la violación.</li>
+          <li><strong>Subjetivo.</strong> Los dos delitos, dolosos. Si la muerte es imprudente, concurso entre violación y cuasidelito de homicidio. Si el homicidio exige dolo directo o basta el eventual: unos piden directo por la pena; Santibáñez acepta el eventual, porque la causa más común es tapar la boca y asfixiar.</li>
+          <li><strong>Iter.</strong> Etcheberry: tentativa si hay principio de ejecución de los dos delitos. Collado, Aguilar y Santibáñez: ambos consumados. El TOP de La Serena (RIT 115-2015) no aplicó tentativa de este delito: violación tentada en concurso con homicidio consumado. Si además muere el ser en gestación, concurso ideal con aborto, salvo que el aborto sea solo culposo, en cuyo caso queda impune.</li>
+          <li><strong>Sin esta figura</strong> habría concurso ideal entre violación y homicidio, normalmente con la pena del más grave, presidio mayor en su grado máximo. Collado la lee como regla de penalidad de ese concurso. Nació de un hecho de conmoción pública.</li>
+        </ul>
+        <p>Otros concursos de la violación. El abuso consumado que rodea una violación consumada queda absorbido (concurso aparente): la violación es el ataque más grave al mismo bien. Violación o estupro tentados y abuso consumado: un sector, y Matus y Ramírez, ven concurso ideal; otro mira la intención y pena la violación tentada, salvo que esa pena sea inferior a la del abuso. Lesiones: la violación absorbe hasta las menos graves si son inherentes; las graves entran en concurso ideal; las innecesarias y las posteriores, en concurso real. Amenazas y coacciones inherentes, absorbidas. Privación de libertad transitoria y necesaria (el fallo de dos horas en un sitio eriazo, y luego soltar), absorbida; la que no es inherente, concurso ideal. Hay además un delito complejo de secuestro o sustracción de menores con violación cuando esta ocurre con motivo u ocasión de aquellos.</p>
+        <p>Acción penal. Contra menores de 18 años, pública. Cuando la víctima cumple 18, pasa a pública previa instancia particular (art. 369 quinquies). Contra mayores de 18, pública previa instancia particular: hace falta denuncia de la persona ofendida, de su representante, al Ministerio Público, a la justicia o a la policía. Excepción: si no puede denunciar libremente, no tiene representante, o el representante está imposibilitado o implicado, se procede de oficio y cualquiera puede denunciar. Prescripción: reglas generales, desde el día del delito, a favor y en contra de toda clase de personas. El art. 94 bis impide que prescriba, entre otros, el estupro, la violación, el abuso propio, impropio y agravado, la producción de pornografía infanto-juvenil, el favorecimiento de la prostitución y la obtención de servicios sexuales mediante precio, si la víctima era menor. La regla antigua del art. 369 quáter (el plazo corría desde los 18 años) rigió entre 2007 y 2019 y está derogada; no se aplica hacia atrás salvo que la ley nueva sea favorable.</p>
+        <div class="callout law">
+          <span class="label">Agravantes de los delitos sexuales</span>
+          <p>Art. 368. Autoridad pública, ministro de un culto, guardador, maestro, empleado o encargado de la educación, guarda, curación o cuidado: se excluye el grado mínimo si la pena tiene dos o más grados, o la mitad inferior si es un grado divisible. Igual regla para quien los comete contra un menor con ocasión de funciones, aun esporádicas, en recintos educacionales, o con ocasión del transporte escolar. No se aplica si el tipo ya describe la fuerza, la intimidación, el abuso de dependencia o el abuso de autoridad o confianza. La víctima tiene que estar efectivamente sujeta a esa autoridad. Es personal, no se comunica, y se aplica antes que las modificatorias genéricas. Fundamento: posición más ventajosa por un vínculo jurídico o moral.</p>
+          <p>Art. 371. Ascendientes, guardadores, maestros y cualquiera que con abuso de autoridad o encargo coopere como cómplice: se penan como autores. Maestros o encargados de la educación o dirección de la juventud: además, inhabilitación especial perpetua para el cargo. No se acumula con el art. 368.</p>
+          <p>Art. 368 bis, sin perjuicio del art. 63: la alevosía del art. 12 n.° 1 (indefensión; la sola diferencia de tamaño no basta) y ser dos o más los autores. «Autores» en sentido del art. 15 o en sentido estricto es discusión abierta; el profesor se inclina por el sentido estricto. No se aplican juntas si una ya está contenida en la otra, ni cuando la pluralidad es lo que permite tener por cumplida la intimidación. Desde 2022 no procede la atenuante del art. 11 n.° 7 (reparar el mal con celo), anticipo que el apunte atribuye a Santibáñez.</p>
+        </div>
+      </section>
+
+      <section id="funcionarios">
+        <h2>12. Delitos de funcionarios</h2>
+        <p>Solo en la ayudantía, profesor Contreras. El criterio de agrupación es el sujeto activo, no el bien jurídico: es una anomalía del Código. Están en el Título V del Libro II (crímenes y simples delitos cometidos por empleados públicos en el desempeño de sus cargos) y en el párrafo 4.° del Título III (tortura y otros agravios de funcionarios a derechos constitucionales). La tendencia iberoamericana agrupa por el bien: delitos contra la administración pública, que también puede lesionar un particular. En Chile la respuesta penal es subsidiaria de la administrativa; no hay regla de prejudicialidad. Desde la ley 21.121, de 2018, la respuesta penal de la corrupción crece: tipos nuevos, modalidades más anchas, reglas comunes más severas y facultades especiales de investigación.</p>
+        <p>Bien jurídico mayoritario: la administración pública como actividad del Estado a favor de los administrados. Ossandón: solo es relevante la conducta que al menos pone en peligro esos intereses. Matus y Ramírez lo conectan con la igual protección de los derechos fundamentales: sin un Estado imparcial, esa igualdad es ilusoria. El concepto penal incluye órganos legislativos y jurisdiccionales, no solo el poder ejecutivo del derecho administrativo. Es un bien supraindividual. Función pública: prestación ajustada a objetividad, imparcialidad y eficiencia.</p>
+        <div class="callout law">
+          <span class="label">Arts. 260, 260 bis y 260 ter</span>
+          <p>Empleado, para el Título V y el párrafo IV del Título III, es todo el que desempeña un cargo o función pública, en la Administración Central o en instituciones o empresas semifiscales, municipales, autónomas u organismos creados por el Estado o dependientes de él, aunque no lo nombre el Presidente ni reciba sueldo del Estado. No obsta que el cargo sea de elección popular. Concepto funcional y amplio: notarios, conservadores, receptores y empleados a honorarios son empleados para el derecho penal y pueden no serlo para el Estatuto Administrativo. Por extensión sistemática se usa también en la agravante genérica de prevalerse del carácter público. «Empleado» y «funcionario» son sinónimos penales; en derecho administrativo no lo son. El Presidente de la República, los parlamentarios y los jueces caben.</p>
+          <p>Art. 260 bis. En los párrafos 5, 6, 9 y 9 bis, la prescripción de la acción corre desde que el empleado cesa en el cargo. Si dentro de los seis meses siguientes asume otro con facultades de dirección, supervigilancia o control respecto del anterior, el plazo corre desde que cesa en este último.</p>
+          <p>Art. 260 ter. Agravante, en esos mismos párrafos, actuar en agrupación u organización de dos o más personas destinada a cometer esos hechos, siempre que no sea asociación ilícita.</p>
+        </div>
+
+        <h3 id="funcionario-concepto">Delito especial y el particular que interviene</h3>
+        <p>Delito especial propio: sin la cualidad no hay tipo común paralelo y el hecho queda impune. Ejemplo: prevaricación del juez que dicta sentencia. Delito especial impropio: la cualidad solo agrava o atenúa, y hay un tipo común. Parricidio frente a homicidio; malversación frente a apropiación indebida o hurto; fraude al Fisco, que se ha sostenido queda en estafa si falta la cualidad. Intraneus es el funcionario; extraneus, el particular. El art. 64 no resuelve el punto: dice que las circunstancias personales de atenuación o agravación solo afectan a quien concurren, y que las de ejecución o de medios afectan a quien las conoció antes o al cooperar.</p>
+        <div class="table-scroll">
+          <table>
+            <caption>Tres tesis. No hay norma expresa. La tradicional mayoritaria y la jurisprudencia se inclinan por la limitada, con fallos de comunicabilidad extrema en el fraude al Fisco. La contemporánea prefiere la incomunicabilidad extrema.</caption>
+            <thead>
+              <tr>
+                <th>Tesis</th>
+                <th>Quién</th>
+                <th>Efecto</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Comunicabilidad extrema</td>
+                <td>Novoa y Garrido Montt</td>
+                <td>La cualidad se comunica en propios e impropios. El particular que induce al juez responde como inductor de prevaricación. El art. 64 solo hablaría de modificatorias, no de elementos del tipo. Unidad del título de imputación.</td>
+              </tr>
+              <tr>
+                <td>Comunicabilidad limitada</td>
+                <td>Etcheberry. Mayoritaria en la doctrina clásica y en la jurisprudencia</td>
+                <td>Si, suprimida mentalmente la cualidad, otro delito todavía capta el hecho, la cualidad funciona como agravante y no se comunica (art. 64): el extraneus responde por el tipo común. En el especial propio la cualidad sí se comunica, porque no es mera modificatoria. Si hubo que decir que las agravantes no se comunican, la regla general sería la comunicabilidad.</td>
+              </tr>
+              <tr>
+                <td>Incomunicabilidad extrema</td>
+                <td>Cury, Rodríguez Collado, Van Weezel, Ossandón</td>
+                <td>Si ni siquiera se comunican las agravantes, menos las circunstancias que fundan la responsabilidad. En propios e impropios la cualidad no se comunica. En el propio, el particular queda impune si no hay tipo común.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Los arts. 250 y siguientes arman una salida especial: el particular que induce al funcionario con dinero u otra recompensa no «participa» en el delito del funcionario, sino que comete su propio cohecho. El apunte enuncia el cohecho del particular (art. 250, figura básica, y art. 250 bis, privilegiada), el cohecho de funcionario público extranjero (art. 251 bis), la malversación (propia o peculado, culposa del art. 234, por distracción del art. 235, por aplicación pública diferente del art. 236, negativa a un pago o entrega del art. 237, y la disposición general del art. 238) y el fraude al Fisco. A partir de ahí el cuaderno dice que bastan el material de clase y la lectura de los artículos, y no desarrolla tipicidad ni penas. Esta guía no las completa.</p>
+
+        <h3 id="cohecho">Cohecho y concusión</h3>
+        <p>El cohecho busca que un interés privado no tuerza la función pública. El bien más preciso, en el pasivo, es el deber de imparcialidad. Son delitos económicos, de primera, segunda o tercera categoría según la figura, con régimen de pena más severo y responsabilidad de la persona jurídica. No son un concierto de voluntades: el tipo es pluripersonal, pero basta la solicitud o el consentimiento, aunque el otro no haya estado de acuerdo. Se penan el antecedente (beneficio para un acto futuro) y el subsiguiente (recompensa por un acto ya hecho). «Activo» y «pasivo» equivocan: desde 1999 hay cohecho del particular que es pasivo (consiente en dar lo que el funcionario pidió) y cohecho del funcionario que es activo (solicita). Mejor hablar de cohecho del funcionario y cohecho del particular. Propio: por un acto del cargo. Impropio: para que el funcionario cometa otro delito funcionario; es modalidad agravada. Son delitos de peligro. El profesor exige ofrecimiento serio, idóneo para comprometer la imparcialidad. Todos exigen dolo directo; son incompatibles con el dolo eventual. Sobre el iter hay división: un sector no admite formas imperfectas, porque solicitar o aceptar ya consuma; otro mira si la conducta concreta se puede fraccionar.</p>
+        <div class="table-scroll">
+          <table>
+            <caption>Cohecho del funcionario. En las cuatro figuras la pena es triple: privación de libertad, inhabilitación y multa. El beneficio, desde 2018, puede ser de cualquier naturaleza, no solo económico. No se exige una cuantía. El art. 251 sexies saca del tipo los donativos oficiales o protocolares y los de escaso valor que la costumbre tiene por cortesía, salvo en el art. 251 bis cuando el beneficio al funcionario extranjero es para omitir o ejecutar, o por haber omitido o ejecutado, un acto con infracción de los deberes del cargo.</caption>
+            <thead>
+              <tr>
+                <th>Figura</th>
+                <th>Conducta</th>
+                <th>Pena del apunte</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Art. 248 inciso 1.° Por razón del cargo</td>
+                <td>Solicitar o aceptar un beneficio al que no se tiene derecho, para sí o para un tercero, en razón del cargo. Desde 2018 no hace falta un acto concreto a cambio. Solicitar: manifestación idónea, aunque no sea expresa. Aceptar: admitir el beneficio, aunque la iniciativa sea del particular y aunque no se diga con palabras. Se consuma al solicitar o aceptar, sin necesidad de recibir. Para un sector es acto preparatorio de las figuras siguientes, y exige un interés concreto y una dependencia que haga peligrosa la imparcialidad. Para otro, el beneficio indebido ya es corrupción. No hay que probar el nexo con un acto determinado: caben deberes genéricos.</td>
+                <td>Reclusión menor en su grado medio (541 días a 3 años), inhabilitación absoluta temporal para cargos u oficios públicos en su grado mínimo (3 años y 1 día a 5 años) y multa del tanto del beneficio. Si el beneficio no es económico: multa de 25 a 250 UTM.</td>
+              </tr>
+              <tr>
+                <td>Art. 248 inciso 2.° Acto propio del cargo</td>
+                <td>Solicitar o aceptar mayores derechos que los señalados por el cargo, o un beneficio, para ejecutar o por haber ejecutado un acto propio del cargo por el cual no le están señalados derechos. Acto propio: el que caracteriza el cargo y no es ilegal. No se exige infracción de deberes. Si no se prueba el acto, puede quedar el inciso primero. El «para ejecutar o por haber ejecutado» es elemento subjetivo adicional: dolo directo.</td>
+                <td>Reclusión menor en sus grados medio a máximo, inhabilitación absoluta temporal en su grado medio y multa del tanto al duplo. Si el beneficio no es económico: 50 a 500 UTM.</td>
+              </tr>
+              <tr>
+                <td>Art. 248 bis. Infracción de deberes</td>
+                <td>Solicitar o aceptar un beneficio para omitir o por haber omitido un acto debido, o para ejecutar o por haber ejecutado un acto con infracción de los deberes. Afecta imparcialidad y legalidad. Los deberes se buscan en la regulación del cargo, también en la facultad discrecional. Si la infracción consiste en influir en otro empleado para una decisión que aproveche a un tercero: inhabilitación absoluta perpetua, además de la reclusión y la multa. El art. 251 sexies no se aplica a las regalías de esta figura, anota el apunte.</td>
+                <td>Reclusión menor en su grado máximo a reclusión mayor en su grado mínimo, inhabilitación absoluta temporal en su grado máximo y multa del duplo al cuádruplo. Si el beneficio no es económico: 100 a 1.000 UTM.</td>
+              </tr>
+              <tr>
+                <td>Art. 249. Impropio</td>
+                <td>Solicitar o aceptar un beneficio para cometer alguno de los crímenes o simples delitos del Título V o del párrafo 4.° del Título III. Solo el cohecho antecedente. El subsiguiente, por un delito ya cometido, no entra aquí: puede quedar en el art. 248 bis, con pena menor, lo que la ayudantía critica. Si el delito no está en esos lugares, también se cae al 248 bis. El inciso 2.° ordena imponer además la pena del crimen o simple delito cometido. El art. 251 sexies no se aplica.</td>
+                <td>Reclusión menor en su grado máximo a reclusión mayor en su grado mínimo, inhabilitación absoluta perpetua y multa del cuádruplo. Si el beneficio no es económico: 150 a 1.500 UTM. Más la pena del otro delito.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout law">
+          <span class="label">Art. 241. Concusión</span>
+          <p>El empleado público que exigiere, directa o indirectamente, mayores derechos que los señalados por razón de su cargo, o un beneficio económico para sí o para un tercero, para ejecutar o por haber ejecutado un acto propio del cargo por el cual no le están señalados derechos. Pena: reclusión menor en su grado máximo a reclusión mayor en su grado mínimo, salvo que el hecho sea constitutivo de un delito de mayor pena, caso en el cual se aplica solo esa. Además, inhabilitación absoluta temporal en sus grados medio a máximo y multa del duplo al cuádruplo de los derechos o del beneficio obtenido.</p>
+        </div>
+        <p>Exigir es más que solicitar, y no llega a la coacción o la fuerza. No basta un cobro excesivo: la prestación del acto tiene que quedar subordinada al pago. Ejemplo: el notario que niega la escritura mientras no le paguen más de lo legal. Si la exigencia es para un acto que infringe los deberes o que es delito, hay cohecho y no concusión, porque el art. 241 se limita a actos propios del cargo. La víctima es el particular. El contexto es de superioridad, confianza en la administración y apariencia de legalidad: más coacción que amenaza, y con forma de fraude por el engaño. La entidad del engaño se mide según la víctima. Fuera de ese contexto, la solicitud es cohecho. Mera actividad: se consuma con la exigencia, sin resultado lesivo. Si además se paga, puede haber estafa, y hay que leer la cláusula final del artículo, que manda aplicar solo la pena del delito más grave.</p>
+      </section>
+
+      <section id="sintesis">
+        <h2>Cuadro de síntesis</h2>
+        <div class="table-scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Bloque</th>
+                <th>Qué hay que poder explicar</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Parte general y especial</td>
+                <td>Norma de conducta ex ante y norma de sanción ex post. Las dos versiones de la función integradora y de la de paréntesis. Bien primario, secundario o funcional, y violencia, error o desobediencia.</td>
+              </tr>
+              <tr>
+                <td>Pena</td>
+                <td>Rebaja por participación e iter. Arts. 449 y 450. Non bis in idem. Arts. 74, 75, 351 del Código Procesal Penal y 451. Art. 104. Cualidad personal que no se comunica.</td>
+              </tr>
+              <tr>
+                <td>Art. 432</td>
+                <td>Apropiarse es sustracción más señor y dueño. Sin voluntad del dueño, ánimo de lucro, cosa corporal mueble ajena. Hurto de uso atípico. Esfera de custodia, incluida la mera tenencia.</td>
+              </tr>
+              <tr>
+                <td>Hurto</td>
+                <td>Mera actividad. Consumación al romper una custodia y constituir otra; en el supermercado, la línea de cajas. Tramos del art. 446 y falta del 494 bis. Art. 447 sin el art. 12 n.° 7. Art. 489 y sus exclusiones.</td>
+              </tr>
+              <tr>
+                <td>Robo con fuerza</td>
+                <td>Lugar y medio copulativos. Catálogo de los arts. 440, 442, 443 y 443 bis. Si no calzan, hurto. Art. 450 en el 440. Arts. 444 y 445. Daño del medio, absorbido.</td>
+              </tr>
+              <tr>
+                <td>Robo con violencia</td>
+                <td>Propiedad y libertad. Violencia física e intimidación verosímil, con relación funcional. Art. 436 inciso 1.°, subsidiario, sin mirar el valor. Art. 433 en el texto transcrito: n.° 1 homicidio o violación; n.° 2 arts. 395, 396 y 397 n.° 1; n.° 3 art. 397 n.° 2 o retención.</td>
+              </tr>
+              <tr>
+                <td>Sorpresa, estafa, apropiación</td>
+                <td>Lanzazo, riña aparente y confusión, frente al carterista y frente a la violencia. Cadena engaño, error, disposición y perjuicio. Entrega voluntaria y deber de restituir en la apropiación indebida.</td>
+              </tr>
+              <tr>
+                <td>Vida</td>
+                <td>Anidación, vida independiente y muerte cerebral. Art. 391 n.° 2 residual, dolo y culpa, omisión con garante. Cinco calificantes, solo dolo directo, art. 63. Arts. 390, 390 bis y 390 ter.</td>
+              </tr>
+              <tr>
+                <td>Lesiones</td>
+                <td>Salud individual, disponible. Del art. 395 a la falta del art. 494 n.° 5, con el corte de los treinta días en el art. 397 n.° 2.</td>
+              </tr>
+              <tr>
+                <td>Delitos sexuales</td>
+                <td>Coacción, no solo falta de consentimiento. Arts. 361 y 362, estupro, abusos y art. 365 bis. Art. 4 de la ley de adolescentes. Art. 372 bis. Arts. 368, 368 bis y 371.</td>
+              </tr>
+              <tr>
+                <td>Funcionarios</td>
+                <td>Art. 260. Tres tesis sobre el extraneus. Cohecho de los arts. 248, 248 bis y 249, frente a la concusión del art. 241. Malversación y fraude al Fisco quedan enunciados.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="repaso">
+        <h2>Lista de repaso</h2>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="penal-funciones"><span>Explicar la función integradora y la de paréntesis, y decir en qué no coinciden la clase y la ayudantía.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-norma"><span>Reconstruir, a partir del art. 391, la norma de conducta y la norma de sanción, y decir a quién se dirige cada una.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-ejes"><span>Clasificar un hecho por bien jurídico (primario, secundario o funcional) y por violencia, error o desobediencia.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-449"><span>Decir cuándo no se aplican los arts. 65 a 69 y qué hace el art. 450 con la tentativa del art. 440 y del párrafo 2.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-bis"><span>Filtrar una agravante por non bis in idem y por la prescripción del art. 104, y no comunicar una cualidad personal.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-concursos"><span>Elegir entre los arts. 74, 75, 351 del Código Procesal Penal y 451, y decir cuál es más favorable.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-432"><span>Definir apropiarse, separar el hurto de uso y explicar la esfera de custodia del mero tenedor.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-446"><span>Recorrer los tramos del art. 446 y la falta del art. 494 bis, incluida la frustración y la reincidencia de la falta.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-447"><span>Nombrar las cuatro hipótesis del art. 447, decir que el aumento es facultativo y no sumar el art. 12 n.° 7.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-iter-hurto"><span>Fijar tentativa y consumación del hurto en la calle y en el supermercado, y aplicar el art. 489 con sus exclusiones.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-fuerza"><span>Cruzar lugar y medio en los arts. 440, 442, 443 y 443 bis, y dejar en hurto el cruce que no calza.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-444"><span>Explicar los arts. 444 y 445, y cuándo el daño queda absorbido por el robo con fuerza.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-436"><span>Armar el robo simple: medio, momento, tope de las lesiones menos graves y pena independiente del valor.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-433"><span>Calificar el art. 433 con el texto transcrito y distinguir «con motivo» y «con ocasión», incluido el caso en que primero se mata y después se hurta.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-sorpresa"><span>Separar carterista, lanzazo y violencia coercitiva, y no olvidar el vehículo de los incisos 3.° del art. 436 y del art. 443.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-estafa"><span>Recorrer engaño, error, disposición y perjuicio, y distinguir la estafa de la apropiación indebida.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-vida"><span>Marcar anidación, vida independiente y muerte cerebral, y decir qué figura cae en cada tramo sin inventar plazos que el apunte no da.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-391"><span>Explicar el homicidio simple como residual, con dolo y con culpa, y la omisión impropia con posición de garante.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-calificado"><span>Desarrollar las cinco calificantes, el dolo directo y el art. 63, y no llamar ensañamiento al ataque sobre el cadáver.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-390"><span>Diferenciar parricidio, femicidio de los dos incisos del art. 390 bis y femicidio por razón de género del art. 390 ter.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-lesiones"><span>Bajar la escala desde la castración hasta la falta, y cortar en treinta días el art. 397 n.° 2.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-coaccion"><span>Explicar por qué en Chile no basta la falta de consentimiento y aplicar las modalidades del art. 361.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-362"><span>Comparar violación propia e impropia, estupro y abuso por sorpresa, y aplicar el art. 4 de la ley de adolescentes.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-372"><span>Armar la violación con homicidio y los concursos de la violación con abuso, lesiones y privación de libertad.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-260"><span>Definir empleado público y resolver el caso del particular con las tres tesis de comunicabilidad.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-248"><span>Distinguir los cuatro cohechos del funcionario y la concusión, incluido el beneficio que no es dinero y el art. 251 sexies.</span></label></li>
+        </ul>
+      </section>
+
+      <footer>Guía de estudio integrada con las clases de Tania Guajardo y Sebastián Contreras y la ayudantía de Percy Watts y Ryan Larenas. Segundo semestre 2025. No reemplaza el Código Penal ni los apuntes.</footer>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var nav = document.getElementById("indice");
+      var toggle = document.querySelector(".index-toggle");
+      var closeBtn = document.querySelector(".index-close");
+      var backdrop = document.querySelector(".backdrop");
+      var narrow = window.matchMedia("(max-width: 960px)");
+
+      function setOpen(open) {
+        nav.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        backdrop.hidden = !open;
+      }
+
+      toggle.addEventListener("click", function () {
+        setOpen(!nav.classList.contains("is-open"));
+      });
+      closeBtn.addEventListener("click", function () { setOpen(false); });
+      backdrop.addEventListener("click", function () { setOpen(false); });
+      nav.addEventListener("click", function (event) {
+        if (event.target.closest("a") && narrow.matches) setOpen(false);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setOpen(false);
+      });
+
+      var storageKey = "guia-repaso:" + (document.body.getAttribute("data-guia") || document.title);
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (error) { saved = {}; }
+      document.querySelectorAll(".checklist input[type='checkbox']").forEach(function (box) {
+        var id = box.getAttribute("data-id");
+        if (saved[id]) box.checked = true;
+        box.addEventListener("change", function () {
+          saved[id] = box.checked;
+          try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (error) {}
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

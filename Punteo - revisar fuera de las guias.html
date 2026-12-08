@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Punteo · revisar fuera de las guías</title>
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4dccf;
+      --paper: #f7f3ec;
+      --card: #fffdf9;
+      --accent: #6e2e2a;
+      --accent-soft: #f3e6e2;
+      --gold-soft: #f6f0e2;
+      --blue-soft: #e7eef3;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Georgia, "Iowan Old Style", Palatino, serif;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+    .layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
+    nav {
+      position: sticky; top: 0; align-self: start; height: 100vh; overflow: auto;
+      padding: 28px 22px 40px; background: #2a211c; color: #f4efe6;
+    }
+    nav p, .index-head p {
+      margin: 0 0 18px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #c8b8a4;
+    }
+    nav ol { margin: 0; padding: 0; list-style: none; }
+    nav a {
+      display: flex; align-items: center; min-height: 44px; padding: 8px 0;
+      color: #f4efe6; text-decoration: none;
+      font-family: "Segoe UI", Calibri, sans-serif; font-size: 14.5px;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    main { padding: 42px 7vw 96px; max-width: 920px; }
+    h1 { margin: 0 0 12px; font-size: 40px; line-height: 1.12; }
+    h2 { margin: 48px 0 8px; font-size: 28px; scroll-margin-top: 16px; }
+    h3 { margin: 26px 0 8px; font-size: 20px; scroll-margin-top: 16px; }
+    p { margin: 0 0 12px; max-width: 70ch; }
+    .kicker {
+      margin: 0 0 8px; font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--accent);
+    }
+    .note {
+      margin: 22px 0; padding: 12px 14px; background: var(--gold-soft);
+      border-left: 4px solid #8a6a32; font-family: "Segoe UI", Calibri, sans-serif; font-size: 15px;
+    }
+    .where { display: flex; flex-wrap: wrap; gap: 6px; margin: 0 0 14px; padding: 0; list-style: none; }
+    .where li {
+      padding: 4px 10px; border-radius: 999px; background: var(--blue-soft);
+      font-family: "Segoe UI", Calibri, sans-serif; font-size: 13px;
+    }
+    .checklist { list-style: none; padding: 0; margin: 0 0 8px; }
+    .checklist li { margin: 0; border-bottom: 1px solid var(--line); }
+    .checklist label {
+      display: flex; align-items: flex-start; gap: 12px;
+      min-height: 44px; padding: 12px 4px; cursor: pointer;
+    }
+    .checklist input {
+      width: 22px; height: 22px; margin: 2px 0 0; flex: none; accent-color: var(--accent);
+    }
+    .src {
+      display: inline-block; margin-right: 6px; padding: 1px 7px; border-radius: 999px;
+      background: var(--accent-soft); font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px; letter-spacing: 0.04em; text-transform: uppercase; color: var(--accent);
+      white-space: nowrap;
+    }
+    .index-toggle, .index-close, .backdrop { display: none; }
+    @media (max-width: 960px) {
+      .layout { display: block; }
+      main { padding: 28px 18px 96px; max-width: none; }
+      h1 { font-size: 32px; }
+      nav {
+        position: fixed; z-index: 30; top: 0; left: 0; width: min(320px, 88vw);
+        height: 100vh; height: 100dvh; transform: translateX(-105%); transition: transform 0.2s ease;
+      }
+      nav.is-open { transform: none; box-shadow: 8px 0 28px rgba(0,0,0,0.28); }
+      .index-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+      .index-head p { margin: 0; }
+      .index-close, .index-toggle {
+        display: inline-flex; align-items: center; justify-content: center;
+        min-width: 44px; min-height: 44px; font-family: "Segoe UI", Calibri, sans-serif;
+      }
+      .index-close {
+        padding: 0 12px; border: 1px solid rgba(255,255,255,0.2); border-radius: 8px;
+        background: transparent; color: #f4efe6;
+      }
+      .index-toggle {
+        position: fixed; z-index: 25; right: 16px; bottom: 16px; padding: 0 18px;
+        border: 0; border-radius: 999px; background: var(--accent); color: #fffdf9;
+      }
+      .backdrop { position: fixed; z-index: 20; inset: 0; background: rgba(28,25,21,0.45); }
+      .backdrop:not([hidden]) { display: block; }
+    }
+    @media print {
+      nav, .index-toggle, .index-close, .backdrop { display: none !important; }
+      .layout { display: block; }
+      main { max-width: none; padding: 0; }
+    }
+  </style>
+</head>
+<body data-guia="punteo-fuera">
+  <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>
+  <div class="backdrop" hidden></div>
+  <div class="layout">
+    <nav id="indice" aria-label="Índice">
+      <div class="index-head">
+        <p>Fuera de las guías</p>
+        <button type="button" class="index-close">Cerrar</button>
+      </div>
+      <ol>
+        <li><a href="#como">Cómo usarlo</a></li>
+        <li><a href="#civil">Civil IV</a></li>
+        <li><a href="#economico">Derecho económico</a></li>
+        <li><a href="#penal">Penal parte especial</a></li>
+        <li><a href="#procesal">Derecho procesal</a></li>
+        <li><a href="#sucesorio">Derecho sucesorio</a></li>
+      </ol>
+    </nav>
+    <main>
+      <p class="kicker">Punteo de revisión</p>
+      <h1>Qué hay que mirar fuera de las guías</h1>
+      <p>Cada guía ya trae la regla de clase. Aquí van solo los puntos que la guía deja abiertos o que hay que confirmar en otro texto antes de darlos por seguros en el examen.</p>
+      <p class="note">La marca de cada ítem dice dónde ir. «Apunte» es el Word de esa carpeta. «Código» es el texto legal, no el resumen. Las casillas se guardan en este navegador.</p>
+
+      <section id="como">
+        <h2>Cómo usarlo</h2>
+        <ul class="where">
+          <li>Apunte: el Word de la asignatura</li>
+          <li>Código: el artículo, no la guía</li>
+          <li>Ley: el texto de esa ley</li>
+          <li>Lectura: el texto que la clase cita y no explica</li>
+        </ul>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="uso-cita"><span><span class="src">Código</span>Si vas a escribir un número de artículo, un plazo o una pena, confírmalo en el código. La guía sigue el apunte de clase.</span></label></li>
+          <li><label><input type="checkbox" data-id="uso-apunte"><span><span class="src">Apunte</span>Si la guía y el código no dicen lo mismo, para este ramo manda el apunte. Ábrelo y cita la versión de la clase.</span></label></li>
+        </ul>
+      </section>
+
+      <section id="civil">
+        <h2>Civil IV</h2>
+        <p>Guía: Fuentes de las obligaciones I. Apunte: Derecho Civil IV - fuente obligaciones I.</p>
+
+        <h3>Principios del contrato</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="civil-obligatoriedad"><span><span class="src">Apunte</span>La obligatoriedad queda abierta: ejercicio de la libertad o finalidad moral. El apunte no elige una. Léelo en la sección de principios, no lo cierres con una frase que la guía no tiene.</span></label></li>
+        </ul>
+
+        <h3>La promesa</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="civil-opcion"><span><span class="src">Apunte</span>La promesa unilateral de contrato bilateral (opción, leasing, call y put) queda como discusión. El apunte no da una regla única de validez. No la completes con otra doctrina.</span></label></li>
+        </ul>
+
+        <h3>Responsabilidad extracontractual</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="civil-antijuridicidad"><span><span class="src">Código Civil</span>La antijuridicidad no está tratada como elemento aparte. Si preguntan causales de justificación, ve a los arts. 2284, 2314 y 2329. Si el caso es de responsabilidad estricta, la eximente está en la ley especial, no en este apunte.</span></label></li>
+          <li><label><input type="checkbox" data-id="civil-pj"><span><span class="src">Código Procesal Penal</span>La pena de las personas jurídicas se menciona como personalísima (art. 58) y se deja a leyes especiales. Esas leyes no están en la guía.</span></label></li>
+        </ul>
+
+        <h3>Compraventa</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="civil-eviccion"><span><span class="src">Código Civil</span>En la evicción parcial, cuando la venta no desarrolla la proporcionalidad, el apunte se apoya en el arriendo. Lee los arts. 1852 y 1930 en el código antes de usar ese ejemplo.</span></label></li>
+        </ul>
+      </section>
+
+      <section id="economico">
+        <h2>Derecho económico</h2>
+        <p>Guías de origen: Menchaca y Sahd. La guía ya ordena la materia. Lo que queda fuera es el texto legal cuando pidan citarlo, y un par de cifras que el apunte da de dos formas.</p>
+
+        <h3>Constitución</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="eco-cpr"><span><span class="src">Constitución</span>Si piden el texto de la garantía o de la competencia, abre la Constitución: arts. 1, 6, 7, 19 números 21, 22, 23 y 24, 20, 65, 108 y 109. La guía los explica; no los transcribe enteros.</span></label></li>
+        </ul>
+
+        <h3>Leyes que la clase usa y la guía no copia</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="eco-bc"><span><span class="src">Ley 18.840</span>Banco Central: arts. 1, 3 y 19, más el inciso de la Ley 21.253 sobre compra de títulos en el mercado secundario.</span></label></li>
+          <li><label><input type="checkbox" data-id="eco-otras"><span><span class="src">Ley</span>Ley 19.880 (procedimiento administrativo), DL 211 (libre competencia), Ley 20.128 (balance estructural y fondos), Ley 21.521 (criptoactivos), Ley 18.525 (valor aduanero), DL 600 y Ley 20.848 (inversión extranjera). Ábrelas solo si la pregunta pide el precepto, no el esquema.</span></label></li>
+        </ul>
+
+        <h3>Cifras del apunte</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="eco-plebiscito"><span><span class="src">Apunte Menchaca</span>Los porcentajes de los plebiscitos de 2022 y 2023 aparecen con decimal y también redondeados. Usa la cifra del apunte oficial, no un promedio.</span></label></li>
+        </ul>
+      </section>
+
+      <section id="penal">
+        <h2>Penal parte especial</h2>
+        <p>Fuentes: el cuaderno de clases y el de ayudantía. Donde uno no desarrolla el tipo, la guía tampoco lo inventa.</p>
+
+        <h3>Determinación de la pena</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="penal-escala"><span><span class="src">Apunte de clases</span>El cuadro de prisión, presidio menor y presidio mayor está en la diapositiva, partido en mínimum y máximum. El último tramo de la prisión dice «51-50 días». El resto sube de diez en diez y la pena siguiente parte en 61. Confirma ese casillero en la diapositiva y, para el examen, usa 51 a 60 días.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-casos"><span><span class="src">Apunte de clases</span>Los casos de pena en concreto que la clase dejó sin resolver no están rehechos en la guía. Si entran al examen, resuélvelos con el cuaderno, no con un caso inventado.</span></label></li>
+        </ul>
+
+        <h3>Propiedad</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="penal-hallazgo"><span><span class="src">Código Penal</span>El hurto de hallazgo se nombra y no se desarma. El tipo y la pena están en el Código, en el lugar del apunte donde aparece esa figura.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-estafa"><span><span class="src">Código Penal</span>La estafa y la apropiación indebida se estudian por los elementos que la clase fija. La clase no transcribe el artículo. Léelo en el Código antes de citar la pena.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-autoria"><span><span class="src">Apunte de ayudantía</span>En el robo con violencia, la autoría queda en una frase: es partícipe quien conoce y está de acuerdo. No hay más desarrollo. No la completes con la parte general si la pregunta es de este curso.</span></label></li>
+        </ul>
+
+        <h3>Vida y lesiones</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="penal-vida"><span><span class="src">Código Penal</span>Aborto, infanticidio, auxilio al suicidio y homicidio atenuado están nombrados en el programa y estos apuntes no les fijan plazo ni pena, salvo el art. 342 n.° 1 cuando se usa en el concurso con el femicidio. El resto se lee en el Código.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-398"><span><span class="src">Código Penal</span>El art. 398 se agrupa con los medios de las lesiones graves y el apunte no fija su marco. La pena está en el Código, no en la guía.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-401"><span><span class="src">Código Penal</span>Del art. 401 bis hacia abajo la ayudantía pide solo saber que existe. El tramo de lectura es del 395 al 403 sexies.</span></label></li>
+          <li><label><input type="checkbox" data-id="penal-leyes"><span><span class="src">Ley</span>La ley Emilia y la ley de violencia intrafamiliar se nombran como penas más graves y no se desarman. Si preguntan el tipo o la pena, abre esas leyes.</span></label></li>
+        </ul>
+
+        <h3>Funcionarios</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="penal-cohecho"><span><span class="src">Código Penal</span>Cohecho (arts. 250, 250 bis y 251 bis), malversación (arts. 234 a 238) y fraude al Fisco quedan enunciados. El cuaderno dice que bastan la clase y la lectura de los artículos, y no trae tipicidad ni penas. Léelos en el Código.</span></label></li>
+        </ul>
+      </section>
+
+      <section id="procesal">
+        <h2>Derecho procesal</h2>
+        <p>Cinco apuntes: medidas prejudiciales, juicio ordinario, incidentes, juicio sumario y tribunales arbitrales.</p>
+
+        <h3>Juicio ordinario</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="proce-260"><span><span class="src">Código de Procedimiento Civil</span>El plazo de varios demandados, arts. 258 a 260, tiene dos lecturas en el apunte. La guía las cuenta. La que vas a sostener tiene que salir del artículo y del ejemplo del apunte de juicio ordinario, no de una tercera.</span></label></li>
+          <li><label><input type="checkbox" data-id="proce-casacion"><span><span class="src">Apunte</span>Varios vicios de prueba se dejan «para el semestre que viene», con los demás requisitos de la casación. No los agregues a esta guía para este examen.</span></label></li>
+        </ul>
+
+        <h3>Tribunales arbitrales</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="proce-651"><span><span class="src">Código de Procedimiento Civil</span>Los arts. 656 y 651 se citan como excepciones al límite subjetivo del compromiso y el apunte no las desarrolla. Léelos en el Código si la pregunta es de terceros en el arbitraje.</span></label></li>
+        </ul>
+      </section>
+
+      <section id="sucesorio">
+        <h2>Derecho sucesorio</h2>
+        <p>Apunte: SUCESORIO. Lo que el cuaderno anuncia y no transcribe hay que leerlo en el Código Civil.</p>
+
+        <h3>Capacidad e indignidad</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="suc-36"><span><span class="src">Apunte</span><span class="src">Código Civil</span><span class="src">Código Penal</span>El dañado ayuntamiento. El apunte dice antiguo art. 36. Una versión de la guía puso 365, que en el cuaderno de penal es la sodomía derogada. Confronta el párrafo del Word de sucesorio con el artículo de indignidad del Código Civil y con el art. 365 del Código Penal, y cita el que coincida con la clase.</span></label></li>
+        </ul>
+
+        <h3>Desheredamiento y colación</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="suc-1207"><span><span class="src">Código Civil</span>El art. 1207 exige que el desheredamiento se ajuste a su título. El apunte no trae las causales. Están en el título del desheredamiento, a continuación del 1207.</span></label></li>
+          <li><label><input type="checkbox" data-id="suc-colacion"><span><span class="src">Código Civil</span>El apunte no usa la palabra colación. La operación que enseña está en los acervos imaginarios, arts. 1185 y 1186. Si la pregunta pide «colación» con ese nombre, el catálogo está en el Código, no en la guía.</span></label></li>
+          <li><label><input type="checkbox" data-id="suc-boetsch"><span><span class="src">Lectura</span>La porción conyugal queda como cita «Porción conyugal, Boetsch». El apunte da por hecho que ya no existe y no desarrolla esa tesis. Si la piden, es esa lectura, no un capítulo de la guía.</span></label></li>
+        </ul>
+
+        <h3>Sellos, testamento y legados</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="suc-sellos"><span><span class="src">Código Civil</span><span class="src">Código Penal</span>De los sellos, el apunte no transcribe el artículo civil. Fija competencia y plazo por el inventario solemne, y la sanción penal en los arts. 270 y 271. El precepto civil hay que leerlo en el Código.</span></label></li>
+          <li><label><input type="checkbox" data-id="suc-extranjero"><span><span class="src">Código Civil</span>El testamento otorgado en el extranjero no tiene, en el apunte, un artículo transcrito. La regla de fondo y la solemnidad ante el agente diplomático o consular están en el Código.</span></label></li>
+          <li><label><input type="checkbox" data-id="suc-inmuebles"><span><span class="src">Código Civil</span>Los legados de inmuebles tienen reglas particulares que el apunte anuncia y no desarrolla una a una. Están en el título de los legados.</span></label></li>
+          <li><label><input type="checkbox" data-id="suc-1163"><span><span class="src">Código Civil</span>Transmisión, sustitución y acrecimiento: el art. 1163 fija el orden y el apunte exige cláusula expresa, pero no transcribe un artículo de definición. Búscalo en ese mismo título.</span></label></li>
+        </ul>
+
+        <h3>Inscripción</h3>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="suc-74"><span><span class="src">Código Tributario</span>El art. 74 impide inscribir inmuebles a nombre de los herederos mientras el SII no acredite el pago del impuesto o la exención. La guía lo enuncia. El texto está en el Código Tributario.</span></label></li>
+        </ul>
+      </section>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var nav = document.getElementById("indice");
+      var toggle = document.querySelector(".index-toggle");
+      var closeBtn = document.querySelector(".index-close");
+      var backdrop = document.querySelector(".backdrop");
+      var narrow = window.matchMedia("(max-width: 960px)");
+      function setOpen(open) {
+        nav.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        backdrop.hidden = !open;
+      }
+      toggle.addEventListener("click", function () { setOpen(!nav.classList.contains("is-open")); });
+      closeBtn.addEventListener("click", function () { setOpen(false); });
+      backdrop.addEventListener("click", function () { setOpen(false); });
+      nav.addEventListener("click", function (event) {
+        if (event.target.closest("a") && narrow.matches) setOpen(false);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setOpen(false);
+      });
+      var storageKey = "guia-repaso:" + document.body.getAttribute("data-guia");
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (error) { saved = {}; }
+      document.querySelectorAll(".checklist input[type='checkbox']").forEach(function (box) {
+        var id = box.getAttribute("data-id");
+        if (saved[id]) box.checked = true;
+        box.addEventListener("change", function () {
+          saved[id] = box.checked;
+          try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (error) {}
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

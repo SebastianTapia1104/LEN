@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejemplo de guía de estudio</title>
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4dccf;
+      --paper: #f7f3ec;
+      --card: #fffdf9;
+      --accent: #6e2e2a;
+      --accent-soft: #f3e6e2;
+      --gold: #8a6a32;
+      --gold-soft: #f6f0e2;
+      --blue-soft: #e7eef3;
+      --ok: #1f4d3a;
+      --ok-soft: #e5f2eb;
+      --warn: #7a4b12;
+      --warn-soft: #f8efdf;
+      --sidebar: 280px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #4d1d1a; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: var(--sidebar) 1fr;
+      min-height: 100vh;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      align-self: start;
+      height: 100vh;
+      overflow: auto;
+      padding: 28px 22px 40px;
+      background: #2a211c;
+      color: #f4efe6;
+    }
+    nav p {
+      margin: 0 0 18px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c8b8a4;
+    }
+    nav ol { margin: 0; padding: 0; list-style: none; }
+    nav li { margin: 0; }
+    nav a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 0;
+      color: #f4efe6;
+      text-decoration: none;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.35;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    nav a:hover { color: #f0d7a4; }
+    nav .sub { padding-left: 14px; color: #d9cbbd; font-size: 13.5px; }
+
+    main { padding: 42px 7vw 80px; max-width: 980px; }
+
+    .kicker {
+      margin: 0 0 8px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 42px;
+      line-height: 1.12;
+      font-weight: 700;
+    }
+    .lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 19px; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .meta li {
+      padding: 6px 10px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 56px 0 14px;
+      padding-top: 8px;
+      font-size: 30px;
+      line-height: 1.2;
+      scroll-margin-top: 16px;
+    }
+    h3 { margin: 28px 0 8px; font-size: 22px; scroll-margin-top: 16px; }
+    p { margin: 0 0 12px; max-width: 72ch; }
+    ul, ol { margin: 0 0 14px; padding-left: 1.25em; }
+    li { margin: 4px 0; }
+    li::marker { color: var(--accent); }
+
+    .note {
+      margin: 28px 0 8px;
+      padding: 12px 14px;
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14.5px;
+    }
+
+    .map {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 8px 0 8px;
+    }
+    .map article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 14px 12px;
+    }
+    .map strong { display: block; margin-bottom: 4px; }
+    .map span {
+      display: block;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14px;
+    }
+
+    .callout {
+      margin: 16px 0;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+    }
+    .callout.law { background: var(--blue-soft); }
+    .callout.warn { background: var(--warn-soft); }
+    .callout.ok { background: var(--ok-soft); }
+    .callout .label {
+      display: block;
+      margin-bottom: 4px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .callout.law .label { color: #1d4a68; }
+    .callout.warn .label { color: var(--warn); }
+    .callout.ok .label { color: var(--ok); }
+    .callout p:last-child { margin-bottom: 0; }
+
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 8px 0 16px;
+    }
+    table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      margin: 0;
+      background: var(--card);
+      font-size: 16px;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    th {
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: #f3eee6;
+    }
+    caption {
+      caption-side: bottom;
+      padding-top: 6px;
+      text-align: left;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+    }
+
+    .flow {
+      margin: 8px 0 16px;
+      padding: 0;
+      list-style: none;
+    }
+    .flow li {
+      position: relative;
+      margin: 0;
+      padding: 12px 14px 12px 58px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .flow li + li { margin-top: 10px; }
+    .flow li::before {
+      content: counter(step);
+      counter-increment: step;
+      position: absolute;
+      left: 14px;
+      top: 12px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14px;
+      line-height: 28px;
+      text-align: center;
+    }
+    .flow { counter-reset: step; }
+    .flow strong { display: block; }
+    .flow span { color: var(--muted); font-size: 16px; }
+
+    .checklist { list-style: none; padding: 0; margin: 0 0 14px; }
+    .checklist li {
+      margin: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-height: 44px;
+      padding: 12px 4px;
+      cursor: pointer;
+    }
+    .checklist input {
+      width: 22px;
+      height: 22px;
+      margin: 2px 0 0;
+      flex: none;
+      accent-color: var(--accent);
+    }
+
+    .index-toggle,
+    .index-close,
+    .backdrop { display: none; }
+
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+    }
+
+    @media (max-width: 960px) {
+      .layout { display: block; }
+      .map { grid-template-columns: 1fr; }
+      main { padding: 28px 18px 96px; max-width: none; }
+      h1 { font-size: 32px; }
+      nav {
+        position: fixed;
+        z-index: 30;
+        top: 0;
+        left: 0;
+        width: min(320px, 88vw);
+        height: 100vh;
+        height: 100dvh;
+        transform: translateX(-105%);
+        transition: transform 0.2s ease;
+        box-shadow: none;
+      }
+      nav.is-open {
+        transform: none;
+        box-shadow: 8px 0 28px rgba(0, 0, 0, 0.28);
+      }
+      .index-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .index-head p { margin: 0; }
+      .index-close {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 12px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+        background: transparent;
+        color: #f4efe6;
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 14px;
+      }
+      .index-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        z-index: 25;
+        right: 16px;
+        bottom: 16px;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 18px;
+        border: 0;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fffdf9;
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 15px;
+        box-shadow: 0 8px 20px rgba(80, 30, 26, 0.28);
+      }
+      .backdrop {
+        position: fixed;
+        z-index: 20;
+        inset: 0;
+        background: rgba(28, 25, 21, 0.45);
+      }
+      .backdrop:not([hidden]) { display: block; }
+    }
+
+    @media print {
+      body { background: white; font-size: 12pt; }
+      .layout { display: block; }
+      nav, .index-toggle, .index-close, .backdrop { display: none !important; }
+      main { max-width: none; padding: 0; }
+      .map { break-inside: avoid; }
+      h2 { break-after: avoid; }
+      .callout, table, .flow li, .checklist li { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body data-guia="ejemplo">
+  <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>
+  <div class="backdrop" hidden></div>
+  <div class="layout">
+    <nav id="indice" aria-label="Índice">
+      <div class="index-head">
+        <p>Ejemplo de guía</p>
+        <button type="button" class="index-close">Cerrar</button>
+      </div>
+      <ol>
+        <li><a href="#portada">Portada</a></li>
+        <li><a href="#mapa">Mapa de la materia</a></li>
+        <li><a href="#alfa">1. Institución Alfa</a></li>
+        <li><a class="sub" href="#alfa-concepto">Concepto y fundamento</a></li>
+        <li><a class="sub" href="#alfa-comparacion">Comparación</a></li>
+        <li><a href="#beta">2. Figura Beta</a></li>
+        <li><a class="sub" href="#beta-tramite">Esquema del trámite</a></li>
+        <li><a href="#gamma">3. Régimen Gamma</a></li>
+        <li><a href="#sintesis">Cuadro de síntesis</a></li>
+        <li><a href="#repaso">Lista de repaso</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <header id="portada">
+        <p class="kicker">Guía de estudio · texto de muestra</p>
+        <h1>Derecho de Ejemplo</h1>
+        <p class="lede">Esta página no tiene materia real. Muestra cómo se verá cada guía: índice fijo, secciones, recuadros, tablas y un esquema de trámite.</p>
+        <ul class="meta">
+          <li>Asignatura genérica</li>
+          <li>Fuente: Apunte de muestra</li>
+          <li>Uso: preparación de examen</li>
+        </ul>
+      </header>
+
+      <p class="note">Los nombres (Alfa, Beta, Gamma) y los párrafos son de relleno. En las guías reales, cada título saldrá de los apuntes y el texto cubrirá la materia de esa sección.</p>
+
+      <section id="mapa">
+        <h2>Mapa de la materia</h2>
+        <div class="map">
+          <article>
+            <strong>1. Institución Alfa</strong>
+            <span>Concepto, requisitos y diferencia con la figura vecina.</span>
+          </article>
+          <article>
+            <strong>2. Figura Beta</strong>
+            <span>Etapas del trámite y plazos de muestra.</span>
+          </article>
+          <article>
+            <strong>3. Régimen Gamma</strong>
+            <span>Efectos, excepciones y puntos finos.</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="alfa">
+        <h2>1. Institución Alfa</h2>
+
+        <h3 id="alfa-concepto">Concepto y fundamento</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>La institución Alfa ordena una situación tipo cuando concurren tres requisitos. Sin uno de ellos, el régimen no se aplica y corresponde mirar la figura vecina.</p>
+        </div>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae nibh a nunc facilisis, vitae pretium massa dignissim. El desarrollo de la sección explica el fundamento, los requisitos y el efecto principal, en ese orden.</p>
+        <ul>
+          <li><strong>Requisito uno.</strong> Lorem ipsum dolor sit amet, consectetur adipiscing elit.</li>
+          <li><strong>Requisito dos.</strong> Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</li>
+          <li><strong>Requisito tres.</strong> Ut enim ad minim veniam, quis nostrud exercitation ullamco.</li>
+        </ul>
+
+        <div class="callout law">
+          <span class="label">Base normativa de muestra</span>
+          <p>Art. 00. Texto ilustrativo del precepto, solo para ver cómo se destaca un artículo dentro de la sección. No corresponde a ninguna norma real.</p>
+        </div>
+
+        <h3 id="alfa-comparacion">Comparación</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Tabla de muestra para distinciones que en el examen se preguntan juntas.</caption>
+          <thead>
+            <tr>
+              <th>Criterio</th>
+              <th>Institución Alfa</th>
+              <th>Figura vecina</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Origen</td>
+              <td>Acuerdo de las partes</td>
+              <td>Disposición de la ley</td>
+            </tr>
+            <tr>
+              <td>Efecto</td>
+              <td>Crea una obligación nueva</td>
+              <td>Modifica una obligación existente</td>
+            </tr>
+            <tr>
+              <td>Plazo de muestra</td>
+              <td>30 días</td>
+              <td>15 días</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>Alfa exige los tres requisitos. La figura vecina se parece en el nombre, pero nace por la ley y no crea una obligación nueva.</p>
+        </div>
+      </section>
+
+      <section id="beta">
+        <h2>2. Figura Beta</h2>
+        <p>Cuando la materia es un procedimiento, la guía lo ordena por etapas en lugar de dejarlo en un párrafo corrido.</p>
+
+        <h3 id="beta-tramite">Esquema del trámite</h3>
+        <ol class="flow">
+          <li>
+            <strong>Inicio</strong>
+            <span>Presentación de la solicitud. Lorem ipsum dolor sit amet.</span>
+          </li>
+          <li>
+            <strong>Traslado</strong>
+            <span>La contraparte tiene un plazo de muestra para responder.</span>
+          </li>
+          <li>
+            <strong>Prueba</strong>
+            <span>Solo si hay hechos controvertidos. Sed do eiusmod tempor.</span>
+          </li>
+          <li>
+            <strong>Resolución</strong>
+            <span>El tribunal acoge o rechaza. Ut enim ad minim veniam.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="gamma">
+        <h2>3. Régimen Gamma</h2>
+        <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+        <div class="callout ok">
+          <span class="label">Para el examen</span>
+          <p>Si preguntan por Gamma, partir por el efecto principal, luego la excepción y al final el plazo. Ese es el orden en que esta sección está armada.</p>
+        </div>
+        <ol>
+          <li><strong>Efecto principal.</strong> Lorem ipsum dolor sit amet.</li>
+          <li><strong>Excepción.</strong> Consectetur adipiscing elit, sed do eiusmod tempor.</li>
+          <li><strong>Plazo.</strong> Quis nostrud exercitation ullamco laboris nisi.</li>
+        </ol>
+      </section>
+
+      <section id="sintesis">
+        <h2>Cuadro de síntesis</h2>
+        <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Bloque</th>
+              <th>Qué hay que poder explicar</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Institución Alfa</td>
+              <td>Tres requisitos y diferencia con la figura vecina.</td>
+            </tr>
+            <tr>
+              <td>Figura Beta</td>
+              <td>Cuatro etapas del trámite, en orden.</td>
+            </tr>
+            <tr>
+              <td>Régimen Gamma</td>
+              <td>Efecto, excepción y plazo.</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+      <section id="repaso">
+        <h2>Lista de repaso</h2>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="alfa-requisitos"><span>Definir Alfa sin mirar el apunte y enumerar sus tres requisitos.</span></label></li>
+          <li><label><input type="checkbox" data-id="alfa-tabla"><span>Completar de memoria la tabla Alfa / figura vecina.</span></label></li>
+          <li><label><input type="checkbox" data-id="beta-tramite"><span>Reconstruir el trámite de Beta en el orden del esquema.</span></label></li>
+          <li><label><input type="checkbox" data-id="gamma-orden"><span>Explicar Gamma partiendo por el efecto y cerrando con el plazo.</span></label></li>
+        </ul>
+      </section>
+
+      <footer>Ejemplo de formato. El contenido es de relleno y no corresponde a ninguna asignatura.</footer>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var nav = document.getElementById("indice");
+      var toggle = document.querySelector(".index-toggle");
+      var closeBtn = document.querySelector(".index-close");
+      var backdrop = document.querySelector(".backdrop");
+      var narrow = window.matchMedia("(max-width: 960px)");
+
+      function setOpen(open) {
+        nav.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        backdrop.hidden = !open;
+      }
+
+      toggle.addEventListener("click", function () {
+        setOpen(!nav.classList.contains("is-open"));
+      });
+      closeBtn.addEventListener("click", function () { setOpen(false); });
+      backdrop.addEventListener("click", function () { setOpen(false); });
+      nav.addEventListener("click", function (event) {
+        if (event.target.closest("a") && narrow.matches) setOpen(false);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setOpen(false);
+      });
+
+      var storageKey = "guia-repaso:" + (document.body.getAttribute("data-guia") || document.title);
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (error) { saved = {}; }
+      document.querySelectorAll(".checklist input[type='checkbox']").forEach(function (box) {
+        var id = box.getAttribute("data-id");
+        if (saved[id]) box.checked = true;
+        box.addEventListener("change", function () {
+          saved[id] = box.checked;
+          try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (error) {}
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
