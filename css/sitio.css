@@ -1,0 +1,204 @@
+/* Barra común del sitio. Las guías conservan su propio estilo. */
+.sitio-bar {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 18px;
+  padding: 10px 18px;
+  background: #1c1613;
+  color: #f4efe6;
+  font-family: "Segoe UI", Calibri, sans-serif;
+  font-size: 15px;
+}
+.sitio-marca {
+  color: #f0d7a4;
+  font-weight: 700;
+  text-decoration: none;
+  letter-spacing: 0.04em;
+  margin-right: auto;
+}
+.sitio-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 14px;
+}
+.sitio-links a,
+.sitio-links summary {
+  color: #f4efe6;
+  text-decoration: none;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  cursor: pointer;
+}
+.sitio-links a:hover,
+.sitio-links summary:hover { color: #f0d7a4; }
+.sitio-links a[aria-current="page"] {
+  color: #f0d7a4;
+  box-shadow: inset 0 -2px 0 #f0d7a4;
+}
+.sitio-links details { position: relative; }
+.sitio-links summary { list-style: none; }
+.sitio-links summary::-webkit-details-marker { display: none; }
+.sitio-sub {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  min-width: 220px;
+  padding: 8px;
+  background: #2a211c;
+  border-radius: 8px;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.28);
+  display: flex;
+  flex-direction: column;
+}
+.sitio-sub a { padding: 0 8px; }
+.sitio-menu { display: none; }
+
+.explica {
+  margin: 0 0 14px;
+  padding: 12px 14px;
+  background: #f6f0e2;
+  border-left: 4px solid #8a6a32;
+  border-radius: 0 8px 8px 0;
+}
+.explica strong {
+  display: block;
+  margin-bottom: 4px;
+  font-family: "Segoe UI", Calibri, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #7a4b12;
+}
+
+@media (max-width: 720px) {
+  .sitio-menu {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 44px;
+    min-height: 44px;
+    padding: 0 14px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    background: transparent;
+    color: #f4efe6;
+    font: inherit;
+  }
+  .sitio-links { display: none; width: 100%; flex-direction: column; align-items: stretch; }
+  .sitio-bar.is-open .sitio-links { display: flex; }
+  .sitio-sub { position: static; box-shadow: none; padding-left: 12px; }
+}
+
+/* Portada del sitio */
+.portal {
+  min-height: 100vh;
+  margin: 0;
+  background: #f7f3ec;
+  color: #1c1915;
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+}
+.portal main { max-width: 980px; margin: 0 auto; padding: 36px 20px 72px; }
+.portal h1 { font-size: 42px; line-height: 1.1; margin: 12px 0; }
+.portal .lede { font-size: 19px; color: #5c564c; max-width: 62ch; }
+.portal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 14px;
+  margin-top: 28px;
+}
+.portal-grid a.card {
+  display: block;
+  padding: 18px 16px 16px;
+  background: #fffdf9;
+  border: 1px solid #e4dccf;
+  border-top: 4px solid #6e2e2a;
+  border-radius: 8px;
+  color: inherit;
+  text-decoration: none;
+}
+.portal-grid a.card:hover { border-color: #6e2e2a; }
+.portal-grid strong { display: block; font-size: 22px; margin-bottom: 6px; }
+.portal-grid span { color: #5c564c; font-family: "Segoe UI", Calibri, sans-serif; font-size: 15px; }
+.kicker {
+  font-family: "Segoe UI", Calibri, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #6e2e2a;
+}
+
+/* Cuestionario */
+.quiz {
+  min-height: 100vh;
+  margin: 0;
+  background: #f7f3ec;
+  color: #1c1915;
+  font-family: Georgia, "Iowan Old Style", Palatino, serif;
+}
+.quiz main { max-width: 760px; margin: 0 auto; padding: 28px 18px 80px; }
+.quiz h1 { font-size: 36px; margin: 8px 0 12px; }
+.quiz form, .quiz .panel {
+  background: #fffdf9;
+  border: 1px solid #e4dccf;
+  border-radius: 10px;
+  padding: 18px;
+}
+.quiz label.campo { display: block; margin: 0 0 14px; font-family: "Segoe UI", Calibri, sans-serif; }
+.quiz select, .quiz button.principal {
+  font: inherit;
+  font-family: "Segoe UI", Calibri, sans-serif;
+  font-size: 16px;
+}
+.quiz select {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  min-height: 44px;
+  padding: 8px 10px;
+  border: 1px solid #e4dccf;
+  border-radius: 8px;
+  background: white;
+}
+.quiz button.principal {
+  min-height: 44px;
+  padding: 0 18px;
+  border: 0;
+  border-radius: 999px;
+  background: #6e2e2a;
+  color: #fffdf9;
+  cursor: pointer;
+}
+.quiz .opcion {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  min-height: 44px;
+  margin: 8px 0;
+  padding: 10px 12px;
+  border: 1px solid #e4dccf;
+  border-radius: 8px;
+  background: white;
+  cursor: pointer;
+}
+.quiz .opcion.buena { border-color: #1f4d3a; background: #e5f2eb; }
+.quiz .opcion.mala { border-color: #6e2e2a; background: #f3e6e2; }
+.quiz .meta-quiz {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 0 0 12px;
+  font-family: "Segoe UI", Calibri, sans-serif;
+}
+.quiz .explicacion {
+  margin-top: 12px;
+  padding: 12px 14px;
+  background: #f6f0e2;
+  border-left: 4px solid #8a6a32;
+}
+.oculto { display: none; }

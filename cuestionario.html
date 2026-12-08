@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Cuestionario</title>
+  <link rel="stylesheet" href="css/sitio.css">
+</head>
+<body class="quiz">
+  <header class="sitio-bar">
+    <a class="sitio-marca" href="index.html">Estudio</a>
+    <button type="button" class="sitio-menu" aria-expanded="false" aria-controls="sitio-links">Menú</button>
+    <nav class="sitio-links" id="sitio-links" aria-label="Sitio">
+      <a href="index.html">Inicio</a>
+      <details>
+        <summary>Guías</summary>
+        <div class="sitio-sub">
+          <a href="estudio/civil.html">Civil IV</a>
+          <a href="estudio/economico.html">Derecho económico</a>
+          <a href="estudio/penal.html">Penal parte especial</a>
+          <a href="estudio/procesal.html">Derecho procesal</a>
+          <a href="estudio/sucesorio.html">Derecho sucesorio</a>
+        </div>
+      </details>
+      <a href="cuestionario.html">Cuestionario</a>
+      <a href="Punteo%20-%20revisar%20fuera%20de%20las%20guias.html">Punteo</a>
+    </nav>
+  </header>
+  <main>
+    <p class="kicker">Práctica</p>
+    <h1>Cuestionario</h1>
+    <section id="configurar">
+      <form class="panel" id="formulario">
+        <label class="campo">Asignatura
+          <select id="asignatura" required>
+            <option value="civil">Civil IV</option>
+            <option value="economico">Derecho económico</option>
+            <option value="penal">Penal parte especial</option>
+            <option value="procesal">Derecho procesal</option>
+            <option value="sucesorio">Derecho sucesorio</option>
+          </select>
+        </label>
+        <label class="campo">Cantidad de preguntas
+          <select id="cantidad">
+            <option value="10">10</option>
+            <option value="15">15</option>
+            <option value="20" selected>20</option>
+            <option value="30">30</option>
+            <option value="40">40</option>
+            <option value="60">60</option>
+            <option value="0">Todas las del banco</option>
+          </select>
+        </label>
+        <label class="campo">Tiempo
+          <select id="tiempo">
+            <option value="0">Sin tiempo</option>
+            <option value="5">5 minutos</option>
+            <option value="10">10 minutos</option>
+            <option value="15">15 minutos</option>
+            <option value="20">20 minutos</option>
+            <option value="30">30 minutos</option>
+          </select>
+        </label>
+        <button class="principal" type="submit">Empezar</button>
+        <p id="aviso" class="lede"></p>
+      </form>
+    </section>
+    <section id="prueba" class="oculto">
+      <div class="meta-quiz">
+        <span id="progreso"></span>
+        <span id="reloj"></span>
+      </div>
+      <div class="panel">
+        <p id="tema" class="kicker"></p>
+        <h2 id="enunciado"></h2>
+        <div id="opciones"></div>
+        <button class="principal" type="button" id="siguiente">Siguiente</button>
+      </div>
+    </section>
+    <section id="resultado" class="oculto">
+      <div class="panel">
+        <h2 id="puntaje"></h2>
+        <p id="detalle"></p>
+        <div id="revision"></div>
+        <p><button class="principal" type="button" id="otra">Otro cuestionario</button></p>
+      </div>
+    </section>
+  </main>
+  <script src="js/nav.js"></script>
+  <script src="js/cuestionario.js"></script>
+</body>
+</html>

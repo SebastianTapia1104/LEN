@@ -4,6 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Punteo · revisar fuera de las guías</title>
+  <link rel="stylesheet" href="css/sitio.css">
   <style>
     :root {
       --ink: #1c1915;
@@ -111,6 +112,25 @@
   </style>
 </head>
 <body data-guia="punteo-fuera">
+  <header class="sitio-bar">
+    <a class="sitio-marca" href="index.html">Estudio</a>
+    <button type="button" class="sitio-menu" aria-expanded="false" aria-controls="sitio-links">Menú</button>
+    <nav class="sitio-links" id="sitio-links" aria-label="Sitio">
+      <a href="index.html">Inicio</a>
+      <details>
+        <summary>Guías</summary>
+        <div class="sitio-sub">
+          <a href="estudio/civil.html">Civil IV</a>
+          <a href="estudio/economico.html">Derecho económico</a>
+          <a href="estudio/penal.html">Penal parte especial</a>
+          <a href="estudio/procesal.html">Derecho procesal</a>
+          <a href="estudio/sucesorio.html">Derecho sucesorio</a>
+        </div>
+      </details>
+      <a href="cuestionario.html">Cuestionario</a>
+      <a href="Punteo%20-%20revisar%20fuera%20de%20las%20guias.html">Punteo</a>
+    </nav>
+  </header>
   <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>
   <div class="backdrop" hidden></div>
   <div class="layout">
@@ -307,5 +327,6 @@
       });
     })();
   </script>
+  <script src="js/nav.js"></script>
 </body>
 </html>

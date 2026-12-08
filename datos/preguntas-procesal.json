@@ -1,0 +1,782 @@
+[
+  {
+    "id": "procesal-001",
+    "tema": "Mapa",
+    "enunciado": "El curso de procesal que resume la guía trata:",
+    "opciones": [
+      "Cinco instituciones: prejudiciales, ordinario, incidentes, sumario y árbitros.",
+      "Un solo juicio, el ejecutivo.",
+      "Solo el recurso de casación.",
+      "La sucesión por causa de muerte."
+    ],
+    "correcta": 0,
+    "explicacion": "El párrafo de comprensión lo dice: no es un solo juicio."
+  },
+  {
+    "id": "procesal-002",
+    "tema": "Prejudiciales",
+    "enunciado": "Las medidas prejudiciales:",
+    "opciones": [
+      "Preparan la entrada al juicio o evitan que el derecho se evapore. No son el juicio.",
+      "Reemplazan la sentencia definitiva.",
+      "Solo existen en el arbitraje.",
+      "Se decretan después de la sentencia."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la guía: exhibir un documento es preparatorio; pedir que no se venda el bien es precautorio."
+  },
+  {
+    "id": "procesal-003",
+    "tema": "Prejudiciales",
+    "enunciado": "Si no se demanda en el plazo, la medida precautoria:",
+    "opciones": [
+      "Cae.",
+      "Se convierte en sentencia.",
+      "Pasa a ser un incidente.",
+      "Queda como embargo permanente."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra el párrafo de comprensión de las prejudiciales."
+  },
+  {
+    "id": "procesal-004",
+    "tema": "Art. 273",
+    "enunciado": "El titular de la medida prejudicial preparatoria es, por regla:",
+    "opciones": [
+      "El que pretende demandar.",
+      "Cualquier tercero.",
+      "El juez, de oficio.",
+      "El árbitro ya nombrado."
+    ],
+    "correcta": 0,
+    "explicacion": "La excepción que marca el apunte es el reconocimiento de firma, que el art. 288 abre a quien teme ser demandado."
+  },
+  {
+    "id": "procesal-005",
+    "tema": "Art. 273",
+    "enunciado": "Los números 1 a 4 del art. 273 exigen, además del art. 287:",
+    "opciones": [
+      "Decir por qué la medida es necesaria para entrar en el juicio.",
+      "Acompañar la sentencia definitiva.",
+      "Probar que ya se contestó la demanda.",
+      "Un compromiso arbitral."
+    ],
+    "correcta": 0,
+    "explicacion": "El número 5 se decreta en todo caso y no exige esa justificación."
+  },
+  {
+    "id": "procesal-006",
+    "tema": "Declaración",
+    "enunciado": "La declaración jurada del art. 273 n.° 1 sirve para:",
+    "opciones": [
+      "Indagar capacidad, personería y domicilio, y así individualizar al demandado.",
+      "Probar el fondo del juicio.",
+      "Embargar antes de demandar.",
+      "Nombrar árbitro."
+    ],
+    "correcta": 0,
+    "explicacion": "Si falta la individualización, caben dilatorias del art. 303."
+  },
+  {
+    "id": "procesal-007",
+    "tema": "Documentos",
+    "enunciado": "La exhibición de documentos del art. 273 n.° 3:",
+    "opciones": [
+      "Se dirige solo contra el futuro demandado. La lista de instrumentos no es cerrada.",
+      "Obliga a cualquier tercero a mostrar su correspondencia.",
+      "Incluye secretos sin autorización.",
+      "Reemplaza la prueba testimonial del juicio."
+    ],
+    "correcta": 0,
+    "explicacion": "Los públicos se exhiben de forma irrestricta. Los privados pueden limitarse. No caben secretos ni correspondencia de terceros sin autorización."
+  },
+  {
+    "id": "procesal-008",
+    "tema": "Libros",
+    "enunciado": "La exhibición de libros del art. 273 n.° 4:",
+    "opciones": [
+      "Deroga el secreto de la contabilidad solo en lo pedido, y se hace donde se llevan los libros.",
+      "Permite revisar toda la contabilidad sin límite.",
+      "Se dirige contra cualquier tercero.",
+      "Es un acto del juicio ordinario ya iniciado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 43 del Código de Comercio reserva el reconocimiento a los jueces de comercio."
+  },
+  {
+    "id": "procesal-009",
+    "tema": "Firma",
+    "enunciado": "El reconocimiento jurado de firma del art. 273 n.° 5:",
+    "opciones": [
+      "Recae solo sobre instrumentos privados y se decreta en todo caso.",
+      "Sirve para las escrituras públicas, que no hacen prueba.",
+      "Exige justificar que es necesaria para entrar al juicio.",
+      "Solo lo pide el futuro demandante."
+    ],
+    "correcta": 0,
+    "explicacion": "El público ya hace plena prueba. También lo pide quien teme ser demandado, art. 288."
+  },
+  {
+    "id": "procesal-010",
+    "tema": "Art. 254",
+    "enunciado": "Los requisitos del art. 254 CPC son los de:",
+    "opciones": [
+      "La demanda.",
+      "La sentencia de segunda instancia.",
+      "El compromiso arbitral.",
+      "El inventario solemne."
+    ],
+    "correcta": 0,
+    "explicacion": "Acompañar documentos es facultativo, art. 255. Antes era carga."
+  },
+  {
+    "id": "procesal-011",
+    "tema": "Art. 256",
+    "enunciado": "Si faltan las tres primeras menciones del art. 254, el juez:",
+    "opciones": [
+      "Puede no dar curso a la demanda de oficio.",
+      "Debe igualmente tramitarla hasta la sentencia.",
+      "La convierte en sumario.",
+      "Nombra un árbitro."
+    ],
+    "correcta": 0,
+    "explicacion": "Si igual le dio curso, cabe la excepción dilatoria correspondiente."
+  },
+  {
+    "id": "procesal-012",
+    "tema": "Plazo",
+    "enunciado": "Si el demandado está en el territorio del tribunal, el plazo ordinario para contestar es de:",
+    "opciones": [
+      "18 días.",
+      "6 días.",
+      "3 días.",
+      "40 días."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía pide no acortar ese plazo a los 6 de la réplica."
+  },
+  {
+    "id": "procesal-013",
+    "tema": "Réplica",
+    "enunciado": "El plazo de 6 días que la guía contrapone a los 18 es el de:",
+    "opciones": [
+      "La réplica.",
+      "La contestación ordinaria.",
+      "La posesión efectiva.",
+      "El compromiso."
+    ],
+    "correcta": 0,
+    "explicacion": "Son plazos distintos del mismo procedimiento. Confundirlos cambia el emplazamiento."
+  },
+  {
+    "id": "procesal-014",
+    "tema": "Efectos de la demanda",
+    "enunciado": "La sola interposición de la demanda:",
+    "opciones": [
+      "Abre la instancia y el juez debe conocer, so pena de denegación de justicia.",
+      "Transfiere el dominio.",
+      "Prorroga siempre la competencia territorial, aunque la ley la prohíba.",
+      "Extingue las medidas precautorias."
+    ],
+    "correcta": 0,
+    "explicacion": "También puede producir efectos de fondo, como los alimentos desde la presentación."
+  },
+  {
+    "id": "procesal-015",
+    "tema": "Prórroga",
+    "enunciado": "La demanda prorroga tácitamente la competencia:",
+    "opciones": [
+      "Cuando la prórroga procede. El territorio es el único factor prorrogable.",
+      "Siempre, incluso si la ley la prohíbe.",
+      "Solo en el arbitraje forzoso.",
+      "Nunca."
+    ],
+    "correcta": 0,
+    "explicacion": "Queda fijada respecto del actor, art. 187 n.° 1 del COT."
+  },
+  {
+    "id": "procesal-016",
+    "tema": "Documentos de la demanda",
+    "enunciado": "Acompañar documentos con la demanda:",
+    "opciones": [
+      "Es facultativo, art. 255.",
+      "Es un requisito de existencia de la demanda.",
+      "Reemplaza las menciones del art. 254.",
+      "Solo procede en el sumario."
+    ],
+    "correcta": 0,
+    "explicacion": "Antes era carga. El apunte marca el cambio."
+  },
+  {
+    "id": "procesal-017",
+    "tema": "Dilatoria",
+    "enunciado": "Si la demanda es vaga o ininteligible y el juez igual le dio curso:",
+    "opciones": [
+      "Cabe la excepción dilatoria por defectos del art. 254.",
+      "La demanda queda saneada para siempre.",
+      "Hay que pedir nulidad de la sentencia.",
+      "Se pasa a arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "El juez ya pudo rechazar de oficio las dos primeras menciones. Si no lo hizo, la excepción sigue abierta."
+  },
+  {
+    "id": "procesal-018",
+    "tema": "Reconvención",
+    "enunciado": "La reconvención se deduce:",
+    "opciones": [
+      "En el mismo escrito de contestación, con los requisitos del art. 254.",
+      "En un juicio nuevo, después de la sentencia.",
+      "Solo ante el árbitro arbitrador.",
+      "En la dúplica, sin requisitos."
+    ],
+    "correcta": 0,
+    "explicacion": "Puede ampliarse o rectificarse como el art. 261, según el art. 314."
+  },
+  {
+    "id": "procesal-019",
+    "tema": "Conciliación",
+    "enunciado": "En el orden del ordinario que da la guía, la conciliación va:",
+    "opciones": [
+      "Después de réplica y dúplica, si corresponde, y antes de la prueba.",
+      "Antes de la demanda.",
+      "Después de la sentencia.",
+      "Solo en las prejudiciales."
+    ],
+    "correcta": 0,
+    "explicacion": "El orden es demanda, emplazamiento, contestación, réplica, dúplica, conciliación, prueba y sentencia."
+  },
+  {
+    "id": "procesal-020",
+    "tema": "Supletorio",
+    "enunciado": "El juicio ordinario de mayor cuantía es:",
+    "opciones": [
+      "El procedimiento escrito y supletorio cuando la ley no manda otro y la cuantía es alta.",
+      "El juicio del art. 680.",
+      "Un procedimiento oral.",
+      "Un incidente."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo llama largo y supletorio."
+  },
+  {
+    "id": "procesal-021",
+    "tema": "Incidentes",
+    "enunciado": "Un incidente es:",
+    "opciones": [
+      "Una cuestión accesoria, con pronunciamiento propio, dentro de un juicio que ya existe.",
+      "Una demanda nueva.",
+      "Un recurso de casación.",
+      "Una medida prejudicial previa."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la guía es discutir una notificación mientras corre el juicio principal."
+  },
+  {
+    "id": "procesal-022",
+    "tema": "Art. 83",
+    "enunciado": "El art. 83 impide pedir la nulidad a quien:",
+    "opciones": [
+      "Causó el vicio o lo consintió.",
+      "Es el demandante.",
+      "Tiene domicilio en el territorio.",
+      "Pidió una medida prejudicial."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo usa para separar el incidente de un recurso indiscriminado."
+  },
+  {
+    "id": "procesal-023",
+    "tema": "Nulidad procesal",
+    "enunciado": "La nulidad procesal, en esa sección, no es:",
+    "opciones": [
+      "Una demanda nueva ni el recurso de casación.",
+      "Un incidente.",
+      "Una cuestión accesoria.",
+      "Algo que puede discutir una notificación."
+    ],
+    "correcta": 0,
+    "explicacion": "Sigue siendo incidental. El art. 83 pone el límite de quien causó o consintió el vicio."
+  },
+  {
+    "id": "procesal-024",
+    "tema": "Sumario",
+    "enunciado": "El juicio sumario es más corto porque:",
+    "opciones": [
+      "La ley quiere rapidez o el asunto está en la lista del art. 680.",
+      "Todo juicio breve es sumario aunque no esté en ese artículo.",
+      "Reemplaza al ordinario en cualquier cuantía.",
+      "Es el arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "No todo juicio breve es sumario: tiene que entrar por el art. 680."
+  },
+  {
+    "id": "procesal-025",
+    "tema": "Art. 681",
+    "enunciado": "La substitución del procedimiento del art. 681:",
+    "opciones": [
+      "Permite cambiar de procedimiento solo en los casos que la norma dice.",
+      "Autoriza a las partes a elegir cualquier trámite.",
+      "Convierte todo ordinario en arbitral.",
+      "Deroga el art. 680."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice en el párrafo de comprensión del sumario."
+  },
+  {
+    "id": "procesal-026",
+    "tema": "Honorarios",
+    "enunciado": "El cobro de honorarios que el apunte incluye:",
+    "opciones": [
+      "Va por el sumario, con las excepciones que el mismo artículo señala.",
+      "Va siempre por el ordinario de mayor cuantía.",
+      "Es una medida prejudicial.",
+      "Es un incidente de nulidad."
+    ],
+    "correcta": 0,
+    "explicacion": "Es el ejemplo de la guía para el art. 680."
+  },
+  {
+    "id": "procesal-027",
+    "tema": "Árbitro",
+    "enunciado": "El árbitro tiene:",
+    "opciones": [
+      "Jurisdicción, pero no imperio para hacer cumplir por la fuerza.",
+      "Imperio igual que el juzgado permanente.",
+      "Solo facultad de mediar, sin jurisdicción.",
+      "Competencia para dictar la posesión efectiva."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo es el árbitro de derecho pactado por dos socios."
+  },
+  {
+    "id": "procesal-028",
+    "tema": "Art. 242 COT",
+    "enunciado": "El compromiso, si muere una de las partes:",
+    "opciones": [
+      "No muere con ella. El art. 242 del COT cita a los herederos.",
+      "Se extingue siempre.",
+      "Pasa al juicio ordinario de oficio.",
+      "Se convierte en cláusula compromisoria nueva."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dice el párrafo de comprensión de los tribunales arbitrales."
+  },
+  {
+    "id": "procesal-029",
+    "tema": "Clases de árbitro",
+    "enunciado": "Un árbitro de derecho falla:",
+    "opciones": [
+      "Conforme a la ley.",
+      "Solo en conciencia, sin ley.",
+      "Como amigable componedor y como juez de derecho a la vez, siempre.",
+      "Sin aceptar el cargo."
+    ],
+    "correcta": 0,
+    "explicacion": "El arbitrador falla en conciencia. El mixto combina los dos regímenes según lo pactado. La guía separa las clases."
+  },
+  {
+    "id": "procesal-030",
+    "tema": "Cláusula y compromiso",
+    "enunciado": "La cláusula compromisoria y el compromiso se distinguen porque:",
+    "opciones": [
+      "La cláusula es el pacto de someterse a árbitros; el compromiso precisa el encargo ya concreto.",
+      "Son el mismo escrito.",
+      "El compromiso se otorga antes de que exista conflicto y la cláusula después de la sentencia.",
+      "Ninguno cita a los herederos."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía tiene secciones distintas para cada uno."
+  },
+  {
+    "id": "procesal-031",
+    "tema": "Materias",
+    "enunciado": "No toda materia puede ir a arbitraje. El apunte:",
+    "opciones": [
+      "Distingue materias que pueden, deben o no pueden someterse.",
+      "Permite arbitrar cualquier causa criminal.",
+      "Obliga a arbitrar los alimentos.",
+      "Prohíbe todo arbitraje de contrato."
+    ],
+    "correcta": 0,
+    "explicacion": "La sección de materias existe precisamente para ese corte."
+  },
+  {
+    "id": "procesal-032",
+    "tema": "Nombramiento",
+    "enunciado": "Si las partes no logran nombrar árbitro, el apunte:",
+    "opciones": [
+      "Prevé un nombramiento judicial, y el árbitro debe aceptar.",
+      "Da por formado el tribunal con el solo pacto.",
+      "Pasa el juicio al sumario.",
+      "Extingue la cláusula."
+    ],
+    "correcta": 0,
+    "explicacion": "Hay una sección propia de nombramiento y aceptación."
+  },
+  {
+    "id": "procesal-033",
+    "tema": "Competencia arbitral",
+    "enunciado": "La falta de imperio del árbitro significa que:",
+    "opciones": [
+      "Para hacer cumplir por la fuerza necesita el auxilio del tribunal ordinario.",
+      "No puede dictar sentencia.",
+      "Su sentencia no existe.",
+      "El compromiso es nulo."
+    ],
+    "correcta": 0,
+    "explicacion": "Jurisdicción e imperio no se confunden. La guía lo dice en el ejemplo de los socios."
+  },
+  {
+    "id": "procesal-034",
+    "tema": "Recursos arbitrales",
+    "enunciado": "Los recursos contra la sentencia arbitral:",
+    "opciones": [
+      "Dependen de la clase de árbitro y de lo que la ley reserva.",
+      "Son siempre los mismos del ordinario, sin excepción.",
+      "No existen.",
+      "Solo procede la queja."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía tiene una sección de discusiones y recursos. No se inventa un régimen único."
+  },
+  {
+    "id": "procesal-035",
+    "tema": "Prohibiciones",
+    "enunciado": "La capacidad para ser árbitro:",
+    "opciones": [
+      "Tiene prohibiciones propias. No basta ser abogado.",
+      "Es la misma que la del testigo en todo caso.",
+      "La tiene cualquier parte del juicio.",
+      "Se hereda."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa capacidad y prohibiciones del nombramiento."
+  },
+  {
+    "id": "procesal-036",
+    "tema": "Precautorias",
+    "enunciado": "Pedir que no se venda el bien mientras se prepara la demanda es:",
+    "opciones": [
+      "Una medida precautoria, no preparatoria.",
+      "Una preparatoria del art. 273 n.° 5.",
+      "La contestación de la demanda.",
+      "Un incidente del art. 83."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía contrapone exhibir un documento, que es preparatorio, con retener el bien, que es precautorio."
+  },
+  {
+    "id": "procesal-037",
+    "tema": "Probatorias",
+    "enunciado": "Las medidas prejudiciales probatorias:",
+    "opciones": [
+      "Aseguran una prueba que podría perderse, y no son todavía el término probatorio del juicio.",
+      "Reemplazan la sentencia.",
+      "Solo existen en el sumario.",
+      "Son el compromiso."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que hay preparatorias, precautorias y probatorias, cada una con sus artículos."
+  },
+  {
+    "id": "procesal-038",
+    "tema": "Art. 288",
+    "enunciado": "El art. 288 permite pedir el reconocimiento de firma a:",
+    "opciones": [
+      "Quien teme ser demandado.",
+      "Solo al juez.",
+      "El albacea.",
+      "Cualquier heredero."
+    ],
+    "correcta": 0,
+    "explicacion": "Es la excepción al titular «el que pretende demandar»."
+  },
+  {
+    "id": "procesal-039",
+    "tema": "Art. 62",
+    "enunciado": "El reconocimiento de firma se hace:",
+    "opciones": [
+      "Con citación personal, día y hora, y el juramento del art. 62.",
+      "Por correo electrónico, sin juramento.",
+      "En la sentencia definitiva.",
+      "Ante el árbitro arbitrador."
+    ],
+    "correcta": 0,
+    "explicacion": "El citado puede reconocer, no concurrir o negar."
+  },
+  {
+    "id": "procesal-040",
+    "tema": "Copia",
+    "enunciado": "Si el actor pide copia de los documentos exhibidos:",
+    "opciones": [
+      "El art. 283 permite dejar copia de las piezas o de la parte conducente.",
+      "Está prohibido.",
+      "Solo procede en el sumario.",
+      "Reemplaza la demanda."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice al explicar los documentos y los libros."
+  },
+  {
+    "id": "procesal-041",
+    "tema": "Cuantía",
+    "enunciado": "El ordinario de mayor cuantía se usa cuando:",
+    "opciones": [
+      "La cuantía es alta y la ley no manda otro procedimiento.",
+      "El art. 680 incluye el asunto.",
+      "Hay cláusula compromisoria.",
+      "Se pide una medida prejudicial."
+    ],
+    "correcta": 0,
+    "explicacion": "Si la ley manda sumario, no se elige el ordinario por ser más largo."
+  },
+  {
+    "id": "procesal-042",
+    "tema": "Emplazamiento",
+    "enunciado": "El emplazamiento, en el orden de la guía, va:",
+    "opciones": [
+      "Después de la demanda y antes de la contestación.",
+      "Después de la prueba.",
+      "Antes de existir tribunal.",
+      "Solo en el arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "Sin emplazamiento no corre el plazo para contestar."
+  },
+  {
+    "id": "procesal-043",
+    "tema": "Dúplica",
+    "enunciado": "La dúplica es la respuesta:",
+    "opciones": [
+      "Del demandado a la réplica.",
+      "Del demandante a la contestación.",
+      "Del árbitro a las partes.",
+      "Del incidente a la demanda."
+    ],
+    "correcta": 0,
+    "explicacion": "Réplica es del demandante; dúplica, del demandado. Van antes de la conciliación."
+  },
+  {
+    "id": "procesal-044",
+    "tema": "Prueba",
+    "enunciado": "La prueba, en el orden del ordinario, va:",
+    "opciones": [
+      "Después de la conciliación, si corresponde, y antes de la sentencia.",
+      "Antes de la demanda.",
+      "En la medida prejudicial n.° 5 solamente.",
+      "Después de la sentencia de casación."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra el orden que da el párrafo de comprensión."
+  },
+  {
+    "id": "procesal-045",
+    "tema": "Art. 303",
+    "enunciado": "Las excepciones dilatorias del art. 303 atacan, entre otros defectos:",
+    "opciones": [
+      "La falta de menciones del art. 254 y la falta de capacidad o de personería.",
+      "El fondo de la pretensión como única cuestión.",
+      "La pena del delito.",
+      "La legítima."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía las conecta con la individualización que prepara el art. 273 n.° 1."
+  },
+  {
+    "id": "procesal-046",
+    "tema": "Alimentos",
+    "enunciado": "Los alimentos, como efecto de fondo de la demanda:",
+    "opciones": [
+      "Pueden deberse desde la presentación, art. 331 del Código Civil.",
+      "Nacen solo con la sentencia firme.",
+      "Son una medida prejudicial.",
+      "Prescriben en 18 días."
+    ],
+    "correcta": 0,
+    "explicacion": "Es un ejemplo de efecto sustantivo de la sola interposición."
+  },
+  {
+    "id": "procesal-047",
+    "tema": "Alternativas",
+    "enunciado": "Si el acreedor elige en una obligación alternativa, la demanda:",
+    "opciones": [
+      "Puede individualizar la cosa, art. 1502 inciso 2 del Código Civil.",
+      "Extingue las demás opciones sin presentarla.",
+      "Es un incidente.",
+      "Debe ir en sumario."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo lista entre los efectos de fondo."
+  },
+  {
+    "id": "procesal-048",
+    "tema": "Terceros y libros",
+    "enunciado": "La exhibición de libros no se dirige:",
+    "opciones": [
+      "Contra un tercero que no será demandado.",
+      "Contra el futuro demandado.",
+      "A los asientos relacionados con la cuestión.",
+      "A comprobar que se llevan con regularidad."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo limita al futuro demandado y a esos asientos."
+  },
+  {
+    "id": "procesal-049",
+    "tema": "Correspondencia",
+    "enunciado": "La correspondencia de terceros, en la medida de documentos:",
+    "opciones": [
+      "No se exhibe sin autorización del remitente y del destinatario.",
+      "Es siempre pública.",
+      "Reemplaza el juramento.",
+      "Se decreta en todo caso, como el n.° 5."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo separa de la exhibición irrestricta de los instrumentos públicos."
+  },
+  {
+    "id": "procesal-050",
+    "tema": "Art. 290",
+    "enunciado": "El art. 290 CPC, en la guía, agrupa:",
+    "opciones": [
+      "Cuatro medidas prejudiciales precautorias.",
+      "Las cuatro excepciones dilatorias.",
+      "Los cuatro árbitros.",
+      "Los cuatro plazos del ordinario."
+    ],
+    "correcta": 0,
+    "explicacion": "La caption de la guía habla de las cuatro del art. 290."
+  },
+  {
+    "id": "procesal-051",
+    "tema": "Casación",
+    "enunciado": "Los requisitos de la casación, según el punteo y el corte de la guía:",
+    "opciones": [
+      "Quedan para más adelante. Esta guía no los desarrolla como trámite del ordinario.",
+      "Son el primer capítulo del ordinario.",
+      "Reemplazan la contestación.",
+      "Son una medida prejudicial."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía se detiene en el juicio de primera instancia y en los árbitros, no en el detalle de la casación."
+  },
+  {
+    "id": "procesal-052",
+    "tema": "Sumario y ordinario",
+    "enunciado": "Si el asunto está en el art. 680:",
+    "opciones": [
+      "No se tramita como ordinario de mayor cuantía.",
+      "Se tramita siempre como arbitral.",
+      "Se parte por el art. 273 n.° 5.",
+      "No admite excepciones."
+    ],
+    "correcta": 0,
+    "explicacion": "La lista del 680 es la puerta. La substitución del 681 es excepcional."
+  },
+  {
+    "id": "procesal-053",
+    "tema": "Aceptación del árbitro",
+    "enunciado": "El nombramiento no basta. El árbitro:",
+    "opciones": [
+      "Debe aceptar el cargo.",
+      "Queda obligado por el solo silencio de las partes.",
+      "Se entiende aceptado si es abogado.",
+      "Solo acepta el arbitrador, no el de derecho."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía tiene una sección de nombramiento y aceptación."
+  },
+  {
+    "id": "procesal-054",
+    "tema": "Herederos",
+    "enunciado": "Citar a los herederos en el art. 242 del COT sirve para:",
+    "opciones": [
+      "Que el compromiso no se extinga por la muerte de una parte.",
+      "Abrir la sucesión.",
+      "Reemplazar la posesión efectiva.",
+      "Convertir al árbitro en partidor siempre."
+    ],
+    "correcta": 0,
+    "explicacion": "Es el ejemplo final de la sección de árbitros."
+  },
+  {
+    "id": "procesal-055",
+    "tema": "Juicio que ya existe",
+    "enunciado": "El incidente supone:",
+    "opciones": [
+      "Un juicio ya iniciado.",
+      "Que todavía no hay demanda.",
+      "Una cláusula compromisoria.",
+      "Una medida del art. 273."
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso no se confunde con la prejudicial, que es anterior al juicio."
+  },
+  {
+    "id": "procesal-056",
+    "tema": "Consentimiento del vicio",
+    "enunciado": "Quien consintió el vicio procesal:",
+    "opciones": [
+      "No puede pedir después su nulidad, art. 83.",
+      "Puede alegarlo en casación sin límite.",
+      "Debe pedir una medida prejudicial.",
+      "Queda como árbitro."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo pone como límite de la nulidad incidental."
+  },
+  {
+    "id": "procesal-057",
+    "tema": "Escrito",
+    "enunciado": "El ordinario de mayor cuantía, en la guía, es:",
+    "opciones": [
+      "Escrito.",
+      "Oral y concentrado.",
+      "Administrativo.",
+      "Un registro del Conservador."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo caracteriza el párrafo de comprensión, frente al sumario y al arbitraje."
+  },
+  {
+    "id": "procesal-058",
+    "tema": "Fuerza",
+    "enunciado": "Hacer cumplir por la fuerza una decisión arbitral corresponde:",
+    "opciones": [
+      "Al tribunal ordinario, porque el árbitro no tiene imperio.",
+      "Al árbitro, que tiene imperio.",
+      "Al partidor en todo caso.",
+      "A las partes, sin juez."
+    ],
+    "correcta": 0,
+    "explicacion": "Jurisdicción sin imperio es la fórmula de la guía."
+  },
+  {
+    "id": "procesal-059",
+    "tema": "Plazo de la precautoria",
+    "enunciado": "La medida precautoria prejudicial está condicionada a:",
+    "opciones": [
+      "Demandar dentro del plazo. Si no, cae.",
+      "La sentencia de casación.",
+      "El inventario solemne.",
+      "La aceptación del árbitro."
+    ],
+    "correcta": 0,
+    "explicacion": "No es una cautela indefinida."
+  },
+  {
+    "id": "procesal-060",
+    "tema": "Repaso procesal",
+    "enunciado": "Si dudas entre dos lecturas del apunte, la guía pide:",
+    "opciones": [
+      "Volver al artículo del Código de Procedimiento Civil.",
+      "Quedarse con el plazo más corto.",
+      "Aplicar el Código Civil.",
+      "Omitir el incidente."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra la lista de repaso."
+  }
+]

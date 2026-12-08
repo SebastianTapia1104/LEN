@@ -1,0 +1,782 @@
+[
+  {
+    "id": "civil-001",
+    "tema": "Contrato",
+    "enunciado": "En el apunte, ¿qué distingue al contrato del instrumento?",
+    "opciones": [
+      "El instrumento es el soporte, la prueba o la solemnidad; el contrato es el acuerdo.",
+      "Sin documento escrito no existe ningún contrato.",
+      "El Código llama contrato solo al papel firmado.",
+      "El instrumento es la fuente de la obligación y el acuerdo es accesorio."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa el acuerdo del PDF o de la escritura. Comprar un libro de palabra ya es contrato aunque nadie imprima un documento."
+  },
+  {
+    "id": "civil-002",
+    "tema": "Contrato",
+    "enunciado": "¿Por qué el contrato es fuente de obligaciones?",
+    "opciones": [
+      "Porque del acuerdo nace un deber de dar, hacer o no hacer entre las partes.",
+      "Porque toda obligación civil nace de un contrato.",
+      "Porque el contrato transfiere siempre el dominio en el mismo instante.",
+      "Porque reemplaza a la ley como fuente exclusiva."
+    ],
+    "correcta": 0,
+    "explicacion": "El mapa del curso parte del contrato como acuerdo que obliga. El dominio, en la compraventa, se transfiere después, por la tradición."
+  },
+  {
+    "id": "civil-003",
+    "tema": "Teorías del contrato",
+    "enunciado": "¿Qué mira la lectura del contrato como norma?",
+    "opciones": [
+      "Que entre las partes funciona como una ley privada.",
+      "Que el juez puede reescribir el precio si le parece injusto.",
+      "Que el contrato obliga también a quien no lo celebró.",
+      "Que toda cláusula es de orden público."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía contrapone acto, negocio y norma. Como norma, el contrato es ley para las partes, no para un tercero ajeno."
+  },
+  {
+    "id": "civil-004",
+    "tema": "Teorías del contrato",
+    "enunciado": "¿Para qué sirve el ejemplo del SOAP en esa sección?",
+    "opciones": [
+      "Para mostrar que no todo contrato encaja igual en las tres lecturas.",
+      "Para probar que el SOAP es un contrato real.",
+      "Para negar que el seguro pueda ser forzoso.",
+      "Para decir que el SOAP no produce obligaciones."
+    ],
+    "correcta": 0,
+    "explicacion": "El párrafo de comprensión usa el SOAP para ver que acto, negocio y teoría normativa no clasifican todos los contratos del mismo modo."
+  },
+  {
+    "id": "civil-005",
+    "tema": "Principios",
+    "enunciado": "El consensualismo, en el apunte, significa que:",
+    "opciones": [
+      "Basta el acuerdo, salvo que la ley exija una forma.",
+      "Todo contrato debe constar en escritura pública.",
+      "El consentimiento se presume si hay silencio.",
+      "La forma escrita es requisito de existencia de cualquier contrato."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo formula así: basta el acuerdo, salvo que la ley exija forma."
+  },
+  {
+    "id": "civil-006",
+    "tema": "Principios",
+    "enunciado": "La obligatoriedad y la intangibilidad implican que lo pactado:",
+    "opciones": [
+      "Ata a las partes, al juez y, en principio, a la ley posterior.",
+      "Puede dejarse de lado por el juez si una parte se arrepiente.",
+      "Solo obliga a quien redactó el contrato.",
+      "Cede siempre ante una ley posterior, aunque no lo diga."
+    ],
+    "correcta": 0,
+    "explicacion": "Así resume la guía esos dos principios, junto con la buena fe."
+  },
+  {
+    "id": "civil-007",
+    "tema": "Principios",
+    "enunciado": "¿Cuándo se infringe la buena fe, según el ejemplo de la guía?",
+    "opciones": [
+      "Cuando se exige la cláusula y a la vez se esconde el dato que la hacía útil.",
+      "Cuando se cumple exactamente lo escrito.",
+      "Cuando se pacta un precio en dinero.",
+      "Cuando se usa un contrato de adhesión."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que no basta cumplir la letra si se frustra lo que la otra parte podía esperar."
+  },
+  {
+    "id": "civil-008",
+    "tema": "Imprevisión",
+    "enunciado": "En el apunte, la teoría de la imprevisión:",
+    "opciones": [
+      "No está legislada como regla general.",
+      "Está consagrada en el art. 1546 como derecho del deudor.",
+      "Extingue la obligación porque el cumplimiento se vuelve imposible.",
+      "Es otro nombre del caso fortuito."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía advierte que no se dé por admitida solo porque el caso parezca injusto. Hubo un proyecto para llevarla al art. 1546, no una regla vigente."
+  },
+  {
+    "id": "civil-009",
+    "tema": "Imprevisión",
+    "enunciado": "¿En qué se distingue la imprevisión del caso fortuito?",
+    "opciones": [
+      "En la imprevisión el cumplimiento sigue siendo posible; el fortuito impide cumplir.",
+      "Son la misma figura con distinto nombre.",
+      "El fortuito es un desequilibrio de prestaciones y la imprevisión es una imposibilidad.",
+      "La imprevisión siempre da indemnización y el fortuito nunca."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice de frente: el fortuito impide cumplir; en la imprevisión el cumplimiento sigue siendo posible."
+  },
+  {
+    "id": "civil-010",
+    "tema": "Efecto relativo",
+    "enunciado": "El efecto relativo significa que el contrato:",
+    "opciones": [
+      "Mira a quienes lo celebraron y no, por regla, a un tercero que no consintió.",
+      "Obliga a cualquier tercero que se beneficie del precio.",
+      "Prohíbe la acción pauliana.",
+      "Permite al juez imponer el contrato a un extraño."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo formula así. La pauliana y la oblicua son excepciones, no la regla."
+  },
+  {
+    "id": "civil-011",
+    "tema": "Efecto relativo",
+    "enunciado": "La acción pauliana y la oblicua, en esa sección:",
+    "opciones": [
+      "Son excepciones que permiten a un tercero intervenir ante un fraude o un perjuicio.",
+      "Confirman que el contrato nunca mira fuera de las partes.",
+      "Reemplazan la nulidad del contrato.",
+      "Solo proceden entre las partes del contrato."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía las presenta como excepción al efecto relativo."
+  },
+  {
+    "id": "civil-012",
+    "tema": "Categorías",
+    "enunciado": "Un contrato dirigido, según el cuadro del apunte:",
+    "opciones": [
+      "Impone el contenido, por ejemplo con derechos irrenunciables, pero no obliga por sí a celebrarlo.",
+      "Obliga siempre a celebrar el contrato.",
+      "Es lo mismo que un contrato forzoso.",
+      "Es un contrato real, que se perfecciona por la entrega."
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadro separa dirigido y forzoso. El trabajo tiene piso de remuneración, pero el Estado no obliga a celebrarlo."
+  },
+  {
+    "id": "civil-013",
+    "tema": "Categorías",
+    "enunciado": "Un contrato forzoso:",
+    "opciones": [
+      "Impone celebrar el contrato, o entenderlo celebrado, y basta que obligue a una de las partes.",
+      "Solo fija el contenido y deja libre la decisión de contratar.",
+      "Es siempre un contrato gratuito.",
+      "Exige escritura pública en todo caso."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo define el cuadro: es categoría doctrinaria y choca con la libertad de contratar."
+  },
+  {
+    "id": "civil-014",
+    "tema": "Categorías",
+    "enunciado": "¿Cuál de estos ejemplos trata el apunte como contrato forzoso?",
+    "opciones": [
+      "La sociedad conyugal si no hay régimen alternativo.",
+      "Cualquier compraventa de un libro.",
+      "El mutuo acuerdo de poner término a un arriendo.",
+      "La promesa unilateral de venta."
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadro cita la sociedad conyugal del art. 135, el SOAP y el suministro eléctrico en la zona de concesión."
+  },
+  {
+    "id": "civil-015",
+    "tema": "Contrato marco",
+    "enunciado": "El contrato marco, desde el art. 1438 y según el apunte:",
+    "opciones": [
+      "No produce por sí obligaciones de dar, hacer o no hacer; organiza los contratos posteriores.",
+      "Es una promesa de celebrar cada pedido.",
+      "Obliga a comprar una cantidad mínima aunque no se pacte take or pay.",
+      "Es un contrato real."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que no es promesa: la promesa obliga a celebrar; el marco no asegura que haya pedidos."
+  },
+  {
+    "id": "civil-016",
+    "tema": "Contrato marco",
+    "enunciado": "¿Cuándo el marco deja de ser puramente normativo?",
+    "opciones": [
+      "Cuando hay un mínimo exigible, como en el take or pay, y nace crédito.",
+      "Cuando se negocia por escrito.",
+      "Cuando se usa en ChileCompra.",
+      "Cuando las partes pueden modificarlo después."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte dice que, si hay mínimo exigible, nace crédito y el acuerdo deja de ser puramente normativo."
+  },
+  {
+    "id": "civil-017",
+    "tema": "Contrato ley",
+    "enunciado": "El contrato ley, en el apunte:",
+    "opciones": [
+      "Solo puede celebrarse por autorización legal y sus términos esenciales los dicta prácticamente la ley.",
+      "Es cualquier contrato regido por el Código Civil.",
+      "Se modifica por el mutuo acuerdo de las partes.",
+      "Es sinónimo de contrato de adhesión."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía pide no confundirlo con el dirigido ni con el masivo. No se cambia por mutuo acuerdo, sino por ley."
+  },
+  {
+    "id": "civil-018",
+    "tema": "Consumo",
+    "enunciado": "¿Por qué el apunte separa el derecho del consumo del civil?",
+    "opciones": [
+      "Porque en el contrato masivo las partes no son iguales y no se negocia cada cláusula.",
+      "Porque el consumidor siempre actúa como comerciante.",
+      "Porque el art. 4 declara irrenunciables los derechos del proveedor.",
+      "Porque el acto de consumo es siempre un contrato real."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía sitúa la masificación en la producción a escala y habla de proveedor, consumidor y relación de consumo."
+  },
+  {
+    "id": "civil-019",
+    "tema": "Consumo",
+    "enunciado": "El art. 4 de la ley del consumidor, según el apunte:",
+    "opciones": [
+      "Declara irrenunciables anticipadamente los derechos del consumidor.",
+      "Declara irrenunciables los derechos del proveedor.",
+      "Prohíbe las acciones colectivas.",
+      "Convierte todo acto mercantil en acto de consumo."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte subraya que no dice lo mismo del proveedor, porque hay desequilibrio real."
+  },
+  {
+    "id": "civil-020",
+    "tema": "Promesa",
+    "enunciado": "El art. 1554, según el mapa de la guía:",
+    "opciones": [
+      "Parte de la ineficacia y exige cuatro requisitos copulativos, estrictos y taxativos.",
+      "Presume válida cualquier promesa verbal.",
+      "Convierte la promesa en el contrato prometido.",
+      "Exige solo que haya precio en dinero."
+    ],
+    "correcta": 0,
+    "explicacion": "La síntesis de la guía lo dice así: cuatro requisitos copulativos, estrictos y taxativos."
+  },
+  {
+    "id": "civil-021",
+    "tema": "Promesa",
+    "enunciado": "Si falta uno de los requisitos del art. 1554:",
+    "opciones": [
+      "La promesa no produce obligación.",
+      "La promesa se convierte de pleno derecho en el contrato definitivo.",
+      "El juez completa el requisito que falte.",
+      "Basta la buena fe para sanearla."
+    ],
+    "correcta": 0,
+    "explicacion": "El régimen parte de la ineficacia. Los requisitos son copulativos: si falta uno, no hay obligación de celebrar."
+  },
+  {
+    "id": "civil-022",
+    "tema": "Promesa",
+    "enunciado": "¿En qué se distingue la promesa del contrato marco?",
+    "opciones": [
+      "La promesa obliga a celebrar; el marco no asegura que haya pedidos.",
+      "El marco obliga a celebrar y la promesa solo organiza.",
+      "Son la misma figura.",
+      "La promesa nunca consta por escrito y el marco siempre."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo formula al explicar el contrato marco."
+  },
+  {
+    "id": "civil-023",
+    "tema": "Interpretación",
+    "enunciado": "Interpretar el contrato, en la lógica del curso, sirve para:",
+    "opciones": [
+      "Fijar qué quisieron las partes cuando el texto no se basta solo.",
+      "Reemplazar el consentimiento por la voluntad del juez.",
+      "Aplicar la imprevisión aunque no esté pactada.",
+      "Convertir un contrato consensual en solemne."
+    ],
+    "correcta": 0,
+    "explicacion": "La sección trata la interpretación como lectura del acuerdo, no como poder de reescribirlo."
+  },
+  {
+    "id": "civil-024",
+    "tema": "Interpretación",
+    "enunciado": "Si el texto es claro y las partes discuten un sentido que lo contradice, el punto de partida del apunte es:",
+    "opciones": [
+      "Estar al texto, sin inventar una voluntad que el instrumento no sostiene.",
+      "Preferir siempre lo que diga el demandante.",
+      "Aplicar la teoría de la imprevisión.",
+      "Declarar nulo el contrato por ambigüedad."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía mantiene la interpretación dentro de lo pactado y de las reglas legales, sin crear un contrato nuevo."
+  },
+  {
+    "id": "civil-025",
+    "tema": "Responsabilidad extracontractual",
+    "enunciado": "El factor general de la responsabilidad extracontractual, en el régimen del Código que sigue el apunte, es:",
+    "opciones": [
+      "La culpa o el dolo, no el mero daño.",
+      "El riesgo creado, como regla general del Código.",
+      "La falta de servicio.",
+      "El incumplimiento de un contrato."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía distingue ese régimen de la falta de servicio y rechaza leer el solo daño como suficiente."
+  },
+  {
+    "id": "civil-026",
+    "tema": "Responsabilidad extracontractual",
+    "enunciado": "¿Qué artículo enuncia el deber general de reparar el daño causado por delito o cuasidelito?",
+    "opciones": [
+      "El art. 2314.",
+      "El art. 1545.",
+      "El art. 1793.",
+      "El art. 1554."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte usa el 2314 como enunciado general y el 2329 y siguientes para las presunciones."
+  },
+  {
+    "id": "civil-027",
+    "tema": "Presunciones",
+    "enunciado": "Lo que se presume en las presunciones simplemente legales de esa sección es:",
+    "opciones": [
+      "La culpa, no la responsabilidad entera.",
+      "El daño y la causalidad, siempre.",
+      "La mala fe de la víctima.",
+      "La solidaridad de todos los demandados."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía es explícita: no se presume la responsabilidad. La víctima sigue probando daño y causalidad."
+  },
+  {
+    "id": "civil-028",
+    "tema": "Presunciones",
+    "enunciado": "¿Cuál trata el apunte como presunción de derecho?",
+    "opciones": [
+      "La del art. 2321, por mala educación o hábitos viciosos de los hijos menores.",
+      "La del art. 2320, hecho de los hijos que habitan la misma casa.",
+      "La del art. 2329 inciso primero, en cualquiera de sus lecturas.",
+      "La del art. 2326, daño causado por un animal doméstico."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte marca de derecho el 2321 y el animal fiero del 2327. El 2320 es simplemente legal."
+  },
+  {
+    "id": "civil-029",
+    "tema": "Hecho ajeno",
+    "enunciado": "En el hecho ajeno de los arts. 2320 a 2322, lo que se presume es:",
+    "opciones": [
+      "La culpa del guardián en la vigilancia o en la elección, no la del autor material.",
+      "La culpa del autor material, y el guardián queda libre.",
+      "Una responsabilidad estricta, sin prueba del hecho del dependiente.",
+      "La falta de servicio del Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "La víctima prueba el hecho ilícito del dependiente y se ahorra probar la negligencia del guardián."
+  },
+  {
+    "id": "civil-030",
+    "tema": "Hecho de las cosas",
+    "enunciado": "Fuera de los casos regulados, el daño causado por una cosa:",
+    "opciones": [
+      "Exige probar la culpa. No hay una norma general como el art. 2320.",
+      "Se presume siempre la culpa del dueño.",
+      "Se rige por el art. 2327 aunque el animal no sea fiero.",
+      "Extingue la acción si no hubo notificación previa."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice: solo en los casos regulados se presume la culpa del dueño o de quien se sirve de la cosa."
+  },
+  {
+    "id": "civil-031",
+    "tema": "Cúmulo",
+    "enunciado": "La acumulación de una indemnización contractual y otra extracontractual por el mismo daño:",
+    "opciones": [
+      "Se rechaza, porque repararía dos veces y traicionaría la función reparatoria.",
+      "Es la regla del art. 2317.",
+      "Procede siempre que haya daño moral.",
+      "La admite Alessandri como tesis clásica."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa acumulación, que se rechaza, de la opción, que es lo debatido."
+  },
+  {
+    "id": "civil-032",
+    "tema": "Cúmulo",
+    "enunciado": "La opción entre el estatuto contractual y el extracontractual, en la posición que el apunte considera más resistente:",
+    "opciones": [
+      "Procede cuando el mismo hecho infringe una obligación contractual y un deber general de cuidado, sin eludir los riesgos pactados.",
+      "Procede siempre, para quedarse con lo más favorable de cada régimen.",
+      "No procede nunca si hubo contrato.",
+      "Solo procede para los terceros que no contrataron."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía fija dos límites: no eludir limitaciones ni distribución de riesgos, ni combinar lo más favorable de cada régimen."
+  },
+  {
+    "id": "civil-033",
+    "tema": "Prescripción aquiliana",
+    "enunciado": "La acción del art. 2332 prescribe en:",
+    "opciones": [
+      "Cuatro años desde la perpetración del acto.",
+      "Cinco años desde la celebración del contrato.",
+      "Un año desde el daño.",
+      "Diez años, como la prescripción ordinaria."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte fija cuatro años. La Corte admite desplazamientos en el daño diferido y en el continuado."
+  },
+  {
+    "id": "civil-034",
+    "tema": "Falta de servicio",
+    "enunciado": "La responsabilidad del Estado por falta de servicio:",
+    "opciones": [
+      "No se rige por el art. 2314. El factor es no actuar debiendo, o actuar tarde o mal.",
+      "Es responsabilidad estricta por el solo daño.",
+      "Exige siempre identificar al funcionario.",
+      "Prescribe en un año."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía cita el art. 38 inciso 2 de la Constitución, el art. 42 de la Ley 18.575 y la Ley 18.695. No basta el solo daño."
+  },
+  {
+    "id": "civil-035",
+    "tema": "Falta de servicio",
+    "enunciado": "La prescripción de la falta de servicio, según el apunte:",
+    "opciones": [
+      "Es la de cuatro años del art. 2332. La Corte rechazó la imprescriptibilidad.",
+      "Es imprescriptible, como la nulidad de derecho público.",
+      "Es la del art. 2003, cinco años.",
+      "No corre mientras el órgano exista."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía cita el Rol 104.688-2023 y separa la imprescriptibilidad de la nulidad de la acción de responsabilidad."
+  },
+  {
+    "id": "civil-036",
+    "tema": "Compraventa",
+    "enunciado": "Según el art. 1793, la compraventa es el contrato en que:",
+    "opciones": [
+      "Una parte se obliga a dar una cosa y la otra a pagarla en dinero.",
+      "Se transfiere el dominio por el solo consentimiento.",
+      "Una parte entrega la cosa y la otra paga, como contrato real.",
+      "Se permuta una cosa por otra."
+    ],
+    "correcta": 0,
+    "explicacion": "El precepto define la venta por la obligación de dar y el precio en dinero. Perfeccionar no es entregar ni transferir el dominio."
+  },
+  {
+    "id": "civil-037",
+    "tema": "Compraventa",
+    "enunciado": "En la venta de un inmueble, el dominio se adquiere:",
+    "opciones": [
+      "Con la inscripción, no con la firma de la escritura.",
+      "Con la firma de la escritura.",
+      "Con la entrega material de las llaves.",
+      "Con el pago del precio."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la guía separa la obligación de entregar y pagar, que nace con la escritura, de la tradición por inscripción."
+  },
+  {
+    "id": "civil-038",
+    "tema": "Compraventa",
+    "enunciado": "La compraventa, en el apunte:",
+    "opciones": [
+      "No es contrato real. Se perfecciona por el consentimiento en la cosa y en el precio, salvo solemnidad.",
+      "Se perfecciona solo cuando se entrega la cosa.",
+      "Exige siempre escritura pública, incluso para los muebles.",
+      "Transfiere el dominio por el consentimiento."
+    ],
+    "correcta": 0,
+    "explicacion": "La idea central es que perfeccionar no es ejecutar. La gente confunde el acuerdo con la entrega."
+  },
+  {
+    "id": "civil-039",
+    "tema": "Evicción",
+    "enunciado": "La evicción, dentro de los efectos de la compraventa, protege al comprador frente a:",
+    "opciones": [
+      "La pérdida del derecho por una causa anterior a la venta, que un tercero hace valer.",
+      "Los defectos ocultos de la cosa que ya es suya.",
+      "El alza posterior del precio.",
+      "El incumplimiento del plazo de pago."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía agrupa evicción y vicios como efectos distintos: una mira el derecho, la otra la calidad de la cosa."
+  },
+  {
+    "id": "civil-040",
+    "tema": "Vicios redhibitorios",
+    "enunciado": "Los vicios redhibitorios recaen sobre:",
+    "opciones": [
+      "Defectos ocultos de la cosa, graves y anteriores a la venta, que la hacen impropia o disminuyen su uso.",
+      "La reivindicación de un tercero.",
+      "El error en el nombre del contrato.",
+      "La lesión enorme del precio."
+    ],
+    "correcta": 0,
+    "explicacion": "No se confunden con la evicción. El vicio es un defecto de la cosa, no la pérdida del derecho."
+  },
+  {
+    "id": "civil-041",
+    "tema": "Resolución",
+    "enunciado": "La resolución por incumplimiento permite:",
+    "opciones": [
+      "Dejar sin efecto el contrato cuando la otra parte no cumple lo que le es exigible.",
+      "Rebajar el precio por lesión enorme.",
+      "Pedir la nulidad por objeto ilícito.",
+      "Transformar la venta en promesa."
+    ],
+    "correcta": 0,
+    "explicacion": "La sección final agrupa la resolución junto con los pactos accesorios y la lesión enorme, como reacciones distintas."
+  },
+  {
+    "id": "civil-042",
+    "tema": "Pacto comisorio",
+    "enunciado": "El pacto comisorio es:",
+    "opciones": [
+      "Una cláusula que facilita resolver el contrato si no se cumple.",
+      "Una promesa de compraventa.",
+      "El pacto de retroventa.",
+      "Una cláusula de irresponsabilidad por dolo."
+    ],
+    "correcta": 0,
+    "explicacion": "El mapa de la guía lo lista junto con retroventa, retracto y lesión enorme, como pacto accesorio y no como otro contrato."
+  },
+  {
+    "id": "civil-043",
+    "tema": "Lesión enorme",
+    "enunciado": "La lesión enorme, en la compraventa:",
+    "opciones": [
+      "Es un remedio por el desequilibrio grave entre precio y valor, no una cláusula penal.",
+      "Permite convertir la cláusula penal en el interés principal.",
+      "Es lo mismo que la imprevisión.",
+      "Procede en cualquier contrato gratuito."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía, al hablar de ineficacia, dice que en la lesión enorme la cláusula penal no puede convertirse en el interés principal."
+  },
+  {
+    "id": "civil-044",
+    "tema": "Lesión enorme",
+    "enunciado": "La cláusula penal, según el apunte:",
+    "opciones": [
+      "Es autonomía de la voluntad, con el límite de la lesión enorme para que no sea excesiva.",
+      "Es una intervención estatal en el contenido del contrato.",
+      "Siempre es nula.",
+      "Reemplaza la resolución."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dice la sección de categorías, al separar la cláusula penal del contrato dirigido."
+  },
+  {
+    "id": "civil-045",
+    "tema": "Cláusulas de irresponsabilidad",
+    "enunciado": "La cláusula que de antemano exime del dolo:",
+    "opciones": [
+      "Es nula de nulidad absoluta, por objeto ilícito.",
+      "Es válida si consta por escrito.",
+      "Solo es nula en la compraventa.",
+      "Se admite para la culpa grave y se prohíbe para la leve."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte cita los arts. 1465, 1466 y 1682 para el dolo, y el art. 44 para la culpa grave."
+  },
+  {
+    "id": "civil-046",
+    "tema": "Cláusulas de irresponsabilidad",
+    "enunciado": "El seguro de responsabilidad, frente a esas cláusulas:",
+    "opciones": [
+      "No exime al asegurado: traslada el peso pecuniario.",
+      "Es una cláusula de irresponsabilidad por dolo.",
+      "Impide que la víctima demande.",
+      "Extingue la acción del art. 2332."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía los separa de forma expresa."
+  },
+  {
+    "id": "civil-047",
+    "tema": "Solidaridad",
+    "enunciado": "Entre varios responsables del mismo daño extracontractual, la regla del art. 2317 es:",
+    "opciones": [
+      "La solidaridad.",
+      "El pago a prorrata en todo caso.",
+      "La responsabilidad solo del autor material.",
+      "La subsidiariedad del guardián."
+    ],
+    "correcta": 0,
+    "explicacion": "Las excepciones que marca el apunte son la ruina de edificio de varios dueños y la cosa caída."
+  },
+  {
+    "id": "civil-048",
+    "tema": "Ruina",
+    "enunciado": "Si el edificio es de varios dueños, la indemnización por ruina del art. 2323:",
+    "opciones": [
+      "Se divide a prorrata.",
+      "Es solidaria por el art. 2317, sin excepción.",
+      "La paga solo el ocupante.",
+      "Prescribe en un año."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte la trata como excepción al art. 2317."
+  },
+  {
+    "id": "civil-049",
+    "tema": "Animales",
+    "enunciado": "El animal fiero, sin utilidad de guarda o de servicio:",
+    "opciones": [
+      "Genera una presunción de derecho, aunque quien lo tiene no sea el dueño.",
+      "Se rige por la misma presunción simplemente legal del art. 2326.",
+      "Exime al tenedor si no es dueño.",
+      "Solo obliga si el animal estaba encerrado."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte cita el art. 2327: «no será oído»."
+  },
+  {
+    "id": "civil-050",
+    "tema": "Acción",
+    "enunciado": "Si el daño contingente amenaza a personas indeterminadas, el art. 2333:",
+    "opciones": [
+      "Concede acción popular.",
+      "Solo autoriza a la víctima ya lesionada.",
+      "Exige un contrato previo.",
+      "Reserva la acción al Ministerio Público."
+    ],
+    "correcta": 0,
+    "explicacion": "Si amenaza a personas determinadas, solo ellas accionan. La popular es para el riesgo indeterminado."
+  },
+  {
+    "id": "civil-051",
+    "tema": "Indemnización de terceros",
+    "enunciado": "En el seguro de daños, el cúmulo de lo que paga el asegurador y lo que debe el autor:",
+    "opciones": [
+      "No cabe: el asegurador se subroga y el asegurado conserva solo lo no cubierto.",
+      "Cabe siempre, como en el seguro de personas.",
+      "Está prohibido por el art. 1554.",
+      "Convierte al asegurador en responsable solidario del delito."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía cita el art. 534 del Código de Comercio y distingue el seguro de personas, donde el cúmulo es admisible."
+  },
+  {
+    "id": "civil-052",
+    "tema": "Culpa de la organización",
+    "enunciado": "Cuando el daño empresarial no tiene un autor individualizable:",
+    "opciones": [
+      "La persona jurídica responde por deberes propios de diseño y operación, con juicio de culpa, no por responsabilidad estricta.",
+      "Se aplica siempre el art. 2320 y no hay más análisis.",
+      "Basta el daño para condenar.",
+      "La falta de servicio reemplaza al art. 2314 en las empresas privadas."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte imputa esos deberes por el art. 2314 y dice que el análogo público es la falta de servicio."
+  },
+  {
+    "id": "civil-053",
+    "tema": "Hecho propio",
+    "enunciado": "Sobre el art. 2329 inciso 1, el apunte concluye que:",
+    "opciones": [
+      "Hay lecturas abiertas y la cuestión no está zanjada.",
+      "Es, sin discusión, una presunción de culpa y de causalidad.",
+      "Deroga el art. 2314.",
+      "Establece responsabilidad estricta."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía reseña la lectura antigua, la de Alessandri y la investigación histórica, y dice que no está zanjado."
+  },
+  {
+    "id": "civil-054",
+    "tema": "Contrato preparatorio",
+    "enunciado": "El acuerdo de confidencialidad, en la formación progresiva:",
+    "opciones": [
+      "Obliga a no revelar y a un uso limitado, y no es todavía el contrato definitivo del art. 1438.",
+      "Es el contrato prometido del art. 1554.",
+      "Transfiere el dominio de la información.",
+      "Prescribe a los cinco años porque la información pasa a ser del receptor."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que la información no es de quien la recibió y que el preparatorio sirve para llegar al contrato definitivo."
+  },
+  {
+    "id": "civil-055",
+    "tema": "Adhesión",
+    "enunciado": "Un contrato de adhesión se distingue de uno negociado porque:",
+    "opciones": [
+      "Una parte fija el contenido y la otra se limita a aceptar o rechazar.",
+      "El Estado obliga a celebrarlo.",
+      "Siempre es un contrato ley.",
+      "Carece de consentimiento."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía usa la clasificación para saber qué régimen aplicar, y separa adhesión, dirigido y forzoso."
+  },
+  {
+    "id": "civil-056",
+    "tema": "Obligaciones",
+    "enunciado": "El acreedor, ante el incumplimiento, según la idea de ineficacia del apunte:",
+    "opciones": [
+      "No puede perseguir el incumplimiento antes que el cumplimiento.",
+      "Debe pedir primero la nulidad.",
+      "Solo puede cobrar una cláusula penal.",
+      "Pierde la acción si no demandó la resolución."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice al ordenar las reacciones: nulidad, simulación y fraude no desplazan el cumplimiento como primera vía."
+  },
+  {
+    "id": "civil-057",
+    "tema": "Estado",
+    "enunciado": "Las Fuerzas Armadas y Carabineros, respecto de la Ley 18.575:",
+    "opciones": [
+      "Quedan fuera del art. 42 y siguen sujetos a la falta de servicio, reconducida a los arts. 2314 y 2329.",
+      "Son imprescriptibles en toda acción de daños.",
+      "Se rigen solo por el art. 1558.",
+      "No responden por omisiones."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra el apunte la falta de servicio."
+  },
+  {
+    "id": "civil-058",
+    "tema": "Compraventa",
+    "enunciado": "El precio de la compraventa debe ser:",
+    "opciones": [
+      "En dinero. Si la contraprestación es otra cosa, no es venta.",
+      "Cualquier prestación de valor.",
+      "Una obligación de hacer.",
+      "Un plazo indeterminado."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 1793 llama precio al dinero que el comprador da por la cosa. Otra cosa a cambio de otra cosa es permuta, no venta."
+  },
+  {
+    "id": "civil-059",
+    "tema": "Tradición",
+    "enunciado": "La obligación de hacer tradición, en la compraventa:",
+    "opciones": [
+      "Nace del contrato, pero la tradición es un acto distinto que transfiere el dominio.",
+      "Se confunde con el consentimiento.",
+      "Solo existe en los muebles.",
+      "Reemplaza el pago del precio."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la casa lo muestra: la escritura crea la obligación; la inscripción adquiere el dominio."
+  },
+  {
+    "id": "civil-060",
+    "tema": "Buena fe",
+    "enunciado": "La buena fe contractual, en la guía, exige:",
+    "opciones": [
+      "No frustrar lo que la otra parte podía esperar, aunque la letra se cumpla.",
+      "Cumplir solo lo que esté escrito, aunque se esconda un dato decisivo.",
+      "Renunciar a los derechos irrenunciables del consumidor.",
+      "Aceptar la imprevisión como regla del Código."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía la pone junto al consensualismo y la obligatoriedad: no basta la letra si se frustra la expectativa legítima."
+  }
+]

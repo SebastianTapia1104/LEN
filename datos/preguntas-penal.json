@@ -1,0 +1,782 @@
+[
+  {
+    "id": "penal-001",
+    "tema": "Parte especial",
+    "enunciado": "La parte especial, frente a la general, sirve para:",
+    "opciones": [
+      "Decir qué conducta concreta está prohibida y con qué pena.",
+      "Reemplazar las reglas de autoría y de tentativa.",
+      "Definir solo la culpabilidad.",
+      "Fijar la competencia del tribunal."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que no se elige una y se olvida la otra. El 432 describe el apoderamiento; la tentativa vuelve a la parte general, salvo una regla como el 450."
+  },
+  {
+    "id": "penal-002",
+    "tema": "Art. 450",
+    "enunciado": "El art. 450 castiga como consumados, desde la tentativa:",
+    "opciones": [
+      "Los delitos del párrafo 2 y el art. 440.",
+      "Todo hurto simple.",
+      "La estafa del art. 467.",
+      "El homicidio simple."
+    ],
+    "correcta": 0,
+    "explicacion": "La misma regla alcanza a otros párrafos solo cuando concurren las circunstancias del inciso primero de los arts. 449 ter o 449 quáter."
+  },
+  {
+    "id": "penal-003",
+    "tema": "Art. 432",
+    "enunciado": "El art. 432 es la columna común porque:",
+    "opciones": [
+      "Describe el apoderamiento que después califican el hurto y los robos.",
+      "Fija la pena del homicidio.",
+      "Define al empleado público.",
+      "Regula la estafa por engaño."
+    ],
+    "correcta": 0,
+    "explicacion": "Sin ese apoderamiento no se entra a hurto ni a robo."
+  },
+  {
+    "id": "penal-004",
+    "tema": "Dolo patrimonial",
+    "enunciado": "Hurto y robo, en la clase:",
+    "opciones": [
+      "No tienen forma culposa. El dolo es directo respecto de apropiarse.",
+      "Admiten culpa con representación.",
+      "Se consuman con el mero descuido.",
+      "Prescinden del ánimo de lucro."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice al explicar el art. 432: no hay hurto ni robo culposo."
+  },
+  {
+    "id": "penal-005",
+    "tema": "Lucro",
+    "enunciado": "La jurisprudencia chilena, según el apunte, recibe el lucro:",
+    "opciones": [
+      "En sentido amplio: cualquier utilidad avaluable, con avalúo comercial.",
+      "Solo como aumento en dinero.",
+      "Como provecho no patrimonial, por ejemplo el solo ingreso a una banda.",
+      "Como sinónimo de la violencia."
+    ],
+    "correcta": 0,
+    "explicacion": "El sentido restringido es aumentar el patrimonio en dinero. El amplio incluye el ahorro de no comprar. El provecho no patrimonial queda como tesis minoritaria de la ayudantía."
+  },
+  {
+    "id": "penal-006",
+    "tema": "Lucro",
+    "enunciado": "Si alguien se lleva el celular para que otro lo venda y él no obtiene nada, la clase advierte que:",
+    "opciones": [
+      "El «lucrarse» del art. 432 queda estrecho, porque exige provecho del sujeto activo.",
+      "Hay hurto consumado sin más trámite.",
+      "El hecho es estafa.",
+      "Se aplica el art. 450 aunque no haya apoderamiento."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo anota la guía al distinguir lucro y animus domini."
+  },
+  {
+    "id": "penal-007",
+    "tema": "Calificación",
+    "enunciado": "El disfraz puede agravar el robo con fuerza porque:",
+    "opciones": [
+      "No es elemento del tipo.",
+      "Ya está dentro del art. 440.",
+      "Es una atenuante del art. 11.",
+      "Convierte el hecho en hurto."
+    ],
+    "correcta": 0,
+    "explicacion": "El escalamiento y la fuerza en las cosas no se vuelven a contar: ya calificaron el art. 440."
+  },
+  {
+    "id": "penal-008",
+    "tema": "Art. 489",
+    "enunciado": "La excusa del art. 489:",
+    "opciones": [
+      "No cubre el robo ni a tíos y sobrinos.",
+      "Cubre todo delito patrimonial entre parientes.",
+      "Solo excluye el homicidio.",
+      "Es una agravante."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice en el repaso de piezas que se usan al calificar."
+  },
+  {
+    "id": "penal-009",
+    "tema": "Reincidencia",
+    "enunciado": "La reincidencia de los nums. 15 y 16 del art. 12 prescribe:",
+    "opciones": [
+      "A los 10 años si fue crimen y a los 5 si fue simple delito, contados desde el cumplimiento o la prescripción de la condena.",
+      "A los 4 años del art. 2332.",
+      "Nunca.",
+      "Al año, como falta."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía remite el cómputo al art. 104."
+  },
+  {
+    "id": "penal-010",
+    "tema": "Atenuantes",
+    "enunciado": "La irreprochable conducta anterior:",
+    "opciones": [
+      "Cae con una condena firme. Denuncias y salidas alternativas sin condena no la destruyen.",
+      "Cae con la sola denuncia.",
+      "No existe en el art. 11.",
+      "Se aplica al femicidio como arrebato."
+    ],
+    "correcta": 0,
+    "explicacion": "La clase lo apoya en el principio de inocencia."
+  },
+  {
+    "id": "penal-011",
+    "tema": "Femicidio",
+    "enunciado": "Los celos, en el femicidio:",
+    "opciones": [
+      "No son arrebato del art. 11 n.° 5, y el art. 390 quinquies prohíbe esa atenuante.",
+      "Son la atenuante privilegiada.",
+      "Convierten el hecho en homicidio culposo.",
+      "Se cuentan dos veces, también como art. 13."
+    ],
+    "correcta": 0,
+    "explicacion": "El vínculo que ya es elemento del femicidio íntimo no se vuelve a contar como art. 13."
+  },
+  {
+    "id": "penal-012",
+    "tema": "Pena",
+    "enunciado": "El tramo superior de la prisión, en el cuadro de la clase, es:",
+    "opciones": [
+      "51 a 60 días.",
+      "51 a 50 días, como dice el slide al pie de la letra.",
+      "61 a 90 días.",
+      "1 a 540 días."
+    ],
+    "correcta": 0,
+    "explicacion": "El slide dice 51-50. La guía usa 51 a 60 porque los tramos avanzan de 10 en 10 y la pena siguiente parte en 61."
+  },
+  {
+    "id": "penal-013",
+    "tema": "Pena",
+    "enunciado": "El presidio menor parte:",
+    "opciones": [
+      "En 61 días.",
+      "En 51 días.",
+      "En 5 años y 1 día.",
+      "En 20 años."
+    ],
+    "correcta": 0,
+    "explicacion": "La prisión llega hasta 60 días. Desde 61 días empieza el presidio o la reclusión menor."
+  },
+  {
+    "id": "penal-014",
+    "tema": "Pena",
+    "enunciado": "La libertad condicional del presidio perpetuo simple y del calificado, en el cuadro, se sitúa:",
+    "opciones": [
+      "A los 20 años la del simple y a los 40 la del calificado.",
+      "A los 40 y a los 20, al revés.",
+      "A los 5 años en ambos.",
+      "No existe en el apunte."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra el cuadro de la pena en concreto."
+  },
+  {
+    "id": "penal-015",
+    "tema": "Hurto",
+    "enunciado": "El hurto simple es:",
+    "opciones": [
+      "La hipótesis del art. 432 sin medios de robo.",
+      "El art. 440.",
+      "El art. 433.",
+      "La estafa del art. 467."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía titula así la figura: apropiación sin violencia, sin intimidación y sin fuerza en las cosas."
+  },
+  {
+    "id": "penal-016",
+    "tema": "Hurto falta",
+    "enunciado": "El hurto-falta del art. 494 bis:",
+    "opciones": [
+      "Lleva pena privativa de libertad, a diferencia de las demás faltas, que solo llevan multa.",
+      "Solo lleva multa, como el resto de las faltas.",
+      "Tiene la pena del robo calificado.",
+      "Es un cuasidelito."
+    ],
+    "correcta": 0,
+    "explicacion": "La clase lo usa para mostrar que la escala patrimonial no siempre es intuitiva."
+  },
+  {
+    "id": "penal-017",
+    "tema": "Robo con fuerza",
+    "enunciado": "El art. 440 añade al apoderamiento:",
+    "opciones": [
+      "Fuerza en las cosas, como el escalamiento, la fractura o las llaves falsas.",
+      "Violencia en las personas.",
+      "Engaño que provoca una disposición.",
+      "Una tenencia lícita previa."
+    ],
+    "correcta": 0,
+    "explicacion": "El bien jurídico sigue siendo la propiedad, más el daño a las cosas que se rompen para entrar."
+  },
+  {
+    "id": "penal-018",
+    "tema": "Lugar habitado",
+    "enunciado": "La pena más alta del lugar habitado se explica, en la clase:",
+    "opciones": [
+      "Por la intimidad y la custodia intensificada del domicilio.",
+      "Porque el art. 432 no exige cosa ajena.",
+      "Porque hay siempre homicidio.",
+      "Porque la víctima dispone por engaño."
+    ],
+    "correcta": 0,
+    "explicacion": "La tesis pluriofensiva, mayoritaria en la jurisprudencia según la ayudantía, suma intimidad y seguridad. Oliver no la comparte."
+  },
+  {
+    "id": "penal-019",
+    "tema": "Llaves",
+    "enunciado": "Llave falsa, en el art. 440, incluye:",
+    "opciones": [
+      "La que no corresponde, la maestra, la duplicada sin consentimiento y la extraviada o retenida.",
+      "Solo la ganzúa.",
+      "La llave verdadera que el dueño presta.",
+      "Cualquier tarjeta mostrada a la vista."
+    ],
+    "correcta": 0,
+    "explicacion": "La llave verdadera sustraída es otra hipótesis: corresponde y fue sustraída al poseedor legítimo."
+  },
+  {
+    "id": "penal-020",
+    "tema": "Robo con violencia",
+    "enunciado": "En el robo simple el medio violento va:",
+    "opciones": [
+      "Antes o durante el apoderamiento, no después.",
+      "Solo después, para asegurar la fuga.",
+      "Únicamente antes de planear el hecho.",
+      "Da lo mismo el momento."
+    ],
+    "correcta": 0,
+    "explicacion": "La clase apoya ese límite en el art. 439. Después, y con inmediatez, solo entra en el robo calificado."
+  },
+  {
+    "id": "penal-021",
+    "tema": "Art. 436",
+    "enunciado": "El art. 436 inciso 1 es:",
+    "opciones": [
+      "Figura subsidiaria: si el resultado es de los del art. 433, se va al calificado.",
+      "El homicidio simple.",
+      "La estafa residual.",
+      "El hurto falta."
+    ],
+    "correcta": 0,
+    "explicacion": "La caption de la guía lo dice así."
+  },
+  {
+    "id": "penal-022",
+    "tema": "Amenaza",
+    "enunciado": "Una amenaza condicional sin inmediatez de la entrega:",
+    "opciones": [
+      "Se lee como art. 296, no como este robo.",
+      "Es siempre robo con violencia.",
+      "Es apropiación indebida.",
+      "Es hurto simple."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo anota el cuadro del robo con violencia."
+  },
+  {
+    "id": "penal-023",
+    "tema": "Extorsión",
+    "enunciado": "La extorsión reformada en 2023:",
+    "opciones": [
+      "No exige la inmediatez del art. 436. Cabe el cobro sucesivo a un comerciante.",
+      "Exige que la cosa se quite en el acto.",
+      "Es un hurto.",
+      "Solo castiga al funcionario."
+    ],
+    "correcta": 0,
+    "explicacion": "La ayudantía la lee como delito contra la libertad con la pena del robo."
+  },
+  {
+    "id": "penal-024",
+    "tema": "Sorpresa",
+    "enunciado": "El robo por sorpresa, en la lectura de la clase:",
+    "opciones": [
+      "No tiene violencia coercitiva, ni intimidación, ni fuerza en las cosas.",
+      "Exige golpes.",
+      "Es una estafa.",
+      "Exige escalamiento."
+    ],
+    "correcta": 0,
+    "explicacion": "La víctima no alcanza a reaccionar y sí se entera, como en el lanzazo. La doctrina nacional lo trata como un hurto agravado por esa modalidad."
+  },
+  {
+    "id": "penal-025",
+    "tema": "Estafa",
+    "enunciado": "En la estafa la víctima:",
+    "opciones": [
+      "Dispone de su patrimonio por engaño.",
+      "Sufre un apoderamiento sin entregar.",
+      "Ya tenía la cosa el autor por un título lícito de custodia.",
+      "Pierde la vida."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo contrario es el hurto, donde no entrega: le quitan la cosa."
+  },
+  {
+    "id": "penal-026",
+    "tema": "Apropiación",
+    "enunciado": "En la apropiación indebida:",
+    "opciones": [
+      "La cosa ya estaba legítimamente en manos del autor, que debía devolverla o destinarla, y la hace suya.",
+      "Hay engaño bastante para provocar el error.",
+      "Hay fuerza en las cosas.",
+      "Hay violencia en las personas."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la guía es el cajero que se queda con el depósito que recibió para enterar."
+  },
+  {
+    "id": "penal-027",
+    "tema": "Estafa",
+    "enunciado": "El art. 467, en el texto de la ley 21.595, exige:",
+    "opciones": [
+      "Engaño, error, disposición patrimonial y perjuicio.",
+      "Fuerza en las cosas.",
+      "Que el autor sea funcionario.",
+      "La muerte de la víctima."
+    ],
+    "correcta": 0,
+    "explicacion": "El incumplimiento contractual, dice la clase, se denuncia a menudo como estafa y no lo es."
+  },
+  {
+    "id": "penal-028",
+    "tema": "Estafa",
+    "enunciado": "El objeto de la disposición patrimonial en la estafa:",
+    "opciones": [
+      "Puede ser inmaterial, como un derecho hereditario.",
+      "Solo puede ser una cosa corporal mueble.",
+      "Debe ser un inmueble inscrito.",
+      "Tiene que ser dinero del Fisco."
+    ],
+    "correcta": 0,
+    "explicacion": "En hurto y robo el objeto es siempre cosa corporal, mueble y ajena."
+  },
+  {
+    "id": "penal-029",
+    "tema": "Vida",
+    "enunciado": "El homicidio simple es:",
+    "opciones": [
+      "La figura base, y las calificaciones agregan una relación o un modo.",
+      "Sinónimo de aborto.",
+      "Un delito culposo del art. 490.",
+      "Un delito de funcionario."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía pide distinguir vida dependiente e independiente para no tratar igual el aborto y la muerte de quien ya nació."
+  },
+  {
+    "id": "penal-030",
+    "tema": "Art. 391",
+    "enunciado": "El homicidio simple del art. 391 n.° 2 es:",
+    "opciones": [
+      "El que mata a otro y no está en los arts. 390, 390 bis y 390 ter, sin las calificantes del n.° 1.",
+      "El femicidio.",
+      "El aborto.",
+      "El infanticidio, con plazo fijo de 48 horas."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte no fija plazo ni pena del infanticidio. No hay que inventarlos."
+  },
+  {
+    "id": "penal-031",
+    "tema": "Art. 391",
+    "enunciado": "La pena del homicidio simple, en la lectura de la ayudantía, es:",
+    "opciones": [
+      "Presidio mayor en su grado medio a máximo.",
+      "Presidio menor en su grado mínimo.",
+      "Multa de falta.",
+      "Prisión de 1 a 60 días."
+    ],
+    "correcta": 0,
+    "explicacion": "El n.° 1, calificado, sube de presidio mayor en su grado máximo a presidio perpetuo."
+  },
+  {
+    "id": "penal-032",
+    "tema": "Suicidio",
+    "enunciado": "El suicidio es impune para quien muere porque:",
+    "opciones": [
+      "No hay a quién castigar, no porque la vida esté disponible.",
+      "La vida es un bien disponible.",
+      "Hay eutanasia libre.",
+      "El auxilio también es impune."
+    ],
+    "correcta": 0,
+    "explicacion": "El auxilio al suicidio sí se castiga. En la ayudantía, la muerte del otro es condición objetiva de punibilidad."
+  },
+  {
+    "id": "penal-033",
+    "tema": "Muerte",
+    "enunciado": "La muerte, en el apunte, es:",
+    "opciones": [
+      "La abolición total e irreversible de todas las funciones encefálicas.",
+      "El cese del latido, aunque el encéfalo siga.",
+      "La desconexión programada en todo caso.",
+      "Un plazo de viabilidad que el cuaderno fija en 24 semanas."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía pide no inventar plazos de viabilidad que el cuaderno no da."
+  },
+  {
+    "id": "penal-034",
+    "tema": "Inicio de la vida",
+    "enunciado": "La tesis mayoritaria que fija la clase sobre cuándo empieza la protección penal es:",
+    "opciones": [
+      "La anidación.",
+      "La cefalización, como única tesis.",
+      "El nacimiento con cordón cortado, para el aborto.",
+      "La mayoría de edad."
+    ],
+    "correcta": 0,
+    "explicacion": "El Pacto de San José y la ley 20.120 protegen desde la concepción. La clase fija como mayoritaria la anidación."
+  },
+  {
+    "id": "penal-035",
+    "tema": "Art. 342",
+    "enunciado": "El art. 342 n.° 1, en el repaso de penas, es:",
+    "opciones": [
+      "El aborto con violencia y sin consentimiento de la mujer, con presidio mayor en su grado mínimo.",
+      "El homicidio simple.",
+      "El hurto falta.",
+      "El cohecho."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo usa en concurso real con el femicidio cuando mueren la mujer y el nasciturus."
+  },
+  {
+    "id": "penal-036",
+    "tema": "Funcionarios",
+    "enunciado": "El cohecho, la malversación y el fraude al Fisco protegen:",
+    "opciones": [
+      "El ejercicio público y los caudales, no un patrimonio particular cualquiera.",
+      "Solo la propiedad del art. 432.",
+      "La vida independiente.",
+      "La libertad sexual."
+    ],
+    "correcta": 0,
+    "explicacion": "El particular que paga puede tener su propio tipo y no ser un simple cómplice."
+  },
+  {
+    "id": "penal-037",
+    "tema": "Empleado público",
+    "enunciado": "Para el Título V, empleado es:",
+    "opciones": [
+      "Quien desempeña un cargo o función pública, aunque no lo nombre el Presidente ni reciba sueldo.",
+      "Solo el funcionario de planta del Estatuto Administrativo.",
+      "Solo el Presidente de la República.",
+      "Cualquier particular."
+    ],
+    "correcta": 0,
+    "explicacion": "Notarios, conservadores, receptores y empleados a honorarios pueden ser empleados penales y no serlo para el Estatuto. El cargo de elección popular no obsta."
+  },
+  {
+    "id": "penal-038",
+    "tema": "Art. 260 bis",
+    "enunciado": "En los párrafos que indica el art. 260 bis, la prescripción de la acción corre:",
+    "opciones": [
+      "Desde que el empleado cesa en el cargo.",
+      "Desde la consumación, sin mirar el cese.",
+      "A los cuatro años del art. 2332.",
+      "No corre nunca."
+    ],
+    "correcta": 0,
+    "explicacion": "Si dentro de los seis meses asume otro cargo con facultades de dirección sobre el anterior, el plazo corre desde que cesa en este último."
+  },
+  {
+    "id": "penal-039",
+    "tema": "Delito especial",
+    "enunciado": "En el delito especial propio:",
+    "opciones": [
+      "Sin la cualidad no hay tipo común paralelo y el hecho puede quedar impune.",
+      "La cualidad solo agrava un tipo que ya existe para cualquiera.",
+      "El particular siempre responde como autor del mismo artículo.",
+      "No existe ejemplo en el apunte."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la guía es la prevaricación del juez. El impropio sí tiene tipo común, como la malversación frente al hurto."
+  },
+  {
+    "id": "penal-040",
+    "tema": "Comunicabilidad",
+    "enunciado": "Sobre si la cualidad del funcionario se comunica al particular, el apunte:",
+    "opciones": [
+      "Recoge tres tesis y no hay norma expresa. La tradicional y la jurisprudencia se inclinan por la limitada.",
+      "Da una sola respuesta legal.",
+      "Aplica el art. 450.",
+      "Remite al art. 1554."
+    ],
+    "correcta": 0,
+    "explicacion": "La contemporánea prefiere la incomunicabilidad extrema. Hay fallos de comunicabilidad extrema en el fraude al Fisco."
+  },
+  {
+    "id": "penal-041",
+    "tema": "Robo y homicidio",
+    "enunciado": "La clase anota, como dato de la escala vigente, que:",
+    "opciones": [
+      "El robo con violencia simple tiene pena superior al homicidio simple.",
+      "El hurto falta solo lleva multa.",
+      "El homicidio simple es una falta.",
+      "La estafa se pena como crimen de perpetuo."
+    ],
+    "correcta": 0,
+    "explicacion": "El Anteproyecto de 2005 quería bajar ese robo por debajo del homicidio simple. La guía lo consigna como crítica, no como derecho vigente."
+  },
+  {
+    "id": "penal-042",
+    "tema": "Art. 12 n.° 16",
+    "enunciado": "Hurto y robo con fuerza pueden ser de la misma especie:",
+    "opciones": [
+      "A efectos del art. 12 n.° 16 y del art. 351 del Código Procesal Penal.",
+      "Porque ambos exigen violencia en las personas.",
+      "Porque ambos son estafa.",
+      "Solo si hay funcionario."
+    ],
+    "correcta": 0,
+    "explicacion": "Comparten el bien jurídico propiedad, más el daño a las cosas en el robo con fuerza."
+  },
+  {
+    "id": "penal-043",
+    "tema": "Consumación patrimonial",
+    "enunciado": "En hurto y robo el objeto es:",
+    "opciones": [
+      "Cosa corporal, mueble y ajena.",
+      "Cualquier derecho incorporal.",
+      "Un inmueble por el solo consentimiento.",
+      "La vida del nasciturus."
+    ],
+    "correcta": 0,
+    "explicacion": "La estafa, en cambio, admite disposición sobre un objeto inmaterial."
+  },
+  {
+    "id": "penal-044",
+    "tema": "Engaño bastante",
+    "enunciado": "No cualquier mentira es engaño de estafa. Hace falta:",
+    "opciones": [
+      "Entidad que ponga en peligro el bien jurídico.",
+      "Puesta en escena teatral en todo caso, como único criterio vigente.",
+      "Fuerza en las cosas.",
+      "Que la víctima no disponga."
+    ],
+    "correcta": 0,
+    "explicacion": "La doctrina clásica pedía puesta en escena. Hoy se discute cuánto basta, pero el apunte exige entidad."
+  },
+  {
+    "id": "penal-045",
+    "tema": "Provecho de tercero",
+    "enunciado": "En la estafa el provecho:",
+    "opciones": [
+      "Puede ser para un tercero.",
+      "Solo puede ser para el autor.",
+      "Está prohibido por el art. 432.",
+      "Convierte el hecho en robo."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 467 lo dice: provecho patrimonial para sí o para un tercero."
+  },
+  {
+    "id": "penal-046",
+    "tema": "Acuerdos reparatorios",
+    "enunciado": "En los delitos contra la vida no hay acuerdos reparatorios, salvo:",
+    "opciones": [
+      "Bienes disponibles o cuasidelitos, según el matiz de la ayudantía.",
+      "El homicidio calificado.",
+      "El femicidio.",
+      "El art. 450."
+    ],
+    "correcta": 0,
+    "explicacion": "La vida es de disponibilidad casi nula. El cuerpo, en cambio, es más disponible."
+  },
+  {
+    "id": "penal-047",
+    "tema": "Abandono",
+    "enunciado": "El abandono de personas, en la crítica de la ayudantía:",
+    "opciones": [
+      "No es solo lesión de la vida: también mira la integridad y es de peligro.",
+      "Es homicidio simple.",
+      "Es un hurto.",
+      "No está en el programa."
+    ],
+    "correcta": 0,
+    "explicacion": "La ayudantía critica que los cuasidelitos se resuelvan casi solo con los arts. 490 y 492."
+  },
+  {
+    "id": "penal-048",
+    "tema": "Acción penal",
+    "enunciado": "El homicidio es de acción penal:",
+    "opciones": [
+      "Pública.",
+      "Privada previa instancia particular.",
+      "No se puede denunciar.",
+      "Reservada al funcionario del art. 260."
+    ],
+    "correcta": 0,
+    "explicacion": "Las víctimas indirectas pueden denunciar. El titular del derecho es la persona misma."
+  },
+  {
+    "id": "penal-049",
+    "tema": "Agrupación",
+    "enunciado": "Los delitos de funcionarios se agrupan, en el Código, por:",
+    "opciones": [
+      "El sujeto activo, no por el bien jurídico. La clase lo llama una anomalía.",
+      "El bien jurídico, como en la tendencia iberoamericana.",
+      "La pena de multa.",
+      "El art. 432."
+    ],
+    "correcta": 0,
+    "explicacion": "Están en el Título V del Libro II y en el párrafo 4 del Título III."
+  },
+  {
+    "id": "penal-050",
+    "tema": "Ley 21.121",
+    "enunciado": "Desde la ley 21.121, de 2018:",
+    "opciones": [
+      "La respuesta penal de la corrupción crece: tipos nuevos, modalidades más anchas y reglas más severas.",
+      "Se deroga el cohecho.",
+      "El empleado público deja de ser un concepto funcional.",
+      "La prescripción corre solo desde el hecho, sin el cese."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía sitúa esa ley como el giro de la respuesta penal, que sigue siendo subsidiaria de la administrativa."
+  },
+  {
+    "id": "penal-051",
+    "tema": "Prejudicialidad",
+    "enunciado": "Entre la respuesta penal y la administrativa por corrupción:",
+    "opciones": [
+      "No hay regla de prejudicialidad.",
+      "Hay que agotar el sumario antes de denunciar.",
+      "La administrativa extingue la pena.",
+      "Rige el art. 450."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo dice al abrir los delitos de funcionarios."
+  },
+  {
+    "id": "penal-052",
+    "tema": "Art. 260 ter",
+    "enunciado": "El art. 260 ter agrava, en los párrafos que indica:",
+    "opciones": [
+      "Actuar en agrupación u organización de dos o más personas destinada a esos hechos, si no es asociación ilícita.",
+      "Cualquier hurto.",
+      "El homicidio simple.",
+      "La estafa entre particulares."
+    ],
+    "correcta": 0,
+    "explicacion": "Es agravante específica de esos párrafos, no una asociación ilícita."
+  },
+  {
+    "id": "penal-053",
+    "tema": "Malversación",
+    "enunciado": "La malversación, como delito especial impropio, se compara en el apunte con:",
+    "opciones": [
+      "La apropiación indebida o el hurto, que serían el tipo común si falta la cualidad.",
+      "El homicidio calificado.",
+      "El robo con fuerza en lugar habitado.",
+      "El aborto."
+    ],
+    "correcta": 0,
+    "explicacion": "El fraude al Fisco, en una de las lecturas, queda en estafa si falta la cualidad."
+  },
+  {
+    "id": "penal-054",
+    "tema": "Intraneus",
+    "enunciado": "Intraneus y extraneus, en esa sección, son:",
+    "opciones": [
+      "El funcionario y el particular.",
+      "El autor y la víctima del hurto.",
+      "El nasciturus y el nacido.",
+      "El Banco Central y el Fisco."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 64 no resuelve si la cualidad se comunica: habla de circunstancias personales y de las de ejecución."
+  },
+  {
+    "id": "penal-055",
+    "tema": "Sorpresa y hurto",
+    "enunciado": "La doctrina nacional, según la guía, trata el robo por sorpresa como:",
+    "opciones": [
+      "Un hurto: no hay violencia, intimidación ni fuerza, solo la pérdida de la cosa.",
+      "Un robo con violencia.",
+      "Una estafa.",
+      "Un delito de funcionario."
+    ],
+    "correcta": 0,
+    "explicacion": "El Anteproyecto quería convertir la sorpresa en agravante del hurto. La guía distingue esa propuesta del derecho vigente."
+  },
+  {
+    "id": "penal-056",
+    "tema": "Concurso",
+    "enunciado": "Con otros delitos patrimoniales inmateriales, el concurso de la estafa suele ser:",
+    "opciones": [
+      "Ideal o medial, art. 75.",
+      "Siempre real y material.",
+      "Un cúmulo de indemnizaciones civiles.",
+      "Una falta del art. 494."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dice la clase al cerrar la estafa."
+  },
+  {
+    "id": "penal-057",
+    "tema": "Venganza",
+    "enunciado": "Si el fin es la venganza o cobrarse de un deudor, en la estafa:",
+    "opciones": [
+      "Puede faltar ánimo de lucro aunque el patrimonio aumente.",
+      "Hay siempre estafa consumada.",
+      "El hecho es robo calificado.",
+      "Se aplica el art. 450."
+    ],
+    "correcta": 0,
+    "explicacion": "La clase deja discutido si, además del provecho típico, se exige lucro."
+  },
+  {
+    "id": "penal-058",
+    "tema": "Protección diferencial",
+    "enunciado": "Proteger desde la concepción, dice la ayudantía:",
+    "opciones": [
+      "No obliga a penar igual la muerte del óvulo fecundado y la del adulto.",
+      "Obliga a la misma pena del homicidio simple.",
+      "Impide distinguir aborto e infanticidio.",
+      "Deroga el art. 391."
+    ],
+    "correcta": 0,
+    "explicacion": "La protección es diferencial. El aborto tiene pena menor que matar a un nacido."
+  },
+  {
+    "id": "penal-059",
+    "tema": "Cuadro de pena",
+    "enunciado": "Los grados mínimo, medio y máximo de cada pena se cruzan, en el cuadro de la clase, con:",
+    "opciones": [
+      "Mínimum y máximum.",
+      "Solo el mínimum.",
+      "La multa en UTM de la estafa.",
+      "Los días del art. 494 bis."
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso el cuadro tiene seis columnas y no una sola cifra por grado."
+  },
+  {
+    "id": "penal-060",
+    "tema": "Repaso",
+    "enunciado": "Antes de dar por sabida la pena de un delito de funcionario, la guía pide:",
+    "opciones": [
+      "Leer el artículo, porque la guía enuncia la figura y la pena literal está en el cuaderno.",
+      "Usar la pena del hurto simple.",
+      "Aplicar siempre presidio perpetuo.",
+      "No abrir el Código."
+    ],
+    "correcta": 0,
+    "explicacion": "El párrafo de comprensión de esa sección lo dice de forma expresa."
+  }
+]

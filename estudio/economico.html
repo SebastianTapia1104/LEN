@@ -1,0 +1,2163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía explicativa · Derecho económico</title>
+  <link rel="stylesheet" href="../css/sitio.css">
+  <style>
+    :root {
+      --ink: #1c1915;
+      --muted: #5c564c;
+      --line: #e4dccf;
+      --paper: #f7f3ec;
+      --card: #fffdf9;
+      --accent: #6e2e2a;
+      --accent-soft: #f3e6e2;
+      --gold: #8a6a32;
+      --gold-soft: #f6f0e2;
+      --blue-soft: #e7eef3;
+      --ok: #1f4d3a;
+      --ok-soft: #e5f2eb;
+      --warn: #7a4b12;
+      --warn-soft: #f8efdf;
+      --sidebar: 280px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--paper);
+      font-family: Georgia, "Iowan Old Style", "Palatino Linotype", Palatino, serif;
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    a { color: var(--accent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: #4d1d1a; }
+
+    .layout {
+      display: grid;
+      grid-template-columns: var(--sidebar) 1fr;
+      min-height: 100vh;
+    }
+
+    nav {
+      position: sticky;
+      top: 0;
+      align-self: start;
+      height: 100vh;
+      overflow: auto;
+      padding: 28px 22px 40px;
+      background: #2a211c;
+      color: #f4efe6;
+    }
+    nav p {
+      margin: 0 0 18px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #c8b8a4;
+    }
+    nav ol { margin: 0; padding: 0; list-style: none; }
+    nav li { margin: 0; }
+    nav a {
+      display: flex;
+      align-items: center;
+      min-height: 44px;
+      padding: 8px 0;
+      color: #f4efe6;
+      text-decoration: none;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14.5px;
+      line-height: 1.35;
+      border-top: 1px solid rgba(255,255,255,0.08);
+    }
+    nav a:hover { color: #f0d7a4; }
+    nav .sub { padding-left: 14px; color: #d9cbbd; font-size: 13.5px; }
+
+    main { padding: 42px 7vw 80px; max-width: 980px; }
+
+    .kicker {
+      margin: 0 0 8px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: 42px;
+      line-height: 1.12;
+      font-weight: 700;
+    }
+    .lede { margin: 0; max-width: 62ch; color: var(--muted); font-size: 19px; }
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 22px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+    .meta li {
+      padding: 6px 10px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13.5px;
+      color: var(--muted);
+    }
+
+    h2 {
+      margin: 56px 0 14px;
+      padding-top: 8px;
+      font-size: 30px;
+      line-height: 1.2;
+      scroll-margin-top: 16px;
+    }
+    h3 { margin: 28px 0 8px; font-size: 22px; scroll-margin-top: 16px; }
+    p { margin: 0 0 12px; max-width: 72ch; }
+    ul, ol { margin: 0 0 14px; padding-left: 1.25em; }
+    li { margin: 4px 0; }
+    li::marker { color: var(--accent); }
+
+    .note {
+      margin: 28px 0 8px;
+      padding: 12px 14px;
+      background: var(--gold-soft);
+      border-left: 4px solid var(--gold);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14.5px;
+    }
+
+    .map {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin: 8px 0 8px;
+    }
+    .map article {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-top: 4px solid var(--accent);
+      border-radius: 8px;
+      padding: 14px 14px 12px;
+    }
+    .map strong { display: block; margin-bottom: 4px; }
+    .map span {
+      display: block;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14px;
+    }
+
+    .callout {
+      margin: 16px 0;
+      padding: 14px 16px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+    }
+    .callout.law { background: var(--blue-soft); }
+    .callout.warn { background: var(--warn-soft); }
+    .callout.ok { background: var(--ok-soft); }
+    .callout .label {
+      display: block;
+      margin-bottom: 4px;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+    .callout.law .label { color: #1d4a68; }
+    .callout.warn .label { color: var(--warn); }
+    .callout.ok .label { color: var(--ok); }
+    .callout p:last-child { margin-bottom: 0; }
+
+    .table-scroll {
+      overflow-x: auto;
+      -webkit-overflow-scrolling: touch;
+      margin: 8px 0 16px;
+    }
+    table {
+      width: 100%;
+      min-width: 520px;
+      border-collapse: collapse;
+      margin: 0;
+      background: var(--card);
+      font-size: 16px;
+    }
+    th, td {
+      padding: 10px 12px;
+      text-align: left;
+      vertical-align: top;
+      border-bottom: 1px solid var(--line);
+    }
+    th {
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--muted);
+      background: #f3eee6;
+    }
+    caption {
+      caption-side: bottom;
+      padding-top: 6px;
+      text-align: left;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+    }
+
+    .flow {
+      margin: 8px 0 16px;
+      padding: 0;
+      list-style: none;
+    }
+    .flow li {
+      position: relative;
+      margin: 0;
+      padding: 12px 14px 12px 58px;
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+    }
+    .flow li + li { margin-top: 10px; }
+    .flow li::before {
+      content: counter(step);
+      counter-increment: step;
+      position: absolute;
+      left: 14px;
+      top: 12px;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--accent);
+      color: white;
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 14px;
+      line-height: 28px;
+      text-align: center;
+    }
+    .flow { counter-reset: step; }
+    .flow strong { display: block; }
+    .flow span { color: var(--muted); font-size: 16px; }
+
+    .checklist { list-style: none; padding: 0; margin: 0 0 14px; }
+    .checklist li {
+      margin: 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .checklist label {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      min-height: 44px;
+      padding: 12px 4px;
+      cursor: pointer;
+    }
+    .checklist input {
+      width: 22px;
+      height: 22px;
+      margin: 2px 0 0;
+      flex: none;
+      accent-color: var(--accent);
+    }
+
+    .index-toggle,
+    .index-close,
+    .backdrop { display: none; }
+
+    footer {
+      margin-top: 48px;
+      color: var(--muted);
+      font-family: "Segoe UI", Calibri, sans-serif;
+      font-size: 13px;
+    }
+
+    @media (max-width: 960px) {
+      .layout { display: block; }
+      .map { grid-template-columns: 1fr; }
+      main { padding: 28px 18px 96px; max-width: none; }
+      h1 { font-size: 32px; }
+      nav {
+        position: fixed;
+        z-index: 30;
+        top: 0;
+        left: 0;
+        width: min(320px, 88vw);
+        height: 100vh;
+        height: 100dvh;
+        transform: translateX(-105%);
+        transition: transform 0.2s ease;
+        box-shadow: none;
+      }
+      nav.is-open {
+        transform: none;
+        box-shadow: 8px 0 28px rgba(0, 0, 0, 0.28);
+      }
+      .index-head {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+      }
+      .index-head p { margin: 0; }
+      .index-close {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 12px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        border-radius: 8px;
+        background: transparent;
+        color: #f4efe6;
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 14px;
+      }
+      .index-toggle {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        z-index: 25;
+        right: 16px;
+        bottom: 16px;
+        min-width: 44px;
+        min-height: 44px;
+        padding: 0 18px;
+        border: 0;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #fffdf9;
+        font-family: "Segoe UI", Calibri, sans-serif;
+        font-size: 15px;
+        box-shadow: 0 8px 20px rgba(80, 30, 26, 0.28);
+      }
+      .backdrop {
+        position: fixed;
+        z-index: 20;
+        inset: 0;
+        background: rgba(28, 25, 21, 0.45);
+      }
+      .backdrop:not([hidden]) { display: block; }
+    }
+
+    @media print {
+      body { background: white; font-size: 12pt; }
+      .layout { display: block; }
+      nav, .index-toggle, .index-close, .backdrop { display: none !important; }
+      main { max-width: none; padding: 0; }
+      .map { break-inside: avoid; }
+      h2 { break-after: avoid; }
+      .callout, table, .flow li, .checklist li { break-inside: avoid; }
+      a { color: inherit; text-decoration: none; }
+    }
+  </style>
+</head>
+<body data-guia="explica-economico">
+  <header class="sitio-bar">
+    <a class="sitio-marca" href="../index.html">Estudio</a>
+    <button type="button" class="sitio-menu" aria-expanded="false" aria-controls="sitio-links">Menú</button>
+    <nav class="sitio-links" id="sitio-links" aria-label="Sitio">
+      <a href="../index.html">Inicio</a>
+      <details>
+        <summary>Guías</summary>
+        <div class="sitio-sub">
+          <a href="civil.html">Civil IV</a>
+          <a href="economico.html">Derecho económico</a>
+          <a href="penal.html">Penal parte especial</a>
+          <a href="procesal.html">Derecho procesal</a>
+          <a href="sucesorio.html">Derecho sucesorio</a>
+        </div>
+      </details>
+      <a href="../cuestionario.html">Cuestionario</a>
+      <a href="../Punteo%20-%20revisar%20fuera%20de%20las%20guias.html">Punteo</a>
+    </nav>
+  </header>
+
+  <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>
+  <div class="backdrop" hidden></div>
+  <div class="layout">
+    <nav id="indice" aria-label="Índice">
+      <div class="index-head">
+        <p>Derecho económico</p>
+        <button type="button" class="index-close">Cerrar</button>
+      </div>
+      <ol>
+        <li><a href="#portada">Portada</a></li>
+        <li><a href="#mapa">Mapa de la materia</a></li>
+        <li><a href="#parte-menchaca">Primera parte. Tomás Menchaca</a></li>
+        <li><a href="#m-intro">I. Aspectos introductorios</a></li>
+        <li><a class="sub" href="#m-escasez">Escasez y cooperación social</a></li>
+        <li><a class="sub" href="#m-eudaimonia">Especialización y fin del hombre</a></li>
+        <li><a class="sub" href="#m-ciencia">Objeto y estatuto de la economía</a></li>
+        <li><a class="sub" href="#m-ramas">Ramas, positiva y normativa</a></li>
+        <li><a class="sub" href="#m-etica-ciencia">Ética y ciencia económica</a></li>
+        <li><a class="sub" href="#m-aed">Análisis económico del derecho</a></li>
+        <li><a href="#m-politica">II. Instituciones, política y autoridades</a></li>
+        <li><a class="sub" href="#m-nei">Nueva economía institucional</a></li>
+        <li><a class="sub" href="#m-acepciones">Acepciones y tres críticas</a></li>
+        <li><a class="sub" href="#m-axiologia">Dimensión ética de las metas</a></li>
+        <li><a class="sub" href="#m-ejecutivo">Poder Ejecutivo y presupuesto</a></li>
+        <li><a class="sub" href="#m-legislativo">Congreso y artículo 65</a></li>
+        <li><a class="sub" href="#m-judicial">Poder Judicial y control administrativo</a></li>
+        <li><a href="#m-bc">III. Banco Central de Chile</a></li>
+        <li><a class="sub" href="#m-bc-naturaleza">Naturaleza y marco normativo</a></li>
+        <li><a class="sub" href="#m-bc-fisco">Prohibición de financiar al Fisco</a></li>
+        <li><a class="sub" href="#m-bc-fiduciario">Masa monetaria y dinero fiduciario</a></li>
+        <li><a class="sub" href="#m-bc-autonomia">Autonomía y coordinación</a></li>
+        <li><a class="sub" href="#m-bc-2021">Inflación 2021-2023 y procesos constituyentes</a></li>
+        <li><a href="#m-interv">IV. Intervención del Estado</a></li>
+        <li><a class="sub" href="#m-clasif">Clasificaciones de la intervención</a></li>
+        <li><a class="sub" href="#m-noconforme">Intervenciones no conformes</a></li>
+        <li><a class="sub" href="#m-conforme">Intervenciones conformes</a></li>
+        <li><a class="sub" href="#m-plan">Planificación indicativa e imperativa</a></li>
+        <li><a class="sub" href="#m-respuesta">Efectos y respuesta de los agentes</a></li>
+        <li><a href="#m-fines">V. Fines, instrumentos e inflación</a></li>
+        <li><a class="sub" href="#m-objetivos">Objetivos socioeconómicos</a></li>
+        <li><a class="sub" href="#m-armonia">Armonización de objetivos</a></li>
+        <li><a class="sub" href="#m-instrumentos">Catálogo de instrumentos</a></li>
+        <li><a class="sub" href="#m-etapas">Etapas de elaboración</a></li>
+        <li><a class="sub" href="#m-inflacion">Inflación: tipos, medición y costos</a></li>
+        <li><a href="#m-dinero">VI. Teoría monetaria y dinero</a></li>
+        <li><a class="sub" href="#m-funciones">Concepto y funciones del dinero</a></li>
+        <li><a class="sub" href="#m-oro">Del patrón oro al dinero fiduciario</a></li>
+        <li><a class="sub" href="#m-agregados">Agregados y creación bancaria</a></li>
+        <li><a class="sub" href="#m-multiplicador">Multiplicador y encaje</a></li>
+        <li><a class="sub" href="#m-cuantitativa">Teoría cuantitativa</a></li>
+        <li><a class="sub" href="#m-cripto">Criptoactivos y Ley Fintec</a></li>
+        <li><a class="sub" href="#m-bc-funciones">Funciones del Banco Central y acuerdos</a></li>
+        <li><a href="#m-instr-mon">VII. Instrumentos de la política monetaria</a></li>
+        <li><a class="sub" href="#m-meta">Meta de inflación y ciclos</a></li>
+        <li><a class="sub" href="#m-oma">Mercado abierto y descuento</a></li>
+        <li><a class="sub" href="#m-tpm">Tasa de política monetaria</a></li>
+        <li><a class="sub" href="#m-interes">Interés, Coase y límites legales</a></li>
+        <li><a class="sub" href="#m-corredor">Corredor, efectos y tipo de cambio</a></li>
+        <li><a href="#m-sistemas">VIII. Sistemas económicos</a></li>
+        <li><a class="sub" href="#m-sistema-modelo">Sistema, modelo y política</a></li>
+        <li><a class="sub" href="#m-tres-preguntas">Las tres preguntas económicas</a></li>
+        <li><a class="sub" href="#m-comparacion">Mercado y planificación central</a></li>
+        <li><a class="sub" href="#m-fallas">Mano invisible y fallas de mercado</a></li>
+        <li><a class="sub" href="#m-estado-rol">Papel del Estado y mercados regulados</a></li>
+        <li><a href="#m-ope">IX. Constitución y orden público económico</a></li>
+        <li><a class="sub" href="#m-ope-concepto">Marco del orden público económico</a></li>
+        <li><a class="sub" href="#m-principios">Los cuatro principios rectores</a></li>
+        <li><a class="sub" href="#m-libertad">Libertad, propiedad y expropiación</a></li>
+        <li><a class="sub" href="#m-subsidiariedad">Subsidiariedad y Estado empresario</a></li>
+        <li><a class="sub" href="#m-legalidad">Legalidad, igualdad y no discriminación</a></li>
+        <li><a class="sub" href="#m-dl211">Libre competencia</a></li>
+        <li><a class="sub" href="#m-ambiente">Medio ambiente y derechos económicos</a></li>
+        <li><a class="sub" href="#m-proteccion">Recurso de protección</a></li>
+        <li><a href="#m-etica">X. Ética económica</a></li>
+        <li><a class="sub" href="#m-etica-rel">Relación entre ética y economía</a></li>
+        <li><a class="sub" href="#m-bien-comun">Bien común</a></li>
+        <li><a class="sub" href="#m-subs-etica">Subsidiariedad y autonomías</a></li>
+        <li><a class="sub" href="#m-salario">Justicia y retribuciones</a></li>
+        <li><a class="sub" href="#m-sociales">Derechos sociales y solidaridad</a></li>
+        <li><a class="sub" href="#m-propiedad">Propiedad, mercado y libre iniciativa</a></li>
+        <li><a href="#parte-sahd">Segunda parte. Jorge Sahd</a></li>
+        <li><a href="#s-reg">I. Teoría de la regulación</a></li>
+        <li><a class="sub" href="#s-reg-concepto">Concepto, alcance y fundamento</a></li>
+        <li><a class="sub" href="#s-actores">Límites y actores</a></li>
+        <li><a class="sub" href="#s-sistema">Economía normativa y sistema económico</a></li>
+        <li><a class="sub" href="#s-inst">Instituciones y sostenibilidad</a></li>
+        <li><a class="sub" href="#s-publico">Interés público y fallas de mercado</a></li>
+        <li><a class="sub" href="#s-privado">Interés privado y grupos de interés</a></li>
+        <li><a class="sub" href="#s-criticas">Críticas a ambas teorías</a></li>
+        <li><a class="sub" href="#s-captura">Captura regulatoria</a></li>
+        <li><a class="sub" href="#s-choice">Elección pública</a></li>
+        <li><a href="#s-ope">II. Orden público económico y la ley</a></li>
+        <li><a class="sub" href="#s-ope-def">Concepto y garantías de base</a></li>
+        <li><a class="sub" href="#s-presidencialismo">Presidencialismo reforzado</a></li>
+        <li><a class="sub" href="#s-iniciativa">Iniciativa exclusiva</a></li>
+        <li><a class="sub" href="#s-ideas">Ideas matrices, delegación, urgencias y veto</a></li>
+        <li><a class="sub" href="#s-garantias">Garantías económicas en detalle</a></li>
+        <li><a class="sub" href="#s-better">Mejora regulatoria</a></li>
+        <li><a href="#s-fiscal">III. Sector público y política fiscal</a></li>
+        <li><a class="sub" href="#s-fuentes">Ingresos y gastos del Estado</a></li>
+        <li><a class="sub" href="#s-modelos">Estado policía, bienestar y subsidiario</a></li>
+        <li><a class="sub" href="#s-ramas-pol">Ramas de la política económica</a></li>
+        <li><a class="sub" href="#s-funciones">Funciones del sector público</a></li>
+        <li><a class="sub" href="#s-pf-tipos">Política fiscal expansiva y restrictiva</a></li>
+        <li><a class="sub" href="#s-transmision">Transmisión, multiplicador y rezagos</a></li>
+        <li><a class="sub" href="#s-fondos">Déficit y fondos soberanos</a></li>
+        <li><a href="#s-ingresos">IV. Ingresos del Estado e impuestos</a></li>
+        <li><a class="sub" href="#s-clasif-ing">Clasificación de los ingresos</a></li>
+        <li><a class="sub" href="#s-impuestos">Concepto y clasificaciones del impuesto</a></li>
+        <li><a class="sub" href="#s-principios-trib">Principios tributarios constitucionales</a></li>
+        <li><a class="sub" href="#s-fines-trib">Finalidades del impuesto</a></li>
+        <li><a href="#s-gasto">V. Gasto público</a></li>
+        <li><a class="sub" href="#s-gasto-clas">Concepto y clasificaciones</a></li>
+        <li><a class="sub" href="#s-social">Gasto social</a></li>
+        <li><a class="sub" href="#s-gasto-const">Fines y legalidad del gasto</a></li>
+        <li><a href="#s-presupuesto">VI. Presupuesto</a></li>
+        <li><a class="sub" href="#s-pres-def">Naturaleza, rigidez y tipos de gasto</a></li>
+        <li><a class="sub" href="#s-balance">Regla del balance estructural</a></li>
+        <li><a class="sub" href="#s-ley20128">Ley de responsabilidad fiscal</a></li>
+        <li><a class="sub" href="#s-etapas-pres">Etapas de la gestión presupuestaria</a></li>
+        <li><a class="sub" href="#s-restricciones">Restricciones al Congreso</a></li>
+        <li><a class="sub" href="#s-riesgo">Cierre de año, artículo 67 y riesgo fiscal</a></li>
+        <li><a href="#s-externo">VII. Sector externo</a></li>
+        <li><a class="sub" href="#s-geopolitica">Geopolítica y seguridad económica</a></li>
+        <li><a class="sub" href="#s-chile">Dilema de Chile e inteligencia artificial</a></li>
+        <li><a class="sub" href="#s-barreras">Comercio y barreras</a></li>
+        <li><a class="sub" href="#s-estrategia">Inserción chilena</a></li>
+        <li><a class="sub" href="#s-omc">GATT, OMC y principios</a></li>
+        <li><a class="sub" href="#s-aduanas">Marco aduanero y valoración</a></li>
+        <li><a class="sub" href="#s-defensa">Defensa comercial</a></li>
+        <li><a class="sub" href="#s-ied">Inversión extranjera</a></li>
+        <li><a href="#sintesis">Cuadro de síntesis</a></li>
+        <li><a href="#repaso">Lista de repaso</a></li>
+      </ol>
+    </nav>
+
+    <main>
+      <header id="portada">
+        <p class="kicker">Guía de estudio</p>
+        <h1>Derecho económico</h1>
+        <p class="lede">Primera parte: Tomás Menchaca. Segunda parte: Jorge Sahd. Apuntes de Felipe Poblete y Felipe Medel, generación 2026. La guía ordena ambos apuntes para el examen: escasez, fallas de mercado, teorías de la regulación, intervención estatal, Banco Central, orden público económico, política fiscal, presupuesto y sector externo.</p>
+        <ul class="meta">
+          <li>Primera parte: Tomás Menchaca</li>
+          <li>Segunda parte: Jorge Sahd</li>
+          <li>Felipe Poblete y Felipe Medel, generación 2026</li>
+          <li>Uso: preparación de examen</li>
+        </ul>
+      </header>
+
+      <section id="mapa">
+        <h2>Mapa de la materia</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>La materia tiene dos voces. Menchaca arma el problema económico, el dinero y la Constitución económica. Sahd entra por la regulación, el presupuesto y el sector externo. No las mezcles en una sola definición de «el Estado interviene».</p></div>
+        <div class="map">
+          <article>
+            <strong>Menchaca, bloques I a V</strong>
+            <span>Escasez, ciencia económica, AED, instituciones, autoridades, Banco Central, intervención y fines de la política económica.</span>
+          </article>
+          <article>
+            <strong>Menchaca, bloques VI a X</strong>
+            <span>Dinero, instrumentos monetarios, sistemas económicos, Constitución y orden público económico, ética económica.</span>
+          </article>
+          <article>
+            <strong>Sahd, bloques I a VII</strong>
+            <span>Teorías de la regulación, orden público económico, política fiscal, ingresos, gasto, presupuesto y sector externo.</span>
+          </article>
+        </div>
+      </section>
+
+      <section id="parte-menchaca">
+        <h2>Primera parte. Tomás Menchaca</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Esta parte explica por qué hay economía y qué puede hacer el Estado sin romper el marco constitucional. Lee los conceptos antes de los artículos: escasez, institución, sistema y Banco Central.</p></div>
+        <p>El apunte parte del problema de la escasez y llega al orden público económico de la Constitución de 1980. El hilo es el mismo: las instituciones y las normas cambian incentivos, precios y cantidades.</p>
+      </section>
+
+      <section id="m-intro">
+        <h2>I. Aspectos introductorios</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El punto de partida es la escasez: los recursos no alcanzan para todos los fines. La cooperación, el intercambio y la especialización son la respuesta social, no un decreto. Ejemplo: nadie produce solo el pan, la luz y la medicina; cada uno se especializa y cambia. La economía positiva describe lo que ocurre; la normativa juzga si conviene. No las uses como si fueran la misma pregunta.</p></div>
+
+        <h3 id="m-escasez">Escasez y cooperación social</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>El problema económico primario es el descalce entre medios relativamente escasos y necesidades humanas ilimitadas. El progreso no disuelve la escasez: al subir el nivel de satisfacción, las necesidades crecen en cantidad y en calidad.</p>
+        </div>
+        <p>La vía para superar el límite individual es la cooperación social, institucionalizada en la división del trabajo, la especialización y el intercambio. El apunte la funda en Aristóteles: el hombre es un ser social por naturaleza. Ni siquiera quien pudiera aprender todos los oficios lograría desarrollarlos en aislamiento, fuera del intercambio y del aprendizaje colectivo.</p>
+
+        <h3 id="m-eudaimonia">Especialización y fin del hombre</h3>
+        <p>La especialización no es solo el método más eficiente de asignar recursos. Es condición para que la persona alcance su fin último, la eudaimonía o felicidad, actualizando potencias mediante el paso de la potencia al acto. El ejemplo del pianista o del tenista muestra el punto: entrenar muchas horas al día solo es viable si otros, por el intercambio, proveen alimento, vestido, seguridad y refugio.</p>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>El fin es personal: la propia realización. Su actualización material y espiritual no se logra sin los demás. Nadie es autosuficiente ni excelente en todas las dimensiones. Por eso, desde la asignación de recursos, especialización e intercambio libre son el mecanismo más eficiente para compatibilizar potencias individuales y bienestar colectivo.</p>
+        </div>
+
+        <h3 id="m-ciencia">Objeto y estatuto de la economía</h3>
+        <p>La economía estudia cómo las sociedades organizan y asignan recursos escasos para producir bienes y servicios que satisfagan necesidades múltiples e ilimitadas. En último término estudia la conducta humana frente a la escasez y a la necesidad de elegir.</p>
+        <ul>
+          <li><strong>Samuelson y Nordhaus.</strong> Estudio de la manera en que las sociedades usan recursos escasos para producir mercancías valiosas y distribuirlas entre los individuos.</li>
+          <li><strong>Mankiw.</strong> Estudio del modo en que la sociedad gestiona sus recursos escasos.</li>
+          <li><strong>Becker.</strong> No es una materia, sino un método aplicable a toda conducta humana, no solo a la que ocurre en los mercados.</li>
+        </ul>
+        <p>La reformulación de Becker desplaza el acento desde el objeto tradicional (mercados de bienes) hacia el método de la elección racional. Ese método es la base epistemológica del análisis económico del derecho: maximización, incentivos y costos de oportunidad aplicados a normas, delincuencia, matrimonio, litigio e instituciones públicas.</p>
+        <p>La economía es ciencia social, porque indaga la acción humana en sociedad. No es ciencia exacta ni determinista: hay libre albedrío, volición e irrepetibilidad. La singularidad de cada persona impide tratarla como un insumo producido en serie.</p>
+
+        <h3 id="m-ramas">Ramas, positiva y normativa</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Microeconomía y macroeconomía, según el apunte de Menchaca.</caption>
+          <thead>
+            <tr><th>Rama</th><th>Ámbito</th><th>Qué determina</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Microeconomía</td>
+              <td>Hogares y empresas; decisiones individuales</td>
+              <td>Precios relativos y cantidades de bienes específicos; efecto de políticas sectoriales o tributarias sobre incentivos</td>
+            </tr>
+            <tr>
+              <td>Macroeconomía</td>
+              <td>Variables agregadas y equilibrios nacionales</td>
+              <td>Consumo, ahorro e inversión; inflación, salario real y tipo de cambio; PIB, empleo y crecimiento; política monetaria, fiscal y cambiaria</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <div class="table-scroll">
+        <table>
+          <caption>Economía positiva y economía normativa.</caption>
+          <thead>
+            <tr><th>Criterio</th><th>Positiva: lo que es</th><th>Normativa: lo que debería ser</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Tarea</td>
+              <td>Observar, describir y explicar con método científico</td>
+              <td>Prescribir política pública y reformas</td>
+            </tr>
+            <tr>
+              <td>Juicios de valor</td>
+              <td>No los incorpora. La ley de oferta y demanda no es buena ni mala</td>
+              <td>Se funda en ética e ideología sobre el deber ser</td>
+            </tr>
+            <tr>
+              <td>Calificación válida</td>
+              <td>Correcto o incorrecto, verdadero o falso, según la realidad</td>
+              <td>Recomendación sobre fines y medios</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h3 id="m-etica-ciencia">Ética y ciencia económica</h3>
+        <p>La neutralidad de la economía positiva excluye un conflicto ontológico con la ética. Juzgar moralmente la ley de la oferta y la demanda es tan fuera de lugar como juzgar la ley de gravedad. No cabe llamar bueno o malo al mercado en abstracto, ni liberal o keynesiano a un enunciado positivo. El juicio moral recae sobre acciones, decisiones y omisiones de las personas en la esfera económica y jurídica.</p>
+
+        <h3 id="m-aed">Análisis económico del derecho</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>El análisis económico del derecho es una rama casi enteramente microeconómica. Estudia cómo las normas afectan la conducta, los precios y las cantidades. Premisa: toda norma produce efectos económicos, porque altera incentivos y costos explícitos o de oportunidad.</p>
+        </div>
+        <ul>
+          <li><strong>Enfoque positivo.</strong> Efecto causal de las normas sobre los mercados, y explicación económica de por qué una sociedad adopta ciertas reglas.</li>
+          <li><strong>Enfoque normativo.</strong> Qué norma es más idónea para el fin del legislador. Usa eficiencia de Pareto (no se puede mejorar a alguien sin empeorar a otro) y de Kaldor-Hicks (los ganadores podrían compensar a los perdedores y quedar un saldo neto positivo).</li>
+        </ul>
+        <p>El campo no se reduce al derecho económico estricto (libre competencia o banca). Alcanza el marco en que los agentes operan por sí mismos. En el Código Civil, la matriz es propiedad, obligaciones contractuales y responsabilidad extracontractual.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 2314 del Código Civil: quien comete un delito o cuasidelito e infiere daño a otro está obligado a la indemnización. El análisis económico lo lee como asignación del costo de los accidentes y como incentivo a un nivel de precaución, además de justicia correctiva.</p>
+        </div>
+        <p>En medio ambiente, el análisis mide el costo social de contaminar sin asumir el impacto y estudia impuestos pigouvianos y multas para que el emisor internalice la externalidad y se acerque al nivel socialmente óptimo.</p>
+        <p>En libre competencia, la colusión se sanciona en Chile con multas altas del Tribunal de Defensa de la Libre Competencia y con presidio. Como la detección por la Fiscalía Nacional Económica es poco probable, la sanción debe ser severa para disuadir: se ponderan el costo social y la probabilidad de detección. La delación compensada altera el dilema del prisionero: exime o reduce la sanción de quien confiesa primero y aporta antecedentes, y rompe el acuerdo desde dentro.</p>
+      </section>
+
+      <section id="m-politica">
+        <h2>II. Instituciones, política económica y autoridades</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Una institución, en el sentido de North que usa el apunte, es una regla del juego, formal o informal, que cambia lo que a la gente le conviene hacer. La política económica elige instrumentos. La autoridad que los aplica no es un detalle: un mal diseño institucional deshace la meta. Ejemplo: de nada sirve anunciar estabilidad si quien emite dinero no tiene autonomía.</p></div>
+
+        <h3 id="m-nei">Nueva economía institucional</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>Para la nueva economía institucional, las instituciones —las reglas del juego formales e informales— son el factor que mejor explica el desarrollo, la prosperidad y la estabilidad de largo plazo. El derecho no es decorado: es variable que explica el desempeño de los mercados.</p>
+        </div>
+        <div class="table-scroll">
+        <table>
+          <caption>Instituciones según Douglass North, y el par inclusivas / extractivas de Acemoglu, Johnson y Robinson.</caption>
+          <thead>
+            <tr><th>Tipo</th><th>Qué comprende</th><th>Efecto que destaca el apunte</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Formales</td>
+              <td>Constitución, leyes, reglamentos, decretos y contratos</td>
+              <td>Normas escritas con fuerza coercitiva</td>
+            </tr>
+            <tr>
+              <td>Informales</td>
+              <td>Creencias, ética, tradiciones, convenciones y códigos de conducta</td>
+              <td>Restringen la conducta sin texto estatal</td>
+            </tr>
+            <tr>
+              <td>Inclusivas</td>
+              <td>Propiedad privada imparcial, igualdad ante la ley, emprendimiento, innovación y pluralismo político</td>
+              <td>Incentivan inversión, capacidades y asignación eficiente</td>
+            </tr>
+            <tr>
+              <td>Extractivas</td>
+              <td>Poder y rentas concentrados en una minoría</td>
+              <td>Desincentivan la inversión, dañan la certeza y estancan</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Un Estado de derecho precario y un marco extractivo no sostienen crecimiento. Instituciones íntegras, con probidad y sometidas a la Constitución, son condición del desarrollo.</p>
+
+        <h3 id="m-acepciones">Acepciones y tres críticas</h3>
+        <ul>
+          <li><strong>Sentido restringido.</strong> Rama normativa: métodos, instrumentos y efectos de la intervención estatal para fines de bienestar ya dados, al menor costo social.</li>
+          <li><strong>Sentido amplio.</strong> Praxis de gobierno: decisiones, normas y ejecución presupuestaria sobre variables fiscales, monetarias, cambiarias, comerciales y regulatorias.</li>
+        </ul>
+        <p>El análisis económico formula tres críticas técnicas a una medida estatal:</p>
+        <ol>
+          <li><strong>Ineficiencia asignativa.</strong> Se logra el fin, pero con un gasto desproporcionado respecto de un medio más barato.</li>
+          <li><strong>Inadecuación del instrumento.</strong> El medio elegido no alcanza, total o parcialmente, la meta declarada.</li>
+          <li><strong>Incompatibilidad con otros fines.</strong> Se logra el objetivo particular y a la vez se estorba otro fin prioritario del mismo Estado.</li>
+        </ol>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>El salario mínimo responde a un imperativo de remuneración digna. Si se fija por sobre la productividad marginal del trabajo no calificado, el apunte advierte desempleo, paso a la informalidad y destrucción de puestos de menor calificación. El juicio ético del fin no cancela el efecto de mercado.</p>
+        </div>
+
+        <h3 id="m-axiologia">Dimensión ética de las metas</h3>
+        <p>Los recursos fiscales son escasos. Toda asignación del Ministerio de Hacienda priva de financiamiento a otra necesidad. Elegir qué financiar abandona la neutralidad técnica y entra en la ética y la filosofía política.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Pares que el apunte usa al ponderar metas públicas.</caption>
+          <thead>
+            <tr><th>Concepto</th><th>Primera versión</th><th>Segunda versión</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Libertad</td>
+              <td>Negativa: ausencia de coacción estatal</td>
+              <td>Positiva: capacidades y medios reales para ejercer derechos</td>
+            </tr>
+            <tr>
+              <td>Igualdad</td>
+              <td>Absoluta: equiparar resultados y renta</td>
+              <td>De oportunidades: punto de partida en educación, salud y competencias</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>El bien común y la equidad justifican sacrificar eficiencia pura por cohesión social y tutela de quienes están en desventaja. La autoridad tiene dos fases: primero jerarquiza fines con juicios de valor; después diseña el instrumento menos distorsivo.</p>
+
+        <h3 id="m-ejecutivo">Poder Ejecutivo y presupuesto</h3>
+        <p>En Chile la política económica la conduce el Ejecutivo. El Presidente y sus ministros controlan la hacienda pública y tienen el monopolio de iniciativa en gasto y tributos.</p>
+        <ul>
+          <li><strong>Ministerio de Hacienda.</strong> Estabilidad macroeconómica y sostenibilidad fiscal: política fiscal, Ley de Presupuestos, recaudación, gasto, endeudamiento y fondos soberanos.</li>
+          <li><strong>Ministerio de Economía, Fomento y Turismo.</strong> Desarrollo microeconómico, productividad, competitividad, mipymes, inversión extranjera, industria y turismo.</li>
+        </ul>
+        <p>Ambas carteras condicionan el marco presupuestario y normativo de los ministerios sectoriales. La Ley de Presupuestos estima ingresos y fija topes de gasto. Su iniciativa es exclusiva del Presidente. La formulación técnica empieza en la Dirección de Presupuestos, pasa por revisión presidencial y debe ingresar al Congreso antes del 30 de septiembre, para quedar despachada antes del 30 de noviembre.</p>
+
+        <h3 id="m-legislativo">Congreso y artículo 65</h3>
+        <p>Al Congreso le corresponde discutir y sancionar la legislación económica, en especial la Ley de Presupuestos. La ley fija las reglas permanentes del mercado y de la política económica.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 65 de la Constitución. Iniciativa exclusiva del Presidente en: Ley de Presupuestos; imponer, modificar, reducir o suprimir tributos; empréstitos y operaciones que comprometan el crédito del Estado; creación de servicios públicos o empleos rentados; remuneraciones del sector público y sueldo mínimo; negociación colectiva y seguridad social.</p>
+        </div>
+        <p>La reserva se justifica porque el Ejecutivo tiene la visión global de las arcas, asesoría técnica y las proyecciones de recaudación. Busca evitar irresponsabilidad fiscal y leyes desfinanciadas. Aun así, el proyecto necesita aprobación parlamentaria: hay negociación entre ambos poderes.</p>
+        <p>El dilema legislativo es conciliar deliberación democrática con la velocidad que piden los mercados. El apunte señala tres salidas chilenas: potestad reglamentaria del Ejecutivo (decretos, reglamentos, circulares); conservación de la iniciativa exclusiva; y comisiones especializadas, como la de Hacienda de cada cámara.</p>
+
+        <h3 id="m-judicial">Poder Judicial y control administrativo</h3>
+        <p>El Poder Judicial no diseña política económica. Incide al interpretar normas en litigios. Si los tribunales superiores, en particular la Corte Suprema, cambian una línea jurisprudencial, cambia el riesgo de invertir. Una lectura restrictiva de tipos penales ambientales altera costos de cumplimiento. Criterios de indemnización o de tutela laboral mueven el costo de contratar y despedir. Condenas al Fisco por perjuicios o restitución de tributos presionan la Ley de Presupuestos.</p>
+        <p>La interpretación administrativa proviene de órganos técnicos con autonomía o descentralización: Comisión para el Mercado Financiero, Superintendencia de Pensiones, Superintendencia de Salud, Contraloría General de la República y Banco Central. Dictan normas generales interpretativas, instrucciones particulares y regulación prudencial (capital y estándares no detallados en la ley). Para el fiscalizado, la circular tiene en la práctica la fuerza de una ley sectorial.</p>
+        <p>La exención de toma de razón no es absoluta: la Contraloría fija qué actos quedan exentos y se reserva el control previo de los reglamentos de mayor trascendencia. Los contrapesos son la Ley N° 19.880 (motivación, transparencia, publicidad y legalidad), la consulta pública previa y las vías de impugnación: recursos administrativos de reposición, reclamación de ilegalidad ante Cortes de Apelaciones (incluida la de la ley orgánica del Banco Central) y recurso de protección del artículo 20 cuando se amenacen garantías económicas o de propiedad.</p>
+      </section>
+
+      <section id="m-bc">
+        <h2>III. Banco Central de Chile</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El Banco Central cuida el valor de la moneda y el funcionamiento de los pagos. No es un ministerio: la Constitución y la Ley 18.840 le dan autonomía y, a la vez, le prohíben financiar al Fisco por la vía fácil. Ejemplo: prestarle al gobierno recién emitido, sin respaldo, aumenta el dinero y empuja la inflación. Por eso la compra de títulos fiscales, cuando se permite, está acotada al mercado secundario y con requisitos.</p></div>
+
+        <h3 id="m-bc-naturaleza">Naturaleza y marco normativo</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>El Banco Central es la principal autoridad monetaria: organismo autónomo, de rango constitucional, técnico, con personalidad jurídica, patrimonio propio y duración indefinida. Emite en exclusiva billetes y monedas, resguarda la estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos.</p>
+        </div>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Ley N° 18.840, artículo 1°, fija ese estatuto. El artículo 3° fija los fines: estabilidad de la moneda y normal funcionamiento de los pagos internos y externos. El artículo 108 de la Constitución eleva la existencia del instituto emisor. El artículo 109 delimita sus facultades financieras y sus prohibiciones.</p>
+        </div>
+        <p>Nació como prestamista de última instancia de la banca, para contener corridas. Conserva esa potestad. Con la macroeconomía moderna, el objetivo primario pasó a ser la estabilidad de precios, desvinculada de metas productivas directas que distorsionan por inflación.</p>
+
+        <h3 id="m-bc-fisco">Prohibición de financiar al Fisco</h3>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 109, inciso primero: prohibido otorgar crédito directo o indirecto al Fisco, adquirir títulos de deuda del Estado o de sus organismos, o financiar gasto público. La excepción originaria es la guerra exterior, o el peligro inminente de ella, calificada por ley.</p>
+        </div>
+        <p>La prohibición evita el financiamiento monetario del déficit, causa histórica de hiperinflaciones. Sin esa autonomía financiera, la autonomía técnica sería nominal.</p>
+        <p>La Ley N° 21.253, reforma de 2020 en la crisis del COVID-19, agregó un inciso segundo: el Banco puede comprar en el mercado secundario abierto títulos de deuda del Fisco cuando lo exija de modo calificado el funcionamiento de los pagos o la estabilidad financiera. No puede comprar en el mercado primario. La decisión exige acuerdo fundado de la mayoría de los consejeros en ejercicio e informe técnico previo. La regla general no se deroga: se flexibiliza ante un shock sistémico.</p>
+
+        <h3 id="m-bc-fiduciario">Masa monetaria y dinero fiduciario</h3>
+        <p>El papel moneda fiduciario abandonó la rigidez del patrón oro y permite ajustar la oferta de dinero a la circulación y al crecimiento. La estabilidad exige equilibrio entre masa monetaria y bienes y servicios reales. Emitir sin aumento de la producción rompe ese equilibrio.</p>
+        <ul>
+          <li><strong>Efecto droga.</strong> En el corto plazo, la emisión inorgánica crea ilusión de riqueza: sube el gasto y hay un auge transitorio.</li>
+          <li><strong>Efecto impuesto.</strong> Después los precios se ajustan. La pérdida de poder adquisitivo es un impuesto implícito y regresivo: transfiere recursos al Fisco, que paga deudas nominales con dinero depreciado.</li>
+        </ul>
+        <p>Encargar la emisión a un banco técnico y autónomo la separa del ciclo electoral y de la urgencia presupuestaria.</p>
+
+        <h3 id="m-bc-autonomia">Autonomía y coordinación</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Modelos de autonomía de la autoridad monetaria.</caption>
+          <thead>
+            <tr><th>Modelo</th><th>Relación con el Gobierno</th><th>Riesgo que señala el apunte</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dependiente del Ejecutivo</td>
+              <td>Subordinado, en general a Hacienda</td>
+              <td>Uso fiscal o electoral de la emisión</td>
+            </tr>
+            <tr>
+              <td>Independiente</td>
+              <td>Autonomía constitucional, legal y financiera</td>
+              <td>Se rige solo por el mandato técnico</td>
+            </tr>
+            <tr>
+              <td>Independencia relativa</td>
+              <td>Autonomía operativa con diálogo formal con la política fiscal</td>
+              <td>Coordinación sin jerarquía</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Chile adoptó autonomía constitucional calificada: coordina política monetaria y fiscal sin subordinar al emisor.</p>
+        <ul>
+          <li><strong>Nombramiento.</strong> El Presidente propone consejeros y el Senado los ratifica por mayoría absoluta de los miembros en ejercicio. Duran 10 años y se renuevan de a uno cada 2 años, desfasados del ciclo presidencial de 4 años.</li>
+          <li><strong>Voz del Ministro de Hacienda.</strong> Artículo 19 de la Ley N° 18.840: puede asistir al Consejo y hacer uso de la palabra.</li>
+          <li><strong>Veto suspensivo.</strong> Inciso segundo del mismo artículo: suspende un acuerdo hasta 15 días para buscar congruencia. El Consejo conserva la última palabra: si la unanimidad de los consejeros ratifica el acuerdo, lo aplica de inmediato.</li>
+        </ul>
+
+        <h3 id="m-bc-2021">Inflación 2021-2023 y procesos constituyentes</h3>
+        <p>La política monetaria opera con rezago, habitualmente de 12 a 18 meses. El Banco empezó a subir la tasa de política monetaria en julio de 2021; el pico inflacionario fue en agosto de 2022, 14,1% anual. Los retiros de fondos de las AFP inyectaron liquidez, sobrecalentaron la demanda agregada y después destruyeron poder adquisitivo por la inflación. El ajuste monetario necesitó la contracción fiscal de Hacienda en 2022; sin esa convergencia, la tasa de interés y el costo social habrían sido mayores. Subir la tasa en un contexto electoral es, para el apunte, evidencia de que la autonomía permite decisiones impopulares de corto plazo.</p>
+        <p>La propuesta de la Convención Constitucional fue rechazada el 4 de septiembre de 2022 (61,86% rechazo y 38,14% apruebo; el apunte también consigna el redondeo 62% y 38%). La del Consejo Constitucional fue rechazada el 17 de diciembre de 2023 (55,76% en contra y 44,24% a favor; también aparece el redondeo 55,7% y 44,3%). Sigue vigente la Constitución de 1980. El apunte lee ese resultado como ratificación de la autonomía del Banco Central, de la iniciativa exclusiva presidencial en materia económica y de la responsabilidad fiscal.</p>
+      </section>
+      <section id="m-interv">
+        <h2>IV. Intervención del Estado en la economía</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Intervenir no es una sola cosa. Hay intervenciones que acompañan el mercado y otras que fijan un resultado contra el precio, como un precio máximo bajo el equilibrio. Ese segundo tipo genera escasez, colas y necesidad de fiscalizar. Ejemplo: si el pan se fija más barato de lo que cuesta producirlo, desaparece de la góndola aunque la necesidad siga.</p></div>
+        <p>La intervención se legitima para corregir fallas de mercado, orientar el desarrollo al bien común y dar un marco predecible. El apunte la clasifica por dos criterios que se cruzan, y después por el instrumento de planificación.</p>
+
+        <h3 id="m-clasif">Clasificaciones de la intervención</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Dos criterios de clasificación de la intervención estatal.</caption>
+          <thead>
+            <tr><th>Criterio</th><th>Tipo</th><th>Qué hace con el mercado</th><th>Ejemplos del apunte</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Técnico</td>
+              <td>Conforme</td>
+              <td>No suprime el mecanismo de precios. Entra como un dato que los agentes asimilan</td>
+              <td>Impuestos pigouvianos, subsidios, incentivos tributarios</td>
+            </tr>
+            <tr>
+              <td>Técnico</td>
+              <td>No conforme</td>
+              <td>Paraliza los precios y sustituye la asignación libre por decisión burocrática</td>
+              <td>Precios máximos o mínimos imperativos</td>
+            </tr>
+            <tr>
+              <td>Instrumental</td>
+              <td>Directa o por compulsión</td>
+              <td>Manda, prohíbe u ordena una conducta</td>
+              <td>Cuotas de producción, prohibición de importar</td>
+            </tr>
+            <tr>
+              <td>Instrumental</td>
+              <td>Indirecta o por inducción</td>
+              <td>Cambia rentabilidades y deja la libertad jurídica de elegir</td>
+              <td>Aranceles, subsidios, exenciones</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h3 id="m-noconforme">Intervenciones no conformes</h3>
+        <p>El caso de examen es el precio máximo fijado bajo el equilibrio. La cantidad demandada sube y la ofrecida baja: hay escasez. Aparecen mercados negros a precios superiores al de equilibrio, racionamiento por filas o por discrecionalidad, caída de calidad y desincentivo a invertir. Como el precio legal contradice el mercado, el Estado debe fiscalizar y crece la burocracia.</p>
+        <p>Esas intervenciones tienden a acumularse: el desequilibrio en una variable no regulada empuja una intervención nueva, y el retorno al sistema de precios se vuelve difícil. El apunte da cuatro causas:</p>
+        <ol>
+          <li><strong>Resistencia burocrática.</strong> Los órganos no sueltan poder, estatus o rentas.</li>
+          <li><strong>Menor tensión emotiva.</strong> El mercado exige iniciativa, riesgo y estudio. El control ofrece certezas asistidas.</li>
+          <li><strong>Seguridad por encima del progreso.</strong> El mercado prioriza eficiencia y progreso a costa de certidumbre individual. La economía intervenida prioriza seguridad y sofoca la innovación.</li>
+          <li><strong>Interdependencia.</strong> Tocar un precio repercute en otros mercados. El precio máximo genera escasez y empuja cartillas de racionamiento o controles de distribución.</li>
+        </ol>
+
+        <h3 id="m-conforme">Intervenciones conformes</h3>
+        <p>No destruyen precios ni iniciativa: pasan a ser parámetros del cálculo privado. Hay dos modalidades. Las indirectas generales (impuestos y subsidios) alteran precios relativos sin anular la libertad contractual. Las directas neutralizadoras corrigen una falla para acercar el resultado al de un mercado competitivo.</p>
+        <p>En monopolios naturales, la tarifa busca el precio que habría dado la competencia, sin desabastecer. En la distribución eléctrica chilena se construye una empresa eficiente: la tarifa garantiza una rentabilidad razonable sobre los costos de ese modelo. Si la firma real es más eficiente, gana un margen mayor; si es ineficiente, asume la pérdida. Se conserva el incentivo de la libre competencia.</p>
+
+        <h3 id="m-plan">Planificación indicativa e imperativa</h3>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>La planificación indicativa induce con subsidios, franquicias y aranceles, y deja a la persona en libertad jurídica de dedicarse a lo que elija. La planificación imperativa fija precios, cuotas o límites, o prohíbe actividades y las reserva al Estado. Ahí el Estado sustituye la función asignativa del mercado.</p>
+        </div>
+
+        <h3 id="m-respuesta">Efectos y respuesta de los agentes</h3>
+        <p>Toda intervención mueve precios y cantidades. Si respeta la lógica económica, hay un equilibrio nuevo. Si la ignora, el desequilibrio persiste. En el salario mínimo, coincidir con el equilibrio laboral es inocuo o útil como estándar. Fijarlo sobre la productividad de equilibrio genera exceso de oferta de trabajo: desempleo e informalidad. Por subsidiariedad, la brecha entre el ingreso que desea la política pública y el precio de mercado no debe cargarse al empleador destruyendo el puesto: la cubre el Estado con subsidios focalizados al empleo o al ingreso.</p>
+        <p>La respuesta de los agentes depende de tres factores. Las circunstancias de tiempo y lugar impiden recetas universales. A mayor amplitud y duración de la intervención, mayor riesgo de efectos contrarios a la meta; una inyección pequeña de liquidez puede estimular, y una emisión descontrolada destruye el poder de compra. La oportunidad, la congruencia con un mismo modelo y la objetividad técnica de los instrumentos cierran el criterio, aunque la meta misma sea valórica.</p>
+      </section>
+
+      <section id="m-fines">
+        <h2>V. Fines, instrumentos e inflación</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El fin monetario del apunte es una inflación baja y predecible, no cero a cualquier costo. Los instrumentos son la tasa, las operaciones de mercado y el encaje, entre otros. No confundas el objetivo con la herramienta: subir la tasa no es la meta; es el modo de enfriar el crédito cuando los precios se disparan.</p></div>
+
+        <h3 id="m-objetivos">Objetivos socioeconómicos</h3>
+        <p>Los fines son el para qué de la intervención. Los instrumentos son el cómo. El fin básico, compartido por mercados libres, economías mixtas y sistemas planificados, es aumentar el bienestar económico general. Los objetivos se parecen entre sistemas; lo que cambia es el instrumento. El pleno empleo puede buscarse con incentivos a la inversión privada o con asignación estatal de puestos.</p>
+        <ul>
+          <li><strong>Pleno empleo.</strong> Máxima ocupación y menos desempleo involuntario y subocupación.</li>
+          <li><strong>Estabilidad de precios.</strong> Contener la inflación para conservar el poder de compra y la previsibilidad de invertir.</li>
+          <li><strong>Estabilidad monetaria.</strong> Equilibrio entre oferta y demanda de dinero, pagos, liquidez y valor de la divisa.</li>
+          <li><strong>Crecimiento.</strong> Aumento sostenido del PIB real y de la capacidad productiva.</li>
+          <li><strong>Balanza de pagos.</strong> Posición sostenible del conjunto de transacciones con el exterior: bienes, servicios, transferencias y capitales. Mide el flujo de divisas.</li>
+          <li><strong>Términos de intercambio.</strong> Relación de precios entre lo exportado y lo importado. Mejoran si sube el precio de exportación (el cobre) o baja el de importación (el petróleo): con la misma cantidad exportada se importa más. No miden el flujo de divisas, sino precios relativos.</li>
+          <li><strong>Ahorro, consumo e inversión.</strong> El ahorro es lo no consumido por hogares, empresas y Fisco. La inversión es el capital destinado a activos físicos. El consumo es el gasto en bienes y servicios finales. El ahorro se canaliza por bancos y mercado de capitales. Ahorrar de más contrae el consumo y puede dejar bienes sin comprador. El sector externo corrige: falta de ahorro se cubre con crédito externo; falta de demanda local, con inversión extranjera o exportaciones; exceso de ahorro, colocándolo afuera.</li>
+          <li><strong>Distribución.</strong> La renta primaria depende de la cantidad y calidad de trabajo, capital y tierra. El Estado redistribuye después con impuestos progresivos y política social. No es eficiente ni éticamente aceptable, según el apunte, priorizar equipo digital avanzado donde hay desnutrición infantil sin resolver primero esa carencia.</li>
+          <li><strong>Población.</strong> Chile combina baja natalidad y envejecimiento, con presión sobre pensiones, salud y cuidados. La autoridad puede usar incentivos a la natalidad, subsidios familiares y política migratoria.</li>
+          <li><strong>Tecnología adecuada.</strong> No es un estándar universal: depende de la dotación de factores. Donde la mano de obra es cara, conviene automatizar. Donde es abundante y el capital es caro, conviene producir con trabajo.</li>
+        </ul>
+
+        <h3 id="m-armonia">Armonización de objetivos</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Relación entre objetivos de política económica.</caption>
+          <thead>
+            <tr><th>Relación</th><th>Qué ocurre</th><th>Ejemplo del apunte</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Contradictorios</td>
+              <td>Regla general. El costo de oportunidad impide lograrlos todos a la vez</td>
+              <td>Curva de Phillips: estimular empleo con política expansiva acelera la inflación</td>
+            </tr>
+            <tr>
+              <td>Complementarios</td>
+              <td>Avanzar en uno potencia al otro</td>
+              <td>Más ahorro baja el costo del crédito, sube la inversión y expande la oferta</td>
+            </tr>
+            <tr>
+              <td>Independientes</td>
+              <td>En la teoría, uno no mueve al otro. En la práctica casi no existen, por el flujo circular</td>
+              <td>El apunte constata que la independencia absoluta es prácticamente inexistente</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>La política económica se compara con un arte: hay que dosificar recursos para que el conjunto funcione. Equilibrio no es dar el mismo monto a cada fin. Descuidar un sector o sobrecargarlo genera crisis. Las reformas de mayor impacto (educación, investigación, infraestructura) maduran a mediano y largo plazo. El ciclo electoral empuja medidas de corto plazo con costos estructurales futuros.</p>
+
+        <h3 id="m-instrumentos">Catálogo de instrumentos</h3>
+        <p>El control directo sustituye la voluntad con precios máximos o mínimos, cuotas, prohibiciones de importar o congelamiento de tarifas. El control indirecto mueve precios relativos: alícuotas, subsidios condicionados, tasa de política monetaria o aranceles.</p>
+        <p>La aplicación centralizada es simple y rígida frente a regiones distintas. La descentralizada adapta el instrumento al territorio y exige coordinación para no duplicar funciones ni asignar mal (el apunte pone el ejemplo de insumos de calefacción enviados a una zona que necesita refrigeración). La continuidad de las reglas da certeza: cambiarlas de golpe paraliza la inversión de largo plazo y sube la prima de riesgo país.</p>
+        <ul>
+          <li><strong>Política fiscal.</strong> Tributos y presupuesto para incidir en la demanda agregada.</li>
+          <li><strong>Política cambiaria.</strong> Tipo de cambio y reservas, para exportaciones e importaciones.</li>
+          <li><strong>Política monetaria.</strong> Masa monetaria y costo del crédito: tasa de política monetaria, encaje, operaciones de mercado abierto, descuento y redescuento.</li>
+          <li><strong>Estabilidad financiera.</strong> Regulación prudencial, por ejemplo de la Comisión para el Mercado Financiero, sobre patrimonio, capital y obligaciones.</li>
+          <li><strong>Fomento.</strong> Subsidios, exenciones y programas productivos.</li>
+          <li><strong>Comercio exterior.</strong> Aranceles y desgravación. En Chile el arancel efectivo queda bajo el 1%.</li>
+        </ul>
+
+        <h3 id="m-etapas">Etapas de elaboración</h3>
+        <ol class="flow">
+          <li>
+            <strong>Conocimiento de la realidad</strong>
+            <span>Economía positiva. Datos, falla o desequilibrio, y diagnóstico de coyuntura y estructura.</span>
+          </li>
+          <li>
+            <strong>Selección de objetivos</strong>
+            <span>Ciencia política y filosofía política. La autoridad democrática jerarquiza metas y juicios de valor según su programa.</span>
+          </li>
+          <li>
+            <strong>Determinación de medios</strong>
+            <span>Economía normativa y derecho regulatorio. Instrumento fiscal, monetario, cambiario o regulatorio de menor costo social y menor distorsión.</span>
+          </li>
+          <li>
+            <strong>Ejecución</strong>
+            <span>Leyes del Congreso, decretos y reglamentos del Ejecutivo, o resoluciones de agencias autónomas.</span>
+          </li>
+          <li>
+            <strong>Evaluación y control</strong>
+            <span>Medir resultados contra las metas, corregir desvíos y reajustar instrumentos.</span>
+          </li>
+        </ol>
+
+        <h3 id="m-inflacion">Inflación: tipos, medición y costos</h3>
+        <p>El artículo 3° de la Ley N° 18.840 pone como objetivo primario la estabilidad de la moneda. Los instrumentos son regulaciones directas del crédito, operaciones de mercado abierto, descuento, redescuento y encaje. El fin monetario no se aísla de crecimiento, empleo y sector externo. Conviene una inflación baja, predecible y estable. El apunte habla de un rango habitual de 1% a 3% como preferible a la inflación cero o a la deflación, porque una inflación moderada lubrica precios relativos y estimula la inversión. Más adelante fija la meta chilena en 3% con un punto de margen.</p>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>La inflación es un alza generalizada y continua del nivel de precios, no el alza de un solo bien. La de demanda desplaza la demanda agregada a la derecha: con pleno empleo la oferta es inelástica y suben precios y producto nominal. La de costos desplaza la oferta agregada a la izquierda: suben precios y caen producto y empleo (estanflación). La primera se contiene contrayendo dinero. Contraer frente a la segunda puede profundizar la recesión.</p>
+        </div>
+        <p>El IPC, del Instituto Nacional de Estadísticas, mide la variación de una canasta de consumo de los hogares. Determina el reajuste de la UF y el cálculo de la UTM, y sirve para actualizar obligaciones, arriendos, remuneraciones y deudas previsionales y tributarias. La tasa de inflación es la variación del IPC en un período. La canasta sale de la Encuesta de Presupuestos Familiares, cada cinco años; la décima encuesta cubre unos 22.600 hogares. Cada mes se levantan más de 120.000 precios, de forma presencial, centralizada y por datos de scanner. Se publica a las 8:00 de uno de los primeros ocho días hábiles del mes siguiente.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Deflactor del PIB e IPC.</caption>
+          <thead>
+            <tr><th>Criterio</th><th>Deflactor del PIB</th><th>IPC</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Cobertura</td>
+              <td>Bienes y servicios finales producidos en el país</td>
+              <td>Canasta de consumo de los hogares</td>
+            </tr>
+            <tr>
+              <td>Importaciones</td>
+              <td>Las excluye</td>
+              <td>Las incluye si están en el consumo habitual</td>
+            </tr>
+            <tr>
+              <td>Ponderaciones</td>
+              <td>Variables, según la producción de cada año</td>
+              <td>Fijas mientras rige la encuesta de presupuestos</td>
+            </tr>
+            <tr>
+              <td>Uso</td>
+              <td>Cociente entre PIB nominal y PIB real: aísla la inflación del crecimiento real</td>
+              <td>Inflación de consumo y reajustabilidad</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>En el largo plazo, si salarios y rentas se reajustan con los precios, el poder de compra relativo puede mantenerse: la idea de que la inflación siempre empobrece es, para el apunte, una falacia de largo plazo en una economía transparente. Aun así hay costos: suela de zapatos (correr para no tener efectivo); costos de menú (reetiquetar); distorsión de precios relativos, que impide saber si un precio cambió por oferta y demanda o por el nivel general; efecto Olivera-Tanzi y tramos no reajustados, que mueven la carga tributaria; e incertidumbre que sube la prima de riesgo y desalienta ahorro e inversión de largo plazo.</p>
+        <ul>
+          <li><strong>Hiperinflación.</strong> Precios que crecen de forma desproporcionada, habitualmente sobre 1.000% anual, y destruyen el sistema de precios. Hay huida del dinero: se convierte de inmediato en bienes o divisas y la espiral se acelera.</li>
+          <li><strong>Deflación.</strong> Caída generalizada y prolongada por exceso de oferta o falta de demanda. Esperar precios aún menores posterga consumo e inversión, caen ventas y márgenes, sube la carga real de las deudas y el desempleo.</li>
+          <li><strong>Estanflación.</strong> A la vez, estancamiento o caída del producto, alza de precios y alto desempleo. Expandir reanima y agrava la inflación. Restringir contiene precios y sube el desempleo.</li>
+          <li><strong>Recesión.</strong> Caída del nivel de actividad durante al menos dos trimestres consecutivos.</li>
+        </ul>
+        <p>La inflación reciente del apunte se explica por costos internos y shocks externos de oferta. El Informe de Política Monetaria orienta la convergencia al 3% anual en el horizonte de mediano plazo, fijado para el segundo semestre de 2027, con menor ritmo de actividad en el corto plazo. El Consejo recalibra la tasa de política monetaria para anclar expectativas.</p>
+      </section>
+      <section id="m-dinero">
+        <h2>VI. Teoría monetaria y dinero</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El dinero sirve porque todos lo aceptan para pagar, no porque el papel valga por sí. Si se emite sin que crezcan los bienes, cada unidad compra menos. Ejemplo: duplicar los billetes no duplica el pan; sube el precio del pan. El paso del dinero mercancía al fiduciario exige una institución que no abuse de la emisión.</p></div>
+        <p>El apunte expone el dinero dos veces, en los apartados 1 a 7 y de nuevo en los 8 a 12. Aquí van juntos, sin repetir la definición, y se conservan el multiplicador, la ecuación de cambio y la historia institucional que solo aparecen en la segunda pasada.</p>
+
+        <h3 id="m-funciones">Concepto y funciones del dinero</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>Dinero es cualquier bien, activo o token que una comunidad acepta de forma generalizada como medio de intercambio, para adquirir bienes, contratar servicios y extinguir obligaciones. No se demanda por utilidad de consumo ni por cualidades intrínsecas, sino por su poder de compra y de liberación de deudas. Funciona como convención social: depende de la confianza en su poder adquisitivo y del respaldo jurídico del Estado.</p>
+        </div>
+        <p>Evidencias históricas del apunte: cigarrillos en campos de concentración, que sirvieron de unidad de cuenta y medio de pago; semillas de cacao en Mesoamérica; naipes firmados en Nueva Francia en 1685, antecedente de papel moneda de emergencia.</p>
+        <ul>
+          <li><strong>Medio de intercambio.</strong> Elimina la doble coincidencia de deseos del trueque, baja costos de búsqueda y permite la especialización.</li>
+          <li><strong>Unidad de cuenta.</strong> Denominador común de bienes, deudas y agregados, incluido el PIB.</li>
+          <li><strong>Depósito de valor.</strong> Permite ahorrar y diferir consumo. Sin esa función no hay acumulación de capital.</li>
+          <li><strong>Patrón de pago diferido.</strong> Unidad en que el derecho estipula créditos a plazo: mutuos, arriendos, bonos.</li>
+        </ul>
+
+        <h3 id="m-oro">Del patrón oro al dinero fiduciario</h3>
+        <p>La mercancía monetaria necesita durabilidad, divisibilidad, homogeneidad, transportabilidad, oferta limitada y alta liquidez. Oro y plata cumplieron eso por no oxidarse, ser escasos y divisibles. El patrón oro daba un estándar internacional y un ajuste automático de balanzas por el flujo del metal. Sus rigideces: shocks de oferta del metal (la llegada de metales de América infló precios en Europa en los siglos XVI y XVII); costos de extracción, transporte y custodia; y deflación si la producción real crecía más rápido que el oro. En 1929 esa rigidez impidió expandir liquidez y agravó quiebras y desempleo. Nixon suspendió en 1971 la convertibilidad del dólar en oro. El Acuerdo de Jamaica de 1976 suprimió el patrón oro en el FMI y consolidó el dinero fiduciario con tipos de cambio flotantes.</p>
+        <p>El dinero fiduciario tiene costo material casi nulo y no es convertible en metal. Se sostiene en tres pilares: confianza en que conservará poder de compra; curso legal con poder liberatorio y obligación de usarlo para pagar impuestos; y la capacidad productiva real que respalda la masa emitida. Fort Knox es un vestigio: el valor no está en los lingotes, sino en las instituciones, la solvencia fiscal y la economía productiva.</p>
+
+        <h3 id="m-agregados">Agregados y creación bancaria</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Base monetaria y agregados, de mayor a menor liquidez.</caption>
+          <thead>
+            <tr><th>Agregado</th><th>Qué incluye</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Base monetaria</td>
+              <td>Billetes y monedas emitidos por el Banco Central: circulante en poder del público más reservas de la banca en el emisor</td>
+            </tr>
+            <tr>
+              <td>M1</td>
+              <td>Circulante en poder del público más depósitos a la vista y cuentas corrientes</td>
+            </tr>
+            <tr>
+              <td>M2</td>
+              <td>M1 más depósitos a plazo de corto rendimiento y fondos del mercado monetario</td>
+            </tr>
+            <tr>
+              <td>M3</td>
+              <td>M2 más depósitos de largo plazo, cuotas de fondos mutuos de deuda y bonos del sistema financiero</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>El dinero bancario, creado al conceder crédito, es la porción predominante de la oferta moderna. La oferta final depende de tres variables: el tamaño de la base, el multiplicador (encaje y preferencia por efectivo) y el ritmo del crédito comercial. Las operaciones solo entre particulares no cambian la masa: cambian de mano activos ya existentes. Cuando interviene el Banco Central, inyecta o retira base. No presta a personas naturales o jurídicas particulares: opera con instituciones del sistema financiero.</p>
+
+        <h3 id="m-multiplicador">Multiplicador y encaje</h3>
+        <p>En reserva fraccionaria el banco inmoviliza un encaje y presta el resto. El préstamo vuelve a depositarse, se encaja una fracción y se presta de nuevo. El multiplicador teórico es uno dividido por la tasa de encaje.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Ejemplos del apunte ante un depósito inicial de 1.000.</caption>
+          <thead>
+            <tr><th>Encaje</th><th>Multiplicador</th><th>Masa depositaria máxima</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>10%</td><td>10</td><td>10.000, de los cuales 9.000 son creación secundaria</td></tr>
+            <tr><td>20%</td><td>5</td><td>5.000, de los cuales 4.000 son adicionales</td></tr>
+            <tr><td>5%</td><td>20</td><td>20.000, de los cuales 19.000 son adicionales</td></tr>
+          </tbody>
+        </table>
+        </div>
+        <p>El multiplicador efectivo es menor. Filtran liquidez el circulante que el público no deposita y las reservas voluntarias por encima del encaje legal. El encaje da liquidez frente a retiros y sirve para expandir o contraer crédito. En la práctica chilena su rol es sobre todo prudencial: la conducción monetaria no se hace variando el encaje con frecuencia, sino con la tasa de política monetaria. Las exigencias de reserva han bajado por la confianza en la banca, la gestión de riesgo, el efecto dominó de una quiebra, la asistencia interbancaria, la supervisión y los medios de pago electrónicos. Si todos retiran a la vez, el encaje no alcanza. El Banco Central presta en última instancia a instituciones solventes pero ilíquidas.</p>
+
+        <h3 id="m-cuantitativa">Teoría cuantitativa</h3>
+        <p>La ecuación de cambio relaciona masa monetaria (M, habitualmente M1), velocidad de circulación (V, veces que una unidad cambia de manos; definición que el apunte atribuye a Paul Einzig), nivel de precios (P) y cantidad física transada (Q). El producto M por V corresponde a P por Q. El ejemplo de las manzanas: 2.000 en dos billetes compran dos manzanas a 1.000; un solo billete de 1.000 que circula dos veces financia las mismas dos manzanas. Duplicar V equivale, en términos nominales, a duplicar M.</p>
+        <p>Para la escuela monetarista, el nivel de precios depende sobre todo de la cantidad de dinero, y la inflación es siempre un fenómeno monetario de emisión por encima de la producción real. En el corto plazo V y Q se toman relativamente estables, de modo que un cambio de M se traslada a P. En inflaciones agudas la gente se desprende de la moneda, V sube y la espiral se acelera. El modelo pedagógico del apunte: con 2 unidades de dinero y 2 bienes, el precio es 1; si hay 4 bienes y el dinero sigue en 2, el precio cae a 0,5; si el dinero pasa a 4 y los bienes siguen en 2, el precio sube a 2.</p>
+
+        <h3 id="m-cripto">Criptoactivos y Ley Fintec</h3>
+        <p>El dinero se ha desmaterializado: tarjetas, transferencias y billeteras mueven registros contables, no billetes. Eso reduce el circulante en el bolsillo, deja más fondos en depósitos y aumenta el multiplicador efectivo. El motor fue el costo de imprimir, transportar y custodiar efectivo y cheques.</p>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>Bitcoin y los criptoactivos son activos digitales descentralizados, con criptografía y blockchain. No tienen emisor soberano, curso legal ni banco central. Su oferta rígida, parecida a la del oro, no sigue la producción real y por eso el precio es volátil. El apunte los trata como activos especulativos de alto riesgo, no como unidad de cuenta ni medio de pago estable.</p>
+        </div>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>La Ley N° 21.521, de 2023, somete a los proveedores de servicios sobre criptoactivos y a los administradores de sistemas de pago con representaciones digitales a la Comisión para el Mercado Financiero y a las directrices del Banco Central. No les da poder liberatorio ni calidad de moneda de curso legal.</p>
+        </div>
+
+        <h3 id="m-bc-funciones">Funciones del Banco Central y acuerdos</h3>
+        <p>El banco central más antiguo que cita el apunte es el Riksbank de Suecia, de 1668. El de Chile se creó en 1925 con la Misión Kemmerer. En América Latina la primera oleada es la década de 1920 (Chile, Colombia, Ecuador, México) y la segunda, entre 1930 y 1950 (Costa Rica, Uruguay). Los bancos centrales pasaron del monopolio de emisión al control de la inflación, del crédito y de la estabilidad financiera.</p>
+        <p>En 1989 la Ley N° 18.840 suprimió el deber de propender al progreso de la economía. La especialización funcional sostiene que el emisor aporta al crecimiento cumpliendo estabilidad de precios e idoneidad de los pagos, del mismo modo que una universidad aporta con docencia e investigación y no convirtiéndose en agencia política.</p>
+        <p>La emisión inorgánica para financiar gasto es señoreaje distorsivo: el Fisco capta bienes reales a precios corrientes y después la moneda se deprecia. El efecto es el de un impuesto no aprobado por el Congreso, regresivo, que reduce el valor real de los saldos. La autonomía evita la inconsistencia temporal del Ejecutivo, tentado a emitir para gastos populares o para bajar el desempleo en el corto plazo.</p>
+        <ul>
+          <li><strong>Banca de emisión.</strong> Único creador de la base monetaria.</li>
+          <li><strong>Banco de bancos.</strong> Liquidez, pagos interbancarios y asistencia ante iliquidez sistémica. En la crisis de 1982 compró carteras vencidas con compromiso de recompra: los accionistas perdieron el capital y se protegieron los depósitos. La deuda subordinada se pagó después. El fin no era rescatar dueños, sino el sistema de pagos. El apunte también recuerda la crisis de 2008 como precedente de esa lógica.</li>
+          <li><strong>Política monetaria, cambiaria y cuentas externas.</strong> Liquidez, balanza de pagos y reservas internacionales.</li>
+          <li><strong>Encaje y regulación prudencial</strong> del sistema crediticio.</li>
+          <li><strong>Agente fiscal.</strong> Representa al Estado en operaciones que le encomienda Hacienda, incluido el FMI, por su perfil técnico.</li>
+        </ul>
+        <p>El Consejo exterioriza decisiones en Acuerdos, reunidos en tres compendios: normas monetarias y financieras; normas de cambios internacionales; y normas contables.</p>
+      </section>
+
+      <section id="m-instr-mon">
+        <h2>VII. Instrumentos de la política monetaria</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>La tasa de política monetaria es la señal principal en Chile. El encaje obliga a los bancos a guardar una parte de los depósitos y sirve sobre todo de colchón prudencial, no de perilla diaria. Ejemplo: si el Banco sube la tasa, el crédito se encarece, se gasta menos y la presión sobre los precios baja, con rezago.</p></div>
+
+        <h3 id="m-meta">Meta de inflación y ciclos</h3>
+        <p>El fin primordial es controlar la inflación y mantener el equilibrio entre dinero en circulación y oferta real de bienes. Las bancas centrales rechazan la meta de inflación cero o negativa. En Chile el rango es 3% con un margen de un punto porcentual (entre 2% y 4%). La Reserva Federal y el Banco Central Europeo se sitúan cerca del 2%. El apunte usa dos analogías: una dosis pequeña estimula y una dosis descontrolada daña; el café de la mañana mantiene despierta la actividad.</p>
+        <p>Inyectar o retirar liquidez busca suavizar el ciclo. En el auge, el Fisco ahorra y el Banco contrae. En la recesión, se inyecta liquidez y se gasta lo ahorrado. Sin disciplina en la bonanza, no hay margen en la crisis. La masa monetaria también mueve el tipo de cambio y, con él, el incentivo a exportar o importar.</p>
+
+        <h3 id="m-oma">Mercado abierto y descuento</h3>
+        <p>Las operaciones de mercado abierto son compra o venta facultativa de títulos de deuda en el mercado secundario. Los instrumentos son pagarés y títulos del propio Banco Central, que prometen un monto a plazo fijo. Si el Banco vende, saca dinero y contrae. Si compra, entrega liquidez y expande. El precio del título depende del valor nominal, del plazo y de la tasa de descuento unida al riesgo: un título que promete 100 puede transarse en 80 si el mercado exige más retorno.</p>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>El descuento y el redescuento recaen sobre deuda privada, sobre todo pagarés comerciales. El descuento cede esos títulos al Banco Central e inyecta liquidez. El redescuento vuelve a descontar lo que ya descontó un banco. En la práctica moderna predominan las operaciones de recompra y las facilidades permanentes. Entre privados, endosar un título no altera la masa monetaria.</p>
+        </div>
+
+        <h3 id="m-tpm">Tasa de política monetaria</h3>
+        <p>El Banco Central no fija las tasas que la banca cobra a sus clientes. Fija la tasa de sus propias operaciones con los bancos: la tasa de política monetaria, o tasa de instancia, cobrada o pagada en el crédito y depósito interbancario a un día. La fija el Consejo en las reuniones de política monetaria para llevar la inflación proyectada al 3% anual, dentro del rango de 2% a 4%. Funciona como precio al por mayor: los bancos se prestan cerca de esa tasa y la traspasan de a poco a créditos y depósitos. La transmisión no es instantánea.</p>
+        <p>El mecanismo es de costo de oportunidad. El banco puede colocar en títulos del emisor, sin riesgo de impago, o prestar al privado. Si sube la tasa de política monetaria, prestar barato al privado deja de convenir: la fábrica de calzado no recibirá crédito a una tasa inferior a la de un título del Banco Central.</p>
+
+        <h3 id="m-interes">Interés, Coase y límites legales</h3>
+        <p>El interés es el precio del crédito: retribuye a quien renuncia al consumo presente. Premia el ahorro (si la tasa fuera cero, no habría incentivo a depositar) y filtra proyectos: uno que rinde 8% no es viable si el crédito cuesta 10%. Los bancos miran sobre todo la rentabilidad y el flujo del proyecto, más que la garantía. El nivel de equilibrio responde a la oferta de ahorro y a la demanda de fondos. El cobro es lícito dentro del máximo convencional. El Banco Central no lo fija: incide por la tasa de sus operaciones con la banca.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Tasas de interés del apunte.</caption>
+          <thead>
+            <tr><th>Tasa</th><th>Qué es</th><th>Quién la determina</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Captación o pasiva</td>
+              <td>La que el banco paga al depositante</td>
+              <td>Mercado, influida por la tasa de política monetaria</td>
+            </tr>
+            <tr>
+              <td>Colocación o activa</td>
+              <td>La que el banco cobra al deudor</td>
+              <td>Mercado, influida por la misma tasa</td>
+            </tr>
+            <tr>
+              <td>Spread</td>
+              <td>Diferencia entre colocación y captación: cubre administración, riesgo de impago y rentabilidad</td>
+              <td>Resultado de ambas</td>
+            </tr>
+            <tr>
+              <td>Corriente</td>
+              <td>Promedio ponderado de las tasas de crédito de dinero del período</td>
+              <td>La informa la Comisión para el Mercado Financiero</td>
+            </tr>
+            <tr>
+              <td>Máximo convencional</td>
+              <td>Techo legal: la corriente más un recargo. Protege al deudor y sanciona la usura</td>
+              <td>Ley, tomando como base el precio de mercado</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>El apunte añade el teorema de Coase. Derechos de propiedad claros permiten negociar externalidades. En la servidumbre de vista, el titular puede impedir la obra o renunciar si le pagan lo suficiente. La negociación privada asigna de forma eficiente cuando los derechos están delimitados; el obstáculo son los costos de transacción. Esa lógica funda permisos de emisión transables y cuotas individuales transferibles de pesca.</p>
+
+        <h3 id="m-corredor">Corredor, efectos y tipo de cambio</h3>
+        <p>Para que la tasa interbancaria converja a la meta, el Banco usa tres herramientas diarias. El corredor: facilidad permanente de liquidez en torno a la tasa más 0,25 puntos, como techo, y facilidad permanente de depósito en torno a la tasa menos 0,25 puntos, como piso. Las operaciones de mercado abierto con pacto de recompra inyectan (repo) o retiran (repo inverso) para que la tasa flote dentro de la banda. El encaje complementa y no sustituye a la tasa de política monetaria.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Efectos de mover la tasa de interés, según el apunte.</caption>
+          <thead>
+            <tr><th>Dimensión</th><th>Alza: política restrictiva</th><th>Baja: política expansiva</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Dinero y crédito</td>
+              <td>Menos masa disponible y crédito más caro</td>
+              <td>Más liquidez y préstamos más baratos</td>
+            </tr>
+            <tr>
+              <td>Inversión</td>
+              <td>Se desincentivan proyectos; el ahorro se vuelve más atractivo</td>
+              <td>Baja la exigencia de retorno y se favorecen proyectos</td>
+            </tr>
+            <tr>
+              <td>Inventarios</td>
+              <td>Conviene liquidarlos por el costo de oportunidad</td>
+              <td>Conviene mantenerlos a la espera de mejor precio</td>
+            </tr>
+            <tr>
+              <td>Precios y actividad</td>
+              <td>Efecto contractivo: bajan precios y se contiene la inflación</td>
+              <td>Efecto expansivo: sube la actividad y pueden subir los precios</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>El tipo de cambio es el precio del peso frente a una divisa, en el apunte el dólar. Es instrumento cambiario y, si se usa contra la inflación, instrumento monetario indirecto, con riesgo de distorsionar el comercio. Depreciar el peso favorece exportaciones y encarece importaciones. Apreciarlo hace lo contrario. Desde 1999 Chile flota: el Banco no fija la paridad y puede intervenir de forma excepcional según su ley orgánica. Una depreciación acelerada traslada inflación a bienes importados. Entradas masivas de divisas, al convertirse a pesos, aumentan la masa monetaria.</p>
+      </section>
+      <section id="m-sistemas">
+        <h2>VIII. Sistemas económicos</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Un sistema económico es el modo en que una sociedad decide qué producir, cómo y para quién. No es solo el nombre «mercado» o «plan». El apunte los compara por quién asigna y qué incentivos quedan. Ejemplo: en un sistema de precios, la escasez se ve en el alza; en uno de cuotas, se ve en la fila.</p></div>
+
+        <h3 id="m-sistema-modelo">Sistema, modelo y política</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>Un sistema económico es el conjunto de instituciones, principios y procedimientos con que una sociedad organiza la actividad económica. Para Menchaca hay dos formas polares de resolver la escasez: mercado y planificación central. No hay un tercer sistema llamado economía mixta: los países reales se acercan más a un polo o al otro.</p>
+        </div>
+        <ul>
+          <li><strong>Sistema.</strong> Marco más abstracto: quién es dueño de los medios y cómo se asignan los recursos. Ejemplo: economía de mercado.</li>
+          <li><strong>Modelo.</strong> Adaptación histórica de un país. Chile y la mayoría de las naciones occidentales, dentro del mercado, aplican una economía social de mercado, con grados distintos de intervención.</li>
+          <li><strong>Políticas.</strong> Instrumentos de coyuntura dentro del modelo: fiscal, monetaria, cambiaria y de libre competencia.</li>
+        </ul>
+
+        <h3 id="m-tres-preguntas">Las tres preguntas económicas</h3>
+        <p>Toda sociedad responde tres preguntas. Qué producir: canasta, cantidades y calidades. Cómo producir: combinación de trabajo, capital, recursos y tecnología. Para quién producir: regla de distribución del producto. Se ponderan eficiencia (más producto y menos despilfarro) y justicia o equidad (bien común y dignidad).</p>
+
+        <h3 id="m-comparacion">Mercado y planificación central</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Economía de mercado y economía centralmente planificada.</caption>
+          <thead>
+            <tr><th>Criterio</th><th>Mercado</th><th>Planificación central</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Decisiones</td>
+              <td>Descentralizadas en familias y empresas</td>
+              <td>Centralizadas en la burocracia</td>
+            </tr>
+            <tr>
+              <td>Propiedad</td>
+              <td>Privada sobre consumo y medios de producción</td>
+              <td>Estatal sobre los medios de producción</td>
+            </tr>
+            <tr>
+              <td>Precios</td>
+              <td>Activos: señalan escasez y valor</td>
+              <td>Pasivos o fijados sin reflejar escasez</td>
+            </tr>
+            <tr>
+              <td>Plan</td>
+              <td>Indicativo para el privado y limitado al sector público</td>
+              <td>Imperativo y global</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>En el mercado nadie planifica a conciencia la respuesta global. Hay orden espontáneo por precios, y la eficiencia exige competencia. La parábola del lápiz, de Milton y Rose Friedman, muestra que fabricarlo exige cooperación no coordinada de personas que no se conocen, guiadas por precios e incentivos.</p>
+        <p>Qué producir lo deciden los votos monetarios: si el 52% demanda corbatas rojas y el 48% verdes, la producción se inclina a las rojas. Cómo producir lo decide la competencia, que empuja al menor costo y a mejor calidad al mismo precio, o igual calidad a menor precio. Para quién producir lo deciden oferta y demanda de factores: la distribución primaria depende de cuántos factores tiene cada cual y de su precio. La redistribución posterior es del Estado.</p>
+        <p>La frontera de posibilidades de producción muestra las combinaciones máximas con los recursos y la tecnología dados. Dentro de la frontera hay ineficiencia; sobre ella, eficiencia; fuera, lo inalcanzable. Su pendiente es el costo de oportunidad. Los consumidores eligen el punto de la frontera con sus votos; la tecnología y los recursos fijan el contorno.</p>
+
+        <h3 id="m-fallas">Mano invisible y fallas de mercado</h3>
+        <p>Adam Smith, en 1776, sostiene que al buscar cada cual su propio provecho una mano invisible promueve un fin que no estaba en sus intenciones. La competencia perfecta supone que ningún agente fija solo el precio de equilibrio, y empuja a la economía a operar sobre la frontera. Cuando esa condición falla, la mano invisible no asigna de forma eficiente y se justifica corregir.</p>
+        <ul>
+          <li><strong>Monopolio y poder de mercado.</strong> Una empresa o un grupo reducido fija precios sobre el nivel competitivo y restringe la producción.</li>
+          <li><strong>Externalidades.</strong> Costos, como la contaminación, o beneficios, como la vacunación, que recaen en terceros y no están en el precio.</li>
+          <li><strong>Bienes públicos.</strong> No rivalidad y no exclusión, como la defensa o el alumbrado. El polizón hace que el mercado los provea de menos.</li>
+          <li><strong>Información asimétrica.</strong> Una parte sabe lo determinante (riesgo moral o selección adversa) y el precio se distorsiona.</li>
+        </ul>
+
+        <h3 id="m-estado-rol">Papel del Estado y mercados regulados</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Fallo de la mano invisible y función estatal, según el apunte.</caption>
+          <thead>
+            <tr><th>Fallo</th><th>Función del Estado</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Monopolios y externalidades</td>
+              <td>Eficiencia: corregir la falla y defender la libre competencia</td>
+            </tr>
+            <tr>
+              <td>Distribución injusta de la renta</td>
+              <td>Equidad: redistribuir con gasto social y tributación progresiva</td>
+            </tr>
+            <tr>
+              <td>Ciclos, inflación y desempleo</td>
+              <td>Estabilización: política fiscal y monetaria</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>En monopolios naturales, como la distribución eléctrica o el agua, el mercado puro no resuelve las tres preguntas. Qué producir: el Estado fija calidad, expansión y continuidad. Cómo producir: el modelo de empresa eficiente fija tarifas y deja el riesgo de ser ineficiente. Para quién producir: obligación de suministro en la zona de concesión y tarifas máximas para evitar el cobro monopólico.</p>
+      </section>
+
+      <section id="m-ope">
+        <h2>IX. Constitución y orden público económico</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El orden público económico son las reglas constitucionales que encuadran la actividad económica: propiedad, libertad para emprender, igualdad ante las cargas e iniciativa del Presidente en materias de gasto e impuestos. No hay un capítulo que se llame así. Ejemplo: un parlamentario no puede inventar un impuesto en una indicación si esa materia es de iniciativa exclusiva.</p></div>
+
+        <h3 id="m-ope-concepto">Marco del orden público económico</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>A diferencia de la Constitución de 1925, la de 1980 trata de forma directa el orden público económico: principios, normas e instituciones que ordenan la actividad económica. No hay un capítulo único llamado constitución económica. Las normas están dispersas, sobre todo en los artículos 1°, 6°, 7°, 19, 20 y 109.</p>
+        </div>
+        <p>Esa matriz equilibra tres intereses: el del Estado (arcas, potestad regulatoria, soberanía y disciplina fiscal), el de los particulares (autonomía, iniciativa, propiedad y garantías patrimoniales) y un interés mixto (libre competencia, bienes públicos y función social). Tras los plebiscitos de 2022 y 2023, el orden público económico sigue en el texto de 1980.</p>
+
+        <h3 id="m-principios">Los cuatro principios rectores</h3>
+        <p>El fin del Estado es el bien común, artículo 1°, inciso cuarto: el Estado está al servicio de la persona humana y su fin es promover el bien común. Los otros principios son instrumentos de ese fin, no fines en sí.</p>
+        <ul>
+          <li><strong>Libertad.</strong> Artículos 1° y 19 números 21, 23 y 24.</li>
+          <li><strong>Subsidiariedad.</strong> Artículo 1°, inciso tercero, y los mismos números 21, 23 y 24.</li>
+          <li><strong>Legalidad o juridicidad.</strong> Artículos 6° y 7°, y las reservas legales financieras.</li>
+          <li><strong>Igualdad de derechos y oportunidades.</strong> Artículo 19 números 2, 20, 21 y 22, y artículo 109.</li>
+        </ul>
+        <p>El dominio no es absoluto: el artículo 19 número 24, inciso segundo, lo sujeta a la función social. Los estados de excepción pueden afectar temporalmente garantías patrimoniales.</p>
+
+        <h3 id="m-libertad">Libertad, propiedad y expropiación</h3>
+        <p>El artículo 1°, inciso primero, dice que las personas nacen libres e iguales en dignidad y derechos. En lo económico, eso es crear riqueza, intercambiar y emprender sin coacción ilegítima.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 19 número 21, inciso primero: derecho a desarrollar cualquier actividad económica que no sea contraria a la moral, al orden público o a la seguridad nacional, respetando las normas legales que la regulen. La licitud es la regla. Número 23: libertad para adquirir el dominio de toda clase de bienes, salvo los comunes a todos los hombres o los que deban pertenecer a la Nación toda y la ley lo declare. Número 24: derecho de propiedad en sus diversas especies sobre toda clase de bienes corporales e incorporales.</p>
+        </div>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>El derecho de propiedad tutela el dominio ya constituido. El derecho a la propiedad es la aspiración de acceder al dominio y no da una acción cautelar sobre un bien específico. Sahd vincula ese acceso sobre todo a la libertad económica del número 21.</p>
+        </div>
+        <p>Nadie puede ser privado de su propiedad, del bien o de un atributo esencial del dominio sino por ley general o especial que autorice la expropiación por utilidad pública o interés nacional, calificada por el legislador, con indemnización previa por el daño patrimonial efectivamente causado, de común acuerdo o por sentencia de tribunales ordinarios. Solo la ley puede fijar el modo de adquirir, usar, gozar y disponer, y las limitaciones de la función social. Esa función comprende los intereses generales de la Nación, la seguridad nacional, la utilidad y la salubridad públicas, y la conservación del patrimonio ambiental.</p>
+
+        <h3 id="m-subsidiariedad">Subsidiariedad y Estado empresario</h3>
+        <p>La subsidiariedad deriva de la libertad y de la primacía de la sociedad civil. El Estado no asume lo que particulares o grupos intermedios pueden hacer, y actúa a falta de ellos, o en tareas soberanas: defensa, justicia y seguridad pública.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 1°, inciso tercero: el Estado reconoce y ampara a los grupos intermedios y les garantiza autonomía para sus fines. Artículo 19 número 21, inciso segundo: el Estado y sus organismos solo desarrollan actividades empresariales o participan en ellas si una ley de quórum calificado los autoriza. En tal caso se someten a la legislación común aplicable a los particulares, salvo excepciones justificadas por otra ley del mismo quórum. La iniciativa de esa ley es exclusiva del Presidente y se aprueba por la mayoría absoluta de diputados y senadores en ejercicio.</p>
+        </div>
+        <p>Al empresario estatal se le quitan prerrogativas de imperio: compite en el mismo marco tributario, laboral, comercial y de competencia. El número 23, inciso segundo, exige ley de quórum calificado para imponer requisitos o prohibiciones de adquirir ciertos bienes. En minería, números 24, incisos sexto a décimo, el Estado tiene el dominio absoluto, inalienable e imprescriptible de las minas, y la Constitución autoriza la concesión de exploración o explotación otorgada judicialmente, con derecho de propiedad del concesionario frente a terceros y al propio Estado.</p>
+
+        <h3 id="m-legalidad">Legalidad, igualdad y no discriminación</h3>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>En el derecho público, artículos 6° y 7°, la autoridad solo puede hacer lo que la ley le permite, con investidura regular y dentro de su competencia. En el derecho privado, la autonomía de la voluntad permite todo lo que no está prohibido por la ley, el orden público o las buenas costumbres.</p>
+        </div>
+        <p>En hacienda pública la legalidad tiene tres proyecciones. Los ingresos tributarios solo por ley: artículo 19 número 20 y artículo 65, inciso cuarto, número 1. La iniciativa exclusiva del Presidente en gasto, deuda, exenciones y servicios públicos: artículo 65. El gasto solo si está autorizado en la Ley de Presupuestos o en leyes especiales: artículos 67 y 100.</p>
+        <p>El artículo 1°, inciso quinto, manda resguardar la igualdad de oportunidades y un mismo punto de partida. La igualdad formal exige leyes generales, abstractas, impersonales y permanentes. La igualdad sustantiva, en la lectura de José Luis Cea que recoge el apunte, es un rasero igualitario mínimo; en la de John Rawls, igualdad de oportunidades justas. No se logra empeorando a quien está mejor, sino elevando a quien está peor. La imagen del apunte: es más justo dar patines a quien no los tiene que quitárselos a quien ya los usa, y más equitativo mejorar la educación pública que deteriorar la privada.</p>
+        <p>El artículo 19 número 22 prohíbe al Estado y a sus organismos un trato económico arbitrariamente discriminatorio. Solo por ley se autorizan beneficios directos o indirectos a un sector, actividad o zona, o gravámenes especiales. El costo de franquicias o beneficios indirectos debe estimarse cada año en la Ley de Presupuestos.</p>
+
+        <h3 id="m-dl211">Libre competencia</h3>
+        <p>La Constitución no usa la expresión libre competencia en un numeral propio. El Tribunal de Defensa de la Libre Competencia y el Tribunal Constitucional la extraen del número 21 (entrar, permanecer y salir sin barreras arbitrarias), del número 22 (trato parejo) y del inciso segundo del número 21 (la empresa estatal se rige por la legislación común, incluida la de libre competencia). El Decreto Ley N° 211, texto refundido en el DFL N° 1 de 2004 del Ministerio de Economía, tipifica colusión, abuso de posición dominante y competencia desleal. Juzga el Tribunal de Defensa de la Libre Competencia y fiscaliza la Fiscalía Nacional Económica.</p>
+
+        <h3 id="m-ambiente">Medio ambiente y derechos económicos</h3>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 19 número 8: derecho a vivir en un medio ambiente libre de contaminación. Es deber del Estado velar por que no sea afectado y tutelar la preservación de la naturaleza. La ley puede restringir derechos o libertades para proteger el medio ambiente. El fundamento económico es internalizar externalidades, con análisis de costo y beneficio.</p>
+        </div>
+        <ul>
+          <li><strong>Número 9.</strong> Acceso a acciones de salud, por instituciones públicas o privadas: FONASA e ISAPRE, en clave de subsidiariedad.</li>
+          <li><strong>Número 18.</strong> Acceso a prestaciones básicas de seguridad social, públicas o privadas.</li>
+          <li><strong>Número 15.</strong> Asociarse sin permiso previo: base de sociedades, cooperativas y sindicatos.</li>
+          <li><strong>Número 16.</strong> Libertad de trabajo y de contratación, prohibición de impedir el empleo legítimo y justa retribución.</li>
+        </ul>
+
+        <h3 id="m-proteccion">Recurso de protección</h3>
+        <p>Es una acción rápida ante la Corte de Apelaciones para restablecer el derecho frente a actos u omisiones arbitrarios o ilegales que priven, perturben o amenacen garantías. El inciso primero del artículo 20 ampara, en lo económico, los números 21, 22, 23 y 24. El medio ambiente, número 8, procede por el inciso segundo, y solo si el acto u omisión es ilegal (no basta lo arbitrario) y se imputa a una autoridad o persona determinada.</p>
+        <p>El Auto Acordado de la Corte Suprema, Acta N° 94-2015, fija el trámite:</p>
+        <ol class="flow">
+          <li>
+            <strong>Plazo</strong>
+            <span>30 días corridos desde el acto o la omisión, o desde que el recurrente tuvo conocimiento cierto.</span>
+          </li>
+          <li>
+            <strong>Admisibilidad</strong>
+            <span>Sala de cuenta. Es inadmisible fuera de plazo o si no se señalan hechos que puedan vulnerar la garantía. Contra esa resolución solo cabe reposición dentro de tercero día.</span>
+          </li>
+          <li>
+            <strong>Informe</strong>
+            <span>La Corte pide informe perentorio al recurrido, bajo apercibimiento.</span>
+          </li>
+          <li>
+            <strong>Sentencia</strong>
+            <span>Dentro del quinto día hábil desde que la causa queda en estado de fallo.</span>
+          </li>
+          <li>
+            <strong>Apelación</strong>
+            <span>Ante la Corte Suprema, en el solo efecto devolutivo, dentro de 5 días hábiles desde la notificación por el estado diario.</span>
+          </li>
+        </ol>
+      </section>
+
+      <section id="m-etica">
+        <h2>X. Ética económica</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>La ética, en este tramo, no reemplaza el análisis de incentivos. Pregunta si el arreglo institucional trata a las personas como fines y si el crecimiento se sostiene sin capturar al Estado. Úsala para cerrar la parte de Menchaca, no para borrar las distinciones técnicas anteriores.</p></div>
+
+        <h3 id="m-etica-rel">Relación entre ética y economía</h3>
+        <p>La ética estudia el bien y los actos libres en orden a su rectitud. Es prescriptiva y teleológica: es bueno el acto que perfecciona a la persona. La economía positiva describe la asignación de medios escasos a fines múltiples. Comparten el acto humano libre como objeto material y se separan en el objeto formal: la ética juzga bondad o malicia; la economía, racionalidad y efectos frente a la escasez. Un teorema se califica de correcto o equivocado, no de bueno o malo, ni de liberal o keynesiano. La eficacia asignativa no es la felicidad.</p>
+        <p>La relación es de doble dirección. El economista valora al proponer políticas, y ningún cálculo dice por sí solo qué fin es lícito: reducir la pobreza eliminando a los pobres sería inaceptable. El moralista necesita conocer el funcionamiento real; si no, la ética económica y la doctrina social prescriben bien e ignoran las leyes del mercado. No se juzga el mecanismo abstracto de precios. Sí se juzgan las leyes e instituciones del marco, y la conducta concreta de quienes contratan. La ética señala fines; la economía, los medios de menor consumo de recursos.</p>
+        <p>Johannes Messner define la ética económica como la ciencia del orden moral de la cooperación social para satisfacer necesidades vitales y culturales. La economía es parte de la cultura y ocupa la mayor parte de la vida activa bajo la forma del trabajo. La escasez y la especialización reaparecen aquí como condición de actualizar las potencias.</p>
+
+        <h3 id="m-bien-comun">Bien común</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>El bien común es el orden que permite a todas y cada una de las personas alcanzar su fin personal en la mayor medida posible. La sociedad no es una sustancia ni la suma de sus miembros: es un conjunto ordenado a un fin común y participable. Si se desarma un reloj, quedan las piezas y desaparece el reloj.</p>
+        </div>
+        <p>El bien común no se opone al bien personal verdadero. La persona es ontológicamente primera: es sustancia; la sociedad es relación accidental. Teleológicamente, la persona trasciende la historia y la sociedad se agota en el tiempo. La sociedad está al servicio de la persona.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Dos concepciones que el apunte rechaza.</caption>
+          <thead>
+            <tr><th>Doctrina</th><th>Postulado</th><th>Consecuencia</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Individualista</td>
+              <td>El bien común es la suma de bienes particulares. El límite es no impedir de forma positiva el interés ajeno</td>
+              <td>Termina siendo el bienestar de la mayoría o del más fuerte</td>
+            </tr>
+            <tr>
+              <td>Colectivista</td>
+              <td>La sociedad o el Estado es superior en todo y el individuo no tiene derechos frente al todo</td>
+              <td>El bien común se vuelve aparente: engrandece al Estado y no perfecciona a las personas</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h3 id="m-subs-etica">Subsidiariedad y autonomías</h3>
+        <p>Las sociedades nacen para fines que el individuo no alcanza, y las mayores para fines que las menores no alcanzan. Toda sociedad es apta para su bien común particular; si cambia de fin, se transforma (el grupo de estudio que solo juega cartas pasa a ser recreativo). Si la sociedad menor tiene medios, se gobierna a sí misma en el ámbito de su fin. La mayor no absorbe esa tarea. Solo interviene si la menor es insuficiente.</p>
+        <p>El Estado tiene funciones propias (defensa, seguridad, justicia, relaciones exteriores) y un rol subsidiario. El criterio es cualitativo, no un porcentaje: si los particulares cubren el 1% de la educación, el Estado puede cubrir el 99% sin violar el principio. Respetarlo libera recursos hacia quien no puede pagarse vivienda o educación, mantiene pluralismo de proyectos y amplía la libertad de personas y familias.</p>
+        <p>En la economía, la subsidiariedad se sostiene porque la persona quiere superarse y participar de los frutos, porque es singular en sus proyectos, y porque un monopolio estatal de la producción decidiría qué convicciones pueden subsistir. En servicios básicos se busca el precio de equilibrio competitivo y, si resulta inasequible, se subsidia la demanda. Ante externalidades ambientales no se prohíbe toda industria: se asignan derechos y se internalizan costos, en la línea de Coase.</p>
+
+        <h3 id="m-salario">Justicia y retribuciones</h3>
+        <p>El criterio subjetivo, de santo Tomás, llama justo al salario que permite al trabajador y a su familia una vida digna según su condición, con una capacidad razonable de ahorro. El criterio objetivo remunera la productividad marginal. Si esa productividad equivale a 500.000 y la ley exige bastante más, se destruye el puesto; si se paga solo la productividad, puede no alcanzar para la familia. El trabajo es a la vez derecho y deber, porque actualiza potencias.</p>
+        <p>La brecha se cubre con subsidiariedad: subsidios focalizados al empleo o transferencias, dentro de lo fiscal posible, y con las tres justicias de Aristóteles. La conmutativa exige equivalencia entre la prestación laboral y la remuneración del empleador. La distributiva reparte cargas y beneficios públicos, como el impuesto progresivo y el gasto focalizado. La general o legal ordena las conductas al bien común.</p>
+
+        <h3 id="m-sociales">Derechos sociales y solidaridad</h3>
+        <p>Alimentación, salud, vivienda y educación son, en el apunte, pretensiones sociales antes que derechos subjetivos exigibles de inmediato. Se realizan en la mayor medida posible y por subsidiariedad. Exigir vivienda o educación gratuitas a quien puede pagarlas detrae recursos de quien es más vulnerable. Todo derecho supone una obligación correlativa, y nadie puede compeler al Estado a una prestación individual en desmedro de quien tiene más necesidad. A lo imposible nadie está obligado: recursos escasos no fundan un derecho de cumplimiento materialmente imposible. El Estado no crea riqueza de la nada; financiar todo por la vía estatal trae inflación, descapitalización y pérdida de autonomía. Son derechos indirectos y analógicos: el modo ordinario es la iniciativa privada, y el Estado actúa en subsidio.</p>
+        <p>Por solidaridad hay un deber moral de cooperar al bien común y de auxiliar al prójimo. El derecho no puede imponer la caridad ni obligar a donar: Derecho y ética tienen ámbitos distintos, y la coacción invadiría la conciencia. Lo que sobra tras las necesidades vitales y el decoro familiar debe compartirse, sin que eso sea exigible por ley. Invertir de forma honesta, creando empleo, ya es cooperar al bien común.</p>
+
+        <h3 id="m-propiedad">Propiedad, mercado y libre iniciativa</h3>
+        <p>El precio de las cosas, en santo Tomás, se impone según lo que los hombres necesitan para su uso. El trabajo no es una mercancía: interviene la dignidad. El mercado pone en sintonía oferta y demanda, y bajo competencia obliga a igual calidad a menor costo o a mayor calidad a igual costo. La competencia sin barreras puede volverse ruinosa; por eso se regula con subsidiariedad. La demanda orienta la producción y el consumidor tiene el deber ético de no caer en el lujo, deber que en general no es coactivo. El empresario, movido por la ganancia y el riesgo, combina factores y descubre necesidades. La ganancia es justa cuando corresponde a un rendimiento productivo al servicio de los consumidores.</p>
+        <p>Por derecho natural primario los bienes fueron dados en común. En la historia, el medio eficaz de realizar ese destino sin despilfarro es la propiedad privada, derecho natural secundario. En la persona se funda en la responsabilidad de las propias tareas, en el desarrollo creador, en la previsión familiar y en el patrimonio de la familia. En la sociedad se funda en la paz (lo mío y lo tuyo), en el cuidado de lo escaso, en el vínculo entre persona y sociedad, y en el reparto del poder económico frente al totalitarismo.</p>
+        <p>Pío XII sostiene que la libre iniciativa acrecienta la riqueza común, alivia la fatiga, eleva el rendimiento, baja costos y acelera el ahorro. La ley puede regularla por el bien común y no puede anular la propiedad. O deciden los consumidores con sus compras, o impone el Estado la demanda. O decide el empresario la combinación de factores, o la decide el aparato. Si el Estado impone qué, cómo y cuánto producir, el dueño deja de decidir y la propiedad desaparece de hecho. La planificación central anula subsidiariedad y libertad. El mercado regulado es, para este apunte, el sistema compatible con la doctrina social. El intervencionismo y el mercantilismo, ganancias por privilegio, monopolio artificial o protección y no por servir al consumidor, atentan contra el bien común.</p>
+      </section>
+      <section id="parte-sahd">
+        <h2>Segunda parte. Jorge Sahd</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Sahd mira la regulación como decisión política y jurídica: quién interviene, con qué límites y quién puede capturar la regla. Después baja al presupuesto, los impuestos y el sector externo.</p></div>
+        <p>El apunte de Sahd toma la regulación, el orden público económico, la hacienda pública y el sector externo. Donde el tema ya apareció en Menchaca, aquí se conserva el ángulo propio: teorías del interés público y privado, captura, presidencialismo reforzado, tributos, gasto, presupuesto y comercio internacional.</p>
+      </section>
+
+      <section id="s-reg">
+        <h2>I. Teoría de la regulación</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Regular es que un tercero, el Estado, ponga una regla entre los particulares porque el mercado solo no resuelve una falla o un fin público. La teoría del interés público lo justifica por esas fallas. La del interés privado sospecha que el grupo organizado obtiene la regla a su favor. Ejemplo: una norma ambiental puede proteger a todos o, si está capturada, blindar a la empresa que ya cumple y cerrarle la puerta al entrante.</p></div>
+
+        <h3 id="s-reg-concepto">Concepto, alcance y fundamento</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>Regular la economía supone un tercero imparcial, el Estado o un órgano con imperio, que actúa como árbitro. Ese tercero delimita el mercado y la frontera entre la autonomía privada y la injerencia legítima.</p>
+        </div>
+        <p>La regulación no se agota en la ley. Recorre la pirámide: Constitución, ley orgánica constitucional, de quórum calificado y ordinaria, y potestad reglamentaria (decretos supremos, resoluciones, reglamentos e instrucciones de superintendencias). Nace porque el mercado, por sí solo, no produce eficiencia ni competencia perfecta cuando hay fallas. También responde a fines que el precio no internaliza: medio ambiente, comunidades y derechos fundamentales, y sanidad pública (epidemias, inocuidad y salud).</p>
+
+        <h3 id="s-actores">Límites y actores</h3>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Reserva legal: el Estado no altera elementos sustantivos de los derechos sin ley. En tributos no puede crear, subir o suprimir cargas por acto del Ejecutivo. Esa materia está reservada al Congreso.</p>
+        </div>
+        <ul>
+          <li><strong>Ejecutivo.</strong> Actor principal de la política regulatoria y monopolio de iniciativa en impuestos, Ley de Presupuestos y división política o administrativa del país.</li>
+          <li><strong>Legislativo.</strong> Discute, enmienda, aprueba o rechaza, y fiscaliza. En materias de su competencia también impulsa mociones.</li>
+          <li><strong>Grupos de interés.</strong> Gremios, sindicatos y corporaciones que buscan reglas favorables por lobby y búsqueda de rentas.</li>
+        </ul>
+
+        <h3 id="s-sistema">Economía normativa y sistema económico</h3>
+        <p>La economía positiva describe. La normativa dice cómo debería ser la economía y está cargada de juicios de valor. El apunte pone dos premisas de debate público que no son descripciones neutras: que subir impuestos no distorsiona, y que bajarlos siempre mejora inversión y empleo. La política económica traduce esos postulados en decisiones fiscales, monetarias, cambiarias y regulatorias. El sistema económico es el ensamble de esa orientación normativa con esas herramientas: las reglas dentro de las cuales se produce, distribuye y consume.</p>
+
+        <h3 id="s-inst">Instituciones y sostenibilidad</h3>
+        <p>Douglass North define las instituciones como restricciones ideadas por los humanos que estructuran la interacción. Comprenden imposiciones formales (reglas, leyes, constituciones), informales (normas de comportamiento, convenciones, códigos de conducta) y sus características de cumplimiento. En conjunto definen los incentivos de la sociedad y de la economía. El apunte añade el enforcement: garantías, sanciones y procedimientos que hacen efectivas las reglas.</p>
+        <p>Ejemplos de arreglos: política comercial abierta (menos aranceles, tratados y no discriminación de la inversión extranjera); tributo progresivo según capacidad contributiva; y Estado subsidiario, que asume lo que los particulares no pueden desarrollar bien, o funciones de las que depende el bien común, sin competir de forma indebida.</p>
+        <p>Un arreglo es sostenible solo si sus compromisos caben en la capacidad real de financiamiento. Un Estado de bienestar cuya cobertura crece sin producto ni productividad —por ejemplo, el doble de beneficiarios sin base tributaria— deriva en déficit, deuda recurrente y fragilidad de largo plazo.</p>
+
+        <h3 id="s-publico">Interés público y fallas de mercado</h3>
+        <p>Hasta los años sesenta dominó la teoría del interés público: el Estado interviene como respuesta a fallas de mercado. Legislador y regulador serían agentes benevolentes que maximizan bienestar, corrigen lo que impide el óptimo de Pareto y aplican el mandato legal.</p>
+        <ul>
+          <li><strong>Monopolios y mercados no competitivos.</strong> Un oferente con poder sustancial, o un monopolio natural de costos medios decrecientes. Se fijan tarifas, se controlan precios o se regula el acceso a redes.</li>
+          <li><strong>Externalidades negativas.</strong> Un costo a terceros que no está en el precio, como la contaminación. Se internaliza con impuestos que gravan el daño, límites de emisión o estándares. El apunte los llama, en este pasaje, instrumentos de internalización del costo social.</li>
+          <li><strong>Bienes públicos.</strong> No rivalidad y no exclusión: defensa, alumbrado. El polizón impide la provisión privada, y el Estado provee o atribuye propiedad.</li>
+          <li><strong>Recursos comunes.</strong> No exclusivos y sí rivales: pesca, acuíferos. Sin regulación hay sobreexplotación: la tragedia de los comunes.</li>
+          <li><strong>Asimetrías de información.</strong> Riesgo moral y selección adversa. Se exigen revelación, etiquetado o certificación, en finanzas o consumo.</li>
+          <li><strong>Costos de transacción.</strong> Dificultan negociar, redactar y fiscalizar. La regulación pone normas supletorias o contratos estandarizados.</li>
+        </ul>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>Menchaca lista cuatro fallas de eficiencia: monopolio, externalidades, bienes públicos e información asimétrica. Sahd agrega recursos comunes y costos de transacción, y separa la externalidad negativa como costo no reflejado en el precio. Los bienes públicos no se confunden con los comunes: el común sí se agota al usarlo.</p>
+        </div>
+
+        <h3 id="s-privado">Interés privado y grupos de interés</h3>
+        <p>Desde los años sesenta, la elección pública y la escuela de Chicago (George Stigler, Sam Peltzman, James Buchanan) explican la regulación como producto del mercado político: los grupos compiten por transferencias, rentas o reglas favorables.</p>
+        <p>Peter Boettke describe a los políticos como buscadores de votos y a la mayoría de los votantes como racionalmente ignorantes de la generalidad de los temas. La lógica del proceso concentra beneficios en grupos informados y financiados, y dispersa los costos entre votantes mal informados y desorganizados. Ejemplos del apunte: sindicatos, centros de estudiantes y federaciones (CONFECH, FEUC), gremios como SOFOFA y la CUT.</p>
+        <p>Robert Cooter compara el Congreso, con las cámaras apagadas, con un bazar: la negociación es el sello de la actividad legislativa. La regla resultante es un acuerdo de intercambio de apoyos, no la expresión neutra del bien común.</p>
+
+        <h3 id="s-criticas">Críticas a ambas teorías</h3>
+        <p>A la teoría del interés público se le objeta que el Estado también falla: malas políticas, captura del regulador y clientelismo. Es poco realista, porque omite grupos de interés, búsqueda de rentas y la conducta del burócrata. Peltzman observa que un buen economista no necesita más de quince minutos para construir una falla que explique cualquier intervención: identificar una falla no demuestra que intervenir sea legítimo ni fundado. Anthony Ogus exige ponderar la falla con los costos de diseñar, fiscalizar y cumplir. Si esos costos superan el beneficio, lo eficiente es abstenerse y dejar el mercado con su imperfección.</p>
+        <p>A la teoría del interés privado se le objeta el cinismo: no toda motivación es mezquina; hay vocación técnica y de servicio. Le cuesta explicar desregulaciones, privatizaciones y desarme arancelario cuando no hay un grupo empujándolos. Trata al Estado como un bloque, y los ministerios persiguen mandatos distintos: Vivienda atiende demanda social y urbanística; Hacienda, el equilibrio fiscal. Subestima ideología, técnica, moral y sesgos. No explica bien leyes duras aprobadas contra la industria: estándares ambientales y evaluación de impacto, etiquetado nutricional en Chile, y legislación laboral de derechos irrenunciables, tutela y salarios mínimos.</p>
+        <p>La teoría del interés privado nace en los sesenta y setenta dentro de la elección pública, para ver cómo incentivos privados inciden en la gestación del derecho. Los grupos de interés son legítimos en democracia: ejercen asociación, expresión y petición. El problema no es que existan.</p>
+        <div class="callout ok">
+          <span class="label">Para el examen</span>
+          <p>El apunte marca como conclusión de interrogación oral: la presencia de grupos de presión forma parte del pluralismo democrático. El núcleo de la teoría del interés privado no es prohibirlos, sino estudiar y neutralizar los mecanismos que llevan a la captura regulatoria.</p>
+        </div>
+
+        <h3 id="s-captura">Captura regulatoria</h3>
+        <p>Grupo de presión es la entidad organizada que incide en el Legislativo, los ministerios o las agencias para obtener resoluciones favorables, sin asumir la conducción del Estado. Captura es el proceso por el cual el órgano creado para el bienestar pasa a servir a la industria que debía fiscalizar.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Captura privada y captura pública.</caption>
+          <thead>
+            <tr><th>Tipo</th><th>Quién captura</th><th>Mecanismos del apunte</th><th>Ejemplo</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Privada</td>
+              <td>El poder económico sobre la norma</td>
+              <td>Vínculos opacos entre dinero y política, conflictos de interés, financiamiento ilegal y lobby sin control</td>
+              <td>Flexibilizar de más la constitución de sociedades, en beneficio de conglomerados o bufetes, con daño a la fe pública y a los acreedores</td>
+            </tr>
+            <tr>
+              <td>Pública</td>
+              <td>Gobierno, partido o facción sobre el aparato</td>
+              <td>Clientelismo, uso electoral de empresas públicas, desvío de recursos</td>
+              <td>Lotear ministerios o, en obras públicas, aumentar dotación sin competencia técnica o direccionar contratos</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Recaudar para una campaña no es por sí ilícito. El riesgo es la concentración en pocos aportantes. El ordenamiento chileno prohíbe aportes de personas jurídicas, topa el gasto electoral y regula el financiamiento público de la política.</p>
+
+        <h3 id="s-choice">Elección pública</h3>
+        <p>James Buchanan, premio de 1986, sostiene que burócratas y políticos no cambian de naturaleza al entrar al gobierno: maximizan como los agentes privados. Ellig, en 1994, dice que responden a incentivos políticos, no porque sean malvados, sino por las presiones que enfrentan. La ley se entiende como punto de equilibrio entre administración, legisladores y grupos. El político maximiza votos, financiamiento y reelección. El burócrata maximiza presupuesto, facultades de fiscalización, prestigio y cuotas de poder.</p>
+      </section>
+
+      <section id="s-ope">
+        <h2>II. Orden público económico y la ley</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Aquí el orden público económico se ve en el procedimiento legislativo. El Presidente tiene iniciativa exclusiva en presupuesto, tributos y empleos públicos, y maneja urgencias y veto. La idea matriz impide que una ley se llene de materias ajenas. Ejemplo: no se cuelga una rebaja de impuestos en un proyecto sobre nombres de calles.</p></div>
+
+        <h3 id="s-ope-def">Concepto y garantías de base</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>El orden público económico es el conjunto de bases, principios y normas constitucionales que estructuran la economía, el marco de los particulares y el límite de la potestad regulatoria.</p>
+        </div>
+        <p>José Luis Cea Egaña lo define como el conjunto de principios y normas que organizan la economía del país y facultan a la autoridad para regularla en armonía con los valores formulados en la Constitución. Arturo Fermandois Vöhringer lo define como el modo adecuado de relación de los elementos económicos, que permita a los agentes, en la mayor medida posible y en un marco subsidiario, el disfrute de sus garantías económicas, de forma que contribuyan al bien común y a la realización de la persona. Fermandois destaca la subsidiariedad, la orientación al bien común y el fin de la persona humana.</p>
+        <p>Se articula sobre todo en el artículo 19. El número 21 consagra la libertad económica y el Estado empresario: cualquier actividad que no sea contraria a la moral, al orden público o a la seguridad nacional, y ley de quórum calificado para que el Estado empresario se someta a las normas de los particulares. El número 22 prohíbe diferencias arbitrarias en el trato económico.</p>
+
+        <h3 id="s-presidencialismo">Presidencialismo reforzado</h3>
+        <p>La formación de la ley está configurada como presidencialismo reforzado: el Presidente fija, conduce y ejecuta la agenda legislativa y presupuestaria. Sus herramientas son la iniciativa exclusiva, las indicaciones que cuidan las ideas matrices, la delegación para dictar decretos con fuerza de ley, el manejo de urgencias y el veto.</p>
+
+        <h3 id="s-iniciativa">Iniciativa exclusiva</h3>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>La moción la presentan diputados o senadores. El mensaje lo presenta el Presidente. En las materias reservadas el Congreso no puede ingresar mociones. Menchaca detalla remuneraciones, sueldo mínimo, negociación colectiva y seguridad social. Sahd detalla la división política y administrativa, el presupuesto, los tributos, los servicios públicos y el crédito público. Hay que poder recorrer el catálogo de cada apunte.</p>
+        </div>
+        <ul>
+          <li><strong>División política y administración financiera.</strong> Incluye la Ley de Presupuestos. Ejemplos: crear la Región de Ñuble, o cambiar las transferencias a los gobiernos regionales.</li>
+          <li><strong>Tributos.</strong> Imponer, suprimir, reducir o condonar, fijar exenciones y la forma, proporcionalidad o progresión. Un parlamentario no puede mocionar para bajar el IVA. Ejemplos: impuesto verde, tasa del IVA, exención del global complementario.</li>
+          <li><strong>Servicios y empleos rentados.</strong> Crearlos, suprimirlos y fijar funciones. Ejemplos: una agencia de ciberseguridad, o reestructurar la fiscalización del Servicio de Impuestos Internos.</li>
+          <li><strong>Crédito público.</strong> Empréstitos que comprometan al Estado, a entes autónomos, a gobiernos regionales o a municipalidades, y condonar o modificar esas obligaciones. Ejemplos: bonos soberanos, o autorizar crédito de largo plazo a un municipio.</li>
+        </ul>
+        <p>El fundamento es que el impacto presupuestario lo inicie quien gobierna y administra. Casos emblemáticos: Ley de Presupuestos, con plazo constitucional de despacho de 60 días; incentivos tributarios; seguridad social; aumento del gasto; y el aparato del Estado.</p>
+        <p>Edgardo Boeninger ve en la iniciativa exclusiva y en el dominio de la agenda, desde 1990, un factor de gobernabilidad, coherencia económica y contención del populismo, sin negar el rol del Parlamento. José Pablo Arellano la identifica como factor del éxito fiscal y de la capacidad de respuesta: en la crisis de 2008 Chile aplicó un estímulo cercano al 17% del PIB. Perder disciplina sube el riesgo país, encarece la deuda pública y el crédito de empresas y personas, y afecta al sistema financiero.</p>
+
+        <h3 id="s-ideas">Ideas matrices, delegación, urgencias y veto</h3>
+        <p>Toda indicación —adición, modificación o supresión— debe guardar relación directa con la idea matriz del proyecto. No se puede desvirtuar el sentido originario. En la Ley de Presupuestos un parlamentario no puede indicar un impuesto a los combustibles: invade la iniciativa exclusiva y no toca la idea matriz. La regla busca eliminar las leyes misceláneas. Eduardo Frei Montalva, en 1970, criticó las leyes que tratan toda clase de asuntos, cuelgan favores a grupos de una ley importante y vuelven el texto ininteligible.</p>
+        <p>Por ley delegatoria el Congreso autoriza al Presidente a dictar decretos con fuerza de ley sobre materias delimitadas. Se usa para textos refundidos, coordinados y sistematizados: Código del Trabajo, Ley General de Urbanismo y Construcciones, leyes orgánicas de servicios.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Urgencias y vetos del Presidente.</caption>
+          <thead>
+            <tr><th>Herramienta</th><th>Efecto</th><th>Plazo o quórum</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Simple urgencia</td><td>La cámara despacha el proyecto</td><td>30 días</td></tr>
+            <tr><td>Suma urgencia</td><td>Se acorta el despacho</td><td>15 días</td></tr>
+            <tr><td>Discusión inmediata</td><td>Tramitación máxima</td><td>6 días</td></tr>
+            <tr><td>Veto sustitutivo</td><td>Reemplaza un texto aprobado</td><td>La insistencia del Congreso exige dos tercios de los miembros en ejercicio de cada cámara</td></tr>
+            <tr><td>Veto supresivo</td><td>Elimina artículo, inciso o frase</td><td>El mismo quórum de insistencia</td></tr>
+            <tr><td>Veto aditivo</td><td>Incorpora disposiciones</td><td>El mismo quórum de insistencia</td></tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h3 id="s-garantias">Garantías económicas en detalle</h3>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Número 21, inciso primero: cualquier actividad económica no contraria a la moral, al orden público o a la seguridad nacional, respetando la ley. El apunte ilustra la seguridad nacional con restricciones a infraestructura crítica de telecomunicaciones, como el proyecto de cable transpacífico. Inciso segundo: doble reserva de quórum calificado, para autorizar la actividad empresarial del Estado y para excepcionar el sometimiento al derecho común.</p>
+        </div>
+        <p>Número 20: igual repartición de los tributos en proporción a las rentas o en la progresión o forma que fije la ley. Solo la ley crea, modifica o suprime tributos y exenciones. No hay tributos persecutorios ni diferencias arbitrarias entre contribuyentes en igual situación. El tributo no puede ser desproporcionado ni confiscatorio.</p>
+        <p>Número 22: el Estado no establece diferencias arbitrarias en el trato económico. Beneficios o gravámenes especiales solo por ley, sin discriminación arbitraria, y el costo de los beneficios indirectos se estima cada año en el presupuesto.</p>
+        <p>Número 24: propiedad sobre toda clase de bienes corporales e incorporales, incluidos los de propiedad intelectual. Sahd distingue el derecho de propiedad, sobre lo ya ingresado al patrimonio, y el derecho a la propiedad, el acceso a adquirir, tutelado por la libertad del número 21. Nadie es privado del dominio, del bien o de un atributo esencial sino por ley de expropiación por utilidad pública o interés nacional, calificada por el legislador, con pago previo de la indemnización.</p>
+
+        <h3 id="s-better">Mejora regulatoria</h3>
+        <p>La gobernanza regulatoria es el conjunto de procesos e instituciones para evaluar, diseñar y simplificar normas con calidad y coherencia. En América Latina y en Chile el problema estructural es el estancamiento de la productividad: regulaciones hipertrofiadas suben costos de transacción. Quienes obtienen rentas de la complejidad se oponen a simplificar, en la lógica del interés privado.</p>
+        <p>La OCDE y el Banco Mundial incorporan política regulatoria en sus recomendaciones. La OCDE ha señalado que la estabilidad política o la certidumbre tributaria no bastan si la regulación es ineficiente. Mala regulación es la que no alcanza su objetivo, es ineficiente o restringe la libertad económica sin justificación. Los puntos de la mejora regulatoria son: un órgano que supervise el conjunto del sistema; consulta pública; evaluación previa de impactos; simplificación de normas en desuso; y evaluación de impacto regulatorio de costo y beneficio. Si el costo supera el beneficio, lo eficiente es abstenerse.</p>
+      </section>
+      <section id="s-fiscal">
+        <h2>III. Sector público y política fiscal</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>La política fiscal es la decisión de cuánto gasta y cuánto recauda el Estado. El déficit no desaparece: se paga con ahorro previo o con deuda. Los fondos soberanos del apunte guardan el superávit del cobre o respaldan pensiones para no endeudarse en la crisis. Ejemplo: si el cobre está caro, se acumula; si cae, se usa el fondo en vez de emitir sin límite.</p></div>
+
+        <h3 id="s-fuentes">Ingresos y gastos del Estado</h3>
+        <p>Los impuestos son la vía principal, por el poder de imperio. El impuesto a la renta grava el incremento patrimonial y es el eje de la tributación directa y de la equidad vertical. El IVA grava el consumo, recauda mucho y responde de inmediato al ciclo. El endeudamiento, por bonos soberanos o créditos de organismos como el Banco Interamericano de Desarrollo y el Banco Mundial, cubre déficits temporales o inversión de largo plazo. Las empresas estatales aportan excedentes: CODELCO transfiere utilidades al Fisco o las reinvierte conforme a su legislación.</p>
+        <p>El gasto se destina a obras públicas que aumentan el capital físico; a subsidios sin contraprestación, como el Aporte Familiar Permanente (bono de marzo); a remuneraciones del sector público, salud, educación, Fuerzas Armadas y de Orden; a servicios sociales de educación, salud y vivienda; a investigación y desarrollo; y al consumo operativo diario de la administración.</p>
+
+        <h3 id="s-modelos">Estado policía, bienestar y subsidiario</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Tres momentos del rol del Estado en el apunte de Sahd.</caption>
+          <thead>
+            <tr><th>Modelo</th><th>Rol</th><th>Límite que destaca el apunte</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Estado policía o liberal clásico</td>
+              <td>Gendarme: seguridad externa, orden interno, propiedad y contratos. Laissez faire</td>
+              <td>Intervención nula o mínima. Siglo XIX y principios del XX</td>
+            </tr>
+            <tr>
+              <td>Estado de bienestar</td>
+              <td>Tras la Gran Depresión y la Segunda Guerra, paradigma keynesiano: interviene en qué, cómo y para quién producir</td>
+              <td>Crisis europea por bajo crecimiento, envejecimiento, presión migratoria y deuda para sostener el gasto</td>
+            </tr>
+            <tr>
+              <td>Estado subsidiario</td>
+              <td>Regula, fiscaliza y supervisa. La iniciativa privada es el motor. Produce solo donde el privado no puede o no quiere, o donde el bien común lo exige</td>
+              <td>No compite de forma indebida con el particular</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h3 id="s-ramas-pol">Ramas de la política económica</h3>
+        <p>Sahd define la política económica como el conjunto de instrumentos, leyes y decisiones con que el Estado encauza el desempeño macroeconómico. Los fines que enumera son crecimiento del PIB real y del ingreso por habitante, estabilidad de precios y reducción del desempleo.</p>
+        <ul>
+          <li><strong>Monetaria.</strong> Oferta de dinero y tasa de política monetaria. La conduce el Banco Central, autónomo e independiente del gobierno de turno.</li>
+          <li><strong>Fiscal.</strong> Gasto, transferencias e ingresos. La conduce el Ministerio de Hacienda.</li>
+          <li><strong>Cambiaria.</strong> Régimen cambiario, reservas y valor externo de la moneda. La conduce el Banco Central.</li>
+          <li><strong>Regulatoria.</strong> Leyes, decretos y reglamentos del mercado de bienes, servicios y factores. La conducen Ejecutivo y Legislativo.</li>
+        </ul>
+
+        <h3 id="s-funciones">Funciones del sector público</h3>
+        <ol>
+          <li><strong>Marco legal del mercado.</strong> Propiedad, certeza contractual y funcionamiento de los mercados. Ejemplo de mínimo: el sueldo mínimo, piso de orden público laboral.</li>
+          <li><strong>Comprar, proveer y transferir.</strong> El Estado es demandante a gran escala. Provee bienes públicos de no rivalidad y no exclusión. Transfiere subsidios para elevar la utilidad de quien está en desventaja.</li>
+          <li><strong>Impuestos.</strong> Potestad tributaria para cubrir el gasto y corregir distorsiones.</li>
+          <li><strong>Estabilidad.</strong> Suavizar recesiones y expansiones, y mantener la inflación en un rango predecible.</li>
+          <li><strong>Redistribución.</strong> Impuesto progresivo: la tasa marginal sube con la base imponible, según capacidad contributiva.</li>
+          <li><strong>Eficiencia.</strong> Corregir monopolios, externalidades y asimetrías de información.</li>
+        </ol>
+
+        <h3 id="s-pf-tipos">Política fiscal expansiva y restrictiva</h3>
+        <p>La política fiscal, a cargo de Hacienda, decide magnitud, ritmo y destino del gasto, y el diseño tributario. El objetivo es mantener el PIB real cerca del PIB potencial —la capacidad sostenible de largo plazo sin presiones inflacionarias— y una inflación baja y predecible. Opera sobre la demanda agregada, suma del consumo privado, la inversión privada, el gasto público y las exportaciones netas.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Política fiscal expansiva y restrictiva.</caption>
+          <thead>
+            <tr><th>Tipo</th><th>Qué mueve</th><th>Para qué</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Expansiva</td>
+              <td>Sube el gasto o baja impuestos</td>
+              <td>Estimular demanda, producción y empleo en la recesión</td>
+            </tr>
+            <tr>
+              <td>Restrictiva</td>
+              <td>Contiene el gasto o sube impuestos</td>
+              <td>Enfriar la demanda, frenar inflación o corregir un déficit insostenible</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+
+        <h3 id="s-transmision">Transmisión, multiplicador y rezagos</h3>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>El impuesto es instrumento indirecto: altera el ingreso disponible y la decisión de consumir, ahorrar o invertir sigue en el particular. Subir la carga contrae consumo e inversión; bajarla los estimula. El gasto es instrumento directo: el Fisco compra y demanda. Comprende consumo corriente, remuneraciones, compras a privados e inversión en infraestructura. Más gasto desplaza la demanda agregada a la derecha; un recorte, a la izquierda.</p>
+        </div>
+        <p>El multiplicador amplifica el impulso inicial por encima de la inyección o del recorte. En el gasto, la secuencia es esta:</p>
+        <ol class="flow">
+          <li>
+            <strong>Inyección</strong>
+            <span>El Estado contrata obras o servicios.</span>
+          </li>
+          <li>
+            <strong>Cadena productiva</strong>
+            <span>Las empresas compran insumos y contratan trabajo.</span>
+          </li>
+          <li>
+            <strong>Rentas</strong>
+            <span>Los trabajadores reciben salarios.</span>
+          </li>
+          <li>
+            <strong>Consumo</strong>
+            <span>Ese ingreso se gasta en el comercio local.</span>
+          </li>
+          <li>
+            <strong>Retroalimentación</strong>
+            <span>El comercio vende más, contrata y paga nuevos sueldos.</span>
+          </li>
+        </ol>
+        <p>En recesión se sube el gasto. En sobrecalentamiento se baja. El ingreso se destina a consumo o ahorro. Bajar impuestos aumenta el ingreso disponible, la demanda, las ventas y el empleo, y vuelve a multiplicar. En recesión se bajan impuestos. En bonanza o inflación se suben, para retirar liquidez.</p>
+        <p>Los estabilizadores automáticos reaccionan sin ley nueva. Con impuesto progresivo, en la recesión caen las rentas y baja la tasa efectiva, y queda más ingreso disponible. El seguro de desempleo paga prestaciones al cesante e inyecta liquidez sin trámite legislativo.</p>
+        <p>El rezago es el desfase entre detectar el desequilibrio y el impacto en la economía real. El fiscal es interno e institucional: el proyecto de ley puede tardar meses o años. El monetario es ágil porque el Banco mueve la tasa sin Congreso, pero la transmisión a tasas, crédito, inflación y gasto suele tardar entre 12 y 18 meses.</p>
+
+        <h3 id="s-fondos">Déficit y fondos soberanos</h3>
+        <p>Hay déficit cuando el gasto del ejercicio supera la recaudación. Se cubre con ahorro fiscal previo, con deuda (bonos o créditos multilaterales) o con un mix de ambos. Los fondos soberanos son reservas invertidas en el exterior. El Fondo de Reserva de Pensiones respalda obligaciones previsionales: el déficit del antiguo sistema de reparto y garantías como la Pensión Garantizada Universal, frente al envejecimiento. El Fondo de Estabilización Económica y Social se acumula cuando el cobre supera el precio de largo plazo, y financia déficits de baja recaudación o de crisis sin endeudarse de más. La Ley N° 20.128, de 2006, regula acumulación, administración, retiro e inversión de esos fondos y consagra la regla del balance estructural.</p>
+      </section>
+
+      <section id="s-ingresos">
+        <h2>IV. Ingresos del Estado e impuestos</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El ingreso tributario no es una multa: es la forma de financiar bienes públicos, con los límites de igualdad ante las cargas y de legalidad del tributo. Distingue quién soporta el impuesto de quién lo entera en arcas. Ejemplo: el IVA lo paga el consumidor en el precio, aunque lo declare el vendedor.</p></div>
+
+        <h3 id="s-clasif-ing">Clasificación de los ingresos</h3>
+        <div class="table-scroll">
+        <table>
+          <caption>Ingresos según el vínculo del que emanan.</caption>
+          <thead>
+            <tr><th>Clase</th><th>Fuente</th><th>Ejemplos</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Contractuales</td>
+              <td>Patrimonio fiscal o utilidades de empresas públicas</td>
+              <td>Excedentes de CODELCO; utilidades de BancoEstado y de la Empresa de los Ferrocarriles del Estado</td>
+            </tr>
+            <tr>
+              <td>Extracontractuales</td>
+              <td>Imperio tributario y potestad sancionatoria</td>
+              <td>Impuestos, tasas y contribuciones; multas a beneficio fiscal e indemnizaciones judiciales a favor del Fisco</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Dentro del total, los impuestos son la fuente estructural y permanente.</p>
+
+        <h3 id="s-impuestos">Concepto y clasificaciones del impuesto</h3>
+        <div class="callout">
+          <span class="label">Idea central</span>
+          <p>El impuesto es una prestación obligatoria, pecuniaria y en dinero, exigida por imperio, establecida solo por ley, sin contraprestación directa e inmediata al contribuyente.</p>
+        </div>
+        <ul>
+          <li><strong>Ordinarios y extraordinarios.</strong> Los primeros financian gasto permanente: renta e IVA. Los segundos son transitorios: alzas tras una catástrofe.</li>
+          <li><strong>Internos y externos.</strong> Los internos gravan hechos en el territorio, como el impuesto único al trabajo o la segunda categoría. Los externos son aranceles. El arancel legal general es 6%; el efectivo se acerca a 0% por la red de tratados.</li>
+          <li><strong>Directos e indirectos.</strong> El directo grava riqueza, patrimonio o renta y no se traslada: primera categoría y global complementario. El indirecto grava consumo y el sujeto que lo liquida traslada la carga en el precio: el IVA. En economías en desarrollo el indirecto es el eje recaudatorio.</li>
+          <li><strong>Según la tasa.</strong> La base imponible es el hecho gravado cuantificado. La tasa es la alícuota. La fija es una suma independiente del monto, como en timbres y estampillas. La proporcional es un porcentaje constante, como el 19% del IVA. La progresiva sube por tramos, como el global complementario, y no absorbe todo el ingreso marginal.</li>
+        </ul>
+
+        <h3 id="s-principios-trib">Principios tributarios constitucionales</h3>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 19 número 20, inciso primero: igual repartición en proporción a las rentas o en la progresión o forma que fije la ley. Artículos 63 número 14 y 65 inciso cuarto número 1: el tributo solo nace, se modifica, se reduce o se suprime por ley, y la iniciativa es exclusiva del Presidente. Números 20 y 22: no hay diferencias caprichosas entre agentes, sectores o regiones. El mismo número 20 manda ingresar lo recaudado a los fondos generales de la Nación: unidad de caja y prohibición de afectar un impuesto a un fin, salvo defensa nacional y tributos locales o regionales para obras de desarrollo.</p>
+        </div>
+
+        <h3 id="s-fines-trib">Finalidades del impuesto</h3>
+        <ul>
+          <li><strong>Fiscal.</strong> Financiar administración, salud, educación, infraestructura y seguridad.</li>
+          <li><strong>Estabilización.</strong> Subir cargas en inflación y bajarlas en recesión.</li>
+          <li><strong>Extrafiscal.</strong> Impuestos pigouvianos al tabaco, al alcohol y a emisiones de fuentes fijas. Franquicias para zonas extremas: la exención de IVA en zonas francas busca poblamiento, soberanía e integración.</li>
+          <li><strong>Redistribución.</strong> Tasas progresivas sobre mayores ingresos para financiar servicios de la población vulnerable, lo que exige eficiencia del gasto.</li>
+        </ul>
+      </section>
+
+      <section id="s-gasto">
+        <h2>V. Gasto público</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Gastar no es solo «el Estado compra». Hay gasto que mantiene la operación, gasto de inversión y transferencias. El apunte pide mirar para qué es el gasto y cómo se controla, no solo el monto. Un subsidio permanente crea beneficiarios que después hacen difícil quitarlo.</p></div>
+
+        <h3 id="s-gasto-clas">Concepto y clasificaciones</h3>
+        <p>El gasto público es el instrumento directo: el Fisco demanda bienes, servicios e infraestructura. Comprende los desembolsos de organismos fiscales, semifiscales y autónomos para los fines del Estado.</p>
+        <ul>
+          <li><strong>Gobierno central.</strong> Ministerios y servicios dependientes del Ejecutivo.</li>
+          <li><strong>Gobierno general.</strong> El central más gobiernos regionales y municipalidades.</li>
+          <li><strong>Gasto no financiero.</strong> El que no es operación del sistema financiero estatal.</li>
+          <li><strong>Gasto consolidado.</strong> El flujo total, eliminadas las transferencias cruzadas entre organismos.</li>
+          <li><strong>Consumo de gobierno.</strong> Bienes corrientes y sueldos; los sueldos pesan más.</li>
+          <li><strong>Inversión pública.</strong> Capital físico: vialidad, hospitales, escuelas, infraestructura productiva.</li>
+          <li><strong>Transferencias.</strong> Subsidios al sector privado sin contraprestación.</li>
+          <li><strong>Intereses de la deuda.</strong> Servicio del crédito interno y externo.</li>
+          <li><strong>Capital y corriente.</strong> El de capital aumenta patrimonio o capacidad productiva. El corriente paga sueldos, compras de consumo, subsidios y bienes operacionales.</li>
+        </ul>
+
+        <h3 id="s-social">Gasto social</h3>
+        <p>Es la partida del gasto público destinada a prestaciones básicas: salud, educación, vivienda, previsión, inclusión y asistencia. En Chile representa alrededor de dos tercios del gasto público total. Computa el beneficio al ciudadano y el costo de administrarlo: el sueldo del Ministro de Salud y de la dotación del ministerio entra en el gasto social de esa partida. Cuanto más eficiente es la administración, menos se queda la burocracia y más llega al beneficiario. Como los recursos son escasos, la focalización en los sectores más vulnerables evita filtraciones. El resumen posterior del mismo apunte añade que el gasto en personal del sector público representa aproximadamente el 60% del gasto total, de modo que la mayor parte ya está comprometida en sueldos y pensiones y el margen discrecional es estrecho.</p>
+
+        <h3 id="s-gasto-const">Fines y legalidad del gasto</h3>
+        <p>El gasto no es un fin: es el medio de los cometidos constitucionales y del bien común. Financia la fuerza para la soberanía y el orden, la justicia y órganos como la Contraloría y el Ministerio Público, y la regulación, el fomento, los bienes públicos y la estabilización.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 65 y siguientes: ningún órgano desembolsa gasto sin autorización previa de la Ley de Presupuestos o de una ley especial. La iniciativa de proyectos que involucren gasto, administración financiera o modificación del presupuesto es exclusiva del Presidente. Artículo 32 número 20: ante calamidad pública, agresión exterior o catástrofe, decretos de emergencia pueden autorizar gastos no previstos, en conjunto hasta el 2% de los gastos autorizados en la Ley de Presupuestos del año. Firman el Presidente y todos los ministros en ejercicio. Quien autorice un gasto que viole esa exigencia responde solidaria y personalmente del reintegro, y es imputable por malversación de caudales públicos.</p>
+        </div>
+      </section>
+      <section id="s-presupuesto">
+        <h2>VI. Presupuesto</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>El presupuesto es la ley que autoriza gastos e ingresos del año. No es un deseo del ministerio: sin esa autorización el gasto no corresponde. La regla del balance estructural, en la Ley 20.128, mira el ingreso de largo plazo y no el precio ocasional del cobre. Ejemplo: un año de cobre caro no autoriza a tratar ese pico como ingreso permanente.</p></div>
+
+        <h3 id="s-pres-def">Naturaleza, rigidez y tipos de gasto</h3>
+        <p>El presupuesto es el cálculo y programa de acción financiero del Estado para un período que coincide con el año calendario. Expresa las prioridades del gobierno. Alrededor del 65% ya está comprometido por leyes permanentes; la reasignación discrecional opera sobre el resto. El proyecto debe quedar despachado en noviembre, y por eso ingresa a fines de septiembre. El apunte ilustra un proyecto con expansión de 1,5% real, focalizado en crecimiento, seguridad, niñez y prestaciones sociales, y transcribe la fórmula del Mensaje N° 175-371, ingresado el 29 de septiembre de 2023, con la que el Presidente somete a la Cámara el proyecto de presupuestos de 2024 en uso de sus facultades constitucionales.</p>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>El gasto permanente está mandado por una ley permanente. La Ley de Presupuestos debe incluirlo y no puede alterarlo por glosa: hace falta otra ley que modifique la norma de origen. El gasto variable se autoriza año a año en el articulado o en las glosas, sin esa ley de arrastre. El Congreso puede reducirlo dentro de los límites constitucionales; aumentarlo exige iniciativa presidencial y fuente de financiamiento. La distinción evita compromisos permanentes pagados con ingresos volátiles.</p>
+        </div>
+        <p>La Ley de Presupuestos organiza, autoriza y limita ingresos, egresos y operaciones del año. Regula el endeudamiento, habilita obligaciones financieras, dispone sobre fondos soberanos, determina los pagos ejecutables y distribuye recursos entre poderes, ministerios, servicios y territorios.</p>
+
+        <h3 id="s-balance">Regla del balance estructural</h3>
+        <p>La diseñó en 2001 el ministro Nicolás Eyzaguirre, en el gobierno de Ricardo Lagos, cuando el cobre estaba bajo y hacía falta gastar por encima de la recaudación de ese momento sin romper la fe fiscal. Pasó de válvula de flexibilidad a regla permanente de responsabilidad. El gasto autorizable se fija según los ingresos estructurales o permanentes de mediano y largo plazo, no según el precio spot del cobre ni el ciclo del año. Aísla el gasto de la coyuntura interna y de la volatilidad del cobre y del molibdeno. Ha tenido desvíos en crisis y, aun así, el apunte la trata como arreglo estudiado fuera de Chile.</p>
+        <p>Tres parámetros, estimados por comités de expertos independientes: el PIB tendencial (producción sostenible sin presión inflacionaria); el precio de referencia del cobre a un horizonte de 10 años, con demanda sostenida por tecnología y electromovilidad y oferta minera que responde con rezago; y el precio del molibdeno, por estimaciones e historia de mercado. Esos parámetros determinan los ingresos estructurales. El artículo 67 exige que el gasto guarde relación con la capacidad de recaudación real y sostenible, usando variables estructurales y no el ingreso coyuntural.</p>
+
+        <h3 id="s-ley20128">Ley de responsabilidad fiscal</h3>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>Artículo 1° de la Ley N° 20.128: dentro de los 90 días siguientes a asumir, el Presidente, por decreto supremo del Ministerio de Hacienda, establece las bases de la política fiscal de su administración, con un pronunciamiento explícito sobre los efectos en el balance estructural del período. La ley también estatuye el programa de contingencia contra el desempleo, el Fondo de Reserva de Pensiones y el Fondo de Estabilización Económica y Social.</p>
+        </div>
+        <p>La regla permite una política contracíclica: en recesión, menos impuestos y más gasto; en auge, contención del gasto, tributos que enfrían y ahorro en los fondos. Da certidumbre para planificar programas con independencia del ingreso del año, y obliga a guardar excedentes cuando el cobre o el PIB están altos.</p>
+
+        <h3 id="s-etapas-pres">Etapas de la gestión presupuestaria</h3>
+        <p>El capítulo detallado enumera seis etapas. El resumen del mismo apunte las condensa en cinco, uniendo la previsión con la formación en una fase de elaboración y tratando las modificaciones dentro de la ejecución. El contenido es el mismo.</p>
+        <ol class="flow">
+          <li>
+            <strong>Previsión y formación</strong>
+            <span>El Ejecutivo, Hacienda y la Dirección de Presupuestos proyectan variables, reciben solicitudes y fijan techos según los ingresos estructurales.</span>
+          </li>
+          <li>
+            <strong>Presentación</strong>
+            <span>Mensaje presidencial a la Cámara de Diputados, cámara de origen en tributos y presupuestos, con al menos 90 días de anticipación al fin del año, habitualmente a fines de septiembre.</span>
+          </li>
+          <li>
+            <strong>Discusión</strong>
+            <span>El Congreso tiene 60 días corridos. Si no despacha, rige el proyecto original del Presidente. Si despacha, rige ese proyecto con las modificaciones aprobadas. Las discrepancias entre cámaras van a comisión mixta.</span>
+          </li>
+          <li>
+            <strong>Modificaciones</strong>
+            <span>Durante el ejercicio: suplementos, traspasos o decretos de emergencia.</span>
+          </li>
+          <li>
+            <strong>Ejecución</strong>
+            <span>A cargo del Ejecutivo. La ley no rige el día de su publicación: rige el 1 de enero siguiente. La Dirección de Presupuestos sigue el ritmo de cada servicio. Las partidas no se transfieren con libertad.</span>
+          </li>
+          <li>
+            <strong>Control</strong>
+            <span>La Contraloría toma razón, audita y examina cuentas. Hacienda y el Congreso evalúan eficiencia e impacto. El Congreso fiscaliza por comisiones e informes.</span>
+          </li>
+        </ol>
+        <p>El contenido de la ley incluye presupuestos de ingresos y gastos, gastos de personal y dotaciones, topes y condiciones de ejecución, autorización de endeudamiento, normas de decretos de pago y reglas de administración financiera.</p>
+
+        <h3 id="s-restricciones">Restricciones al Congreso</h3>
+        <ul>
+          <li><strong>Ideas matrices.</strong> Solo indicaciones relacionadas de forma directa con el proyecto de presupuestos.</li>
+          <li><strong>Ingresos.</strong> El Congreso no aumenta ni disminuye la estimación presidencial.</li>
+          <li><strong>Gastos permanentes.</strong> No puede aumentarlos, rechazarlos ni disminuirlos.</li>
+          <li><strong>Nuevos gastos y aumentos.</strong> Iniciativa exclusiva del Presidente.</li>
+          <li><strong>Administración financiera, servicios y funciones.</strong> Iniciativa exclusiva.</li>
+          <li><strong>Beneficios y seguridad social</strong> de funcionarios, personal en retiro o herederos: iniciativa exclusiva.</li>
+          <li><strong>Endeudamiento y tributos.</strong> Iniciativa exclusiva para autorizar empréstitos y para establecer, modificar, reducir o suprimir tributos.</li>
+        </ul>
+        <p>El Parlamento no inicia estas materias. Puede aprobar, reducir o rechazar lo que el Ejecutivo propone, dentro de esos límites.</p>
+
+        <h3 id="s-riesgo">Cierre de año, artículo 67 y riesgo fiscal</h3>
+        <p>Al acercarse diciembre, las jefaturas temen que no ejecutar el total sea leído por la Dirección de Presupuestos como falta de necesidad y se traduzca en un recorte al año siguiente. El resultado es gasto apresurado para agotar el saldo.</p>
+        <p>Un déficit alto y persistente deteriora la solvencia percibida. La cadena del apunte es: sube el riesgo país y el spread soberano; el mercado exige más retorno por la deuda; se encarece el crédito del Fisco y de los privados; el servicio de la deuda absorbe recursos de gasto social e inversión; y aparece el riesgo de espiral o de crisis de pagos. La política fiscal no es solo técnica. El caso brasileño muestra que, sin mayoría parlamentaria, los ajustes exigen negociación. El resultado fiscal depende de la macroeconomía y de la arquitectura institucional y de la capacidad de concertación del Ejecutivo.</p>
+      </section>
+
+      <section id="s-externo">
+        <h2>VII. Sector externo</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Comerciar con el exterior exige valorar la mercancía, cobrar o rebajar aranceles y dar un marco al inversionista extranjero. FOB y CIF dicen quién paga flete y seguro, y eso cambia la base del valor aduanero. El DL 600 era un contrato-ley de invariabilidad tributaria; los contratos nuevos se cerraron y rige el marco posterior. No cites el DL 600 como si todavía se pudieran firmar contratos de ese régimen.</p></div>
+
+        <h3 id="s-geopolitica">Geopolítica y seguridad económica</h3>
+        <p>El apunte describe un cambio de paradigma: de la globalización cooperativa a la geopolítica. El orden de posguerra suponía que la interdependencia contenía la fuerza. Hoy la ley de la fuerza vuelve a ser visible en la economía internacional. Entre 1980 y 2008 hubo desarme arancelario, tratados, cadenas globales de valor, comercio que crecía más que el PIB y movilidad de capitales. En ese ciclo se inserta la rebaja unilateral chilena iniciada en el régimen militar. Tras la crisis de 2008 el comercio se estancó (slowbalization), el primer retroceso de la globalización desde la Segunda Guerra Mundial. La apertura bajó precios y no repartió beneficios de forma homogénea: golpeó a clases medias y reabrió el proteccionismo.</p>
+        <p>El comercio actual es sobre todo de insumos intermedios. Cobre, litio y tierras raras se extraen en economías primarias como Chile, se procesan en otros países como China y entran en baterías y semiconductores en una tercera jurisdicción. Un bloqueo en un eslabón se transmite en cascada.</p>
+        <p>La economía se instrumentaliza como arma: aranceles punitivos, controles de exportación de chips avanzados hacia China, sanciones y restricciones de pago, denegación de acceso a mercados, revisión de inversión extranjera por seguridad nacional y medidas contra empresas estratégicas. El criterio deja de ser solo eficiencia y pasa a ser seguridad económica. El Foro Económico Mundial, según el apunte, concentra la preocupación en materiales críticos, tecnologías avanzadas (semiconductores, inteligencia artificial, biotecnología), cuellos de botella logísticos, y sistemas financieros y regulatorios. Se acepta, en ciertos casos, más costo a cambio de menos vulnerabilidad. El derecho económico internacional ya no se agota en precios y aranceles: incluye poder entre Estados, cadenas de valor y autonomía tecnológica, y la pregunta de qué pasa cuando un Estado invoca seguridad nacional para restringir comercio.</p>
+        <p>Las instituciones de posguerra, Naciones Unidas y la OMC, siguen vigentes y atraviesan una crisis de eficacia frente a las grandes potencias: el apunte habla de un sistema internacional en cuidados intensivos, de juego de suma cero. Se relegitima la fuerza militar (Ucrania, Medio Oriente, Corea del Norte) y la fuerza económica (guerras arancelarias e instrumentalización del gas ruso). También se tensiona la relación de Estados Unidos con Europa, la OTAN, la migración y la deuda europea.</p>
+
+        <h3 id="s-chile">Dilema de Chile e inteligencia artificial</h3>
+        <p>La rivalidad entre Estados Unidos y China se juega en indispensabilidad (que el otro dependa) y en autonomía estratégica (reducir la propia dependencia). Estados Unidos tiene el dólar, los sistemas de pago como SWIFT, la influencia en organismos financieros, la proyección militar y el liderazgo en innovación y servicios. China tiene manufactura de escala, eslabones críticos de suministro, una posición cuasi monopólica en tierras raras y la Franja y la Ruta. Los semiconductores y las tierras raras ponen a Taiwán en el centro, por la capacidad de TSMC. Los cuellos marítimos citados son Ormuz, Bab el-Mandeb, Malaca, Panamá y las rutas junto al Estrecho de Magallanes.</p>
+        <p>Entre 2001 y 2024 China desplazó a Estados Unidos como principal socio comercial de casi toda Sudamérica, incluido Chile. La integración regional (ALCA, MERCOSUR, Alianza del Pacífico) perdió dinamismo por la volatilidad política, y los países negocian solos frente a Estados Unidos, China y la Unión Europea.</p>
+        <div class="callout warn">
+          <span class="label">No confundir</span>
+          <p>Chile depende de China como socio comercial e inversor en cobre, litio y energía, y de Estados Unidos y el bloque occidental como socios financieros, tecnológicos e institucionales. La seguridad nacional entra en cables submarinos, licitaciones 5G, cédulas y pasaportes ligados al programa de exención de visado, centros de datos, puertos y concesiones de energía y minería. La oferta más barata de una empresa estatal extranjera no es políticamente neutra: hay que ponderar eficiencia, dependencia tecnológica, datos soberanos y eventuales represalias.</p>
+        </div>
+        <p>La inteligencia artificial es infraestructura de poder, con riesgo de desacople en estándares incompatibles. Cables submarinos, redes, pagos y centros de datos son blancos de agresiones híbridas. La inversión se concentra en pocas empresas y una parte se financia con deuda. El apunte recoge el riesgo de burbuja si la monetización no cumple las expectativas. En la asesoría jurídica ya no basta el contrato: hay que integrar regulación, derecho internacional público, cumplimiento y riesgo geopolítico, incluidas listas de entidades restringidas y controles de bienes de uso dual. La tecnología automatiza revisión masiva y no reemplaza el criterio, la estrategia, la relación con el cliente ni la responsabilidad del dictamen.</p>
+
+        <h3 id="s-barreras">Comercio y barreras</h3>
+        <p>El principio rector es permitir el intercambio removiendo trabas. Comercio exterior incluye importaciones y exportaciones; exportación es solo la venta al exterior. La barrera arancelaria es un impuesto sobre la importación que encarece el bien extranjero.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>En Chile el arancel legal o de referencia es 6%. El efectivo es el que se paga tras tratados y reglas de origen: el apunte lo sitúa bajo el 1%, y cita 0,93% según el Servicio Nacional de Aduanas. Menchaca también lo deja por debajo del 1%. Un bien gravado en la ley con 6% puede entrar a 0% si hay acuerdo y se acredita el origen.</p>
+        </div>
+        <p>En una operación hay que revisar país de origen, tratado, reglas de origen, certificaciones y cronograma de desgravación. Las barreras no arancelarias operan en general dentro de las fronteras. El catálogo de cátedra tiene once: medidas sanitarias y fitosanitarias; obstáculos técnicos (etiquetado, envase, certificación); defensa comercial y restricciones estratégicas; cuotas, prohibiciones y licencias no automáticas; medidas financieras y cambiarias; medidas que afectan la competencia y monopolios de importación; empresas comerciales del Estado; restricciones de distribución; propiedad intelectual; reglas de origen; y compras públicas con preferencia nacional.</p>
+        <p>La medida legítima tutela salud, vida animal o vegetal, bioseguridad, medio ambiente o estándares laborales, con base científica. El proteccionismo encubierto usa la misma forma para bloquear competidores. El acceso formal es la tasa del tratado. El acceso material es el permiso real. El apunte pone la carne chilena a Vietnam: arancel 0% y, aun así, bloqueo si se dilata la certificación de frigoríficos. Un arancel cero no garantiza el comercio.</p>
+
+        <h3 id="s-estrategia">Inserción chilena</h3>
+        <p>La apertura tuvo dos vías. La unilateral, en las décadas de 1970 y 1980, rebajó aranceles de forma pareja sin exigir reciprocidad inmediata y sentó la competitividad del ciclo 1980-2008. La negociada, desde los años noventa, celebra tratados y acuerdos de asociación. Chile tiene más de 30 tratados vigentes con 65 economías, que representan alrededor del 87% del comercio exterior global, el 88% del PIB mundial, el 65% de la población mundial y cerca del 95% de las exportaciones chilenas. Para una economía pequeña, la inserción no depende solo de las rondas de la OMC: articula reforma interna y política comercial activa.</p>
+
+        <h3 id="s-omc">GATT, OMC y principios</h3>
+        <p>Las fuentes del comercio entre Estados son tres. Multilateral: acuerdos de la OMC, sucesora del GATT. Bilateral y plurilateral: tratados, acuerdos de alcance parcial y acuerdos entre grupos. Unilateral: el arancel general o los sistemas de preferencias que cada Estado fija solo.</p>
+        <p>Tras la Segunda Guerra y el proteccionismo que agravó la depresión, en 1946 el ECOSOC impulsó una Organización Internacional de Comercio como tercer pilar de Bretton Woods, junto al FMI y al Banco Mundial. En paralelo, entre 1946 y 1947 se negociaron unas 45.000 concesiones sobre un comercio de 10.000 millones de dólares. Veintitrés países, entre ellos Chile, firmaron el GATT en octubre de 1947, vigente de forma provisional el 1 de enero de 1948. La Carta de La Habana no fue ratificada por Estados Unidos en 1950, la organización proyectada no nació y el GATT, sin personalidad de organismo, reguló el comercio hasta 1994.</p>
+        <p>La OMC nace el 1 de enero de 1995, resultado de la Ronda Uruguay (1986-1994), con sede en Ginebra y, según el apunte, 164 miembros. Tiene personalidad jurídica. Administra acuerdos de mercancías, servicios y propiedad intelectual, y resuelve controversias. Sus seis funciones: administrar los acuerdos; ser foro de negociación; resolver diferencias; supervisar políticas comerciales; asistir técnicamente a países en desarrollo; y cooperar con otros organismos.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Nación más favorecida y trato nacional.</caption>
+          <thead>
+            <tr><th>Principio</th><th>Dónde opera</th><th>Qué exige</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Nación más favorecida</td>
+              <td>En la frontera, entre países extranjeros</td>
+              <td>Toda ventaja concedida a un origen se extiende de forma automática e incondicional a los demás miembros</td>
+            </tr>
+            <tr>
+              <td>Trato nacional</td>
+              <td>Dentro del mercado, ya pagados los derechos</td>
+              <td>El producto importado no recibe trato menos favorable que el similar nacional</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>No son absolutos. El artículo XXIV del GATT habilita zonas de libre comercio y uniones aduaneras. También hay preferencias para países en desarrollo y excepciones generales o de seguridad nacional. El problema es cuándo la excepción encubre discriminación. Los otros principios del apunte son comercio más libre por rondas, previsibilidad por consolidación arancelaria y transparencia, competencia leal frente a dumping y subvenciones, y promoción del desarrollo con plazos y trato especial.</p>
+        <p>En mercancías, el sistema cubre agricultura, medidas sanitarias, textiles, obstáculos técnicos, inversiones relacionadas con el comercio, antidumping, valoración, inspección, origen, licencias, subvenciones y salvaguardias. En servicios, el acuerdo general cubre personas físicas, transporte aéreo, finanzas, transporte marítimo y telecomunicaciones. El órgano de solución de diferencias se rige por la idea de resolver la diferencia más que dictar sentencia, con equidad, rapidez, eficacia y aceptabilidad. El consenso entre 164 miembros y el bloqueo del órgano de apelación empujan acuerdos plurilaterales. La Ronda de Doha, lanzada en noviembre de 2001, buscó profundizar agricultura, servicios, propiedad intelectual y medio ambiente. El Acuerdo de Facilitación del Comercio, en vigor desde febrero de 2017, es el primer gran acuerdo multilateral posterior a la creación de la OMC: simplifica aduanas y el apunte proyecta una baja media de 14% en los costos del comercio y un impulso anual de un billón de dólares.</p>
+
+        <h3 id="s-aduanas">Marco aduanero y valoración</h3>
+        <ul>
+          <li><strong>Ordenanza de Aduanas.</strong> Potestad aduanera, entrada y salida, destinaciones, infracciones y delitos.</li>
+          <li><strong>Arancel Aduanero.</strong> Nomenclatura del Sistema Armonizado y derechos ad valorem. Tasa general legal de 6%.</li>
+          <li><strong>Ley de Fomento de Exportaciones.</strong> Incentiva la exportación y neutraliza la doble tributación indirecta, con reintegro de gravámenes sobre insumos importados incorporados en bienes exportados.</li>
+          <li><strong>Ley N° 18.525.</strong> Valoración aduanera, derechos específicos o rebajas, y procedimientos ante distorsiones y salvaguardias.</li>
+        </ul>
+        <p>Si una norma interna contradice un compromiso de la OMC o de un tratado, el órgano de solución de diferencias o los paneles del tratado pueden exigir la adecuación, con riesgo de represalias o suspensión de concesiones. Quien absorbe el arancel ad valorem es, en última instancia, el importador y eventualmente el consumidor.</p>
+        <div class="callout law">
+          <span class="label">Norma</span>
+          <p>FOB: el vendedor entrega a bordo en el puerto de embarque y el comprador cubre seguro y flete. CIF: el vendedor incluye transporte hasta destino y seguro. El artículo 6° de la Ley N° 18.525 incluye en el valor aduanero el transporte hasta el lugar de entrada al territorio nacional, la carga, la descarga, la manipulación y el seguro. Si esos gastos los asume el comprador o son gratuitos, se adicionan según tarifas habituales. La base chilena es el valor CIF en el lugar de entrada, tanto si el contrato se pactó CIF como si se pactó FOB.</p>
+        </div>
+
+        <h3 id="s-defensa">Defensa comercial</h3>
+        <p>Son herramientas de la OMC y de la ley interna para proteger a una rama nacional frente a prácticas desleales o frente a un aumento masivo e imprevisto de importaciones. En Chile: salvaguardias, derechos antidumping y medidas compensatorias. Las investiga la Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas, de oficio o a petición de parte.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Los tres instrumentos y los casos del apunte.</caption>
+          <thead>
+            <tr><th>Instrumento</th><th>Presupuesto</th><th>Caso</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Salvaguardia</td>
+              <td>Aumento de importaciones, en términos absolutos o relativos a la producción nacional, que causa o amenaza daño grave a la rama de productos similares o competidores. No exige práctica desleal. Sobretasa provisional</td>
+              <td>Alambrón de acero de China. Decreto exento N° 311 de 2015, al amparo del decreto supremo N° 1.314 de 2012: sobretasa de 37,8% por un máximo de 200 días, vinculada a la siderurgia nacional</td>
+            </tr>
+            <tr>
+              <td>Antidumping</td>
+              <td>Precio de exportación menor al del mercado interno del exportador, o inferior al costo más un margen razonable, para desplazar productores y luego subir precios</td>
+              <td>Harina de trigo desde Argentina, períodos 2006-2007 y 2008-2009: derecho de 33,1%</td>
+            </tr>
+            <tr>
+              <td>Compensatorio</td>
+              <td>Contribución financiera o sostén de un Estado extranjero que da una ventaja no derivada de la eficiencia. La sobretasa equivale a la subvención</td>
+              <td>Leche en polvo de Estados Unidos y de la Unión Europea, 1999-2000: 21%</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>Para recomendar una medida, la Comisión debe acreditar tres requisitos copulativos: la distorsión o el aumento masivo; el daño grave, actual o inminente, a la rama nacional; y el nexo causal. Propone al Presidente por intermedio del Ministro de Hacienda. La investigación es técnica; la decisión posterior es política: relaciones exteriores, inflación al consumidor y grupos de interés. El riesgo, leído con la teoría del interés privado, es que la medida excepcional se vuelva barrera permanente a favor de productores concentrados y en contra de consumidores dispersos.</p>
+
+        <h3 id="s-ied">Inversión extranjera</h3>
+        <p>Para una economía pequeña, la inversión extranjera directa acumula capital, transfiere tecnología y sostiene el crecimiento. Como regla, las divisas ingresan por el Mercado Cambiario Formal: bancos y entidades que autoriza el Banco Central.</p>
+        <p>El Decreto Ley N° 600 fue el vehículo histórico. El inversionista firmaba un contrato-ley con el Estado, por el Comité de Inversiones Extranjeras, que una ley posterior no podía modificar solo, y obtenía invariabilidad de la tasa de impuesto a la renta por 10 años, ampliables a 20 en grandes proyectos mineros o industriales. La Ley N° 20.780 cerró los contratos nuevos desde el 1 de enero de 2016. Los contratos ya vigentes siguen el DL 600 hasta el vencimiento. Reformas posteriores reintrodujeron invariabilidad específica para grandes proyectos. En enero de 2016 entró en vigor la Ley N° 20.848, marco de la inversión extranjera directa.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Vías vigentes de ingreso de capital extranjero.</caption>
+          <thead>
+            <tr><th>Vía</th><th>Umbral</th><th>Contenido</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Capítulo XIV del Compendio de Normas de Cambios Internacionales</td>
+              <td>Más de 10.000 dólares y menos de 5.000.000</td>
+              <td>Personas naturales o jurídicas domiciliadas o residentes en el exterior. No rige para operaciones de bancos establecidos en Chile. Transferencia por el mercado formal e información al Banco Central</td>
+            </tr>
+            <tr>
+              <td>Ley N° 20.848</td>
+              <td>Igual o superior a 5.000.000 de dólares</td>
+              <td>Inversionista extranjero: persona natural o jurídica constituida en el extranjero, no residente ni domiciliada en Chile, que transfiere moneda de libre convertibilidad, bienes, reinversión, capitalización de créditos, tecnología o créditos asociados. Exige certificado</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+        <p>La ley garantiza acceso al mercado cambiario formal para liquidar el aporte y para comprar divisas, derecho a remesar capital y utilidades líquidas cumplidas las obligaciones tributarias, y no discriminación respecto del inversionista nacional, con las excepciones de zonas fronterizas o sectores estratégicos. El Comité de Ministros para el Fomento y Promoción de la Inversión Extranjera, presidido por el Ministro de Economía e integrado entre otros por Hacienda, Relaciones Exteriores, Energía y Obras Públicas, asesora al Presidente en la estrategia. InvestChile, servicio público descentralizado, promueve al país, asiste al inversionista y otorga el certificado de la Ley N° 20.848.</p>
+      </section>
+      <section id="sintesis">
+        <h2>Cuadro de síntesis</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Separa en la síntesis lo que es de Menchaca y lo que es de Sahd. Si mezclas Banco Central con captura regulatoria sin decir de qué parte viene, la respuesta se desarma.</p></div>
+        <p>Cada fila es un bloque que el examen puede pedir por separado. La columna de la derecha indica qué hay que poder explicar con los dos apuntes.</p>
+        <div class="table-scroll">
+        <table>
+          <caption>Síntesis de Tomás Menchaca y de Jorge Sahd.</caption>
+          <thead>
+            <tr><th>Bloque</th><th>Qué hay que poder explicar</th></tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Escasez y ciencia económica</td>
+              <td>Descalce entre medios y necesidades, cooperación y especialización, definiciones de Samuelson, Mankiw y Becker, y la diferencia entre positiva y normativa.</td>
+            </tr>
+            <tr>
+              <td>Análisis económico del derecho</td>
+              <td>Toda norma cambia incentivos. Pareto y Kaldor-Hicks, artículo 2314, impuestos pigouvianos y delación compensada.</td>
+            </tr>
+            <tr>
+              <td>Instituciones</td>
+              <td>North: formales e informales. Acemoglu: inclusivas y extractivas. En Sahd, además, el cumplimiento y la sostenibilidad del gasto.</td>
+            </tr>
+            <tr>
+              <td>Autoridades y artículo 65</td>
+              <td>Hacienda y Economía, plazos del presupuesto, catálogo de iniciativa exclusiva y el papel indirecto de los tribunales y de la Contraloría.</td>
+            </tr>
+            <tr>
+              <td>Banco Central</td>
+              <td>Artículos 108 y 109, Ley N° 18.840, prohibición de financiar al Fisco, reforma de 2020, consejo de 10 años, veto de 15 días y meta de 3%.</td>
+            </tr>
+            <tr>
+              <td>Intervención</td>
+              <td>Conforme y no conforme; directa e indirecta; precio máximo; empresa eficiente; salario mínimo y subsidio focalizado.</td>
+            </tr>
+            <tr>
+              <td>Inflación y dinero</td>
+              <td>Demanda y costos, IPC y deflactor, ecuación de cambio, multiplicador, agregados y Ley Fintec.</td>
+            </tr>
+            <tr>
+              <td>Sistemas y fallas</td>
+              <td>Dos polos, tres preguntas, mano invisible y el catálogo de fallas. Sahd añade recursos comunes, costos de transacción y tragedia de los comunes.</td>
+            </tr>
+            <tr>
+              <td>Teorías de la regulación</td>
+              <td>Interés público e interés privado, críticas de Peltzman y Ogus, elección pública y la conclusión oral sobre los grupos de interés.</td>
+            </tr>
+            <tr>
+              <td>Orden público económico</td>
+              <td>Cea y Fermandois. Artículos 1°, 19 números 20, 21, 22, 23 y 24, 6°, 7°, 20 de la acción de protección, 32 número 20, 65 y 67. Subsidiariedad y Estado empresario.</td>
+            </tr>
+            <tr>
+              <td>Política fiscal</td>
+              <td>Expansiva y restrictiva, impuesto indirecto y gasto directo, multiplicador, estabilizadores, rezagos de 12 a 18 meses y fondos soberanos.</td>
+            </tr>
+            <tr>
+              <td>Ingresos, gasto y presupuesto</td>
+              <td>Clases de impuesto, unidad de caja, gasto social, emergencia del 2%, balance estructural, Ley N° 20.128 y los 60 días del Congreso.</td>
+            </tr>
+            <tr>
+              <td>Sector externo</td>
+              <td>Arancel legal de 6% y efectivo bajo 1%, nación más favorecida y trato nacional, valoración CIF, salvaguardia, dumping y compensatorios, DL 600 y Ley N° 20.848.</td>
+            </tr>
+          </tbody>
+        </table>
+        </div>
+      </section>
+
+      <section id="repaso">
+        <h2>Lista de repaso</h2>
+        <div class="explica"><strong>Para entenderlo</strong><p>Responde en voz alta y marca la casilla después. Si la pregunta pide un artículo de la Constitución o de la Ley 18.840, confróntalo en el texto antes de darlo por cerrado.</p></div>
+        <ul class="checklist">
+          <li><label><input type="checkbox" data-id="m-escasez-fin"><span>Explicar la escasez, la cooperación social y por qué el fin personal exige intercambio.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-definiciones"><span>Distinguir las definiciones de Samuelson y Nordhaus, Mankiw y Becker, y decir por qué la economía no es ciencia exacta.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-positiva"><span>Separar economía positiva y normativa, y decir qué puede juzgarse como verdadero o falso y qué como bueno o malo.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-aed-pareto"><span>Definir Pareto y Kaldor-Hicks y aplicar el análisis al artículo 2314, a la externalidad y a la colusión con delación compensada.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-north"><span>Clasificar instituciones formales e informales, e inclusivas y extractivas, con su efecto sobre la inversión.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-tres-criticas"><span>Formular las tres críticas técnicas a una medida estatal y el caso del salario mínimo sobre la productividad.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-art65"><span>Recitar las materias de iniciativa exclusiva del artículo 65 y los plazos del 30 de septiembre y del 30 de noviembre.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-bc-109"><span>Explicar los artículos 108 y 109, la prohibición de financiar al Fisco y los resguardos de la compra en el mercado secundario de 2020.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-bc-diseno"><span>Describir el nombramiento de consejeros, los 10 años, la voz del Ministro de Hacienda y el veto suspensivo de 15 días.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-intervencion"><span>Armar la tabla conforme / no conforme y directa / indirecta, y recorrer los efectos de un precio máximo bajo el equilibrio.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-empresa-eficiente"><span>Explicar la empresa eficiente en la tarifa eléctrica y la diferencia entre planificación indicativa e imperativa.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-objetivos"><span>Enumerar los objetivos de política económica y distinguir balanza de pagos y términos de intercambio.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-phillips"><span>Diferenciar objetivos contradictorios, complementarios e independientes, con la curva de Phillips.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-cinco-etapas"><span>Reconstruir las cinco etapas de elaboración de la política económica, de la economía positiva a la evaluación.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-inflacion-tipos"><span>Distinguir inflación de demanda y de costos, deflación, estanflación, hiperinflación y recesión de dos trimestres.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-ipc"><span>Comparar IPC y deflactor del PIB, y nombrar los costos de suela de zapatos, menú, precios relativos y Olivera-Tanzi.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-funciones-dinero"><span>Definir las cuatro funciones del dinero y los tres pilares del dinero fiduciario.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-multiplicador"><span>Calcular el multiplicador con encaje de 10%, 20% y 5%, y explicar por qué el efectivo es menor.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-ecuacion"><span>Explicar la ecuación de cambio con el ejemplo de las manzanas y el postulado monetarista.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-fintec"><span>Decir qué hace la Ley N° 21.521 con los criptoactivos y qué estatuto monetario les niega.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-oma-tpm"><span>Diferenciar compra y venta de mercado abierto, descuento y redescuento, y el corredor de 0,25 puntos alrededor de la tasa de política monetaria.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-tasas"><span>Definir tasa de captación, de colocación, spread, tasa corriente e interés máximo convencional.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-coase"><span>Enunciar el teorema de Coase y su uso en permisos de emisión y cuotas de pesca.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-sistemas"><span>Comparar mercado y planificación central, y resolver las tres preguntas por votos monetarios, competencia y mercado de factores.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-fallas"><span>Listar las fallas de mercado de Menchaca y añadir recursos comunes y costos de transacción de Sahd.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-cpr"><span>Ubicar libertad, subsidiariedad, legalidad e igualdad en los artículos 1°, 6°, 7° y 19, y explicar la función social de la propiedad.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-estado-empresario"><span>Explicar el quórum calificado del Estado empresario, la legislación común y la concesión minera.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-proteccion"><span>Reconstruir el recurso de protección: garantías, 30 días corridos, admisibilidad, quinto día y apelación en 5 días hábiles.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-justicias"><span>Contrastar el salario de santo Tomás y el de productividad, y nombrar las justicias conmutativa, distributiva y general.</span></label></li>
+          <li><label><input type="checkbox" data-id="m-bien-comun"><span>Definir el bien común y rechazar la versión individualista y la colectivista.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-teorias"><span>Contrastar interés público e interés privado, con Stigler, Peltzman, Buchanan, Boettke y Cooter.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-oral"><span>Responder la conclusión de interrogación oral: los grupos son legítimos y el problema es la captura.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-captura"><span>Distinguir captura privada y pública, con el ejemplo de sociedades y el de obras públicas.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-ogus"><span>Aplicar el criterio de Ogus: si el costo de intervenir supera el beneficio, la autoridad se abstiene.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-ope-def"><span>Definir el orden público económico con Cea y con Fermandois, incluyendo subsidiariedad y persona humana.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-urgencias"><span>Recordar 30, 15 y 6 días de las urgencias, los tres vetos y la insistencia de dos tercios.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-fiscal-tipos"><span>Explicar política fiscal expansiva y restrictiva, y por qué el impuesto es indirecto y el gasto es directo.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-multiplicador"><span>Reconstruir el multiplicador del gasto público y nombrar los dos estabilizadores automáticos.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-fondos"><span>Distinguir el Fondo de Reserva de Pensiones y el Fondo de Estabilización Económica y Social, y citar la Ley N° 20.128.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-impuestos"><span>Clasificar el impuesto por tiempo, territorio, traslación y tasa, y enunciar legalidad, igualdad, no confiscatoriedad y unidad de caja.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-emergencia"><span>Explicar el decreto de emergencia del artículo 32 número 20: tope del 2%, firma de todos los ministros y malversación.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-balance"><span>Explicar el balance estructural de 2001, el PIB tendencial, el precio de referencia del cobre y el molibdeno.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-presupuesto-tramite"><span>Ordenar la gestión presupuestaria, con Cámara de Diputados, 90 días, 60 días y vigencia el 1 de enero.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-restricciones"><span>Listar lo que el Congreso no puede hacer en el presupuesto: ingresos, gastos permanentes y nuevos gastos.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-barreras"><span>Distinguir arancel legal y efectivo, acceso formal y material, y recorrer las barreras no arancelarias.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-omc"><span>Explicar nación más favorecida y trato nacional, el origen del GATT y las seis funciones de la OMC.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-defensa"><span>Diferenciar salvaguardia, antidumping y derecho compensatorio con los tres casos chilenos del apunte.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-valor-aduanero"><span>Aplicar el artículo 6° de la Ley N° 18.525: la base es CIF aunque el contrato sea FOB.</span></label></li>
+          <li><label><input type="checkbox" data-id="s-ied"><span>Comparar el DL 600, el capítulo XIV y la Ley N° 20.848, con los umbrales de 10.000 y de 5.000.000 de dólares.</span></label></li>
+        </ul>
+      </section>
+
+      <footer>Guía de estudio de Derecho económico. Primera parte: Tomás Menchaca. Segunda parte: Jorge Sahd. Apuntes de Felipe Poblete y Felipe Medel, generación 2026.</footer>
+    </main>
+  </div>
+  <script>
+    (function () {
+      var nav = document.getElementById("indice");
+      var toggle = document.querySelector(".index-toggle");
+      var closeBtn = document.querySelector(".index-close");
+      var backdrop = document.querySelector(".backdrop");
+      var narrow = window.matchMedia("(max-width: 960px)");
+
+      function setOpen(open) {
+        nav.classList.toggle("is-open", open);
+        toggle.setAttribute("aria-expanded", open ? "true" : "false");
+        backdrop.hidden = !open;
+      }
+
+      toggle.addEventListener("click", function () {
+        setOpen(!nav.classList.contains("is-open"));
+      });
+      closeBtn.addEventListener("click", function () { setOpen(false); });
+      backdrop.addEventListener("click", function () { setOpen(false); });
+      nav.addEventListener("click", function (event) {
+        if (event.target.closest("a") && narrow.matches) setOpen(false);
+      });
+      document.addEventListener("keydown", function (event) {
+        if (event.key === "Escape") setOpen(false);
+      });
+
+      var storageKey = "guia-repaso:" + (document.body.getAttribute("data-guia") || document.title);
+      var saved = {};
+      try { saved = JSON.parse(localStorage.getItem(storageKey) || "{}"); } catch (error) { saved = {}; }
+      document.querySelectorAll(".checklist input[type='checkbox']").forEach(function (box) {
+        var id = box.getAttribute("data-id");
+        if (saved[id]) box.checked = true;
+        box.addEventListener("change", function () {
+          saved[id] = box.checked;
+          try { localStorage.setItem(storageKey, JSON.stringify(saved)); } catch (error) {}
+        });
+      });
+    })();
+  </script>
+  <script src="../js/nav.js"></script>
+</body>
+</html>
