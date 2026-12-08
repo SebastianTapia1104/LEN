@@ -778,5 +778,525 @@
     ],
     "correcta": 0,
     "explicacion": "La casilla no sustituye el artículo que el apunte no transcribió."
+  },
+  {
+    "id": "sucesorio-e01",
+    "tema": "Heredero y legatario",
+    "enunciado": "El testamento dice: «dejo la mitad de mis bienes a mi hija y este cuadro a mi sobrino». La hija quiere el cuadro y el sobrino quiere la mitad. Antes de discutir legítimas, la guía clasifica:",
+    "opciones": [
+      "A la hija como heredera, asignación universal, y al sobrino como legatario, asignación singular.",
+      "A los dos como herederos.",
+      "A los dos como legatarios.",
+      "Al sobrino como heredero, porque el cuadro es valioso."
+    ],
+    "correcta": 0,
+    "explicacion": "No se empieza por las legítimas si esa diferencia no está clara. Las deudas y la posesión no se les aplican igual."
+  },
+  {
+    "id": "sucesorio-e02",
+    "tema": "Deudas",
+    "enunciado": "La herencia tiene más deudas que bienes. El hijo, único llamado, cree que «aceptar es gratis» y que las deudas murieron con el padre. El acreedor lo demanda por todo, también con sus bienes propios. Si aceptó puro y simple:",
+    "opciones": [
+      "Responde personal e ilimitadamente. Gratuito no significa beneficioso. Pudo repudiar o aceptar con beneficio de inventario.",
+      "Queda libre, porque la muerte extingue las deudas.",
+      "Responde solo hasta la cuarta de mejoras.",
+      "Responde como legatario."
+    ],
+    "correcta": 0,
+    "explicacion": "El seguro de desgravamen es la otra salida del apunte: la deuda queda pagada y los herederos reciben activos."
+  },
+  {
+    "id": "sucesorio-e03",
+    "tema": "Inscripción",
+    "enunciado": "Es heredero desde la delación, pero la casa sigue inscrita a nombre del padre. Quiere venderla hoy. Alguien le dice que la delación basta frente al comprador. La guía separa:",
+    "opciones": [
+      "La delación, que ya lo hace titular de la herencia, de la inscripción, que necesita para disponer del inmueble frente a terceros. El art. 74 del Código Tributario puede frenar esa inscripción aunque exista el certificado.",
+      "La inscripción, que crea la delación.",
+      "La posesión efectiva, que reemplaza la delación.",
+      "El dominio, que se adquiere por el testamento sin inscripción."
+    ],
+    "correcta": 0,
+    "explicacion": "La intestada abierta en Chile sigue el camino administrativo. La testada y la abierta en el extranjero, el judicial."
+  },
+  {
+    "id": "sucesorio-e04",
+    "tema": "Art. 1232",
+    "enunciado": "Lo demandan para que diga si acepta o repudia. Pasan 40 días y no dice nada. Cree que el silencio es aceptación y lo confunde con el plazo de la posesión efectiva. El art. 1232:",
+    "opciones": [
+      "Tiene el silencio por repudio. El plazo se cuenta desde la demanda y no es el de la posesión efectiva.",
+      "Tiene el silencio por aceptación.",
+      "Da 40 días para inscribir, no para aceptar.",
+      "Fija 10 años."
+    ],
+    "correcta": 0,
+    "explicacion": "Se acepta desde la delación. Se puede repudiar desde la muerte. El cuadro añade un máximo de un año."
+  },
+  {
+    "id": "sucesorio-e05",
+    "tema": "Transmisión y representación",
+    "enunciado": "El hijo, ya llamado, muere sin aceptar ni repudiar. Deja nietos. En otro caso, el hijo había repudiado en vida del padre, y los nietos quieren ocupar su lugar en la intestada. La guía no los trata igual:",
+    "opciones": [
+      "En el primero cabe discutir la transmisión, porque la delación ya estaba abierta. En el segundo la pregunta es de representación, que mira el parentesco en los casos legales, no una delación ya abierta.",
+      "Los dos son transmisión.",
+      "Los dos son representación, siempre.",
+      "Ninguno de los dos existe en el apunte."
+    ],
+    "correcta": 0,
+    "explicacion": "Los órdenes dicen quién es llamado primero. Tampoco son lo mismo."
+  },
+  {
+    "id": "sucesorio-e06",
+    "tema": "Indignidad y desheredamiento",
+    "enunciado": "El padre, en el testamento, priva al hijo de la legítima por una causal que el alumno recuerda de memoria y que el apunte no lista. Otro hijo perdió la asignación porque la ley, no el testador, sancionó una conducta grave. La guía:",
+    "opciones": [
+      "Llama desheredamiento al primero, y exige ajustarse al título sin inventar la lista. Llama indignidad al segundo, impuesta por la ley.",
+      "Llama indignidad a los dos.",
+      "Llama desheredamiento a los dos.",
+      "Dice que las causales están en el art. 1232."
+    ],
+    "correcta": 0,
+    "explicacion": "El desheredamiento solo priva en la medida del título. No se cierra con una frase que el cuaderno no tiene."
+  },
+  {
+    "id": "sucesorio-e07",
+    "tema": "Acervo",
+    "enunciado": "En vida, el padre donó a un hijo el departamento, en razón de su legítima. Al morir, los otros dicen que esa donación debe sumarse para calcular. El alumno escribe «colación» porque así lo llamó el Código en clase de otro ramo. El apunte:",
+    "opciones": [
+      "Hace la operación con los acervos imaginarios de los arts. 1185 y 1186, y no la llama colación.",
+      "Prohíbe sumar las donaciones.",
+      "La llama posesión efectiva.",
+      "La identifica con el art. 1232."
+    ],
+    "correcta": 0,
+    "explicacion": "Si el examen dice colación, se ubica la institución en el Código y no se fuerza el nombre del cuaderno."
+  },
+  {
+    "id": "sucesorio-e08",
+    "tema": "Beneficio",
+    "enunciado": "Acepta con beneficio de inventario. Las deudas superan el activo. Los acreedores quieren el departamento que el hijo ya tenía antes de heredar. Según el ejemplo de la guía:",
+    "opciones": [
+      "Responde hasta donde alcance la herencia, no con ese departamento propio, en los términos del beneficio.",
+      "Responde con todos sus bienes, igual que el puro y simple.",
+      "No responde ninguna deuda.",
+      "Pasa la deuda al legatario de un cuadro."
+    ],
+    "correcta": 0,
+    "explicacion": "Los sellos, el inventario y la guarda sirven mientras tanto para que los bienes no desaparezcan. No son el título."
+  },
+  {
+    "id": "sucesorio-e09",
+    "tema": "Partición",
+    "enunciado": "Tres hermanos, dueños en común de la herencia, se adjudican los bienes. Uno dice que la partición es una compraventa y quiere resolverla por el art. 1489 porque «el otro no pagó». El apunte:",
+    "opciones": [
+      "La trata como declarativa de la cuota que ya se tenía, no como contrato bilateral del art. 1489.",
+      "Le da la razón.",
+      "La trata como testamento.",
+      "La trata como tradición entre extraños."
+    ],
+    "correcta": 0,
+    "explicacion": "La comunidad termina, en principio, con la partición. Antes están las acciones para que reconozcan la calidad de heredero y para recuperar bienes. Esas no son la partición."
+  },
+  {
+    "id": "sucesorio-e10",
+    "tema": "Acreedores",
+    "enunciado": "Los tres pactan que solo el mayor pagará el crédito del banco. El banco no firmó. Cuando el mayor no paga, el banco cobra a los otros. El pacto:",
+    "opciones": [
+      "No lo obliga. Las deudas se pagan con la herencia, y el acuerdo interno no ata al acreedor.",
+      "Extingue la deuda.",
+      "Convierte a los otros en legatarios.",
+      "Reemplaza el beneficio de inventario."
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso no se reparte como si todo fuera ganancia antes de mirar las deudas."
+  },
+  {
+    "id": "sucesorio-e11",
+    "tema": "Testamento nulo",
+    "enunciado": "El testador era incapaz el día de la firma. Un mes después recuperó la capacidad y no otorgó otro testamento. Los asignatarios dicen que el primero sanó. La guía:",
+    "opciones": [
+      "Mide la capacidad al otorgarlo. La nulidad por incapacidad no sana porque después mejore.",
+      "Les da la razón.",
+      "Convierte el testamento en privilegiado.",
+      "Lo confirma por el silencio de los herederos."
+    ],
+    "correcta": 0,
+    "explicacion": "La forma tampoco es un detalle. El testamento es solemne."
+  },
+  {
+    "id": "sucesorio-e12",
+    "tema": "Privilegiado",
+    "enunciado": "Está en su casa, con notario a tres cuadras, y otorga testamento privilegiado «porque es más corto». No hay urgencia de las que la ley reconoce. La guía:",
+    "opciones": [
+      "No lo trata como atajo. El privilegiado es para cuando no se puede cumplir la solemnidad ordinaria, y cada clase tiene plazo propio.",
+      "Lo valida por comodidad.",
+      "Dice que vale igual que el abierto, sin mirar el plazo.",
+      "Lo convierte en el único testamento posible."
+    ],
+    "correcta": 0,
+    "explicacion": "Antes de decir que «vale igual», se revisa el plazo en el apunte."
+  },
+  {
+    "id": "sucesorio-e13",
+    "tema": "Art. 1163",
+    "enunciado": "El asignatario murió antes que el testador. Hay sustituto designado y, además, los otros quieren acrecer. Alguien aplica las tres figuras a la vez. El orden del art. 1163 en el apunte es:",
+    "opciones": [
+      "Primero transmisión, después sustitución, después acrecimiento. No todas a la vez.",
+      "Primero el acrecimiento.",
+      "Solo la sustitución, siempre.",
+      "El orden inverso, y todas juntas."
+    ],
+    "correcta": 0,
+    "explicacion": "La transmisión supone una delación ya abierta que el llamado no ejerció. Aquí, si murió antes, ni siquiera llegó a ser llamado en vida del testador: hay que no saltarse ese dato antes de hablar de transmisión."
+  },
+  {
+    "id": "sucesorio-e14",
+    "tema": "Forzosas",
+    "enunciado": "Hay hijos. El testador deja el ciento por ciento a un amigo y dice que la porción conyugal del cónyuge sobreviviente se calcula como antes de 1998. La guía, para este cuaderno:",
+    "opciones": [
+      "Reserva legítimas y mejoras, deja la cuarta de libre disposición, y trata al cónyuge como legitimario. La porción conyugal ya no es una figura aparte.",
+      "Le deja disponer de todo.",
+      "Mantiene la porción conyugal vigente.",
+      "Suprime la libre disposición."
+    ],
+    "correcta": 0,
+    "explicacion": "La Ley 19.585 es la que el apunte usa para ese cambio. Boetsch queda como lectura, no como régimen actual."
+  },
+  {
+    "id": "sucesorio-e15",
+    "tema": "Prescripción",
+    "enunciado": "Ocupa la casa desde la muerte, sin posesión efectiva y de mala fe. Han pasado 6 años. Otro heredero sacó posesión efectiva, está de buena fe y han pasado 6 años. El apunte:",
+    "opciones": [
+      "Al primero le exige 10 años desde la posesión material. Al segundo le puede bastar el plazo de 5, porque la posesión efectiva es el justo título de la ordinaria, salvo que se pruebe la mala fe.",
+      "Les pone 5 a los dos.",
+      "Les pone 40 días.",
+      "Les pone 10 aunque haya posesión efectiva y buena fe."
+    ],
+    "correcta": 0,
+    "explicacion": "Si al segundo se le prueba la mala fe, vuelven los 10. La posesión efectiva no asegura sola el plazo corto."
+  },
+  {
+    "id": "sucesorio-e16",
+    "tema": "Tres posesiones",
+    "enunciado": "Confunden la ficción legal, el hecho de tener las cosas y el trámite ante el Registro Civil o el juez. La guía los separa:",
+    "opciones": [
+      "Posesión legal, posesión real y posesión efectiva.",
+      "Las trata como sinónimos.",
+      "Las identifica con las tres cuartas.",
+      "Las identifica con los tres órdenes."
+    ],
+    "correcta": 0,
+    "explicacion": "La efectiva no reemplaza la delación. Permite actuar frente a terceros."
+  },
+  {
+    "id": "sucesorio-e17",
+    "tema": "Simultáneas",
+    "enunciado": "Dos hermanos mueren en el mismo accidente y no se puede saber quién murió primero. No hay condición en el testamento. Uno era heredero del otro. El art. 956:",
+    "opciones": [
+      "Impide que se sucedan entre sí.",
+      "Presume que heredó el más joven.",
+      "Abre una sola herencia.",
+      "Aplica la representación de oficio."
+    ],
+    "correcta": 0,
+    "explicacion": "La salvedad es la condición. Sin ella, no hay sucesión de uno a otro."
+  },
+  {
+    "id": "sucesorio-e18",
+    "tema": "Art. 955",
+    "enunciado": "Preguntan qué abre la sucesión y qué dato de lugar usa el cuadro. El art. 955, en la guía, junta:",
+    "opciones": [
+      "La muerte y el último domicilio.",
+      "La pena del albacea.",
+      "El impuesto del art. 74.",
+      "La forma del testamento cerrado."
+    ],
+    "correcta": 0,
+    "explicacion": "Abrir es el efecto de la muerte. La delación es el ofrecimiento de la asignación a quien puede aceptarla."
+  },
+  {
+    "id": "sucesorio-e19",
+    "tema": "Dañado ayuntamiento",
+    "enunciado": "Hay una condena por incesto, dictada antes de la delación, y no hubo matrimonio con efectos civiles. El alumno cita el art. 365 porque «así estaba en una versión vieja de la guía». El apunte:",
+    "opciones": [
+      "Remite al antiguo art. 36. Hoy el caso que mantiene es el incesto. La guía deja anotada la discrepancia 36/365 para revisarla, no para inventar el número en el examen.",
+      "Aplica el art. 1232.",
+      "Lo trata como causal de desheredamiento listada.",
+      "Lo identifica con la porción conyugal."
+    ],
+    "correcta": 0,
+    "explicacion": "Hace falta condena antes de la delación. Si solo había acusación y la condena llega después, el apunte también extiende la incapacidad."
+  },
+  {
+    "id": "sucesorio-e20",
+    "tema": "Confesor",
+    "enunciado": "El confesor, que además es hijo del testador, fue favorecido en el testamento por encima de su legítima. La incapacidad del confesor, según el apunte:",
+    "opciones": [
+      "No le quita lo que la ley le da, y no toca la sucesión intestada.",
+      "Le quita la legítima y la intestada.",
+      "Solo rige si hay condena por incesto.",
+      "Prescribe a los 40 días."
+    ],
+    "correcta": 0,
+    "explicacion": "La del art. 1061 tampoco toca la intestada. El incesto, si es el caso que sigue, sí abarca herencia y legado."
+  },
+  {
+    "id": "sucesorio-e21",
+    "tema": "Art. 971",
+    "enunciado": "Nombraron albacea al hijo, que también es legitimario. Se excusa sin inconveniente grave. Quieren quitarle la legítima por el art. 971. El apunte:",
+    "opciones": [
+      "No alcanza a los asignatarios forzosos en la cuantía en que lo son.",
+      "Les quita toda la legítima.",
+      "Los convierte en legatarios.",
+      "Les da 40 días para pedir posesión efectiva."
+    ],
+    "correcta": 0,
+    "explicacion": "Tampoco alcanza a quien, desechada la excusa, entra a servir el cargo. El tutor o curador nombrado en el testamento que se excusa sin causa sí está en el artículo."
+  },
+  {
+    "id": "sucesorio-e22",
+    "tema": "Albacea",
+    "enunciado": "El albacea dilapida a sabiendas los bienes. En otro caso, solo fue descuidado, con culpa grave, sin dolo. El artículo que cita el apunte:",
+    "opciones": [
+      "Une la remoción por dolo a la indignidad. No le da esa misma consecuencia a la culpa grave.",
+      "Indignidad en los dos casos.",
+      "Ninguna consecuencia en los dos.",
+      "Lo convierte en heredero."
+    ],
+    "correcta": 0,
+    "explicacion": "El albacea no es el heredero ni el partidor. Ejecuta encargos."
+  },
+  {
+    "id": "sucesorio-e23",
+    "tema": "Legatario y deudas",
+    "enunciado": "Hay muchos legados y la herencia no alcanza para las deudas. El legatario de un cuadro dice que a él no lo pueden tocar. Los acreedores ya agotaron al heredero. La guía:",
+    "opciones": [
+      "Lo deja como deudor subsidiario si el heredero no puede pagar, y también si el legado es de una deuda. Fuera de eso no continúa la persona del causante.",
+      "Lo hace responsable ilimitado, como el heredero puro y simple.",
+      "Lo libera siempre, aunque el heredero esté insolvente.",
+      "Le aplica el beneficio de inventario del heredero como si fuera suyo."
+    ],
+    "correcta": 0,
+    "explicacion": "El heredero de cuota sigue siendo universal aunque reciba, por ejemplo, la cuarta de mejoras."
+  },
+  {
+    "id": "sucesorio-e24",
+    "tema": "Interpretación",
+    "enunciado": "El testamento reparte el mismo departamento dos veces, con frases incompatibles. El heredero elige la frase que le deja el departamento y dice que esa es «la interpretación favorable». La guía:",
+    "opciones": [
+      "Pide la voluntad del testador, con las reglas del apunte, no la lectura que más le sirve al heredero.",
+      "Le da la razón.",
+      "Manda estar a la voluntad del juez.",
+      "Revoca el testamento por esa sola contradicción, siempre."
+    ],
+    "correcta": 0,
+    "explicacion": "La revocación es otra cosa: otro testamento o los modos que la ley admite."
+  },
+  {
+    "id": "sucesorio-e25",
+    "tema": "Acrecimiento",
+    "enunciado": "Falta un asignatario, hay sustituto designado y los demás igual quieren crecer su cuota «porque el acrecimiento es automático y simultáneo». El art. 1163:",
+    "opciones": [
+      "Pone la sustitución antes que el acrecimiento. No se aplican todos a la vez.",
+      "Prefiere el acrecimiento.",
+      "Los declara simultáneos.",
+      "Extingue la legítima."
+    ],
+    "correcta": 0,
+    "explicacion": "El acrecimiento exige que la ley o el testador lo permitan. No es un premio automático."
+  },
+  {
+    "id": "sucesorio-e26",
+    "tema": "Libre disposición",
+    "enunciado": "Hay legitimarios. El testador calcula la cuarta de libre disposición como si fuera el ciento por ciento, y deja el resto «para lo que sobre». La guía:",
+    "opciones": [
+      "Arma primero las reservas, legítimas y mejoras, y solo entonces la cuarta de libre disposición.",
+      "Le deja el ciento por ciento.",
+      "Suprime la libre disposición por existir hijos.",
+      "La identifica con la porción conyugal."
+    ],
+    "correcta": 0,
+    "explicacion": "El testamento no deroga esas asignaciones."
+  },
+  {
+    "id": "sucesorio-e27",
+    "tema": "Capacidad relativa",
+    "enunciado": "Puede heredar a su padre y no puede heredar a una persona determinada, por una incapacidad relativa. El alumno lo declara incapaz para toda sucesión. La guía:",
+    "opciones": [
+      "Limita la incapacidad relativa a ese llamado, no a todo el mundo.",
+      "Le da la razón.",
+      "La hace depender solo del día de la partición.",
+      "La identifica con la menor edad del causante."
+    ],
+    "correcta": 0,
+    "explicacion": "Hay que mirar la fecha que la ley usa: apertura, delación y otorgamiento no siempre coinciden."
+  },
+  {
+    "id": "sucesorio-e28",
+    "tema": "Posesión efectiva de mala fe",
+    "enunciado": "Sacó posesión efectiva y, en el juicio, le prueban que sabía que el testamento era falso. Han pasado 6 años de posesión. Invoca los 5 años «porque tengo el trámite». El apunte:",
+    "opciones": [
+      "Lo devuelve a los 10. La posesión efectiva no asegura el plazo si hay mala fe.",
+      "Le mantiene los 5.",
+      "Le pone 40 días.",
+      "Le niega toda prescripción."
+    ],
+    "correcta": 0,
+    "explicacion": "La resolución es justo título solo para quien está en la situación de poseedor regular, con la buena fe que el apunte presume y que aquí se destruyó."
+  },
+  {
+    "id": "sucesorio-e29",
+    "tema": "Intestada y testada",
+    "enunciado": "Una sucesión intestada abierta en Chile y otra testada, también abierta en Chile, piden posesión efectiva en la misma ventanilla administrativa. La guía:",
+    "opciones": [
+      "Deja la intestada en el camino administrativo y la testada en el judicial.",
+      "Manda las dos al Registro Civil.",
+      "Manda las dos al juez.",
+      "Niega la posesión efectiva si hay cónyuge."
+    ],
+    "correcta": 0,
+    "explicacion": "La abierta en el extranjero también va por el judicial."
+  },
+  {
+    "id": "sucesorio-e30",
+    "tema": "Art. 74",
+    "enunciado": "Tienen el certificado de posesión efectiva y quieren inscribir la casa. El Servicio de Impuestos Internos no ha acreditado el pago del impuesto ni la exención. El art. 74:",
+    "opciones": [
+      "Puede frenar la inscripción. El certificado no la reemplaza.",
+      "Obliga al Conservador a inscribir igual.",
+      "Es la legítima.",
+      "Prescribe a los 40 días."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo separa del certificado a propósito."
+  },
+  {
+    "id": "sucesorio-e31",
+    "tema": "Heredero de cuota",
+    "enunciado": "El testamento le deja «un tercio de la herencia» y, además, lo favorece con la cuarta de mejoras. Un compañero lo anota como legatario «porque es una fracción». La guía:",
+    "opciones": [
+      "Lo mantiene como asignatario universal. La fracción no lo vuelve legatario.",
+      "Lo pasa a legatario.",
+      "Lo libera de las deudas.",
+      "Lo nombra albacea por esa sola frase."
+    ],
+    "correcta": 0,
+    "explicacion": "Puede salir favorecido con la cuarta de mejoras y seguir siendo heredero."
+  },
+  {
+    "id": "sucesorio-e32",
+    "tema": "Acciones",
+    "enunciado": "Antes de partir, el heredero demanda a quien tiene los muebles de la herencia para que se los devuelva, y pide que se declare su calidad. El demandado dice que eso «es la partición». La guía:",
+    "opciones": [
+      "Las trata como acciones previas, para armar el patrimonio. La partición viene después.",
+      "Le da la razón al demandado.",
+      "Las identifica con el beneficio de inventario.",
+      "Las identifica con el testamento privilegiado."
+    ],
+    "correcta": 0,
+    "explicacion": "Sin esos bienes no hay qué adjudicar."
+  },
+  {
+    "id": "sucesorio-e33",
+    "tema": "Sellos",
+    "enunciado": "Temen que vacíen la casa antes de saber quién hereda. Piden sellos, inventario y guarda, y creen que con eso ya son dueños. La guía:",
+    "opciones": [
+      "Los trata como medidas de seguridad, no como título sucesorio.",
+      "Les da el dominio.",
+      "Los identifica con la legítima.",
+      "Nombra albacea por el solo sello."
+    ],
+    "correcta": 0,
+    "explicacion": "El artículo civil de los sellos no está transcrito en el apunte. La sanción penal sí, en los arts. 270 y 271. El precepto civil se lee en el Código."
+  },
+  {
+    "id": "sucesorio-e34",
+    "tema": "Testamento extranjero",
+    "enunciado": "El testamento se otorgó en el extranjero, ante el agente diplomático. El apunte no transcribe el artículo. En el examen quieren citar un número de memoria. La guía, en el punteo y en el repaso:",
+    "opciones": [
+      "Manda abrir el Código. No se inventa el artículo que el cuaderno no trajo.",
+      "Autoriza cualquier número cercano.",
+      "Lo identifica con el art. 1232.",
+      "Lo identifica con el art. 74 del Código Tributario."
+    ],
+    "correcta": 0,
+    "explicacion": "La solemnidad y la regla de fondo están en el Código, no en una paráfrasis."
+  },
+  {
+    "id": "sucesorio-e35",
+    "tema": "Legados de inmuebles",
+    "enunciado": "El legado es un departamento. El alumno aplica, sin más, las reglas del legado de cosa mueble. El apunte:",
+    "opciones": [
+      "Anuncia reglas particulares para los inmuebles y no las desarrolla una a una. Hay que ir al título de los legados.",
+      "Dice que no hay diferencia.",
+      "Convierte todo legado de inmueble en institución de heredero.",
+      "Lo sujeta al art. 1489."
+    ],
+    "correcta": 0,
+    "explicacion": "Es un punto del punteo, no una laguna para llenar de memoria."
+  },
+  {
+    "id": "sucesorio-e36",
+    "tema": "Donaciones",
+    "enunciado": "Para armar el acervo suman donaciones revocables e irrevocables hechas en razón de legítimas o mejoras, y el exceso lo sacan del cálculo. Alguien suma también una donación ajena a esas asignaciones, «para que sea más justo». Los arts. 1185 y 1186:",
+    "opciones": [
+      "Acumulan las hechas en razón de legítimas o mejoras, no cualquier regalo.",
+      "Prohíben acumular.",
+      "Son la posesión efectiva.",
+      "Son el plazo de 40 días."
+    ],
+    "correcta": 0,
+    "explicacion": "El exceso se retira del cálculo. Es la misma operación del primer y del segundo acervo imaginario."
+  },
+  {
+    "id": "sucesorio-e37",
+    "tema": "Cónyuge histórico",
+    "enunciado": "El caso es de 1995, antes de la Ley 19.585. Preguntan por la porción conyugal. Otro caso es de 2024 y usan la misma institución. La guía:",
+    "opciones": [
+      "Permite hablar de la porción conyugal como historia anterior a la ley. En el cuaderno vigente el cónyuge es legitimario y esa figura ya no está aparte.",
+      "Mantiene la porción en los dos casos.",
+      "La suprime también para 1995.",
+      "La identifica con la cuarta de mejoras."
+    ],
+    "correcta": 0,
+    "explicacion": "Boetsch queda como referencia de lectura. El apunte no desarrolla esa tesis como derecho actual."
+  },
+  {
+    "id": "sucesorio-e38",
+    "tema": "Repudio y órdenes",
+    "enunciado": "El llamado de mejor orden repudia. Los del orden siguiente quieren entrar. Alguien dice que la representación y el orden siguiente son lo mismo. La guía:",
+    "opciones": [
+      "Usa el orden para saber quién sigue. La representación es el descendiente que ocupa el lugar de quien no puede o no quiere, en los casos legales.",
+      "Les da la razón.",
+      "Cierra la sucesión si el primero repudia.",
+      "Aplica la transmisión aunque el primero esté vivo y haya repudiado."
+    ],
+    "correcta": 0,
+    "explicacion": "La transmisión mira al que murió sin aceptar ni repudiar, no al que repudió."
+  },
+  {
+    "id": "sucesorio-e39",
+    "tema": "Comunidad y deudas",
+    "enunciado": "Parten los muebles el mismo día de la muerte y dejan las deudas «para después». Un acreedor embargo lo que ya se llevaron. La guía pone el pago:",
+    "opciones": [
+      "Antes de repartir como ganancia.",
+      "Después de la partición, como carga de cada uno según el pacto interno.",
+      "A cargo del albacea, siempre, aunque no exista.",
+      "A cargo solo del legatario."
+    ],
+    "correcta": 0,
+    "explicacion": "El pacto entre hermanos no le importa al acreedor."
+  },
+  {
+    "id": "sucesorio-e40",
+    "tema": "Repaso sucesorio",
+    "enunciado": "En la última lectura todavía dudan si la posesión efectiva reemplaza la delación, y si el silencio del art. 1232 acepta. La guía cierra así:",
+    "opciones": [
+      "La posesión efectiva no reemplaza la delación, y el silencio se tiene por repudio.",
+      "Las dos frases al revés.",
+      "Las dos son aceptación.",
+      "Ninguna de las dos está en el apunte."
+    ],
+    "correcta": 0,
+    "explicacion": "Si el punto está en el punteo, se abre el Código antes de darlo por sabido."
   }
 ]

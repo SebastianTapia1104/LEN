@@ -4,8 +4,14 @@
   var prueba = document.getElementById("prueba");
   var resultado = document.getElementById("resultado");
   var aviso = document.getElementById("aviso");
+  var sinTiempo = document.getElementById("sin-tiempo");
+  var campoTiempo = document.getElementById("tiempo");
   var sesion = null;
   var reloj = null;
+
+  sinTiempo.addEventListener("change", function () {
+    campoTiempo.disabled = sinTiempo.checked;
+  });
 
   function mezclar(lista) {
     var copia = lista.slice();
@@ -28,8 +34,15 @@
       enunciado: item.enunciado,
       explicacion: item.explicacion,
       opciones: orden,
-      elegida: null
+      elegida: null,
+      revelada: false
     };
+  }
+
+  function limpiarComentario() {
+    var caja = document.getElementById("comentario");
+    caja.className = "veredicto oculto";
+    caja.textContent = "";
   }
 
   function mostrarPregunta() {
@@ -46,14 +59,14 @@
       input.type = "radio";
       input.name = "respuesta";
       input.value = String(indice);
-      if (actual.elegida === indice) input.checked = true;
       var texto = document.createElement("span");
       texto.textContent = opcion.texto;
       etiqueta.appendChild(input);
       etiqueta.appendChild(texto);
       caja.appendChild(etiqueta);
     });
-    document.getElementById("siguiente").textContent = sesion.indice === sesion.preguntas.length - 1 ? "Terminar" : "Siguiente";
+    limpiarComentario();
+    document.getElementById("siguiente").textContent = "Responder";
   }
 
   function formato(segundos) {
@@ -68,84 +81,98 @@
     if (sesion.restante <= 0) terminar();
   }
 
-  function guardarActual() {
+  function revelar() {
+    var actual = sesion.preguntas[sesion.indice];
     var marcada = document.querySelector("input[name='respuesta']:checked");
-    if (!sesion || !sesion.preguntas[sesion.indice]) return;
-    if (marcada) sesion.preguntas[sesion.indice].elegida = Number(marcada.value);
+    if (!marcada) {
+      var avisoLocal = document.getElementById("comentario");
+      avisoLocal.className = "veredicto mala";
+      avisoLocal.textContent = "Elige una alternativa.";
+      return;
+    }
+    actual.elegida = Number(marcada.value);
+    actual.revelada = true;
+    var acierto = actual.opciones[actual.elegida].correcta;
+    document.querySelectorAll("#opciones .opcion").forEach(function (etiqueta, indice) {
+      var input = etiqueta.querySelector("input");
+      input.disabled = true;
+      if (actual.opciones[indice].correcta) etiqueta.classList.add("buena");
+      else if (indice === actual.elegida) etiqueta.classList.add("mala");
+    });
+    var caja = document.getElementById("comentario");
+    caja.className = "veredicto " + (acierto ? "buena" : "mala");
+    caja.textContent = "";
+    var titulo = document.createElement("p");
+    var fuerte = document.createElement("strong");
+    fuerte.textContent = acierto ? "Correcta." : "Incorrecta.";
+    titulo.appendChild(fuerte);
+    var respuesta = document.createElement("p");
+    var correcta = actual.opciones.filter(function (opcion) { return opcion.correcta; })[0];
+    respuesta.textContent = "Respuesta: " + correcta.texto;
+    var porque = document.createElement("p");
+    porque.textContent = actual.explicacion;
+    caja.appendChild(titulo);
+    caja.appendChild(respuesta);
+    caja.appendChild(porque);
+    document.getElementById("siguiente").textContent = sesion.indice === sesion.preguntas.length - 1 ? "Ver resultado" : "Siguiente";
   }
 
   function terminar() {
     if (!sesion || sesion.cerrada) return;
     sesion.cerrada = true;
-    guardarActual();
     if (reloj) clearInterval(reloj);
     reloj = null;
     var buenas = 0;
-    var falladas = [];
     sesion.preguntas.forEach(function (pregunta) {
       var elegida = pregunta.elegida === null ? null : pregunta.opciones[pregunta.elegida];
-      var acierto = elegida && elegida.correcta;
-      if (acierto) buenas += 1;
-      else falladas.push(pregunta);
+      if (elegida && elegida.correcta) buenas += 1;
     });
     prueba.classList.add("oculto");
     resultado.classList.remove("oculto");
     document.getElementById("puntaje").textContent = buenas + " de " + sesion.preguntas.length;
-    var motivo = sesion.restante === 0 && sesion.limite ? "Se acabó el tiempo. " : "";
-    document.getElementById("detalle").textContent = motivo + "Las que fallaste o dejaste en blanco quedan abajo, con la explicación.";
-    var revision = document.getElementById("revision");
-    revision.innerHTML = "";
-    if (!falladas.length) {
-      var bien = document.createElement("p");
-      bien.textContent = "No quedó ninguna incorrecta.";
-      revision.appendChild(bien);
-      return;
-    }
-    falladas.forEach(function (pregunta) {
-      var bloque = document.createElement("article");
-      bloque.className = "explicacion";
-      var titulo = document.createElement("p");
-      var tema = document.createElement("strong");
-      tema.textContent = pregunta.tema + ". ";
-      titulo.appendChild(tema);
-      titulo.appendChild(document.createTextNode(pregunta.enunciado));
-      var correcta = pregunta.opciones.filter(function (opcion) { return opcion.correcta; })[0];
-      var linea = document.createElement("p");
-      linea.textContent = "Respuesta: " + correcta.texto;
-      var porque = document.createElement("p");
-      porque.textContent = pregunta.explicacion;
-      bloque.appendChild(titulo);
-      bloque.appendChild(linea);
-      bloque.appendChild(porque);
-      revision.appendChild(bloque);
-    });
+    var motivo = sesion.limite && sesion.restante <= 0 ? "Se acabó el tiempo. " : "";
+    document.getElementById("detalle").textContent = motivo + "Cada pregunta mostró en el momento si estaba buena o mala, y por qué.";
+    document.getElementById("revision").textContent = "";
   }
 
   formulario.addEventListener("submit", function (evento) {
     evento.preventDefault();
+    var pedidas = Math.floor(Number(document.getElementById("cantidad").value));
+    if (!pedidas || pedidas < 1) {
+      aviso.textContent = "Escribe cuántas preguntas quieres, con un número mayor que cero.";
+      return;
+    }
+    var minutos = 0;
+    if (!sinTiempo.checked) {
+      minutos = Math.floor(Number(campoTiempo.value));
+      if (!minutos || minutos < 1) {
+        aviso.textContent = "Escribe los minutos o marca Sin tiempo.";
+        return;
+      }
+    }
     aviso.textContent = "Cargando el banco…";
     var asignatura = document.getElementById("asignatura").value;
-    var pedidas = Number(document.getElementById("cantidad").value);
-    var minutos = Number(document.getElementById("tiempo").value);
     fetch("datos/preguntas-" + asignatura + ".json")
       .then(function (respuesta) {
         if (!respuesta.ok) throw new Error("banco");
         return respuesta.json();
       })
       .then(function (banco) {
-        var cantidad = pedidas === 0 ? banco.length : Math.min(pedidas, banco.length);
+        var cantidad = Math.min(pedidas, banco.length);
         aviso.textContent = cantidad < pedidas ? "El banco tiene " + banco.length + " preguntas; se usan todas." : "";
+        if (reloj) clearInterval(reloj);
         sesion = {
           preguntas: mezclar(banco).slice(0, cantidad).map(prepararPregunta),
           indice: 0,
           limite: minutos > 0,
-          restante: minutos * 60
+          restante: minutos * 60,
+          cerrada: false
         };
         configurar.classList.add("oculto");
         resultado.classList.add("oculto");
         prueba.classList.remove("oculto");
         document.getElementById("reloj").textContent = sesion.limite ? formato(sesion.restante) : "Sin tiempo";
-        if (sesion.limite) reloj = setInterval(tick, 1000);
+        reloj = sesion.limite ? setInterval(tick, 1000) : null;
         mostrarPregunta();
       })
       .catch(function () {
@@ -154,7 +181,12 @@
   });
 
   document.getElementById("siguiente").addEventListener("click", function () {
-    guardarActual();
+    if (!sesion || sesion.cerrada) return;
+    var actual = sesion.preguntas[sesion.indice];
+    if (!actual.revelada) {
+      revelar();
+      return;
+    }
     if (sesion.indice === sesion.preguntas.length - 1) terminar();
     else {
       sesion.indice += 1;

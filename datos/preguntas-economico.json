@@ -778,5 +778,525 @@
     ],
     "correcta": 0,
     "explicacion": "La guía lo anuncia en el lema: primera parte Menchaca, segunda Sahd."
+  },
+  {
+    "id": "economico-e01",
+    "tema": "Banco Central",
+    "enunciado": "El Ministro de Hacienda pide al Banco Central que le compre, en el mercado primario, pagarés recién emitidos por el Fisco para financiar el déficit del mes. No hay shock sistémico ni acuerdo del Consejo. Según la guía, esa operación:",
+    "opciones": [
+      "Es la vía fácil que la autonomía prohíbe: emitir o prestar sin respaldo para el Fisco empuja la inflación.",
+      "Es la operación ordinaria de mercado abierto.",
+      "La autoriza el art. 19 de la Ley 18.840 por el solo hecho de que el Ministro puede hablar en el Consejo.",
+      "Quedó como regla permanente con la Ley 21.253."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo del párrafo de comprensión es precisamente prestarle al gobierno dinero recién emitido. La Ley 21.253 solo abrió, con requisitos, el mercado secundario."
+  },
+  {
+    "id": "economico-e02",
+    "tema": "Ley 21.253",
+    "enunciado": "Durante un shock, el Consejo quiere comprar títulos de deuda del Fisco. La mayoría funda el acuerdo y hay informe técnico. Un consejero propone comprarlos al Fisco mismo, en la colocación primaria, porque «el secundario es más lento». La Ley 21.253, en el apunte:",
+    "opciones": [
+      "Permite la compra en el mercado secundario abierto y prohíbe el primario.",
+      "Autoriza las dos puntas si hay informe técnico.",
+      "Deroga el art. 109.",
+      "Exige solo la palabra del Ministro, sin acuerdo del Consejo."
+    ],
+    "correcta": 0,
+    "explicacion": "La regla general no se deroga. Se flexibiliza ante un shock, y la compra primaria sigue fuera."
+  },
+  {
+    "id": "economico-e03",
+    "tema": "Art. 3",
+    "enunciado": "Un proyecto de ley quiere encargarle al Banco Central recaudar el impuesto a la renta y elaborar el presupuesto, y dejar la estabilidad de la moneda como tarea secundaria. El art. 3 de la Ley 18.840 fija como fines:",
+    "opciones": [
+      "La estabilidad de la moneda y el normal funcionamiento de los pagos internos y externos.",
+      "La recaudación y el presupuesto.",
+      "El progreso económico como deber principal, restaurado en 1989.",
+      "La fijación de los salarios."
+    ],
+    "correcta": 0,
+    "explicacion": "En 1989 se suprimió el deber de propender al progreso. La especialización funcional dice que el Banco aporta al crecimiento cumpliendo esos fines, no como agencia política."
+  },
+  {
+    "id": "economico-e04",
+    "tema": "Meta",
+    "enunciado": "El Consejo proyecta la inflación en 6% y discute la tasa. Alguien propone fijar como meta el 0%, «para que no haya inflación». Otro recuerda el rango chileno. El apunte fija:",
+    "opciones": [
+      "Un centro de 3%, con un punto de margen, esto es entre 2% y 4%. La inflación cero no es la meta.",
+      "Inflación cero como objetivo del art. 3.",
+      "El 2% de la Reserva Federal, sin rango propio.",
+      "Un techo de 1% sin piso."
+    ],
+    "correcta": 0,
+    "explicacion": "Una inflación baja lubrica precios relativos. El cero y la deflación son peores, en la preferencia del apunte."
+  },
+  {
+    "id": "economico-e05",
+    "tema": "TPM",
+    "enunciado": "Un banco comercial sube la tasa de los créditos hipotecarios el mismo día en que el Consejo sube la tasa de política monetaria, y el cliente dice que el Banco Central le fijó esa tasa. Según el apunte:",
+    "opciones": [
+      "El Banco no fija las tasas a los clientes. Fija la tasa de sus operaciones con los bancos, a un día, y la transmisión no es instantánea.",
+      "La tasa de política monetaria es la tasa máxima convencional.",
+      "El art. 19 de la Ley 18.840 obliga a traspasar el alza el mismo día.",
+      "La tasa de política monetaria es el tipo de cambio."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía la llama precio al por mayor."
+  },
+  {
+    "id": "economico-e06",
+    "tema": "Mercado abierto",
+    "enunciado": "El Banco vende títulos suyos en el mercado secundario. Un analista dice que con eso inyecta liquidez. Según la guía:",
+    "opciones": [
+      "Vender saca dinero y contrae. Comprar entrega liquidez y expande.",
+      "Vender y comprar expanden por igual.",
+      "La venta es una compra de deuda fiscal en el primario.",
+      "La operación fija el dólar."
+    ],
+    "correcta": 0,
+    "explicacion": "El precio del título depende del nominal, del plazo y de la tasa de descuento. Un título que promete 100 puede transarse en 80 si el mercado exige más retorno."
+  },
+  {
+    "id": "economico-e07",
+    "tema": "Flotación",
+    "enunciado": "Desde 1999 el peso se deprecia con fuerza y un exportador celebra, mientras el precio de los bienes importados sube. Alguien pide que el Banco fije de nuevo la paridad como regla permanente. El apunte:",
+    "opciones": [
+      "Describe flotación: el Banco no fija la paridad y solo puede intervenir de forma excepcional. Depreciar favorece exportaciones y encarece importaciones, y una depreciación acelerada traslada inflación a lo importado.",
+      "Mantiene un tipo de cambio fijo como régimen legal vigente.",
+      "Dice que depreciar abarata las importaciones.",
+      "Encarga la paridad al Ministro, mes a mes."
+    ],
+    "correcta": 0,
+    "explicacion": "Apreciar hace lo contrario: encarece las exportaciones y abarata las importaciones."
+  },
+  {
+    "id": "economico-e08",
+    "tema": "Ciclo",
+    "enunciado": "El cobre está alto, entra mucha divisa y el Fisco quiere gastar todo el ingreso extraordinario. El Banco, a la vez, discute si contrae. El apunte junta las dos políticas así:",
+    "opciones": [
+      "En el auge el Fisco ahorra y el Banco contrae. Sin disciplina en la bonanza no hay margen en la crisis.",
+      "En el auge ambos expanden.",
+      "El Banco fija los impuestos para esterilizar el cobre.",
+      "La entrada de divisas reduce siempre la masa monetaria."
+    ],
+    "correcta": 0,
+    "explicacion": "En la recesión se invierte el movimiento: se inyecta liquidez y se gasta lo ahorrado. Las divisas que se convierten a pesos aumentan la masa monetaria."
+  },
+  {
+    "id": "economico-e09",
+    "tema": "Iniciativa",
+    "enunciado": "Un parlamentario, en una indicación, crea un impuesto nuevo y aumenta un gasto permanente. Invoca la libertad de deliberación. El orden público económico, en el ejemplo de la guía:",
+    "opciones": [
+      "Se lo impide cuando la materia es de iniciativa exclusiva del Presidente.",
+      "Se lo permite, porque no hay constitución económica.",
+      "Se lo encarga al Banco Central.",
+      "Se lo permite si la indicación es de la Comisión de Hacienda."
+    ],
+    "correcta": 0,
+    "explicacion": "No hay un capítulo que se llame así. Las reglas están dispersas, sobre todo en los arts. 1, 6, 7, 19, 20 y 109."
+  },
+  {
+    "id": "economico-e10",
+    "tema": "Plebiscitos",
+    "enunciado": "Alguien cita «62% y 38%» para el plebiscito de septiembre de 2022 y otro cita «61,86% y 38,14%». Un tercero usa el 55,76% para esa misma fecha. El apunte:",
+    "opciones": [
+      "Consigna los dos redondeos del rechazo de 2022. El 55,76% es el rechazo del Consejo, el 17 de diciembre de 2023.",
+      "Tiene un solo porcentaje, sin redondeo.",
+      "Usa el 55,76% para 2022.",
+      "Dice que ganó el apruebo."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía advierte los dos redondeos. Sigue vigente la Constitución de 1980."
+  },
+  {
+    "id": "economico-e11",
+    "tema": "Lectura del rechazo",
+    "enunciado": "Tras esos dos rechazos, un memorándum dice que el país quedó sin constitución y que el Banco perdió la autonomía. El apunte lee el resultado como:",
+    "opciones": [
+      "Ratificación de la autonomía del Banco, de la iniciativa exclusiva y de la responsabilidad fiscal, bajo la Constitución de 1980.",
+      "Derogación de la Constitución de 1980.",
+      "Mandato de financiar al Fisco con emisión primaria.",
+      "Fin de la flotación."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra el pasaje de los plebiscitos."
+  },
+  {
+    "id": "economico-e12",
+    "tema": "Art. 108 y 109",
+    "enunciado": "Hay que explicar en el examen qué artículo crea la existencia del Banco en la Constitución y cuál delimita sus facultades y prohibiciones. El orden de la guía es:",
+    "opciones": [
+      "El 108 eleva la existencia. El 109 delimita facultades y prohibiciones.",
+      "El 109 crea el Banco y el 108 le prohíbe el mercado secundario.",
+      "Los dos están solo en la Ley 18.840.",
+      "El 19 de la Ley 18.840 es el que eleva la existencia."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 1 de la ley fija el estatuto. El art. 3, los fines."
+  },
+  {
+    "id": "economico-e13",
+    "tema": "Ministro",
+    "enunciado": "El Ministro entra a la sala del Consejo, habla y pide que bajen la tasa. No vota. Un alumno concluye que el Banco es un servicio dependiente. El art. 19 de la Ley 18.840:",
+    "opciones": [
+      "Le da voz, no el mando. La autonomía sigue.",
+      "Le da voto dirimente.",
+      "Le permite comprar deuda primaria.",
+      "Lo convierte en presidente del Consejo."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía lo llama voz del Ministro."
+  },
+  {
+    "id": "economico-e14",
+    "tema": "Instrumentos",
+    "enunciado": "Enumeran los instrumentos monetarios del apunte y alguien incluye «el impuesto global complementario» y excluye el encaje. La lista de la guía es:",
+    "opciones": [
+      "Regulaciones del crédito, operaciones de mercado abierto, descuento, redescuento y encaje.",
+      "Solo el tipo de cambio fijo.",
+      "Los impuestos directos y el presupuesto.",
+      "La acción pauliana y la tasa máxima convencional."
+    ],
+    "correcta": 0,
+    "explicacion": "Van junto al objetivo primario del art. 3."
+  },
+  {
+    "id": "economico-e15",
+    "tema": "Horizonte",
+    "enunciado": "El Informe de Política Monetaria que comenta el apunte reciente no promete el 3% para el mes que viene. Orienta la convergencia:",
+    "opciones": [
+      "Al 3% anual en el horizonte de mediano plazo, fijado para el segundo semestre de 2027, con menor actividad en el corto plazo.",
+      "Al 3% en 1999.",
+      "A inflación cero en el plebiscito siguiente.",
+      "A la meta del 6%, que sería el rango."
+    ],
+    "correcta": 0,
+    "explicacion": "El Consejo recalibra la tasa para anclar expectativas. La inflación reciente se explica por costos internos y shocks externos de oferta."
+  },
+  {
+    "id": "economico-e16",
+    "tema": "Balance",
+    "enunciado": "El diseño de la regla del balance estructural, en la lógica del apunte, sirve para:",
+    "opciones": [
+      "No gastar todo el ingreso extraordinario del auge y guardar margen para la crisis.",
+      "Obligar al Banco a comprar deuda primaria.",
+      "Fijar la inflación en cero.",
+      "Derogar la iniciativa exclusiva."
+    ],
+    "correcta": 0,
+    "explicacion": "Es la misma idea de la frase: sin disciplina en la bonanza no hay margen en la crisis."
+  },
+  {
+    "id": "economico-e17",
+    "tema": "Sector externo",
+    "enunciado": "Una depreciación se usa a propósito para bajar la inflación, como si fuera otro instrumento monetario. El apunte advierte que:",
+    "opciones": [
+      "Es un instrumento monetario indirecto y puede distorsionar el comercio. Desde 1999 el régimen es de flotación, no de paridad fija.",
+      "Es la regla permanente y no tiene costo.",
+      "Es lo mismo que el encaje.",
+      "La prohíbe el art. 3."
+    ],
+    "correcta": 0,
+    "explicacion": "Depreciar favorece exportaciones y encarece importaciones."
+  },
+  {
+    "id": "economico-e18",
+    "tema": "Comisiones",
+    "enunciado": "El dilema del apunte es conciliar la deliberación democrática con la velocidad de los mercados. Las tres salidas chilenas que señala son:",
+    "opciones": [
+      "Potestad reglamentaria del Ejecutivo, iniciativa exclusiva y comisiones de Hacienda.",
+      "Entregar la política fiscal al Banco, suprimir los decretos y dejar que cualquier indicación cree impuestos.",
+      "Plebiscito, tipo de cambio fijo y encaje.",
+      "Contrato ley, promesa y compraventa."
+    ],
+    "correcta": 0,
+    "explicacion": "Decretos, reglamentos y circulares son la potestad reglamentaria."
+  },
+  {
+    "id": "economico-e19",
+    "tema": "Igualdad",
+    "enunciado": "Preguntan dónde ubica el apunte la igualdad de derechos y oportunidades dentro del orden público económico. La guía apunta, entre otras normas, a:",
+    "opciones": [
+      "El art. 19 números 2, 20, 21 y 22, y el art. 109.",
+      "Solo la Ley 18.840.",
+      "El art. 254 del CPC.",
+      "El art. 1554 del Código Civil."
+    ],
+    "correcta": 0,
+    "explicacion": "La constitución económica está dispersa. No hay un capítulo con ese nombre."
+  },
+  {
+    "id": "economico-e20",
+    "tema": "1925",
+    "enunciado": "Comparan la Constitución de 1925 con la de 1980 en materia económica. El apunte dice que la de 1980:",
+    "opciones": [
+      "Trata de forma directa el orden público económico, aunque las normas sigan dispersas.",
+      "Concentra toda la materia en un solo capítulo llamado constitución económica.",
+      "No menciona la propiedad ni la libertad de empresa.",
+      "Entrega la iniciativa tributaria a los parlamentarios."
+    ],
+    "correcta": 0,
+    "explicacion": "Las normas que más cita la guía son los arts. 1, 6, 7, 19, 20 y 109."
+  },
+  {
+    "id": "economico-e21",
+    "tema": "Deflación",
+    "enunciado": "En una recesión los precios caen de manera sostenida. Un alumno dice que eso cumple mejor el art. 3 que una inflación de 3%. El apunte:",
+    "opciones": [
+      "Prefiere una inflación baja y estable. La deflación no lubrica los precios relativos.",
+      "Toma la deflación como meta.",
+      "La identifica con el rango de 2% a 4%.",
+      "La encarga al presupuesto."
+    ],
+    "correcta": 0,
+    "explicacion": "La Reserva Federal y el Banco Central Europeo se sitúan cerca del 2%, distinto del centro chileno de 3%."
+  },
+  {
+    "id": "economico-e22",
+    "tema": "Título descontado",
+    "enunciado": "El Banco ofrece un título que promete 100. El mercado lo paga a 80. Alguien dice que el Banco «perdió» 20 por una prohibición constitucional. El apunte explica el descuento por:",
+    "opciones": [
+      "El plazo, el riesgo y la tasa que el mercado exige. No es una compra de deuda fiscal primaria.",
+      "La Ley 21.253, que obliga a vender bajo la par.",
+      "El art. 74 del Código Tributario.",
+      "La lesión enorme del Código Civil."
+    ],
+    "correcta": 0,
+    "explicacion": "Si el Banco vende, contrae. El precio no lo fija el presupuesto."
+  },
+  {
+    "id": "economico-e23",
+    "tema": "Pagos",
+    "enunciado": "Se cae el sistema de pagos internos y el Banco se dedica solo a la inflación, dejando los pagos para el presupuesto. El art. 3 incluye:",
+    "opciones": [
+      "Los pagos internos y externos, junto con la estabilidad de la moneda.",
+      "Solo la inflación.",
+      "Solo los pagos fiscales.",
+      "La elaboración de la ley de presupuestos."
+    ],
+    "correcta": 0,
+    "explicacion": "El texto que cita la guía dice pagos internos y externos."
+  },
+  {
+    "id": "economico-e24",
+    "tema": "COVID",
+    "enunciado": "Alguien resume la Ley 21.253 diciendo que «desde 2020 el Banco financia al Fisco». La guía corrige:",
+    "opciones": [
+      "No deroga la prohibición general. Abre una compra secundaria, excepcional, con acuerdo fundado e informe técnico.",
+      "Autoriza la compra primaria permanente.",
+      "Suprime el informe técnico.",
+      "Entrega la política monetaria al Ministro."
+    ],
+    "correcta": 0,
+    "explicacion": "La decisión exige la mayoría de los consejeros en ejercicio."
+  },
+  {
+    "id": "economico-e25",
+    "tema": "Dos apuntes",
+    "enunciado": "El examen junta una pregunta de tasa de política monetaria con otra de regla fiscal. En la arquitectura de la guía:",
+    "opciones": [
+      "La tasa está en Menchaca, con el Banco. La regla fiscal y el presupuesto están en Sahd.",
+      "Las dos están en el Código Civil.",
+      "Sahd parte por el Banco y Menchaca por el presupuesto.",
+      "Ninguna de las dos está en los apuntes."
+    ],
+    "correcta": 0,
+    "explicacion": "La primera parte es Menchaca. La segunda, Sahd, abre con la teoría de la regulación."
+  },
+  {
+    "id": "economico-e26",
+    "tema": "Regulación",
+    "enunciado": "Sahd no pide que el Estado fije cada precio. La pregunta de la teoría de la regulación, al abrir esa parte, es:",
+    "opciones": [
+      "Cuándo y cómo intervenir sin absorber el mercado.",
+      "Cómo el Banco dicta el presupuesto.",
+      "Qué testamento rige la herencia del empresario.",
+      "Cómo se calcula la legítima."
+    ],
+    "correcta": 0,
+    "explicacion": "El hilo común de los dos apuntes es que las instituciones cambian incentivos, precios y cantidades."
+  },
+  {
+    "id": "economico-e27",
+    "tema": "Escasez",
+    "enunciado": "El primer caso del curso no es un artículo. Es un bien que no alcanza para todos los usos. Menchaca parte de:",
+    "opciones": [
+      "La escasez.",
+      "La autonomía del Banco.",
+      "El plebiscito de 2022.",
+      "El tipo de cambio de 1999."
+    ],
+    "correcta": 0,
+    "explicacion": "De ahí llega al orden público económico de la Constitución de 1980."
+  },
+  {
+    "id": "economico-e28",
+    "tema": "Gasto",
+    "enunciado": "Un diputado quiere aumentar la subvención de un servicio en una indicación, sin mensaje del Ejecutivo. La misma lógica que impide inventar un impuesto:",
+    "opciones": [
+      "Encuadra el gasto en la iniciativa presidencial.",
+      "Lo deja libre porque el gasto no es tributo.",
+      "Lo entrega al Consejo del Banco.",
+      "Lo financia con emisión primaria."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía agrupa gasto e impuestos dentro de esa iniciativa."
+  },
+  {
+    "id": "economico-e29",
+    "tema": "Presupuesto",
+    "enunciado": "Confunden la ley de presupuestos con un acuerdo del Consejo. En Sahd, el presupuesto es:",
+    "opciones": [
+      "La ley que autoriza ingresos y gastos del período, no un acto del Banco.",
+      "La tasa de política monetaria.",
+      "El tipo de cambio oficial.",
+      "Un contrato de compraventa de títulos."
+    ],
+    "correcta": 0,
+    "explicacion": "Va después del gasto y antes del sector externo."
+  },
+  {
+    "id": "economico-e30",
+    "tema": "Apreciación",
+    "enunciado": "El peso se aprecia. Un importador de maquinaria gana y un exportador de fruta pierde competitividad. Eso coincide con:",
+    "opciones": [
+      "Apreciar encarece las exportaciones y abarata las importaciones.",
+      "Depreciar, que favorecería al exportador.",
+      "Una operación de mercado abierto que siempre expande.",
+      "La derogación de la flotación."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía contrapone los dos movimientos."
+  },
+  {
+    "id": "economico-e31",
+    "tema": "Expectativas",
+    "enunciado": "El Consejo sube la tasa aunque la inflación ya medida esté cerca del 3%, porque la proyección se escapa. La guía dice que la tasa se usa para:",
+    "opciones": [
+      "Llevar la inflación proyectada al 3% dentro del rango de 2% a 4%.",
+      "Castigar la inflación pasada aunque la proyección ya esté en meta.",
+      "Fijar el impuesto.",
+      "Prohibir las importaciones."
+    ],
+    "correcta": 0,
+    "explicacion": "La transmisión a los créditos de la gente no es del mismo día."
+  },
+  {
+    "id": "economico-e32",
+    "tema": "Shocks de oferta",
+    "enunciado": "Sube el precio de los alimentos por una sequía y por fletes externos, sin que el Banco haya emitido para el Fisco. El apunte de la inflación reciente:",
+    "opciones": [
+      "La explica por costos internos y shocks externos de oferta, no solo por la compra primaria.",
+      "La atribuye únicamente a la Ley 21.253.",
+      "La niega si el art. 109 existe.",
+      "La trata como deflación."
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso el horizonte de convergencia no es inmediato."
+  },
+  {
+    "id": "economico-e33",
+    "tema": "Universidad",
+    "enunciado": "Para explicar por qué el Banco ya no tiene el deber de propender al progreso, la guía usa la idea de que:",
+    "opciones": [
+      "Una institución aporta cumpliendo su función específica, como una universidad con la docencia, y no convirtiéndose en agencia política.",
+      "El Banco debe elaborar el presupuesto para crecer.",
+      "El art. 3 ordena maximizar el empleo aunque suba la inflación.",
+      "La autonomía se derogó en 1989."
+    ],
+    "correcta": 0,
+    "explicacion": "Eso es la especialización funcional."
+  },
+  {
+    "id": "economico-e34",
+    "tema": "Existencia",
+    "enunciado": "Derogar por ley ordinaria la existencia del Banco, sin tocar la Constitución, choca con:",
+    "opciones": [
+      "El art. 108, que eleva esa existencia.",
+      "El art. 19 de la Ley 18.840, que solo da voz al Ministro.",
+      "El art. 254 del CPC.",
+      "La regla del balance estructural, que es la que crea el Banco."
+    ],
+    "correcta": 0,
+    "explicacion": "El 109 es el que delimita facultades y prohibiciones, no el que lo crea."
+  },
+  {
+    "id": "economico-e35",
+    "tema": "Secundario y primario",
+    "enunciado": "El Banco compra un bono del Fisco que ya circulaba entre bancos, no en la licitación del día de la emisión. Un crítico dice que eso es financiar al Fisco «igual que antes». La distinción del apunte es:",
+    "opciones": [
+      "El secundario no es la colocación primaria. La compra secundaria excepcional no repone la vía fácil.",
+      "No hay diferencia.",
+      "El primario es el único mercado que la Ley 21.253 abre.",
+      "Las dos están prohibidas incluso con informe técnico."
+    ],
+    "correcta": 0,
+    "explicacion": "La operación de mercado abierto ordinaria también es secundaria, y puede ser con títulos del propio Banco."
+  },
+  {
+    "id": "economico-e36",
+    "tema": "Palabra y voto",
+    "enunciado": "El Ministro anuncia en el Consejo el sentido de su voto para la tasa. No es consejero. Ese anuncio:",
+    "opciones": [
+      "No es un voto. El art. 19 le permite hablar.",
+      "Empata el Consejo y decide la tasa.",
+      "Deroga el art. 108.",
+      "Es la tasa de política monetaria."
+    ],
+    "correcta": 0,
+    "explicacion": "La autonomía no se pierde porque el Ministro esté en la sala."
+  },
+  {
+    "id": "economico-e37",
+    "tema": "Bonanza",
+    "enunciado": "Gastan el superávit del cobre y, cuando el precio cae, no hay caja ni espacio monetario. La frase del apunte que nombra ese error es:",
+    "opciones": [
+      "Sin disciplina en la bonanza, no hay margen en la crisis.",
+      "Sin emisión primaria, no hay presupuesto.",
+      "Sin tipo de cambio fijo, no hay exportaciones.",
+      "Sin plebiscito, no hay Banco."
+    ],
+    "correcta": 0,
+    "explicacion": "Está en la sección de instrumentos, junto al ahorro fiscal en el auge."
+  },
+  {
+    "id": "economico-e38",
+    "tema": "Incentivos",
+    "enunciado": "El hilo que la guía pide no perder, desde la escasez hasta el sector externo, es que las normas:",
+    "opciones": [
+      "Cambian incentivos, precios y cantidades.",
+      "Fijan el precio de cada bien por decreto.",
+      "Reemplazan el mercado por un plan único.",
+      "Solo describen la ética personal del empresario."
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso un impuesto, una tasa o una paridad no son adornos: mueven decisiones."
+  },
+  {
+    "id": "economico-e39",
+    "tema": "Ética",
+    "enunciado": "Cierran Menchaca con la ética económica y un alumno la usa para saltarse el art. 109, porque «lo ético es financiar al Fisco». La sección:",
+    "opciones": [
+      "No reemplaza los precios, los incentivos ni las prohibiciones constitucionales.",
+      "Deroga el orden público económico.",
+      "Es un capítulo del Código Civil.",
+      "Autoriza la emisión primaria."
+    ],
+    "correcta": 0,
+    "explicacion": "Queda después de la Constitución, no en su lugar."
+  },
+  {
+    "id": "economico-e40",
+    "tema": "Margen",
+    "enunciado": "La inflación está en 4,2%. Alguien dice que se incumplió la meta porque no está en 3,0 exacto. El rango del apunte:",
+    "opciones": [
+      "Tolera un punto alrededor del 3%, de 2% a 4%. 4,2% está fuera de ese rango, pero la meta no es un punto sin margen ni es cero.",
+      "Exige el 3,0 exacto, sin margen.",
+      "Considera cumplida cualquier cifra bajo 10%.",
+      "Usa el margen de la Reserva Federal, cercano al 2%, como si fuera el chileno."
+    ],
+    "correcta": 0,
+    "explicacion": "El centro sigue siendo 3%. Estar sobre 4% es salir del rango, no demostrar que el rango no existe."
   }
 ]

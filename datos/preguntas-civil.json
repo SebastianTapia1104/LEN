@@ -778,5 +778,525 @@
     ],
     "correcta": 0,
     "explicacion": "La guía la pone junto al consensualismo y la obligatoriedad: no basta la letra si se frustra la expectativa legítima."
+  },
+  {
+    "id": "civil-e01",
+    "tema": "Imprevisión",
+    "enunciado": "Una empresa de transporte pactó en 2022 un flete a precio fijo por tres años. En 2024 el combustible se triplica por una guerra que nadie previó. El camión puede seguir saliendo, pero el contrato le hace perder dinero en cada viaje. El deudor pide al juez que rebaje el precio invocando la imprevisión del apunte. ¿Qué corresponde?",
+    "opciones": [
+      "Rechazar la rebaja como regla general: en la imprevisión el cumplimiento sigue siendo posible y el apunte no la tiene legislada.",
+      "Acogerla como caso fortuito del art. 45, porque el alza hace imposible el flete.",
+      "Aplicar el art. 1546, que ya consagra la imprevisión como derecho del deudor.",
+      "Resolver el contrato de pleno derecho, porque todo desequilibrio grave extingue la obligación."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa imprevisión y caso fortuito. Aquí se puede cumplir; el precio se volvió gravoso. No hay regla general que autorice al juez a reescribirlo."
+  },
+  {
+    "id": "civil-e02",
+    "tema": "Caso fortuito",
+    "enunciado": "El mismo transportista no puede salir porque un decreto cierra los caminos de la región durante el mes. El acreedor igual exige el flete y la indemnización. Según la distinción del apunte, este hecho se parece más a:",
+    "opciones": [
+      "Un caso fortuito o fuerza mayor: el cumplimiento se vuelve imposible, no solo más caro.",
+      "Imprevisión, porque el decreto es una circunstancia nueva y el camión existe.",
+      "Lesión enorme, porque el precio quedó desproporcionado.",
+      "Nulidad por objeto ilícito, porque el Estado intervino."
+    ],
+    "correcta": 0,
+    "explicacion": "El fortuito impide cumplir. La imprevisión supone que cumplir sigue siendo posible, aunque el equilibrio se haya roto."
+  },
+  {
+    "id": "civil-e03",
+    "tema": "Efecto relativo",
+    "enunciado": "Ana vende a Bruno un departamento y, en el mismo contrato, pactan que la hermana de Ana, que no firmó, quedará obligada a pagar las contribuciones atrasadas. La hermana se resiste. El efecto relativo, como lo formula la guía, lleva a:",
+    "opciones": [
+      "Que el contrato no la obligue por el solo pacto de quienes sí consintieron.",
+      "Que quede obligada, porque todo contrato se extiende a los parientes.",
+      "Que la acción pauliana sea la regla y el efecto relativo la excepción.",
+      "Que el juez pueda imponerle el contrato si el precio fue justo."
+    ],
+    "correcta": 0,
+    "explicacion": "El efecto relativo mira a quienes celebraron. La pauliana y la oblicua son excepciones, no la forma normal de vincular a un tercero."
+  },
+  {
+    "id": "civil-e04",
+    "tema": "Promesa",
+    "enunciado": "Dos partes redactan una promesa de compraventa de un terreno. Consta por escrito, el contrato prometido es lícito y describen el inmueble y el precio. No ponen plazo ni condición para celebrar la venta. ¿Produce obligación de celebrarla, según el art. 1554?",
+    "opciones": [
+      "No. Los requisitos son copulativos y la falta de plazo o condición deja la promesa sin obligación.",
+      "Sí, porque la escritura suple el plazo.",
+      "Sí, y además se entiende celebrada la compraventa.",
+      "No, pero solo porque faltó el precio. El plazo es facultativo."
+    ],
+    "correcta": 0,
+    "explicacion": "El régimen parte de la ineficacia. Si falta uno de los cuatro, no hay obligación de celebrar el contrato prometido."
+  },
+  {
+    "id": "civil-e05",
+    "tema": "Promesa y marco",
+    "enunciado": "Una viña y un supermercado firman un acuerdo que fija calidad, transporte y jurisdicción de futuras compras de vino, pero ninguno queda obligado a hacer pedidos. Cada mes el supermercado manda, si quiere, una orden con cantidad y precio. Un abogado lo demanda como promesa incumplida porque un mes no hubo pedido. ¿Qué figura describe el apunte?",
+    "opciones": [
+      "Contrato marco: organiza los contratos posteriores y no asegura que haya pedidos.",
+      "Promesa del art. 1554, que obliga a celebrar cada mes.",
+      "Contrato ley, porque el precio lo fija casi la ley.",
+      "Compraventa ya perfeccionada de todo el stock anual."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que la promesa obliga a celebrar y el marco no. El marco deja de ser puramente normativo si nace un mínimo exigible, como en el take or pay."
+  },
+  {
+    "id": "civil-e06",
+    "tema": "Take or pay",
+    "enunciado": "En ese acuerdo de vino agregan que el supermercado pagará 10.000 litros al mes aunque no los retire. Según el apunte, el marco:",
+    "opciones": [
+      "Deja de ser puramente normativo, porque el mínimo exigible hace nacer crédito.",
+      "Sigue siendo solo una convención sin obligaciones.",
+      "Se convierte en promesa de celebrar la escritura pública.",
+      "Queda nulo por objeto ilícito."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte lo dice al explicar el take or pay: si hay mínimo exigible, nace crédito."
+  },
+  {
+    "id": "civil-e07",
+    "tema": "Dirigido y forzoso",
+    "enunciado": "El Estado no obliga a nadie a firmar un contrato de trabajo, pero impide pactar una jornada inferior al piso legal y declara irrenunciables ciertos derechos mientras el contrato subsista. En el cuadro del apunte eso es:",
+    "opciones": [
+      "Un contrato dirigido, no necesariamente forzoso.",
+      "Un contrato forzoso, porque el contenido está regulado.",
+      "Un contrato ley, porque solo se celebra con autorización legal.",
+      "Una promesa unilateral."
+    ],
+    "correcta": 0,
+    "explicacion": "El dirigido impone el contenido. El forzoso impone celebrar, y basta que obligue a una de las partes. El trabajo es el ejemplo de dirigido."
+  },
+  {
+    "id": "civil-e08",
+    "tema": "Forzoso",
+    "enunciado": "Tras una OPA exitosa, el oferente debe adquirir a prorrata. El apunte lo usa como ejemplo de:",
+    "opciones": [
+      "Contrato forzoso: se impone celebrar, al menos a una de las partes.",
+      "Contrato de adhesión, porque hay un formulario.",
+      "Imprevisión.",
+      "Efecto relativo, porque obliga a quien no participó en la oferta."
+    ],
+    "correcta": 0,
+    "explicacion": "El cuadro pone la OPA exitosa entre los forzosos, junto con la sociedad conyugal si no hay régimen alternativo y el SOAP."
+  },
+  {
+    "id": "civil-e09",
+    "tema": "Contrato ley",
+    "enunciado": "Un inversionista extranjero pactó invariabilidad tributaria al amparo de una ley que autorizaba ese estatuto y prácticamente redactaba sus cláusulas. Años después las partes quieren cambiar el régimen por un simple anexo privado. Según el apunte, el contrato ley:",
+    "opciones": [
+      "No se modifica por mutuo acuerdo, sino por ley, y el contratante puede optar por el estatuto anterior.",
+      "Se modifica como cualquier compraventa, por el consentimiento.",
+      "Es lo mismo que un contrato de adhesión.",
+      "Caduca al terminar el periodo presidencial, porque el Estado no puede obligarse más allá."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa contrato ley, dirigido y masivo. La intangibilidad del contrato ley es reforzada."
+  },
+  {
+    "id": "civil-e10",
+    "tema": "Consumo",
+    "enunciado": "Un banco incluye en el contrato de una tarjeta una cláusula por la que el cliente renuncia de antemano a reclamar cargos no consentidos. El cliente es consumidor. El art. 4, según el apunte:",
+    "opciones": [
+      "Declara irrenunciables anticipadamente los derechos del consumidor, no los del proveedor.",
+      "Declara irrenunciables los derechos del banco, por el desequilibrio.",
+      "Convierte el acto en mercantil para ambas partes.",
+      "Impide las acciones colectivas."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte subraya que la ley no dice lo mismo del proveedor, porque el desequilibrio es real."
+  },
+  {
+    "id": "civil-e11",
+    "tema": "Buena fe",
+    "enunciado": "El vendedor de un local cumple al pie de la letra la cláusula de entrega, pero ocultó que el municipio ya había notificado una orden de demolición que dejaba la cláusula sin utilidad para el comprador. La guía trata ese ocultamiento como:",
+    "opciones": [
+      "Infracción de la buena fe: no basta la letra si se frustra lo que la otra parte podía esperar.",
+      "Cumplimiento perfecto, porque la letra se respetó.",
+      "Imprevisión, porque la orden es posterior.",
+      "Lesión enorme, cualquiera sea el precio."
+    ],
+    "correcta": 0,
+    "explicacion": "El ejemplo de la guía es exigir la cláusula y a la vez esconder el dato que la hacía útil."
+  },
+  {
+    "id": "civil-e12",
+    "tema": "Obligatoriedad",
+    "enunciado": "Celebrado un arriendo, el arrendatario pide al juez que lo libere porque se arrepintió, sin incumplimiento de la otra parte y sin nulidad. La obligatoriedad y la intangibilidad, en el apunte, significan que lo pactado:",
+    "opciones": [
+      "Ata a las partes y al juez, y en principio también frente a la ley posterior.",
+      "Puede dejarse sin efecto por el solo arrepentimiento.",
+      "Solo obliga a quien redactó el contrato.",
+      "Cede siempre ante cualquier ley nueva, aunque no lo diga."
+    ],
+    "correcta": 0,
+    "explicacion": "Así resume la guía esos principios, junto con el consensualismo y la buena fe."
+  },
+  {
+    "id": "civil-e13",
+    "tema": "Consensualismo",
+    "enunciado": "Dos personas acuerdan de palabra la venta de un libro usado, fijan la cosa y el precio, y el comprador paga. No hay boleta ni contrato escrito. ¿Hay compraventa, según el apunte?",
+    "opciones": [
+      "Sí. Basta el acuerdo, salvo que la ley exija forma. La venta de ese mueble no es solemne ni real.",
+      "No, porque sin instrumento no hay contrato.",
+      "No, porque la compraventa siempre exige escritura pública.",
+      "Solo hay promesa, hasta que se imprima un PDF."
+    ],
+    "correcta": 0,
+    "explicacion": "El consensualismo es la regla. El instrumento es soporte, prueba o solemnidad, no el acuerdo."
+  },
+  {
+    "id": "civil-e14",
+    "tema": "Compraventa e inscripción",
+    "enunciado": "Se firma la escritura de compraventa de una casa. El precio y el inmueble están determinados. Todavía no se inscribe en el Conservador. El vendedor sostiene que no hay contrato hasta la inscripción, y el comprador sostiene que ya es dueño. Según el art. 1793 y el ejemplo de la guía:",
+    "opciones": [
+      "El contrato ya existe y nacen las obligaciones de entregar y pagar. El dominio del inmueble se adquiere con la inscripción, no con la firma.",
+      "No hay contrato hasta la tradición.",
+      "La firma transfiere el dominio.",
+      "Es un contrato real, que se perfecciona con la entrega de las llaves."
+    ],
+    "correcta": 0,
+    "explicacion": "Perfeccionar no es ejecutar. La venta no es contrato real."
+  },
+  {
+    "id": "civil-e15",
+    "tema": "Precio",
+    "enunciado": "Alguien entrega un auto y recibe, como única contraprestación, un cuadro. Las partes le ponen al acto el nombre de compraventa. El art. 1793 exige:",
+    "opciones": [
+      "Precio en dinero. Cosa por cosa es permuta, no venta, aunque le pongan otro nombre.",
+      "Cualquier prestación valuable, aunque no sea dinero.",
+      "Que haya escritura, sea cual sea la contraprestación.",
+      "Que el cuadro se tase en dinero solo para calcular la lesión."
+    ],
+    "correcta": 0,
+    "explicacion": "El precepto llama precio al dinero que el comprador da por la cosa."
+  },
+  {
+    "id": "civil-e16",
+    "tema": "Evicción y vicios",
+    "enunciado": "El comprador de un cuadro descubre que un tercero lo reivindica porque el vendedor no era dueño. Otro comprador, de otro cuadro, descubre que la tela está podrida por dentro desde antes de la venta, sin que se note a simple vista. La guía separa:",
+    "opciones": [
+      "Evicción en el primer caso, porque se pierde el derecho, y vicio redhibitorio en el segundo, porque el defecto es de la cosa.",
+      "Vicio redhibitorio en ambos, porque los dos son posteriores a la entrega.",
+      "Evicción en ambos, porque los dos son problemas de calidad.",
+      "Lesión enorme en el primero y caso fortuito en el segundo."
+    ],
+    "correcta": 0,
+    "explicacion": "La evicción mira el derecho que un tercero hace valer. El vicio mira la calidad oculta de la cosa que ya se tiene."
+  },
+  {
+    "id": "civil-e17",
+    "tema": "Resolución y lesión",
+    "enunciado": "El comprador no paga el precio en el plazo exigido y el vendedor quiere dejar sin efecto el contrato. En otro caso, el precio fue de 10 y el valor justo de 100, y el vendedor, ya pagado, quiere un remedio por el desequilibrio. Son, en el orden de la guía:",
+    "opciones": [
+      "Resolución por incumplimiento, y lesión enorme.",
+      "Las dos, lesión enorme.",
+      "Nulidad absoluta en ambos, por objeto ilícito.",
+      "Imprevisión y caso fortuito."
+    ],
+    "correcta": 0,
+    "explicacion": "La resolución reacciona al incumplimiento. La lesión enorme reacciona al desequilibrio grave del precio, no a la mora."
+  },
+  {
+    "id": "civil-e18",
+    "tema": "Cláusula penal",
+    "enunciado": "Las partes fijan una multa de diez veces el precio para cualquier atraso de un día. El deudor dice que la autonomía permite cualquier cifra. El apunte responde que la cláusula penal:",
+    "opciones": [
+      "Es autonomía, pero la lesión enorme limita que sea excesiva y no puede convertirse en el interés principal.",
+      "Es siempre nula.",
+      "Es una intervención estatal en el contenido.",
+      "Reemplaza la resolución y no se puede discutir."
+    ],
+    "correcta": 0,
+    "explicacion": "Así lo dice la guía al separar la cláusula penal del contrato dirigido, y al tratar la ineficacia."
+  },
+  {
+    "id": "civil-e19",
+    "tema": "Irresponsabilidad",
+    "enunciado": "Un estacionamiento hace firmar que no responde «por ningún motivo, incluido el dolo de sus empleados» si roban el auto. Según el apunte, esa cláusula:",
+    "opciones": [
+      "Es nula de nulidad absoluta en lo que exime del dolo, por objeto ilícito.",
+      "Es válida si el cliente la firmó, porque primó la autonomía.",
+      "Solo es nula para la culpa leve, y vale para el dolo.",
+      "Convierte al estacionamiento en asegurador."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía cita los arts. 1465, 1466 y 1682 para el dolo, y el art. 44 para la culpa grave. El seguro de responsabilidad es otra cosa: no exime, traslada el peso pecuniario."
+  },
+  {
+    "id": "civil-e20",
+    "tema": "Seguro de responsabilidad",
+    "enunciado": "El mismo estacionamiento, en vez de eximirse, contrata un seguro que paga los daños a terceros. Un cliente cuyo auto fue hurtado por dolo de un empleado demanda al estacionamiento. El seguro:",
+    "opciones": [
+      "No impide la demanda. El asegurado sigue obligado y el seguro traslada el peso pecuniario.",
+      "Equivale a una cláusula de irresponsabilidad por dolo.",
+      "Extingue la acción del art. 2332.",
+      "Obliga a demandar solo a la compañía, nunca al estacionamiento."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía los separa de forma expresa."
+  },
+  {
+    "id": "civil-e21",
+    "tema": "Presunciones",
+    "enunciado": "Una persona es herida por un dependiente. Prueba el daño, el hecho del dependiente y la relación de dependencia. No prueba que el empleador haya sido negligente al vigilar. En el hecho ajeno de los arts. 2320 y siguientes:",
+    "opciones": [
+      "Se presume la culpa del guardián, no la del autor material. La víctima se ahorra esa prueba.",
+      "Se presume el daño, así que no hacía falta probarlo.",
+      "Hay responsabilidad estricta, sin hecho del dependiente.",
+      "Se presume la falta de servicio."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía es explícita: no se presume «la responsabilidad». Se presume la culpa. La víctima sigue con el daño y, en este régimen, con el hecho del dependiente."
+  },
+  {
+    "id": "civil-e22",
+    "tema": "2321",
+    "enunciado": "Un hijo menor causa un daño que el apunte califica como proveniente de mala educación o de hábitos viciosos que los padres le dejaron adquirir. La presunción del art. 2321, a diferencia de la del art. 2320, es:",
+    "opciones": [
+      "De derecho. No cede ante la prueba de diligencia en los términos en que el apunte marca el «no será oído» de las presunciones de derecho.",
+      "Simplemente legal, como casi todas las del Código.",
+      "Una presunción de daño, no de culpa.",
+      "Aplicable solo si el hijo habita la misma casa, igual que el 2320."
+    ],
+    "correcta": 0,
+    "explicacion": "El apunte marca de derecho el 2321 y el animal fiero del 2327. El 2320 es simplemente legal y exige, en su hipótesis, que el hijo habite la misma casa."
+  },
+  {
+    "id": "civil-e23",
+    "tema": "Animal fiero",
+    "enunciado": "Alguien tiene un animal fiero, sin utilidad de guarda ni de servicio, y el animal hiere a un vecino. El tenedor no es el dueño y quiere probar que tuvo cuidado. El art. 2327, según el apunte:",
+    "opciones": [
+      "Impone una presunción de derecho: no será oído, aunque no sea dueño.",
+      "Se rige por la presunción simplemente legal del art. 2326, que cede ante las precauciones.",
+      "Lo exime por no ser dueño.",
+      "Exige que el animal estuviera encerrado."
+    ],
+    "correcta": 0,
+    "explicacion": "Así distingue la guía al fiero del animal doméstico."
+  },
+  {
+    "id": "civil-e24",
+    "tema": "Hecho de las cosas",
+    "enunciado": "Cae un árbol de un jardín privado, sin que exista una norma especial que presuma la culpa del dueño para ese caso. La víctima no prueba negligencia. El apunte dice que, fuera de los casos regulados:",
+    "opciones": [
+      "La culpa se prueba. No hay una norma general como el art. 2320 para las cosas.",
+      "Siempre se presume la culpa del dueño.",
+      "Se aplica el art. 2327 aunque no sea un animal.",
+      "La acción nace sin daño."
+    ],
+    "correcta": 0,
+    "explicacion": "Solo en los casos regulados se presume la culpa de quien es dueño o se sirve de la cosa."
+  },
+  {
+    "id": "civil-e25",
+    "tema": "Ruina",
+    "enunciado": "Un edificio de tres dueños se derrumba por falta de reparaciones y daña al vecino. Los tres son demandados. El art. 2317 establecería solidaridad, pero el apunte exceptúa la ruina del art. 2323:",
+    "opciones": [
+      "La indemnización se divide a prorrata.",
+      "Responden de manera solidaria, sin excepción.",
+      "Solo responde el ocupante.",
+      "La acción prescribe en un año."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía la lista, junto con la cosa caída, como excepción al art. 2317."
+  },
+  {
+    "id": "civil-e26",
+    "tema": "Cúmulo",
+    "enunciado": "Un paciente con contrato de prestación médica sufre el mismo daño y demanda, por ese único perjuicio, una indemnización contractual y otra extracontractual, sumadas. La acumulación, en el apunte:",
+    "opciones": [
+      "Se rechaza. Repararía dos veces y traicionaría la función reparatoria.",
+      "Es la regla, porque hay dos estatutos.",
+      "La admite Alessandri como tesis clásica de la opción.",
+      "Solo se rechaza si no hay daño moral."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa la acumulación, que se rechaza siempre en la posición que considera más resistente, de la opción, que es lo debatido."
+  },
+  {
+    "id": "civil-e27",
+    "tema": "Opción",
+    "enunciado": "Ese paciente quiere elegir el estatuto extracontractual, no sumarlo, porque el deber de no dañar su integridad existiría aunque no hubiera contrato. La posición que el apunte considera más resistente:",
+    "opciones": [
+      "Admite la opción cuando el mismo hecho infringe el contrato y un deber general de cuidado, sin usar la vía para eludir los riesgos pactados ni para combinar lo más favorable de cada régimen.",
+      "La prohíbe siempre que haya contrato.",
+      "La admite para quedarse con la prescripción, la prueba y la extensión del daño que más convengan, aunque se contradigan.",
+      "Solo la da a los parientes, que no contrataron."
+    ],
+    "correcta": 0,
+    "explicacion": "Los terceros no contratantes no tienen opción: solo la vía aquiliana. Eso es concurso aparente, no opción."
+  },
+  {
+    "id": "civil-e28",
+    "tema": "Prescripción aquiliana",
+    "enunciado": "El daño se produce el día del hecho y la víctima demanda cinco años después, sin que el apunte esté en un caso de daño diferido o continuado. La acción del art. 2332:",
+    "opciones": [
+      "Está prescrita. El plazo es de cuatro años desde la perpetración.",
+      "Está vigente, porque el plazo es de cinco años.",
+      "Es imprescriptible, como la nulidad de derecho público.",
+      "Prescribe en un año, como el transporte aéreo, que es la regla general."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía fija cuatro años. La Corte admite desplazamientos en el daño diferido y en el continuado, que aquí no se plantean."
+  },
+  {
+    "id": "civil-e29",
+    "tema": "Falta de servicio",
+    "enunciado": "Un municipio no fiscaliza una obra que debía revisar. Se cae un muro y hay daño. No se identifica al funcionario. El demandante invoca el art. 2314 y, en subsidio, la falta de servicio. Según la guía, el factor propio del Estado es:",
+    "opciones": [
+      "La falta de servicio: no actuar debiendo, o actuar tarde o mal. No se rige por el art. 2314 y no basta el solo daño.",
+      "La responsabilidad estricta por el resultado.",
+      "El caso fortuito, siempre.",
+      "La imprevisión contractual."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía cita el art. 38 inciso 2 de la Constitución, el art. 42 de la Ley 18.575 y la Ley 18.695. Hay que acreditar que el servicio no alcanzó el estándar."
+  },
+  {
+    "id": "civil-e30",
+    "tema": "Prescripción del Estado",
+    "enunciado": "En ese juicio contra el municipio la demanda se presenta seis años después del hecho, y el abogado sostiene que la falta de servicio es imprescriptible, igual que la nulidad de derecho público. El apunte:",
+    "opciones": [
+      "Aplica los cuatro años del art. 2332. La Corte rechazó la imprescriptibilidad.",
+      "Da la razón al abogado.",
+      "Usa el plazo de cinco años del art. 2003 en todo caso.",
+      "Impide que corra el plazo mientras el órgano exista."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía cita el Rol 104.688-2023 y separa la nulidad, que recae sobre un acto inválido, de la acción de responsabilidad."
+  },
+  {
+    "id": "civil-e31",
+    "tema": "Fuerzas Armadas",
+    "enunciado": "El daño lo causa un servicio de las Fuerzas Armadas, que están fuera del art. 42 de la Ley 18.575. El apunte no las declara irresponsables. Las reconduce a:",
+    "opciones": [
+      "La falta de servicio a través de los arts. 2314 y 2329, como derecho común.",
+      "La imprescriptibilidad.",
+      "El art. 1558, solo perjuicios previstos.",
+      "La prohibición de demandar al Estado."
+    ],
+    "correcta": 0,
+    "explicacion": "Así cierra la guía esa sección."
+  },
+  {
+    "id": "civil-e32",
+    "tema": "Art. 2329",
+    "enunciado": "El demandante sostiene que el inciso 1 del art. 2329 es, sin discusión, una presunción de culpa y de causalidad que deroga al art. 2314. El apunte:",
+    "opciones": [
+      "Deja la cuestión abierta: hay lectura antigua, lectura de Alessandri y una investigación histórica que niega la presunción.",
+      "Le da la razón en todos sus términos.",
+      "Dice que el precepto establece responsabilidad estricta.",
+      "Lo declara derogado."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía concluye que no está zanjado."
+  },
+  {
+    "id": "civil-e33",
+    "tema": "Organización",
+    "enunciado": "Una clínica causa un daño y no se puede individualizar al médico. El abogado pide responsabilidad estricta. El apunte, para la culpa de la organización, responde que:",
+    "opciones": [
+      "Hay juicio de culpa sobre los deberes propios de diseño y operación, imputables por el art. 2314. No es responsabilidad estricta.",
+      "Basta el daño.",
+      "Solo cabe el art. 2320, aunque no haya dependiente identificable ni hecho individual.",
+      "La falta de servicio reemplaza al régimen privado."
+    ],
+    "correcta": 0,
+    "explicacion": "El análogo público es la falta de servicio, pero la empresa privada sigue en el juicio de culpa."
+  },
+  {
+    "id": "civil-e34",
+    "tema": "Solidaridad y seguro de daños",
+    "enunciado": "El autor del daño paga una parte y el seguro de daños del dueño de la cosa paga el resto del mismo perjuicio. El dueño quiere cobrar otra vez al autor lo que el seguro ya cubrió. Según el art. 534 del Código de Comercio, en la lectura del apunte:",
+    "opciones": [
+      "No cabe el cúmulo. El asegurador se subroga y el asegurado conserva solo lo que el seguro no cubrió.",
+      "Cabe el cúmulo, igual que en el seguro de personas.",
+      "El seguro extingue la solidaridad del art. 2317.",
+      "El art. 1554 prohíbe el seguro de daños."
+    ],
+    "correcta": 0,
+    "explicacion": "En el seguro de personas la prestación no repara un daño determinado y el cúmulo es admisible. En el de daños, no."
+  },
+  {
+    "id": "civil-e35",
+    "tema": "Acción popular",
+    "enunciado": "Una excavación amenaza con derrumbarse sobre una calle, sin que se sepa todavía quiénes resultarían heridos. Nadie ha sufrido el daño. El art. 2333, en el apunte:",
+    "opciones": [
+      "Concede acción popular, porque la amenaza es a personas indeterminadas.",
+      "Exige que ya exista una víctima lesionada.",
+      "Reserva la acción al Ministerio Público.",
+      "Exige un contrato previo."
+    ],
+    "correcta": 0,
+    "explicacion": "Si la amenaza es a personas determinadas, solo ellas accionan."
+  },
+  {
+    "id": "civil-e36",
+    "tema": "Adhesión",
+    "enunciado": "Una aerolínea publica las condiciones y el pasajero solo puede aceptarlas o no volar. No negoció ni una frase. En la clasificación de la guía es:",
+    "opciones": [
+      "Contrato de adhesión: una parte fija el contenido y la otra acepta o rechaza.",
+      "Contrato forzoso, por el solo hecho de que hay un formulario.",
+      "Contrato ley.",
+      "Un acto sin consentimiento."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía separa adhesión, dirigido y forzoso. El formulario no obliga a celebrar."
+  },
+  {
+    "id": "civil-e37",
+    "tema": "Confidencialidad",
+    "enunciado": "Antes de comprar una empresa, el interesado firma que no revelará la información y que solo la usará para evaluar la compra. Todavía no hay compraventa. Un dependiente suyo filtra los datos. El apunte trata ese acuerdo como:",
+    "opciones": [
+      "Preparatorio: obliga a no revelar y no es todavía el contrato definitivo del art. 1438. Responde por el hecho del dependiente.",
+      "La compraventa ya perfecta.",
+      "Una promesa que transfiere el dominio de la información.",
+      "Un pacto que prescribe a los cinco años porque la información pasó a ser del receptor."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que la información no es de quien la recibió y que el preparatorio sirve para llegar al contrato definitivo."
+  },
+  {
+    "id": "civil-e38",
+    "tema": "Pauliana",
+    "enunciado": "Un deudor vende sus únicos bienes a un amigo para dejar sin prenda a su acreedor, que no fue parte de esa venta. El acreedor quiere impugnarla. El efecto relativo diría que el contrato no lo mira, pero el apunte presenta la acción pauliana como:",
+    "opciones": [
+      "Excepción: el tercero puede intervenir para evitar el fraude.",
+      "Confirmación de que ningún extraño puede demandar.",
+      "Una forma de imprevisión.",
+      "La regla general de los contratos."
+    ],
+    "correcta": 0,
+    "explicacion": "La oblicua es la otra excepción que la guía menciona, para el perjuicio del acreedor."
+  },
+  {
+    "id": "civil-e39",
+    "tema": "Incumplimiento",
+    "enunciado": "El acreedor, ante el primer atraso, pide la nulidad del contrato y se niega a exigir el cumplimiento. No hay fuerza, dolo ni error. La idea de ineficacia del apunte indica que:",
+    "opciones": [
+      "No puede perseguir el incumplimiento antes que el cumplimiento. La nulidad no es la primera reacción.",
+      "La nulidad es siempre el primer remedio.",
+      "Solo puede cobrar una cláusula penal y nada más.",
+      "Pierde toda acción si no demandó la resolución el primer día."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía ordena las reacciones: nulidad, simulación y fraude pauliano no desplazan el cumplimiento como primera vía."
+  },
+  {
+    "id": "civil-e40",
+    "tema": "Culpa de la víctima",
+    "enunciado": "El daño se produjo en parte porque la víctima cruzó sin mirar y en parte por la velocidad del conductor. El art. 2330, según el apunte:",
+    "opciones": [
+      "Obliga a reducir la indemnización.",
+      "Impide toda rebaja, porque la culpa extracontractual no se gradúa y por eso se ignora.",
+      "Convierte al conductor en caso fortuito.",
+      "Extingue la solidaridad."
+    ],
+    "correcta": 0,
+    "explicacion": "La guía dice que la culpa extracontractual no se gradúa y, sin embargo, la gravedad de cada parte no es indiferente en el reparto del art. 2330."
   }
 ]

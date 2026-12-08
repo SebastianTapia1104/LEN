@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Guía explicativa · Derecho sucesorio</title>
-  <link rel="stylesheet" href="../css/sitio.css">
+  <link rel="stylesheet" href="../css/sitio.css?v=3">
   <style>
     :root {
       --ink: #1c1915;
@@ -44,7 +44,7 @@
       min-height: 100vh;
     }
 
-    nav {
+    #indice {
       position: sticky;
       top: 0;
       align-self: start;
@@ -54,7 +54,7 @@
       background: #2a211c;
       color: #f4efe6;
     }
-    nav p {
+    #indice p {
       margin: 0 0 18px;
       font-family: "Segoe UI", Calibri, sans-serif;
       font-size: 12px;
@@ -62,9 +62,9 @@
       text-transform: uppercase;
       color: #c8b8a4;
     }
-    nav ol { margin: 0; padding: 0; list-style: none; }
-    nav li { margin: 0; }
-    nav a {
+    #indice ol { margin: 0; padding: 0; list-style: none; }
+    #indice li { margin: 0; }
+    #indice a {
       display: flex;
       align-items: center;
       min-height: 44px;
@@ -76,8 +76,8 @@
       line-height: 1.35;
       border-top: 1px solid rgba(255,255,255,0.08);
     }
-    nav a:hover { color: #f0d7a4; }
-    nav .sub { padding-left: 14px; color: #d9cbbd; font-size: 13.5px; }
+    #indice a:hover { color: #f0d7a4; }
+    #indice .sub { padding-left: 14px; color: #d9cbbd; font-size: 13.5px; }
 
     main { padding: 42px 7vw 80px; max-width: 980px; }
 
@@ -287,7 +287,7 @@
       .map { grid-template-columns: 1fr; }
       main { padding: 28px 18px 96px; max-width: none; }
       h1 { font-size: 32px; }
-      nav {
+      #indice {
         position: fixed;
         z-index: 30;
         top: 0;
@@ -299,7 +299,7 @@
         transition: transform 0.2s ease;
         box-shadow: none;
       }
-      nav.is-open {
+      #indice.is-open {
         transform: none;
         box-shadow: 8px 0 28px rgba(0, 0, 0, 0.28);
       }
@@ -355,7 +355,7 @@
     @media print {
       body { background: white; font-size: 12pt; }
       .layout { display: block; }
-      nav, .index-toggle, .index-close, .backdrop { display: none !important; }
+      #indice, .index-toggle, .index-close, .backdrop { display: none !important; }
       main { max-width: none; padding: 0; }
       .map { break-inside: avoid; }
       h2 { break-after: avoid; }
@@ -368,7 +368,7 @@
   <header class="sitio-bar">
     <a class="sitio-marca" href="../index.html">Estudio</a>
     <button type="button" class="sitio-menu" aria-expanded="false" aria-controls="sitio-links">Menú</button>
-    <nav class="sitio-links" id="sitio-links" aria-label="Sitio">
+    <div class="sitio-links" id="sitio-links" aria-label="Sitio">
       <a href="../index.html">Inicio</a>
       <details>
         <summary>Guías</summary>
@@ -382,7 +382,7 @@
       </details>
       <a href="../cuestionario.html">Cuestionario</a>
       <a href="../Punteo%20-%20revisar%20fuera%20de%20las%20guias.html">Punteo</a>
-    </nav>
+    </div>
   </header>
 
   <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>

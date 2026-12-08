@@ -4,9 +4,13 @@
   top: 0;
   z-index: 50;
   display: flex;
-  flex-wrap: wrap;
+  flex-flow: row wrap;
   align-items: center;
+  align-content: center;
   gap: 8px 18px;
+  height: auto;
+  min-height: 0;
+  max-height: none;
   padding: 10px 18px;
   background: #1c1613;
   color: #f4efe6;
@@ -59,20 +63,25 @@
 .sitio-sub a { padding: 0 8px; }
 .sitio-menu { display: none; }
 
-/* Las guías dan a todo nav la altura de la pantalla. La barra también es un nav. */
+/* El índice de las guías estila nav { height: 100vh }. La barra no puede heredarlo. */
+.sitio-bar,
 .sitio-bar .sitio-links {
-  position: static;
-  top: auto;
-  left: auto;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  transform: none !important;
+}
+.sitio-bar .sitio-links {
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  bottom: auto !important;
+  left: auto !important;
   align-self: center;
-  width: auto;
-  height: auto;
-  min-height: 0;
-  overflow: visible;
-  transform: none;
-  padding: 0;
-  background: transparent;
-  box-shadow: none;
+  overflow: visible !important;
+  padding: 0 !important;
+  background: transparent !important;
+  box-shadow: none !important;
 }
 body:has(.sitio-bar) #indice {
   top: 56px;
@@ -180,7 +189,8 @@ body:has(.sitio-bar) h3 {
   font-family: "Segoe UI", Calibri, sans-serif;
   font-size: 16px;
 }
-.quiz select {
+.quiz select,
+.quiz input[type="number"] {
   display: block;
   width: 100%;
   margin-top: 6px;
@@ -190,6 +200,23 @@ body:has(.sitio-bar) h3 {
   border-radius: 8px;
   background: white;
 }
+.quiz input[type="number"]:disabled { background: #f3efe8; color: #8a8175; }
+.quiz .check-tiempo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 44px;
+  margin: 0 0 14px;
+  font-family: "Segoe UI", Calibri, sans-serif;
+}
+.quiz .check-tiempo input { width: 22px; height: 22px; accent-color: #6e2e2a; }
+.quiz .veredicto { margin-top: 14px; padding: 12px 14px; border-radius: 8px; }
+.quiz .veredicto p { margin: 0 0 8px; }
+.quiz .veredicto p:last-child { margin: 0; }
+.quiz .veredicto.buena { background: #e5f2eb; border: 1px solid #1f4d3a; }
+.quiz .veredicto.mala { background: #f3e6e2; border: 1px solid #6e2e2a; }
+.quiz .opcion.buena { border-color: #1f4d3a; background: #e5f2eb; }
+.quiz .opcion.mala { border-color: #6e2e2a; background: #f3e6e2; }
 .quiz button.principal {
   min-height: 44px;
   padding: 0 18px;

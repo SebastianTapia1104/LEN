@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Punteo · revisar fuera de las guías</title>
-  <link rel="stylesheet" href="css/sitio.css">
+  <link rel="stylesheet" href="css/sitio.css?v=3">
   <style>
     :root {
       --ink: #1c1915;
@@ -28,17 +28,17 @@
       line-height: 1.55;
     }
     .layout { display: grid; grid-template-columns: 280px 1fr; min-height: 100vh; }
-    nav {
+    #indice {
       position: sticky; top: 0; align-self: start; height: 100vh; overflow: auto;
       padding: 28px 22px 40px; background: #2a211c; color: #f4efe6;
     }
-    nav p, .index-head p {
+    #indice p, .index-head p {
       margin: 0 0 18px;
       font-family: "Segoe UI", Calibri, sans-serif;
       font-size: 12px; letter-spacing: 0.14em; text-transform: uppercase; color: #c8b8a4;
     }
-    nav ol { margin: 0; padding: 0; list-style: none; }
-    nav a {
+    #indice ol { margin: 0; padding: 0; list-style: none; }
+    #indice a {
       display: flex; align-items: center; min-height: 44px; padding: 8px 0;
       color: #f4efe6; text-decoration: none;
       font-family: "Segoe UI", Calibri, sans-serif; font-size: 14.5px;
@@ -82,11 +82,11 @@
       .layout { display: block; }
       main { padding: 28px 18px 96px; max-width: none; }
       h1 { font-size: 32px; }
-      nav {
+      #indice {
         position: fixed; z-index: 30; top: 0; left: 0; width: min(320px, 88vw);
         height: 100vh; height: 100dvh; transform: translateX(-105%); transition: transform 0.2s ease;
       }
-      nav.is-open { transform: none; box-shadow: 8px 0 28px rgba(0,0,0,0.28); }
+      #indice.is-open { transform: none; box-shadow: 8px 0 28px rgba(0,0,0,0.28); }
       .index-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
       .index-head p { margin: 0; }
       .index-close, .index-toggle {
@@ -105,7 +105,7 @@
       .backdrop:not([hidden]) { display: block; }
     }
     @media print {
-      nav, .index-toggle, .index-close, .backdrop { display: none !important; }
+      #indice, .index-toggle, .index-close, .backdrop { display: none !important; }
       .layout { display: block; }
       main { max-width: none; padding: 0; }
     }
@@ -115,7 +115,7 @@
   <header class="sitio-bar">
     <a class="sitio-marca" href="index.html">Estudio</a>
     <button type="button" class="sitio-menu" aria-expanded="false" aria-controls="sitio-links">Menú</button>
-    <nav class="sitio-links" id="sitio-links" aria-label="Sitio">
+    <div class="sitio-links" id="sitio-links" aria-label="Sitio">
       <a href="index.html">Inicio</a>
       <details>
         <summary>Guías</summary>
@@ -129,7 +129,7 @@
       </details>
       <a href="cuestionario.html">Cuestionario</a>
       <a href="Punteo%20-%20revisar%20fuera%20de%20las%20guias.html">Punteo</a>
-    </nav>
+    </div>
   </header>
   <button type="button" class="index-toggle" aria-expanded="false" aria-controls="indice">Índice</button>
   <div class="backdrop" hidden></div>

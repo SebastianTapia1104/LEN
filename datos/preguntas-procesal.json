@@ -778,5 +778,525 @@
     ],
     "correcta": 0,
     "explicacion": "Así cierra la lista de repaso."
+  },
+  {
+    "id": "procesal-e01",
+    "tema": "Prejudicial y precautoria",
+    "enunciado": "Todavía no hay demanda. El futuro actor pide que el futuro demandado exhiba el contrato para saber contra quién demandar, y además pide que no venda el inmueble mientras tanto. No demanda dentro del plazo. Según la guía:",
+    "opciones": [
+      "La exhibición es preparatoria. La prohibición de vender es precautoria, y cae si no se demanda en el plazo.",
+      "Las dos son el juicio ordinario.",
+      "Las dos quedan como embargo permanente.",
+      "La precautoria se convierte en sentencia."
+    ],
+    "correcta": 0,
+    "explicacion": "Las prejudiciales no son el juicio. También existen las probatorias, cada una con sus artículos."
+  },
+  {
+    "id": "procesal-e02",
+    "tema": "Titular",
+    "enunciado": "Quiere preparar la demanda y pide una medida de los números 1 a 4 del art. 273. Su hermano, que no piensa demandar ni teme ser demandado, pide la misma medida «por si acaso». El titular, por regla, es:",
+    "opciones": [
+      "El que pretende demandar. El número 5, reconocimiento de firma, también lo puede pedir quien teme ser demandado, art. 288.",
+      "Cualquier tercero.",
+      "El juez, de oficio, sin solicitud.",
+      "El árbitro que todavía no existe."
+    ],
+    "correcta": 0,
+    "explicacion": "Los números 1 a 4 exigen, además del art. 287, decir por qué la medida es necesaria para entrar al juicio. El número 5 se decreta en todo caso."
+  },
+  {
+    "id": "procesal-e03",
+    "tema": "Documentos",
+    "enunciado": "Piden exhibir la correspondencia de un tercero que no será demandado, y también un secreto comercial de ese tercero, sin autorización de remitente ni destinatario. El art. 273 número 3:",
+    "opciones": [
+      "No lo permite. La medida se dirige solo contra el futuro demandado, y esa correspondencia y esos secretos quedan fuera.",
+      "Lo permite, porque la lista de instrumentos es cerrada y incluye toda carta.",
+      "Lo permite solo si el documento es público. La correspondencia privada de terceros es siempre pública.",
+      "Lo trata como reconocimiento de firma."
+    ],
+    "correcta": 0,
+    "explicacion": "Los instrumentos públicos se exhiben de forma irrestricta. Los privados pueden limitarse. Si el actor pide copia, el art. 283 permite dejar la de las piezas conducentes."
+  },
+  {
+    "id": "procesal-e04",
+    "tema": "Libros",
+    "enunciado": "Quieren llevarse los libros de contabilidad del futuro demandado al tribunal y revisarlos enteros, fuera de su oficina y sin él. El art. 273 número 4, con los arts. 42 y 43 del Código de Comercio:",
+    "opciones": [
+      "Limita la exhibición al lugar donde se llevan, a presencia del dueño o de quien él comisione, y a los asientos relacionados con la cuestión.",
+      "Autoriza la revisión total, en el tribunal, contra cualquiera.",
+      "La prohíbe por completo, sin excepción.",
+      "La entrega al árbitro arbitrador."
+    ],
+    "correcta": 0,
+    "explicacion": "El art. 43 reserva el reconocimiento al juez de comercio. La medida deroga el secreto solo en lo pedido."
+  },
+  {
+    "id": "procesal-e05",
+    "tema": "Firma",
+    "enunciado": "Tienen una escritura pública y piden que el futuro demandado reconozca la firma bajo juramento, justificando que sin eso no pueden entrar al juicio. El art. 273 número 5:",
+    "opciones": [
+      "No es la vía: el instrumento público ya hace plena prueba, el reconocimiento es para el privado, y se decreta en todo caso, sin esa justificación.",
+      "Es procedente, porque todo instrumento necesita reconocimiento.",
+      "Exige la justificación del inciso final, igual que los números 1 a 4.",
+      "Solo lo puede pedir el demandante, nunca quien teme ser demandado."
+    ],
+    "correcta": 0,
+    "explicacion": "La citación es personal, con día, hora y el juramento del art. 62. Puede reconocer, no ir o negar."
+  },
+  {
+    "id": "procesal-e06",
+    "tema": "Art. 254",
+    "enunciado": "Presentan la demanda sin el nombre de las partes y sin enunciar lo que piden. El juez quiere darle curso igual. El art. 256:",
+    "opciones": [
+      "Le permite no darle curso de oficio si faltan las tres primeras menciones del art. 254.",
+      "Le obliga a tramitarla hasta la sentencia.",
+      "La convierte en sumario.",
+      "Nombra árbitro."
+    ],
+    "correcta": 0,
+    "explicacion": "Si igual le dio curso, cabe la excepción dilatoria. Acompañar documentos es facultativo, art. 255."
+  },
+  {
+    "id": "procesal-e07",
+    "tema": "Plazos",
+    "enunciado": "El demandado vive en la comuna del tribunal. El abogado del actor le cuenta 6 días para contestar, «porque ese es el plazo corto del juicio». La guía:",
+    "opciones": [
+      "Fija 18 días para contestar y reserva los 6 a la réplica. No se acorta el emplazamiento.",
+      "Le da la razón.",
+      "Pone 40 días, como el art. 1232.",
+      "Pone 3 días, como si fuera siempre un incidente."
+    ],
+    "correcta": 0,
+    "explicacion": "El orden es demanda, emplazamiento, contestación, réplica, dúplica, conciliación si corresponde, prueba y sentencia."
+  },
+  {
+    "id": "procesal-e08",
+    "tema": "Efectos",
+    "enunciado": "El mismo día de la presentación, antes de notificar, el actor sostiene que ya se abrió la instancia y que los alimentos pueden deberse desde esa fecha. Según la guía:",
+    "opciones": [
+      "Las dos cosas pueden ser ciertas: la interposición abre la instancia, y el art. 331 del Código Civil cuenta alimentos desde la presentación.",
+      "No pasa nada hasta la sentencia firme.",
+      "La demanda transfiere el dominio.",
+      "La demanda extingue las medidas precautorias."
+    ],
+    "correcta": 0,
+    "explicacion": "También puede individualizar la cosa en las obligaciones alternativas cuando elige el acreedor, art. 1502 inciso 2."
+  },
+  {
+    "id": "procesal-e09",
+    "tema": "Prórroga",
+    "enunciado": "El actor demanda ante un juez de otro territorio, en una materia en que la prórroga está permitida. Después se arrepiente y dice que no quedó vinculado. El apunte:",
+    "opciones": [
+      "Tiene la prórroga tácita del art. 187 número 1 del COT. El territorio es el único factor prorrogable, y respecto del actor queda fijada.",
+      "Dice que la prórroga nunca existe.",
+      "La extiende a la materia y a la cuantía, aunque la ley las fije.",
+      "La reserva al arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "Si la ley prohíbe prorrogar, la demanda no crea esa competencia."
+  },
+  {
+    "id": "procesal-e10",
+    "tema": "Reconvención",
+    "enunciado": "El demandado quiere demandar a su vez. Pregunta si puede hacerlo en un cuaderno nuevo, después de la dúplica, sin los requisitos de la demanda. El art. 314:",
+    "opciones": [
+      "Exige el mismo escrito de contestación y los requisitos del art. 254. Puede ampliarse o rectificarse como el art. 261.",
+      "Lo deja para después de la sentencia.",
+      "Lo reserva al arbitrador.",
+      "Lo admite en la dúplica, sin requisitos."
+    ],
+    "correcta": 0,
+    "explicacion": "La reconvención no es un incidente ni una medida prejudicial."
+  },
+  {
+    "id": "procesal-e11",
+    "tema": "Dilatoria",
+    "enunciado": "La demanda es ininteligible. El juez igual le dio curso. El demandado quiere una excepción dilatoria del art. 303, y el actor dice que el curso saneó el defecto para siempre. La guía:",
+    "opciones": [
+      "Mantiene la excepción. El juez pudo rechazar de oficio las dos primeras menciones, y si no lo hizo la excepción sigue abierta.",
+      "Le da la razón al actor.",
+      "Convierte el vicio en nulidad de la sentencia, nada más.",
+      "Manda el juicio a arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "La falta de individualización que debió prepararse con el art. 273 número 1 también abre dilatorias, entre ellas las de capacidad y personería."
+  },
+  {
+    "id": "procesal-e12",
+    "tema": "Incidente",
+    "enunciado": "En medio del juicio discuten si una notificación fue nula. El que pide la nulidad es quien pidió que se notificara de esa forma y no reclamó cuando se hizo. El art. 83:",
+    "opciones": [
+      "Le impide pedir la nulidad: causó el vicio o lo consintió.",
+      "Se la concede, porque todo vicio se anula.",
+      "Transforma el incidente en demanda nueva.",
+      "Lo manda al art. 273."
+    ],
+    "correcta": 0,
+    "explicacion": "El incidente es una cuestión accesoria, con pronunciamiento propio, dentro de un juicio que ya existe. No es casación ni demanda nueva."
+  },
+  {
+    "id": "procesal-e13",
+    "tema": "Sumario",
+    "enunciado": "El asunto está en la lista del art. 680. El actor insiste en el ordinario de mayor cuantía porque «es más completo». La guía:",
+    "opciones": [
+      "Lo encauza al sumario. No todo juicio breve es sumario, pero el que está en el 680 no se tramita como ordinario.",
+      "Le deja elegir.",
+      "Lo manda a árbitros de oficio.",
+      "Lo trata como medida prejudicial."
+    ],
+    "correcta": 0,
+    "explicacion": "La substitución del art. 681 solo permite cambiar de procedimiento en los casos que la norma dice."
+  },
+  {
+    "id": "procesal-e14",
+    "tema": "Honorarios",
+    "enunciado": "Un abogado cobra sus honorarios y el apunte incluye ese cobro en el sumario. El demandado quiere las excepciones del juicio ejecutivo. La guía:",
+    "opciones": [
+      "Lo deja en el sumario, con las excepciones que el mismo artículo señala.",
+      "Lo pasa siempre al ordinario de mayor cuantía.",
+      "Lo trata como incidente de nulidad.",
+      "Lo deja en el art. 273 número 5."
+    ],
+    "correcta": 0,
+    "explicacion": "Es el ejemplo del párrafo de comprensión del art. 680."
+  },
+  {
+    "id": "procesal-e15",
+    "tema": "Árbitro",
+    "enunciado": "Dos socios pactan árbitro de derecho para el incumplimiento del contrato. La sentencia condena a pagar. El árbitro quiere ordenar por sí mismo el embargo y el retiro de especies. La guía:",
+    "opciones": [
+      "Le reconoce jurisdicción y le niega imperio. Para la fuerza necesita el auxilio del tribunal ordinario.",
+      "Le da el mismo imperio que al juzgado.",
+      "Le niega la sentencia, porque no es juez.",
+      "Lo convierte en partidor por el solo pacto."
+    ],
+    "correcta": 0,
+    "explicacion": "El compromiso no muere con una de las partes: el art. 242 del COT cita a los herederos."
+  },
+  {
+    "id": "procesal-e16",
+    "tema": "Clases",
+    "enunciado": "El compromiso dice que el árbitro fallará «según su leal saber y entender», sin sujetarse a la ley. Otro pacto dice que fallará conforme a derecho. La guía los llama:",
+    "opciones": [
+      "Arbitrador, el primero. Árbitro de derecho, el segundo.",
+      "Los dos, árbitros de derecho.",
+      "Los dos, arbitradores.",
+      "Jueces de letras, por el solo pacto."
+    ],
+    "correcta": 0,
+    "explicacion": "El mixto combina los regímenes según lo pactado. No se inventa un tercer nombre para borrar la distinción."
+  },
+  {
+    "id": "procesal-e17",
+    "tema": "Cláusula y compromiso",
+    "enunciado": "Años antes del conflicto pactaron someterse a árbitros, sin decir todavía el nombre ni el asunto concreto. Cuando el conflicto existe, firman el encargo preciso. La guía llama:",
+    "opciones": [
+      "Cláusula compromisoria al primer pacto, y compromiso al segundo.",
+      "Compromiso a los dos.",
+      "Cláusula a los dos.",
+      "Sentencia al primero."
+    ],
+    "correcta": 0,
+    "explicacion": "Son secciones distintas. El art. 242 cita a los herederos para que la muerte no extinga el compromiso."
+  },
+  {
+    "id": "procesal-e18",
+    "tema": "Materias",
+    "enunciado": "Quieren someter a arbitraje una materia que la ley prohíbe comprometer. El pacto es claro. El apunte:",
+    "opciones": [
+      "No lo valida por el solo consentimiento. Hay materias que pueden, que deben y que no pueden ir a árbitros.",
+      "Lo valida siempre.",
+      "Obliga a arbitrar los alimentos en todo caso.",
+      "Prohíbe todo arbitraje de contratos."
+    ],
+    "correcta": 0,
+    "explicacion": "La sección de materias existe para ese corte."
+  },
+  {
+    "id": "procesal-e19",
+    "tema": "Nombramiento",
+    "enunciado": "Hay cláusula, hay conflicto y las partes no se ponen de acuerdo en el nombre. Una dice que el tribunal ya está formado por el silencio. La guía:",
+    "opciones": [
+      "Prevé el nombramiento judicial, y el árbitro además debe aceptar. El silencio no basta.",
+      "Da por aceptado a cualquier abogado.",
+      "Pasa el juicio al sumario de oficio.",
+      "Extingue la cláusula."
+    ],
+    "correcta": 0,
+    "explicacion": "Capacidad y prohibiciones son otra sección: no basta ser abogado."
+  },
+  {
+    "id": "procesal-e20",
+    "tema": "Aceptación",
+    "enunciado": "Nombran a una persona que no contesta. El demandante empieza a escribir la demanda arbitral. Según el apunte:",
+    "opciones": [
+      "Mientras no acepta, no hay árbitro en funciones. El nombramiento no se presume aceptado.",
+      "El silencio acepta.",
+      "Solo el arbitrador debe aceptar. El de derecho, no.",
+      "La aceptación la hace el partidor."
+    ],
+    "correcta": 0,
+    "explicacion": "Hay una sección propia de nombramiento y aceptación."
+  },
+  {
+    "id": "procesal-e21",
+    "tema": "Art. 290",
+    "enunciado": "Antes de demandar piden una medida para que no se disponga del bien. No es exhibición de documentos ni reconocimiento de firma. El art. 290, en la caption de la guía, agrupa:",
+    "opciones": [
+      "Las medidas prejudiciales precautorias.",
+      "Las excepciones dilatorias.",
+      "Los recursos contra el árbitro.",
+      "Los plazos del ordinario."
+    ],
+    "correcta": 0,
+    "explicacion": "Si no se demanda en el plazo, la precautoria cae. No es una cautela indefinida."
+  },
+  {
+    "id": "procesal-e22",
+    "tema": "Emplazamiento",
+    "enunciado": "Notifican mal y el demandado no se entera. El actor pide que corra igual el plazo de contestación, «porque la demanda ya se presentó». La guía pone el emplazamiento:",
+    "opciones": [
+      "Después de la demanda y antes de la contestación. Sin emplazamiento válido no corre ese plazo.",
+      "Después de la prueba.",
+      "Antes de que exista tribunal.",
+      "Solo en el arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "Los 18 días se cuentan desde el emplazamiento, no desde que el abogado redactó el borrador."
+  },
+  {
+    "id": "procesal-e23",
+    "tema": "Dúplica",
+    "enunciado": "El demandado ya contestó. El actor replica. El demandado quiere responder esa réplica. Ese escrito es:",
+    "opciones": [
+      "La dúplica.",
+      "Otra contestación, con otros 18 días.",
+      "La reconvención.",
+      "Un incidente de nulidad."
+    ],
+    "correcta": 0,
+    "explicacion": "Réplica es del demandante. Dúplica, del demandado. Van antes de la conciliación."
+  },
+  {
+    "id": "procesal-e24",
+    "tema": "Conciliación",
+    "enunciado": "Las partes no se conciliaron. El tribunal quiere recibir la prueba antes de llamarlas a conciliación, «para ir más rápido». El orden de la guía:",
+    "opciones": [
+      "Pone la conciliación, si corresponde, antes de la prueba.",
+      "Pone la prueba primero.",
+      "Suprime la conciliación en el ordinario.",
+      "La deja para después de la sentencia."
+    ],
+    "correcta": 0,
+    "explicacion": "Después de la prueba viene la sentencia, no una nueva demanda."
+  },
+  {
+    "id": "procesal-e25",
+    "tema": "Documentos de la demanda",
+    "enunciado": "El actor no acompaña ningún documento con la demanda y el demandado pide que se tenga por no presentada, porque «antes era carga». El art. 255, en el apunte actual:",
+    "opciones": [
+      "Los deja facultativos.",
+      "Mantiene la carga como requisito de existencia.",
+      "Exige la escritura pública de todo contrato.",
+      "Los reemplaza por el art. 273 número 5."
+    ],
+    "correcta": 0,
+    "explicacion": "La falta de documentos no es, por sí, falta de las menciones del art. 254."
+  },
+  {
+    "id": "procesal-e26",
+    "tema": "Alimentos y alternativas",
+    "enunciado": "El acreedor de una obligación alternativa elige una de las cosas en la demanda, y además pide alimentos. Antes de la sentencia quiere decir que la elección no produjo efecto y que los alimentos solo nacen con la sentencia firme. La guía:",
+    "opciones": [
+      "Le reconoce efecto a la elección, art. 1502 inciso 2, y puede contar los alimentos desde la presentación, art. 331.",
+      "Le da la razón en las dos.",
+      "Niega las dos.",
+      "Reserva los dos efectos al arbitraje."
+    ],
+    "correcta": 0,
+    "explicacion": "Son ejemplos de efectos de fondo de la sola interposición, distintos de abrir la instancia."
+  },
+  {
+    "id": "procesal-e27",
+    "tema": "Tercero y libros",
+    "enunciado": "El actor pide los libros de un banco que no será demandado, «porque ahí está la cuenta del futuro demandado». La medida del art. 273 número 4:",
+    "opciones": [
+      "No se dirige contra ese tercero.",
+      "Se dirige contra cualquiera que tenga libros.",
+      "Reemplaza la demanda.",
+      "Es un incidente del juicio ya iniciado."
+    ],
+    "correcta": 0,
+    "explicacion": "También se limita a los asientos relacionados y a comprobar que se llevan con regularidad."
+  },
+  {
+    "id": "procesal-e28",
+    "tema": "Copia",
+    "enunciado": "En la exhibición de documentos el actor pide que quede copia de la cláusula que le importa, no del legajo entero. El art. 283:",
+    "opciones": [
+      "Permite copia de las piezas o de la parte conducente.",
+      "La prohíbe.",
+      "Exige llevarse el original.",
+      "La reserva al sumario."
+    ],
+    "correcta": 0,
+    "explicacion": "La ponderación del tribunal mira el interés legítimo y la necesidad, para proteger el dominio."
+  },
+  {
+    "id": "procesal-e29",
+    "tema": "Casación",
+    "enunciado": "El alumno quiere partir el estudio del ordinario por los requisitos de la casación en el fondo. El corte de esta guía:",
+    "opciones": [
+      "No los desarrolla. El ordinario que aquí se estudia es el de primera instancia, más los árbitros.",
+      "Los pone como primer trámite, antes de la demanda.",
+      "Los identifica con la contestación.",
+      "Los trata como medida prejudicial."
+    ],
+    "correcta": 0,
+    "explicacion": "Si el apunte los deja para después, no se inventan en esta guía."
+  },
+  {
+    "id": "procesal-e30",
+    "tema": "Art. 681",
+    "enunciado": "Están en un sumario del art. 680 y las dos partes, de común acuerdo, quieren «pasar al ordinario porque nos acomoda», sin que la norma de substitución lo diga. El art. 681:",
+    "opciones": [
+      "No los autoriza. El cambio solo cabe en los casos que la norma dice.",
+      "Los autoriza siempre.",
+      "Los manda a compromiso.",
+      "Deroga el art. 680."
+    ],
+    "correcta": 0,
+    "explicacion": "La lista del 680 es la puerta. La substitución es excepcional."
+  },
+  {
+    "id": "procesal-e31",
+    "tema": "Herederos",
+    "enunciado": "Muere una parte durante el compromiso. La otra dice que el arbitraje murió con ella y que hay que empezar de cero ante el juez. El art. 242 del COT:",
+    "opciones": [
+      "Cita a los herederos. El compromiso no se extingue por esa muerte.",
+      "Le da la razón.",
+      "Abre la posesión efectiva.",
+      "Convierte al árbitro en albacea."
+    ],
+    "correcta": 0,
+    "explicacion": "No reemplaza el juicio sucesorio. Solo mantiene el encargo arbitral."
+  },
+  {
+    "id": "procesal-e32",
+    "tema": "Nulidad y consentimiento",
+    "enunciado": "El demandado vio el vicio de la notificación, dijo que estaba bien y siguió el juicio. Meses después pide la nulidad incidental. El art. 83:",
+    "opciones": [
+      "Se la niega, porque consintió el vicio.",
+      "Se la da, porque la nulidad es de orden público y no se consiente.",
+      "Lo manda a una medida prejudicial.",
+      "Lo convierte en árbitro."
+    ],
+    "correcta": 0,
+    "explicacion": "Quien causó el vicio tampoco puede pedir después esa nulidad."
+  },
+  {
+    "id": "procesal-e33",
+    "tema": "Juicio inexistente",
+    "enunciado": "No hay demanda. Quieren «un incidente» para que el futuro demandado exhiba un papel. El amigo les dice que todo trámite previo es incidente. La guía:",
+    "opciones": [
+      "Lo manda a las prejudiciales. El incidente supone un juicio ya iniciado.",
+      "Le da la razón al amigo.",
+      "Lo trata como dúplica.",
+      "Lo trata como reconvención."
+    ],
+    "correcta": 0,
+    "explicacion": "Por eso la prejudicial y el incidente no se intercambian."
+  },
+  {
+    "id": "procesal-e34",
+    "tema": "Imperio",
+    "enunciado": "El árbitro de derecho dictó sentencia y la parte condenada no paga. El árbitro libró «por sí» orden de arresto. La falta de imperio significa que:",
+    "opciones": [
+      "Esa fuerza corresponde al tribunal ordinario.",
+      "El árbitro puede arrestar, porque tiene jurisdicción.",
+      "La sentencia no existe.",
+      "El compromiso era nulo desde el principio."
+    ],
+    "correcta": 0,
+    "explicacion": "Jurisdicción sin imperio es la fórmula de la guía."
+  },
+  {
+    "id": "procesal-e35",
+    "tema": "Capacidad del árbitro",
+    "enunciado": "Nombran árbitro a quien la ley prohíbe que lo sea, y dicen que basta con que sea abogado. La sección de capacidad:",
+    "opciones": [
+      "Mantiene las prohibiciones. Ser abogado no las borra.",
+      "Las deroga si hay cláusula.",
+      "Las iguala a las del testigo en todo caso.",
+      "Las hereda a los hijos."
+    ],
+    "correcta": 0,
+    "explicacion": "La aceptación tampoco sana una prohibición de la ley."
+  },
+  {
+    "id": "procesal-e36",
+    "tema": "Recursos",
+    "enunciado": "Pierden ante un arbitrador y quieren, sin leer el pacto ni la ley, «los mismos recursos del ordinario, todos». La guía:",
+    "opciones": [
+      "Hace depender los recursos de la clase de árbitro y de lo que la ley reserva. No hay un régimen único inventado.",
+      "Les da todos los recursos del ordinario.",
+      "Les niega todo recurso, siempre.",
+      "Solo les deja la queja, en todo caso."
+    ],
+    "correcta": 0,
+    "explicacion": "Hay una sección de discusiones y recursos. No se contesta de memoria una lista única."
+  },
+  {
+    "id": "procesal-e37",
+    "tema": "Ordinario supletorio",
+    "enunciado": "La cuantía es de mayor cuantía y ninguna ley manda otro procedimiento. No hay cláusula arbitral ni el asunto está en el art. 680. El cauce es:",
+    "opciones": [
+      "El juicio ordinario, escrito y supletorio.",
+      "El sumario, por ser más largo el asunto.",
+      "El arbitral, de oficio.",
+      "Una medida del art. 273 número 5."
+    ],
+    "correcta": 0,
+    "explicacion": "Si la ley manda otro, no se elige el ordinario por costumbre."
+  },
+  {
+    "id": "procesal-e38",
+    "tema": "Prueba",
+    "enunciado": "Ya hubo conciliación fallida. El tribunal quiere dictar sentencia sin abrir término de prueba, «porque el expediente se entiende». El orden de la guía:",
+    "opciones": [
+      "Pone la prueba antes de la sentencia.",
+      "La deja facultativa y posterior a la sentencia.",
+      "La reemplaza por el art. 273 número 5.",
+      "La reserva a la casación."
+    ],
+    "correcta": 0,
+    "explicacion": "La conciliación no es prueba. Va antes, si corresponde."
+  },
+  {
+    "id": "procesal-e39",
+    "tema": "Oficio y denegación",
+    "enunciado": "El juez se niega a proveer una demanda que trae todas las menciones, porque «el asunto no le gusta». La guía recuerda que la interposición:",
+    "opciones": [
+      "Abre la instancia y el juez debe conocer, so pena de denegación de justicia.",
+      "Le permite archivar sin proveer.",
+      "Transfiere la causa al árbitro.",
+      "Extingue la acción."
+    ],
+    "correcta": 0,
+    "explicacion": "Otra cosa es no darle curso cuando faltan las tres primeras menciones. Aquí no faltan."
+  },
+  {
+    "id": "procesal-e40",
+    "tema": "Repaso",
+    "enunciado": "En la víspera confunden el plazo de contestar con el de la réplica, y la preparatoria con la precautoria. La lista de repaso pide:",
+    "opciones": [
+      "Reconstruir el trámite en orden, con el plazo al lado, y volver al Código si hay dos lecturas.",
+      "Quedarse con el plazo más corto.",
+      "Aplicar el Código Civil a los plazos procesales.",
+      "Omitir el incidente."
+    ],
+    "correcta": 0,
+    "explicacion": "Los 18 y los 6, y la exhibición frente a la prohibición de vender, son los pares que la guía no quiere mezclar."
   }
 ]
