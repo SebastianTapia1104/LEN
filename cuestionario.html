@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Cuestionario</title>
-  <link rel="stylesheet" href="css/sitio.css?v=3">
+  <link rel="stylesheet" href="css/sitio.css?v=4">
 </head>
 <body class="quiz">
   <header class="sitio-bar">
@@ -44,7 +44,7 @@
           <input id="cantidad" type="number" min="1" step="1" value="20" inputmode="numeric" required>
         </label>
         <label class="campo" for="tiempo">Tiempo en minutos
-          <input id="tiempo" type="number" min="1" step="1" value="15" inputmode="numeric">
+          <input id="tiempo" type="number" min="1" step="1" value="15" inputmode="numeric" autocomplete="off">
         </label>
         <label class="check-tiempo">
           <input id="sin-tiempo" type="checkbox">
@@ -64,7 +64,10 @@
         <h2 id="enunciado"></h2>
         <div id="opciones"></div>
         <div id="comentario" class="veredicto oculto" aria-live="polite"></div>
-        <button class="principal" type="button" id="siguiente">Responder</button>
+        <div class="acciones">
+          <button class="principal" type="button" id="siguiente">Responder</button>
+          <button class="secundario" type="button" id="omitir">Omitir</button>
+        </div>
       </div>
     </section>
     <section id="resultado" class="oculto">
@@ -76,7 +79,7 @@
       </div>
     </section>
   </main>
-  <script src="js/nav.js"></script>
-  <script src="js/cuestionario.js"></script>
+  <script src="js/nav.js?v=4"></script>
+  <script src="js/cuestionario.js?v=4"></script>
 </body>
 </html>
