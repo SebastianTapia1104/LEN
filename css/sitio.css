@@ -59,6 +59,31 @@
 .sitio-sub a { padding: 0 8px; }
 .sitio-menu { display: none; }
 
+/* Las guías dan a todo nav la altura de la pantalla. La barra también es un nav. */
+.sitio-bar .sitio-links {
+  position: static;
+  top: auto;
+  left: auto;
+  align-self: center;
+  width: auto;
+  height: auto;
+  min-height: 0;
+  overflow: visible;
+  transform: none;
+  padding: 0;
+  background: transparent;
+  box-shadow: none;
+}
+body:has(.sitio-bar) #indice {
+  top: 56px;
+  height: calc(100vh - 56px);
+  height: calc(100dvh - 56px);
+}
+body:has(.sitio-bar) h2,
+body:has(.sitio-bar) h3 {
+  scroll-margin-top: 72px;
+}
+
 .explica {
   margin: 0 0 14px;
   padding: 12px 14px;
